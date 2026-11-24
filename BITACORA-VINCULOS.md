@@ -271,7 +271,7 @@ Datos en `vinculos.csv` (lo escribe `node plantilla/vincular.mjs`; no editar a m
 | ring-strict-muscle-up | [fp6FgIYpKKQ](https://youtu.be/fp6FgIYpKKQ) | [CaLSvcHu99A](https://youtu.be/CaLSvcHu99A) | pendiente | ⬜ | 2026-11-21 |  |
 | rope-climb | [BNZGSeFRmis](https://youtu.be/BNZGSeFRmis) | [9CCwGfPB_QE](https://youtu.be/9CCwGfPB_QE) | pendiente | ✅ | 2026-11-10 |  |
 | rowing | [nEF63sYn7AQ](https://youtu.be/nEF63sYn7AQ) | [StOEr65CD8w](https://youtu.be/StOEr65CD8w) | ✅ | ✅ | 2026-11-06 | Cortos y largos vinculados (descripción + vídeo relacionado) |
-| rowing-machine | [QJe4wwjcZbk](https://youtu.be/QJe4wwjcZbk) | [Ud6zIv40EuE](https://youtu.be/Ud6zIv40EuE) | pendiente | ⬜ | 2026-11-21 |  |
+| rowing-machine | [QJe4wwjcZbk](https://youtu.be/QJe4wwjcZbk) | [ValXgpIGZEs](https://youtu.be/ValXgpIGZEs) | pendiente | ⬜ | 2026-11-21 |  |
 | running | [zDi_f_UMKPI](https://youtu.be/zDi_f_UMKPI) | [fgxHzg3KtVU](https://youtu.be/fgxHzg3KtVU) | ✅ | ✅ | 2026-11-06 | Cortos y largos vinculados (descripción + vídeo relacionado) |
 | russian-twist | [SMf_etzcFYY](https://youtu.be/SMf_etzcFYY) | [U-P0U1SoQRU](https://youtu.be/U-P0U1SoQRU) | ✅ | ✅ | 2026-11-07 | largo programado |
 | sally-up-sally-down | — | [LWxVLgnImts](https://youtu.be/LWxVLgnImts) | pendiente | ⬜ | 2026-11-21 |  |
