@@ -298,7 +298,7 @@ Datos en `vinculos.csv` (lo escribe `node plantilla/vincular.mjs`; no editar a m
 | single-leg-dumbbell-romanian-deadlift | — | [FEKVJoVjFrA](https://youtu.be/FEKVJoVjFrA) | pendiente | ⬜ | 2026-11-21 |  |
 | single-leg-pallof-press | — | [CfDQsbm0hs0](https://youtu.be/CfDQsbm0hs0) | pendiente | ⬜ | 2026-11-21 |  |
 | single-leg-toes-to-bar | [9ikbXIV4Tj8](https://youtu.be/9ikbXIV4Tj8) | [CfFeWEmqyUw](https://youtu.be/CfFeWEmqyUw) | ✅ | ✅ | 2026-11-22 |  |
-| single-leg-v-up | — | [aqMb6jqh9SA](https://youtu.be/aqMb6jqh9SA) | pendiente | ⬜ | 2026-11-22 |  |
+| single-leg-v-up | — | [R8MJdP764MU](https://youtu.be/R8MJdP764MU) | pendiente | ⬜ | 2026-11-22 |  |
 | single-leg-wall-sit | — | [7kR6hAQPSGg](https://youtu.be/7kR6hAQPSGg) | pendiente | ⬜ | 2026-11-22 |  |
 | skater-jump | [i1hWBQUR_8w](https://youtu.be/i1hWBQUR_8w) | [gUkcTYE8K5o](https://youtu.be/gUkcTYE8K5o) | pendiente | ⬜ | 2026-11-22 |  |
 | skierg | [u33JaYJDA04](https://youtu.be/u33JaYJDA04) | [cM5Hi-Wf0C0](https://youtu.be/cM5Hi-Wf0C0) | pendiente | ✅ | 2026-11-09 | largo no está en YouTube |

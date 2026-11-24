@@ -246,7 +246,7 @@ Subido = el .mp4 está en `salida/subidos/` (se mueve a mano después de publica
 | 234 | Scapular Plank Hold | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/scapular-plank-hold.youtube.txt) | [✅](salida/scapular-plank-hold.miniatura.png) | 45.0 s | [scapular-plank-hold.mp4](salida/scapular-plank-hold.mp4) | ✅ | ⬜ | ⬜ | ⬜ plan | [✅ 9.4 s](salida/subidos/EnYoutube/scapular-plank-hold.corto.mp4) | [✅](https://youtu.be/esXNbVpEW0I) | ⬜ | ⚠️ parcial | 2026-10-29 | Plancha con protracción escapular (push-up plus isométrico). |
 | 235 | Shoulder Press | Barra olímpica | ✅ | ✅ | ✅ | ✅ | ⬜ | [✅](salida/shoulder-press.youtube.txt) | [✅](salida/shoulder-press.miniatura.png) | — | — | — | ⬜ | ⬜ | ⬜ | [✅ 9.8 s](salida/subidos/EnYoutube/shoulder-press.corto.mp4) | [✅](https://youtu.be/r2c7VXc7O08) | ⬜ | ⚠️ parcial | — | Mismo gesto que barbell-strict-press: barra con blend (rack bf 1 / manos bf 0). |
 | 236 | Single-Leg Pallof Press | Banda elástica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/single-leg-pallof-press.youtube.txt) | [✅](salida/single-leg-pallof-press.miniatura.png) | 44.6 s | [single-leg-pallof-press.mp4](salida/single-leg-pallof-press.mp4) | ✅ | ⬜ | ⬜ | ⬜ plan | [✅ 9.3 s](salida/subidos/EnYoutube/single-leg-pallof-press.corto.mp4) | [✅](https://youtu.be/CfDQsbm0hs0) | ⬜ | ⚠️ parcial | 2026-10-31 | Banda anclada a la izquierda (detrás del perfil) para que el empuje al frente tense la banda; el trabajo anti-rotación se cuenta en la VO. |
-| 237 | Single-Leg V-Up | Ninguno | ✅ | ✅ | ✅ | ✅ | ⬜ | [✅](salida/single-leg-v-up.youtube.txt) | [✅](salida/single-leg-v-up.miniatura.png) | — | — | — | ⬜ | ⬜ | ⬜ | [✅ 9.5 s](salida/subidos/EnYoutube/single-leg-v-up.corto.mp4) | [✅](https://youtu.be/aqMb6jqh9SA) | ⬜ | ⚠️ parcial | — | Una pierna sube (la cercana); la otra queda estirada en el piso. Se alterna por repetición. |
+| 237 | Single-Leg V-Up | Ninguno | ✅ | ✅ | ✅ | ✅ | ⬜ | [✅](salida/single-leg-v-up.youtube.txt) | [✅](salida/single-leg-v-up.miniatura.png) | — | — | — | ⬜ | ⬜ | ⬜ | [✅ 9.5 s](salida/subidos/EnYoutube/single-leg-v-up.corto.mp4) | [✅](https://youtu.be/R8MJdP764MU) | ⬜ | ⚠️ parcial | — | Una pierna sube (la cercana); la otra queda estirada en el piso. Se alterna por repetición. |
 | 238 | Snatch | Barra olímpica | ✅ | ✅ | ✅ | ✅ | ⬜ | [✅](salida/snatch.youtube.txt) | [✅](salida/snatch.miniatura.png) | — | — | — | ⬜ | ⬜ | ⬜ | [✅ 8.7 s](salida/subidos/EnYoutube/snatch.corto.mp4) | [✅](https://youtu.be/Y_P5n0ge5Rg) | ⬜ | ⚠️ parcial | — | Barra con blend: grip en el piso (bf 0) y bloqueo overhead (bf 0), sin rack. Recepción en sentadilla profunda como overhead-squat. |
 | 239 | Snatch with Pause at Knee | Barra olímpica | ✅ | ✅ | ✅ | ✅ | ⬜ | [✅](salida/snatch-with-pause-at-knee.youtube.txt) | [✅](salida/snatch-with-pause-at-knee.miniatura.png) | — | — | — | ⬜ | ⬜ | ⬜ | [✅ 9.9 s](salida/subidos/EnYoutube/snatch-with-pause-at-knee.corto.mp4) | [✅](https://youtu.be/egblQ_-ohww) | ⬜ | ⚠️ parcial | — | Misma geometría que snatch; la pausa en la rodilla se cuenta con chips y un anillo que late. |
 | 240 | Split Squat Calf Raise | Ninguno | ✅ | ✅ | ✅ | ✅ | ⬜ | [✅](salida/split-squat-calf-raise.youtube.txt) | [✅](salida/split-squat-calf-raise.miniatura.png) | — | — | — | ⬜ | ⬜ | ⬜ | [✅ 9.2 s](salida/subidos/EnYoutube/split-squat-calf-raise.corto.mp4) | [✅](https://youtu.be/8K2Wgi3lAIs) | ⬜ | ⚠️ parcial | — | Talones arriba con ft positivo (la puntera queda en la línea del piso). La pierna de atrás sale de isometric-split-squat-hold. |
@@ -360,7 +360,7 @@ Implemento distinto de "Ninguno": el personaje todavía no lo tiene; hay que agr
 ## Plan: nombre en inglés en los videos ya renderizados
 
 Los videos de `salida/` (no los subidos) se re-renderizan para que el nombre lo diga la voz en inglés.
-Hechos: **349** · Pendientes: **3** en 1 lotes. Próximo lote: `node plantilla/revoz-en.mjs --lotes=1`.
+Hechos: **353** · Pendientes: **3** en 1 lotes. Próximo lote: `node plantilla/revoz-en.mjs --lotes=1`.
 El archivo conserva su nombre (los `OC_` siguen siendo `OC_`).
 
 - **Lote 1:** burpee-to-bar, cross-body-mountain-climbers, db-lateral-step-over
@@ -419,7 +419,7 @@ Ejercicios del dataset externo (exercises-dataset, 1324 ejercicios) que no está
 `node plantilla/dataset-import.mjs`; los que ya tenemos con otro nombre van en `ejercicios/dataset-equivalencias.csv`).
 Notas: lote, formato (máquina 90–150 s · corto 40–52 s) y el ejercicio nuestro más parecido (pista, no equivalencia).
 
-**Renderizados:** 153 / 1227 · **Fichas:** 153 · **Descripción YouTube:** 153 · **Subidos:** 0 · **Cortos:** 0 · **Próximo:** D153 · Cable One Arm Incline Press on Exercise Ball · **Props sin dibujar:** 12 (handbike, trapbar, ezbar, dipbars, bosu, stabilityball, abwheel, battlerope, foamroller, sledgehammer, tire, strap)
+**Renderizados:** 157 / 1227 · **Fichas:** 157 · **Descripción YouTube:** 157 · **Subidos:** 0 · **Cortos:** 0 · **Próximo:** D158 · Cable One Arm Reverse Preacher Curl · **Props sin dibujar:** 11 (handbike, trapbar, ezbar, dipbars, bosu, abwheel, battlerope, foamroller, sledgehammer, tire, strap)
 
 | # | Ejercicio | Implemento | Ficha | Voz | Composición | Check | Render | YouTube | Miniatura | Duración | Archivo | Nombre EN | Revisado | Subido | TikTok | Corto | Corto subido | Corto miniatura | Corto vinculado | Fecha render | Notas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -575,11 +575,11 @@ Notas: lote, formato (máquina 90–150 s · corto 40–52 s) y el ejercicio nue
 | D150 | Cable One Arm Bent Over Row | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-one-arm-bent-over-row.youtube.txt) | [✅](salida/cable-one-arm-bent-over-row.miniatura.png) | 115.1 s | [cable-one-arm-bent-over-row.mp4](salida/cable-one-arm-bent-over-row.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-23 |  |
 | D151 | Cable One Arm Curl | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-one-arm-curl.youtube.txt) | [✅](salida/cable-one-arm-curl.miniatura.png) | 115.4 s | [cable-one-arm-curl.mp4](salida/cable-one-arm-curl.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-23 |  |
 | D152 | Cable One Arm Incline Press | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-one-arm-incline-press.youtube.txt) | [✅](salida/cable-one-arm-incline-press.miniatura.png) | 115.5 s | [cable-one-arm-incline-press.mp4](salida/cable-one-arm-incline-press.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-23 |  |
-| D153 | Cable One Arm Incline Press on Exercise Ball | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D18 · formato máquina |
+| D153 | Cable One Arm Incline Press on Exercise Ball | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-one-arm-incline-press-on-exercise-ball.youtube.txt) | [✅](salida/cable-one-arm-incline-press-on-exercise-ball.miniatura.png) | 125.4 s | [cable-one-arm-incline-press-on-exercise-ball.mp4](salida/cable-one-arm-incline-press-on-exercise-ball.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-24 |  |
 | D154 | Cable One Arm Lateral Bent Over | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-one-arm-lateral-bent-over.youtube.txt) | [✅](salida/cable-one-arm-lateral-bent-over.miniatura.png) | 115.7 s | [cable-one-arm-lateral-bent-over.mp4](salida/cable-one-arm-lateral-bent-over.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-23 |  |
-| D155 | Cable One Arm Lateral Raise | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D18 · formato máquina |
-| D156 | Cable One Arm Preacher Curl | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D18 · formato máquina |
-| D157 | Cable One Arm Press on Exercise Ball | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D18 · formato máquina |
+| D155 | Cable One Arm Lateral Raise | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-one-arm-lateral-raise.youtube.txt) | [✅](salida/cable-one-arm-lateral-raise.miniatura.png) | 115.5 s | [cable-one-arm-lateral-raise.mp4](salida/cable-one-arm-lateral-raise.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-24 |  |
+| D156 | Cable One Arm Preacher Curl | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-one-arm-preacher-curl.youtube.txt) | [✅](salida/cable-one-arm-preacher-curl.miniatura.png) | 122.8 s | [cable-one-arm-preacher-curl.mp4](salida/cable-one-arm-preacher-curl.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-24 |  |
+| D157 | Cable One Arm Press on Exercise Ball | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-one-arm-press-on-exercise-ball.youtube.txt) | [✅](salida/cable-one-arm-press-on-exercise-ball.miniatura.png) | 123.0 s | [cable-one-arm-press-on-exercise-ball.mp4](salida/cable-one-arm-press-on-exercise-ball.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-24 |  |
 | D158 | Cable One Arm Reverse Preacher Curl | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D19 · formato máquina |
 | D159 | Cable One Arm Straight Back High Row (Kneeling) | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D19 · formato máquina |
 | D160 | Cable One Arm Tricep Pushdown | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D19 · formato máquina · parecido a cable-triceps-pushdown |
@@ -1286,33 +1286,33 @@ Notas: lote, formato (máquina 90–150 s · corto 40–52 s) y el ejercicio nue
 | D861 | Push Up on Bosu Ball | Bosu · `bosu` (falta dibujar bosu) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
 | D862 | Push-up (Bosu Ball) | Bosu · `bosu` (falta dibujar bosu) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
 | D863 | Squat on Bosu Ball | Bosu · `bosu` (falta dibujar bosu) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
-| D864 | Back Extension on Exercise Ball | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
-| D865 | Chest Stretch with Exercise Ball | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
-| D866 | Crunch (On Stability Ball, Arms Straight) | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto · parecido a stability-ball-plate-crunch |
-| D867 | Crunch (On Stability Ball) | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto · parecido a stability-ball-plate-crunch |
-| D868 | Exercise Ball Alternating Arm Ups | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
-| D869 | Exercise Ball Back Extension with Arms Extended | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
-| D870 | Exercise Ball Back Extension with Hands Behind Head | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
-| D871 | Exercise Ball Back Extension with Knees Off Ground | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
-| D872 | Exercise Ball Back Extension with Rotation | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
-| D873 | Exercise Ball Dip | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
-| D874 | Exercise Ball Hip Flexor Stretch | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
-| D875 | Exercise Ball Hug | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
-| D876 | Exercise Ball Lat Stretch | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
-| D877 | Exercise Ball Lower Back Stretch (Pyramid) | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
-| D878 | Exercise Ball Lying Side Lat Stretch | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
-| D879 | Exercise Ball One Leg Prone Lower Body Rotation | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
-| D880 | Exercise Ball One Legged Diagonal Kick Hamstring Curl | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
-| D881 | Exercise Ball Pike Push Up | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
-| D882 | Exercise Ball Prone Leg Raise | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
-| D883 | Exercise Ball Seated Hamstring Stretch | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
-| D884 | Exercise Ball Seated Triceps Stretch | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
-| D885 | Narrow Push-up on Exercise Ball | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
-| D886 | Prone Twist on Stability Ball | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
-| D887 | Pull-in (On Stability Ball) | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
-| D888 | Push-up (On Stability Ball) | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
-| D889 | Reverse Hyper Extension (On Stability Ball) | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
-| D890 | Stability Ball Crunch (Full Range Hands Behind Head) | Fitball · `stabilityball` (falta dibujar stabilityball) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
+| D864 | Back Extension on Exercise Ball | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
+| D865 | Chest Stretch with Exercise Ball | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
+| D866 | Crunch (On Stability Ball, Arms Straight) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto · parecido a stability-ball-plate-crunch |
+| D867 | Crunch (On Stability Ball) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto · parecido a stability-ball-plate-crunch |
+| D868 | Exercise Ball Alternating Arm Ups | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
+| D869 | Exercise Ball Back Extension with Arms Extended | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
+| D870 | Exercise Ball Back Extension with Hands Behind Head | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
+| D871 | Exercise Ball Back Extension with Knees Off Ground | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
+| D872 | Exercise Ball Back Extension with Rotation | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
+| D873 | Exercise Ball Dip | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
+| D874 | Exercise Ball Hip Flexor Stretch | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
+| D875 | Exercise Ball Hug | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
+| D876 | Exercise Ball Lat Stretch | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
+| D877 | Exercise Ball Lower Back Stretch (Pyramid) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
+| D878 | Exercise Ball Lying Side Lat Stretch | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
+| D879 | Exercise Ball One Leg Prone Lower Body Rotation | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
+| D880 | Exercise Ball One Legged Diagonal Kick Hamstring Curl | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
+| D881 | Exercise Ball Pike Push Up | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
+| D882 | Exercise Ball Prone Leg Raise | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
+| D883 | Exercise Ball Seated Hamstring Stretch | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
+| D884 | Exercise Ball Seated Triceps Stretch | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
+| D885 | Narrow Push-up on Exercise Ball | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
+| D886 | Prone Twist on Stability Ball | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
+| D887 | Pull-in (On Stability Ball) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
+| D888 | Push-up (On Stability Ball) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
+| D889 | Reverse Hyper Extension (On Stability Ball) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
+| D890 | Stability Ball Crunch (Full Range Hands Behind Head) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
 | D891 | Standing Wheel Rollerout | Rueda abdominal · `abwheel` (falta dibujar abwheel) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto |
 | D892 | Battling Ropes | Soga · `battlerope` (falta dibujar battlerope) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto |
 | D893 | Roller Back Stretch | Rodillo de espuma · `foamroller` (falta dibujar foamroller) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto |
