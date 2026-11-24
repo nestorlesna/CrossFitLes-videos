@@ -197,3 +197,19 @@ Horario Uruguay: 08:00 · 11:00 · 14:00 · 17:00 · 20:00. Subidos por Studio c
 | 2026-12-10 | 11:00 | Plan 5/día (orden aleatorio) | kettlebell-farmer-carry | yOhuajdpUbg | programado |
 | 2026-12-10 | 14:00 | Plan 5/día (orden aleatorio) | weighted-sit-up | ntR5bfM-pQ4 | programado |
 | 2026-12-10 | 17:00 | Plan 5/día (orden aleatorio) | plank-up-down | CClPHsPVAEI | programado |
+| 2026-12-11 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | hanging-flutter-kicks | WfAnCtdki3s | programado |
+| 2026-12-11 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | reverse-snow-angels | jYMwVfuiKag | programado |
+| 2026-12-11 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | barbell-lunge | lTCTyvu8qkY | programado |
+| 2026-12-11 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | kettlebell-romanian-deadlift | wHkSqRKpWck | programado |
+| 2026-12-12 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | y-raises | fPouGHTTIAU | programado |
+| 2026-12-12 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | band-shoulder-toss | nMqIUakwXqk | programado |
+| 2026-12-12 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | deep-squat-hold | VhY82jlf0AY | programado |
+| 2026-12-12 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | core-overhead-hold-with-side-bend | SK0X9fIKn4U | programado |
+| 2026-12-13 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | barbell-hang-power-cluster | rm3f4vmImFk | programado |
+| 2026-12-13 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | dumbbell-around-the-world | vF0Xz68Za5g | programado |
+| 2026-12-13 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | band-rdl-to-bent-over-row | qEohS2BdWOI | programado |
+| 2026-12-13 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | kneeling-squat | xhbqJgAf2Js | programado |
+| 2026-12-14 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | air-squat | wrrzVdeg-gg | programado |
+| 2026-12-14 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | seated-leg-compression | iuQXeHU0z8Q | programado |
+| 2026-12-14 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | barbell-hang-muscle-clean-and-press | VUYLOz8xa7M | programado |
+| 2026-12-14 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | kettlebell-push-up | xcZAdjJwqe8 | programado |

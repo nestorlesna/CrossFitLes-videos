@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "61202c76-3689-4a5f-ae98-bf43263bf248",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\61202c76-3689-4a5f-ae98-bf43263bf248\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "cd59d3c9644da8e4645885dc83256220f33c03b0a11114b2acdc20da2aa57b6e",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\61202c76-3689-4a5f-ae98-bf43263bf248\\blobs\\cd\\cd59d3c9644da8e4645885dc83256220f33c03b0a11114b2acdc20da2aa57b6e"
+    },
+    "meta.json": {
+      "hash": "025efc98286bbe567b7e254e7ad14256cadd130a015de92ecdc36e36636d1aad",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\61202c76-3689-4a5f-ae98-bf43263bf248\\blobs\\02\\025efc98286bbe567b7e254e7ad14256cadd130a015de92ecdc36e36636d1aad"
+    },
+    "package.json": {
+      "hash": "27621fce57635aef807a8377f07cb4d89500a2cd0d5fd49d054aa3790e7ce79e",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\61202c76-3689-4a5f-ae98-bf43263bf248\\blobs\\27\\27621fce57635aef807a8377f07cb4d89500a2cd0d5fd49d054aa3790e7ce79e"
+    },
+    "assets/bgm/track-long.wav": {
+      "hash": "428e6b5ff1a3fdc9f0b5acc0301f479a03ce13879abb1a6b7d45b9a4a7412327",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\61202c76-3689-4a5f-ae98-bf43263bf248\\blobs\\42\\428e6b5ff1a3fdc9f0b5acc0301f479a03ce13879abb1a6b7d45b9a4a7412327"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "7073cb3c-e0cc-4aab-be17-b6d3ad0b3b92",
+      "completedAt": 1795520404371,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\candlestick-to-straddle-stretch\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

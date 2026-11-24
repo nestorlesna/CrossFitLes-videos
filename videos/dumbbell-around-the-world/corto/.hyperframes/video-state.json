@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "19d5e239-3719-474a-b607-92f45cb2c540",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "af365d51cabd2f0bb3420d8c4aab9baba034dcaec00af11ff387cc5a5821eb34",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\19d5e239-3719-474a-b607-92f45cb2c540\\blobs\\af\\af365d51cabd2f0bb3420d8c4aab9baba034dcaec00af11ff387cc5a5821eb34"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\19d5e239-3719-474a-b607-92f45cb2c540\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "4443502db821c5bcd9e44a31f5bb2d9adaba23648345357a5f2c31d89fb88251",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\19d5e239-3719-474a-b607-92f45cb2c540\\blobs\\44\\4443502db821c5bcd9e44a31f5bb2d9adaba23648345357a5f2c31d89fb88251"
+    },
+    "meta.json": {
+      "hash": "6f0a839efc8dab4b4579ee73353a7626908f0a51d42ba57bd5088cd95bd6115c",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\19d5e239-3719-474a-b607-92f45cb2c540\\blobs\\6f\\6f0a839efc8dab4b4579ee73353a7626908f0a51d42ba57bd5088cd95bd6115c"
+    },
+    "package.json": {
+      "hash": "9463fb6fc2ea6366628afbb82abb8f0f480cc570ebac26480ae04316bd981d16",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\19d5e239-3719-474a-b607-92f45cb2c540\\blobs\\94\\9463fb6fc2ea6366628afbb82abb8f0f480cc570ebac26480ae04316bd981d16"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "96885919-e99a-4e41-afe3-a42b5ede48c3",
+      "completedAt": 1795520706547,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\dumbbell-around-the-world\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

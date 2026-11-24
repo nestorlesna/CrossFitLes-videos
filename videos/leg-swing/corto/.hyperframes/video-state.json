@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "8f780c48-8b21-4b1d-af9e-6456cfe76509",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "6afc709bb8af650dd3f97e57d384e96baaf664c3bee8fa31b17727389912e382",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\8f780c48-8b21-4b1d-af9e-6456cfe76509\\blobs\\6a\\6afc709bb8af650dd3f97e57d384e96baaf664c3bee8fa31b17727389912e382"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\8f780c48-8b21-4b1d-af9e-6456cfe76509\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "cb4470d8fadaa73f01038e14db176b2c1a192163f2f9072f3e9de8ef79be56ff",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\8f780c48-8b21-4b1d-af9e-6456cfe76509\\blobs\\cb\\cb4470d8fadaa73f01038e14db176b2c1a192163f2f9072f3e9de8ef79be56ff"
+    },
+    "meta.json": {
+      "hash": "ee506563ccbc47fea7f6d5397488f5a99835630901d5e5b4ea929d252500e1ee",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\8f780c48-8b21-4b1d-af9e-6456cfe76509\\blobs\\ee\\ee506563ccbc47fea7f6d5397488f5a99835630901d5e5b4ea929d252500e1ee"
+    },
+    "package.json": {
+      "hash": "435eaeb1b71a1a3bd1471686028bf0fb132c4d67b5a416b65a79140e56fea92a",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\8f780c48-8b21-4b1d-af9e-6456cfe76509\\blobs\\43\\435eaeb1b71a1a3bd1471686028bf0fb132c4d67b5a416b65a79140e56fea92a"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "f34b1929-13f7-4c20-804b-5c6c7c0b06d0",
+      "completedAt": 1795520548179,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\leg-swing\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}
