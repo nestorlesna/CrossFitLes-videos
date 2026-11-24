@@ -213,3 +213,7 @@ Horario Uruguay: 08:00 · 11:00 · 14:00 · 17:00 · 20:00. Subidos por Studio c
 | 2026-12-14 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | seated-leg-compression | iuQXeHU0z8Q | programado |
 | 2026-12-14 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | barbell-hang-muscle-clean-and-press | VUYLOz8xa7M | programado |
 | 2026-12-14 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | kettlebell-push-up | xcZAdjJwqe8 | programado |
+| 2026-12-15 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | american-kettlebell-swing | 7Jn0A5SbXQ8 | programado |
+| 2026-12-15 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | burpee-to-bar | z2mYCqJ7YWQ | programado |
+| 2026-12-15 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | boxer-shuffle | OrYZGfq1rxE | programado |
+| 2026-12-15 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | inchworm | MfGUx0m775M | programado |
