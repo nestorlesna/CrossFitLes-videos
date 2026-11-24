@@ -126,7 +126,7 @@ VidesoEjercicios/
 | `programacion-largos-subidos.csv`, `plan-programacion-largos.json` | Largos subidos y programados (fecha, hora, ID). | Claude Code al programar. |
 | `CALENDARIO-YOUTUBE.md` | Calendario de publicación (fecha, hora, tema, video, ID, estado). | A mano/Claude al programar. |
 | `PLAN-REVISION-YOUTUBE.md` | Pendientes de revisión en YouTube con su estado. | A mano/Claude. |
-| `videos-youtube-para-app.csv` | Para cada ejercicio, URL del corto y del largo para cargar en la app FitLesUY. | Script que cruza `ejercicios.csv` + `cortos-subidos.csv` + `vinculos.csv` (hoy hay que regenerarlo a mano: el script original se perdió). |
+| `videos-youtube-para-app.csv` | Para cada ejercicio, URL del corto y del largo para cargar en la app FitLesUY. | Script que cruza `ejercicios.csv` + `cortos-subidos.csv` + `vinculos.csv` (regenerar con `python plantilla/generar-videos-youtube-para-app.py`). |
 | `SUBIR-A-TIKTOK.md` → «Registro de subidas» + `salida/subidos/plan-tiktok-*.json` | Qué se subió a TikTok, cuándo, y el plan por día. | Claude Code al subir. |
 | `videos-largos/LISTA.md` | Estado de los videos 16:9. | `node plantilla/largo/make-largo.mjs --lista` |
 | `ejercicios/completados.csv` | Datos que se completaron en la lista maestra (para que el dueño los importe en la app). | A mano/agente. |
@@ -235,4 +235,4 @@ node plantilla/largo/make-largo.mjs --lista           # regenerar videos-largos/
 - **Largos en YouTube (verificado en Studio el 2026-11-23):** los 192 IDs de largo registrados existen: 106 públicos y 85 programados (hasta el 10-12-2026, 5/día; hoy salieron 08:00, 11:00 y 14:00, faltan 17:00 y 20:00). `CALENDARIO-YOUTUBE.md` quedó con 95 «publicado» y 85 «programado». Las 36 máquinas tienen ID de largo; 33 son públicas (archivos en `subidos/EnYoutube/`) y 3 están programadas (`rowing-machine` 28-11, `stair-climber` 2-12, `smith-machine-bench-press` 6-12; archivos en la raíz). Un largo programado en YouTube cuya versión ya subió a TikTok está en `subidos/EnTikTok/` (45 casos).
 - **Vinculación:** 354 filas en `vinculos.csv` (una por corto subido); 115 con corto→largo y 147 con largo→corto. Con el largo ya público no queda ningún enlace pendiente; 82 tienen el largo programado (solo largo→corto) y 157 todavía no tienen largo conocido.
 - **TikTok:** ~124 programados/publicados, 25 borradores (📝), 10 para re-subir (↻) y 87 en plan sin subir; ver `SUBIR-A-TIKTOK.md`. Más borradores se sumarán.
-- **Pendientes sueltos:** `alternating-spiderman-stretch` y `wall-shoulder-external-rotation` no tienen archivo de miniatura; `videos-youtube-para-app.csv` hay que regenerarlo.
+- **Pendientes sueltos:** `alternating-spiderman-stretch` y `wall-shoulder-external-rotation` no tienen archivo de miniatura.
