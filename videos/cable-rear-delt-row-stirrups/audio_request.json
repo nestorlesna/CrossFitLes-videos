@@ -1,0 +1,77 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable rear delt row",
+      "text": "El remo al cuello en polea baja, sentado y con los codos altos. Para los hombros de atrás."
+    },
+    {
+      "id": "02",
+      "text": "También le dicen remo al cuello o rear delt row. Sentado frente a la polea baja, trabajás el deltoides posterior."
+    },
+    {
+      "id": "03",
+      "text": "Enganchá la manija de estribo a la polea baja. El agarre es neutro, con las palmas mirándose."
+    },
+    {
+      "id": "04",
+      "text": "Elegí un peso liviano: el deltoides posterior es chico. Uno que puedas hacer doce veces sin encoger los hombros."
+    },
+    {
+      "id": "05",
+      "text": "Sentate derecho, rodillas apenas flexionadas, espalda recta y los brazos estirados hacia la polea."
+    },
+    {
+      "id": "06",
+      "text": "Paso uno. Tirá la manija hacia el cuello con los codos altos, a la altura de los hombros."
+    },
+    {
+      "id": "07",
+      "text": "Paso dos. Juntá los omóplatos y llevá la manija al pecho alto, sin encoger los hombros."
+    },
+    {
+      "id": "08",
+      "text": "Paso tres. Hacé una pausa de un segundo apretando el deltoides posterior."
+    },
+    {
+      "id": "09",
+      "text": "Paso cuatro. Volvé lento, estirando los brazos hacia adelante, sin perder la espalda recta."
+    },
+    {
+      "id": "10",
+      "text": "Soltá el aire cuando tirás y tomalo cuando volvés."
+    },
+    {
+      "id": "11",
+      "text": "Error: balancear el tronco para tirar con impulso. Dejá el tronco quieto y bajá el peso."
+    },
+    {
+      "id": "12",
+      "text": "Error: encorvar la espalda. Pecho afuera y espalda recta durante todo el movimiento."
+    },
+    {
+      "id": "13",
+      "text": "Error: encoger los hombros y tirar con el trapecio. Hombros abajo y codos altos."
+    },
+    {
+      "id": "14",
+      "text": "Tips de profe: codos altos, omóplatos juntos, tronco quieto y hombros abajo."
+    },
+    {
+      "id": "15",
+      "text": "Claves: polea baja, agarre neutro, tirar al cuello y sin impulso."
+    },
+    {
+      "id": "16",
+      "text": "Tres series de diez a doce, con un minuto y medio de pausa. Cuando las doce salen fáciles, subí una placa."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

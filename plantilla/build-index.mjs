@@ -545,7 +545,7 @@ ${css}${thumb ? `
           <g id="overlays"></g>
         </svg>
       </div>
-      ${thumb || corto ? "" : `<div id="topbar" class="clip" data-start="${f2.start}" data-duration="${+(total - f2.start).toFixed(3)}" data-track-index="4"><div class="inner"><span><b>${esc(spec.name.toUpperCase())}</b></span><span>${esc(spec.category || "CROSSFIT")}</span></div></div>`}
+      ${thumb || corto ? "" : `<div id="topbar" class="clip" data-start="${f2.start}" data-duration="${+(total - f2.start).toFixed(3)}" data-track-index="4"><div class="inner"><span><b>${esc((spec.topbar || spec.name).toUpperCase())}</b></span><span>${esc(spec.category || "CROSSFIT")}</span></div></div>`}
       ${textBlocks.join("\n      ")}
       ${extras.join("\n      ")}
       ${subs.join("\n      ")}

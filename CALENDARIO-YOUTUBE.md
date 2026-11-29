@@ -349,3 +349,7 @@ Horario Uruguay: 08:00 · 11:00 · 14:00 · 17:00 · 20:00. Subidos por Studio c
 | 2027-01-17 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | barbell-stiff-leg-deadlift | ClgoeHMbrwc | programado |
 | 2027-01-18 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | seated-leg-tucks | DNGCe8SjDWw | programado |
 | 2027-01-18 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | sally-up-sally-down | s-i4cZDMPkU | programado |
+| 2027-01-18 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | high-knees | nc3utU42afk | programado |
+| 2027-01-18 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | bicycle-crunch | 8uFEAdtzMXs | programado |
+| 2026-12-22 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | plate-jump-over-and-squat | nFqS-HptSC8 | programado |
+| 2026-12-27 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | kettlebell-leg-overs | SXi1nD6qdjA | programado |

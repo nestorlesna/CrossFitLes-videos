@@ -1,0 +1,475 @@
+{
+  "slug": "cable-reverse-grip-triceps-pushdown-sz-bar-with-arm-blaster",
+  "name": "Cable Reverse Grip Triceps Pushdown (Sz-bar) (With Arm Blaster)",
+  "topbar": "Cable Reverse Grip Triceps Pushdown",
+  "maquina": true,
+  "category": "GIMNASIO · BRAZOS",
+  "tags": [
+    "Tríceps",
+    "Antebrazos"
+  ],
+  "descripcion": "Extensión de tríceps en polea alta con barra SZ y agarre supino: empujás la barra hacia abajo con los codos fijos y subís hasta 90° controlando el peso. El bláster mantiene los codos pegados.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 420,
+    "y": 1510.9,
+    "scale": 0.62
+  },
+  "shadow": false,
+  "initialPose": "UP",
+  "props": [
+    {
+      "type": "cable",
+      "x": 400,
+      "top": -1220,
+      "pulley": [
+        230,
+        -1110
+      ],
+      "track": 268,
+      "att": "bar",
+      "pin": 5
+    }
+  ],
+  "poses": {
+    "UP": {
+      "b": 8,
+      "hd": 6,
+      "g": 0,
+      "ft": 0,
+      "ua": 10,
+      "fa": 82
+    },
+    "MID": {
+      "b": 8,
+      "hd": 6,
+      "g": 0,
+      "ft": 0,
+      "ua": 8,
+      "fa": 42
+    },
+    "DOWN": {
+      "b": 8,
+      "hd": 6,
+      "g": 0,
+      "ft": 0,
+      "ua": 4,
+      "fa": 2
+    },
+    "ELBOWS_BAD": {
+      "b": 8,
+      "hd": 6,
+      "g": 0,
+      "ft": 0,
+      "ua": 48,
+      "fa": 52
+    },
+    "LEAN_BAD": {
+      "b": 34,
+      "hd": 38,
+      "g": 0,
+      "ft": 0,
+      "ua": 30,
+      "fa": 20
+    },
+    "HIGH_BAD": {
+      "b": 8,
+      "hd": 6,
+      "g": 0,
+      "ft": 0,
+      "ua": 6,
+      "fa": 150
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.6,
+      "badge": "GIMNASIO · BRAZOS",
+      "head": [
+        "REVERSE",
+        "PUSHDOWN"
+      ],
+      "sub": "Agarre supino con barra SZ",
+      "vo": "Cable reverse grip triceps pushdown: extensión de tríceps en polea alta con agarre supino y barra SZ.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "DOWN",
+              1.0
+            ],
+            [
+              "UP",
+              1.6
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "min": 7.0,
+      "badge": "LA MÁQUINA",
+      "head": [
+        "LA",
+        "POLEA"
+      ],
+      "sub": "Barra SZ y agarre supino",
+      "vo": "Se hace en la polea alta con barra SZ y agarre supino, con las palmas hacia arriba. El bláster mantiene los codos pegados.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "min": 7.0,
+      "badge": "AJUSTE 1",
+      "head": [
+        "POLEA",
+        "ARRIBA"
+      ],
+      "sub": "Más alta que tu cabeza",
+      "vo": "Subí la polea hasta arriba con la perilla y enganchá la barra SZ. Tiene que quedar más alta que tu cabeza.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "min": 7.0,
+      "badge": "AJUSTE 2",
+      "head": [
+        "EL",
+        "PESO"
+      ],
+      "sub": "Que no te levante los codos",
+      "vo": "Elegí el peso con el pasador: uno que puedas bajar doce veces sin despegar los codos del cuerpo.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "min": 6.5,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "CODOS",
+        "PEGADOS"
+      ],
+      "sub": "AGARRE SUPINO",
+      "vo": "De pie frente a la polea, pies al ancho de los hombros, palmas hacia arriba y codos pegados al cuerpo. Si tenés bláster, apoyalos en la placa.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "min": 6.5,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "EMPUJÁ",
+        "ABAJO"
+      ],
+      "sub": "Solo antebrazos",
+      "vo": "Paso uno. Empujá la barra hacia abajo moviendo solo los antebrazos. Los codos no se mueven.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "to": "DOWN",
+          "at": 0.6,
+          "dur": 1.2
+        }
+      ],
+      "numeral": "1",
+      "overlays": []
+    },
+    {
+      "min": 6.5,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "APRETÁ",
+        "ABAJO"
+      ],
+      "sub": "Un segundo, brazos estirados",
+      "vo": "Paso dos. Abajo, con los brazos estirados, apretá el tríceps un segundo.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        }
+      ],
+      "numeral": "2",
+      "overlays": []
+    },
+    {
+      "min": 6.5,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "SUBÍ",
+        "HASTA 90°"
+      ],
+      "sub": "Controlando el peso",
+      "vo": "Paso tres. Subí controlando hasta que el codo quede en noventa grados. Ni más arriba, ni de golpe.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "UP",
+          "at": 0.6,
+          "dur": 2.0
+        }
+      ],
+      "numeral": "3",
+      "overlays": []
+    },
+    {
+      "min": 6.0,
+      "badge": "RESPIRACIÓN",
+      "head": [
+        "RESPIRÁ"
+      ],
+      "sub": "Soltá el aire al empujar",
+      "vo": "Soltá el aire mientras empujás hacia abajo y tomalo mientras subís.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "DOWN",
+              1.0
+            ],
+            [
+              "UP",
+              1.8
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 1 / 3",
+      "head": [
+        "CODOS",
+        "SEPARADOS"
+      ],
+      "sub": "Pegados al cuerpo",
+      "vo": "Error: separar los codos del cuerpo. Con agarre supino es más fácil que se abran: codos pegados, como con una toalla.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "to": "ELBOWS_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 2 / 3",
+      "head": [
+        "EMPUJAR",
+        "CON EL CUERPO"
+      ],
+      "sub": "El tronco queda quieto",
+      "vo": "Error: inclinarte encima de la barra para empujar con el cuerpo. Bajá el peso y dejá el tronco quieto.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "to": "LEAN_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 3 / 3",
+      "head": [
+        "SUBIR DE",
+        "MÁS"
+      ],
+      "sub": "Hasta 90°, no más",
+      "vo": "Error: subir la barra hasta la cara. El tríceps descansa y el codo se carga: frená en noventa grados.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "to": "HIGH_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "TIPS DEL PROFE",
+      "head": [
+        "TIPS"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Agarre supino",
+        "Codos pegados",
+        "Apretá 1 segundo abajo",
+        "Subí a 90°"
+      ],
+      "vo": "Tips de profe: agarre supino, codos pegados, solo se mueven los antebrazos y apretá abajo.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "DOWN",
+              1.0
+            ],
+            [
+              "UP",
+              1.6
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ],
+      "sub": null,
+      "overlays": []
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Polea alta",
+        "Barra SZ",
+        "Codos fijos",
+        "Sin impulso"
+      ],
+      "vo": "Claves: polea alta, barra SZ, codos fijos y sin impulso.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0.1
+        }
+      ],
+      "sub": null,
+      "overlays": []
+    },
+    {
+      "kind": "reps",
+      "min": 7.6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 12"
+      ],
+      "sub": "Un minuto de pausa",
+      "vo": "Tres series de diez a doce, con un minuto de pausa. Cuando las doce salen fáciles, subí una placa.",
+      "chips": [
+        {
+          "label": "1 · CODOS PEGADOS",
+          "at": 0.6
+        },
+        {
+          "label": "2 · EMPUJÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · SUBÍ A 90°",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "DOWN",
+              1.0
+            ],
+            [
+              "UP",
+              1.6
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ],
+      "overlays": []
+    }
+  ],
+  "miniatura": {
+    "pose": "DOWN",
+    "grip": 0,
+    "zoom": 1.15,
+    "dy": 120
+  },
+  "youtube": {
+    "titulo": "Cable Reverse Grip Triceps Pushdown 🔥 Extensión de tríceps agarre supino | Brazos",
+    "tags": [
+      "cable reverse grip triceps pushdown",
+      "triceps pushdown agarre supino",
+      "barra sz",
+      "arm blaster",
+      "triceps",
+      "polea"
+    ],
+    "descripcion": "🔥 CABLE REVERSE GRIP TRICEPS PUSHDOWN (con barra SZ y bláster) — tríceps y antebrazos\n\nCon las palmas hacia arriba, empujás la barra hacia abajo con los codos fijos. El agarre supino y el bláster mantienen el trabajo en el tríceps. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Polea bien arriba.\n2️⃣ Barra SZ enganchada.\n3️⃣ Agarre supino, palmas hacia arriba.\n4️⃣ Bláster apoyado en el pecho (opcional).\n\n📋 PASO A PASO\n1️⃣ De pie, cerca de la polea, codos pegados.\n2️⃣ Empujá la barra hacia abajo.\n3️⃣ Apretá abajo con los brazos estirados.\n4️⃣ Subí controlando hasta 90°.\n5️⃣ Repetí sin mover los codos.\n\n❌ ERRORES COMUNES\n• Codos separados → pegados al cuerpo.\n• Empujar con el tronco → tronco quieto.\n• Subir de más → frená en 90°.\n\n💡 TIPS DEL PROFE\n• Agarre supino.\n• Codos fijos.\n• Apretá un segundo abajo.\n\n🎯 QUÉ TRABAJA\nBrazos → Tríceps → Antebrazos\n\n⏱️ CUÁNTO\n3 series de 10–12 repeticiones, con 1 minuto de pausa. Nivel: principiante.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Brazos #Triceps #Antebrazos #Poleas #Entrenamiento"
+  },
+  "nombreEnVoz": "Cable reverse grip triceps pushdown"
+}

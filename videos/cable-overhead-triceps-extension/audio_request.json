@@ -1,0 +1,77 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable Overhead Triceps Extension (Rope Attachment)",
+      "text": "Cable Overhead Triceps Extension con soga: extensión de tríceps sobre la cabeza con polea alta."
+    },
+    {
+      "id": "02",
+      "text": "La polea sube y baja por el riel y la pila de discos da la resistencia. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "Poné la polea bien alta, arriba de la cabeza, y enganchá la soga con las dos manos."
+    },
+    {
+      "id": "04",
+      "text": "Peso moderado: si los codos se abren o la espalda se arquea, bajá un disco."
+    },
+    {
+      "id": "05",
+      "text": "De pie y de espaldas a la polea, con los codos altos y las manos detrás de la nuca."
+    },
+    {
+      "id": "06",
+      "text": "Paso uno. Estirá los brazos hacia arriba y adelante separando las manos, sin mover los codos."
+    },
+    {
+      "id": "07",
+      "text": "Paso dos. Arriba, el brazo queda estirado y el tríceps apretado un segundo."
+    },
+    {
+      "id": "08",
+      "text": "Paso tres. Volvé lento hasta que las manos bajen detrás de la nuca y el codo se doble."
+    },
+    {
+      "id": "09",
+      "text": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración todo el recorrido."
+    },
+    {
+      "id": "10",
+      "text": "Error: abrir los codos hacia los costados. Los codos apuntan al frente y quedan quietos."
+    },
+    {
+      "id": "11",
+      "text": "Error: arquear la espalda para estirar. Las costillas quedan abajo y el torso derecho."
+    },
+    {
+      "id": "12",
+      "text": "Error: cortar el recorrido arriba. Los brazos se estiran del todo."
+    },
+    {
+      "id": "13",
+      "text": "Tips: codos altos, codos quietos, costillas abajo y estirá completo."
+    },
+    {
+      "id": "14",
+      "text": "Claves: polea alta, soga, codos al frente y sin arquear la espalda."
+    },
+    {
+      "id": "15",
+      "text": "Tres series de diez a doce repeticiones, con un minuto de pausa."
+    },
+    {
+      "id": "16",
+      "text": "Al terminar, dejá que el peso baje solo, soltá la manija y alejate de la polea sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

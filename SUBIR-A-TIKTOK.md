@@ -122,9 +122,9 @@ Completar a las 48 h con los números (vistas, % visto completo, guardados, comp
 
 | Fecha | Video | Sonido (a 0 %) | Vistas 48 h | % completo | Guardados | Compartidos | Seguidores | Notas |
 |---|---|---|---|---|---|---|---|---|
-| 2026-10-24 | general-stretching | uno de TikTok | | | | | | ↻ RE-SUBIR (2026-11-23): nueva versión con el nombre en inglés (`<slug>.mp4`); la anterior (voz sin nombre en inglés) ya está en TikTok y en `repetidos/` |
-| 2026-10-25 | air-squat | uno de TikTok | | | | | | ↻ RE-SUBIR (2026-11-23): nueva versión con el nombre en inglés (`<slug>.mp4`); la anterior (voz sin nombre en inglés) ya está en TikTok y en `repetidos/` |
-| 2026-10-26 | rowing | uno de TikTok | | | | | | ↻ RE-SUBIR (2026-11-23): nueva versión con el nombre en inglés (`<slug>.mp4`); la anterior (voz sin nombre en inglés) ya está en TikTok y en `repetidos/` |
+| 2026-10-24 | general-stretching | uno de TikTok | | | | | | ↻ RE-SUBIR (2026-11-23): nueva versión con el nombre en inglés (`<slug>.mp4`); la anterior (voz sin nombre en inglés) ya está en TikTok (la copia vieja de `repetidos/` se eliminó el 2026-11-29) |
+| 2026-10-25 | air-squat | uno de TikTok | | | | | | ↻ RE-SUBIR (2026-11-23): nueva versión con el nombre en inglés (`<slug>.mp4`); la anterior (voz sin nombre en inglés) ya está en TikTok (la copia vieja de `repetidos/` se eliminó el 2026-11-29) |
+| 2026-10-26 | rowing | uno de TikTok | | | | | | ↻ RE-SUBIR (2026-11-23): nueva versión con el nombre en inglés (`<slug>.mp4`); la anterior (voz sin nombre en inglés) ya está en TikTok (la copia vieja de `repetidos/` se eliminó el 2026-11-29) |
 | 2026-10-26 | barbell-hang-power-snatch | uno de TikTok | | | | | | Portada al 50 %. Crédito de voz doble (Daniela + Kokoro Heart) |
 | 2026-10-28 | barbell-good-morning | Sway on the Water, -∞ dB | | | | | | PRUEBA programada 08:25 (+1 h). Primera con referencia al canal FitLesUY. Receta en «Receta con Chrome» |
 | 2026-10-28 12:30 | 90-90-hip-rotation | primer sonido, -∞ dB | | | | | | Programado (tanda 28/10) |

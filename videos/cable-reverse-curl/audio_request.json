@@ -1,0 +1,73 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable Reverse Curl",
+      "text": "Curl inverso con barra en polea baja y agarre prono."
+    },
+    {
+      "id": "02",
+      "text": "Se hace en la polea baja con barra recta. El agarre prono suma braquial y antebrazos."
+    },
+    {
+      "id": "03",
+      "text": "Bajá la polea hasta abajo con la perilla y enganchá la barra recta."
+    },
+    {
+      "id": "04",
+      "text": "Elegí un peso que puedas subir doce veces sin balancearte."
+    },
+    {
+      "id": "05",
+      "text": "Parate cerca de la polea, pies al ancho de la cadera y agarrá la barra con las palmas hacia abajo."
+    },
+    {
+      "id": "06",
+      "text": "Paso uno. Flexioná los codos llevando la barra hacia los hombros, sin mover los codos."
+    },
+    {
+      "id": "07",
+      "text": "Paso dos. Arriba apretá un segundo con las muñecas firmes y alineadas."
+    },
+    {
+      "id": "08",
+      "text": "Paso tres. Bajá lento, en tres segundos, hasta casi estirar los brazos."
+    },
+    {
+      "id": "09",
+      "text": "Soltá el aire mientras subís y tomalo mientras bajás."
+    },
+    {
+      "id": "10",
+      "text": "Error: llevar los codos hacia adelante al subir. Los codos quedan quietos al costado."
+    },
+    {
+      "id": "11",
+      "text": "Error: tirarte para atrás para subir la barra. Bajá el peso y dejá el tronco quieto."
+    },
+    {
+      "id": "12",
+      "text": "Error: pararte muy lejos de la polea. Acercate hasta que el cable tire casi vertical."
+    },
+    {
+      "id": "13",
+      "text": "Tips: agarre prono, codos pegados a las costillas, muñecas firmes y bajada lenta."
+    },
+    {
+      "id": "14",
+      "text": "Claves: cerca de la polea, tronco quieto, agarre prono y brazos casi estirados abajo."
+    },
+    {
+      "id": "15",
+      "text": "Tres series de diez a doce, con un minuto de pausa. Cuando las doce salen fáciles, subí una placa."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

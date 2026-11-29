@@ -1566,6 +1566,36 @@
       leg(xa + 40, ya + 46); leg(xb - 62, yb + 46);
       el("rect", { x: Math.min(xa + 40, xb - 62), y: 14, width: Math.abs(xb - xa - 102), height: 20, rx: 6, fill: "#2B2B2B" }, propStatic);
     }
+    if (pr.type === "stabilityball") {
+      // Fitball de costado: esfera apoyada en el piso (y = 34), centro en (x, 34 - r). Es escenario fijo (no se espeja con
+      // fx ni desaparece en los cut) y el atleta se sienta o recuesta encima. `squash` (0..1) la achata bajo el peso.
+      const r = pr.r ?? 150, cx = pr.x ?? 0, squash = pr.squash ?? 0.04, ry = r * (1 - squash * 0.35), cy = 34 - ry;
+      const g = el("g", {}, propStatic);
+      el("ellipse", { cx: f2(cx), cy: 32, rx: f2(r * 0.98), ry: 14, fill: "#000", opacity: 0.15 }, g);
+      el("ellipse", { cx: f2(cx), cy: f2(cy), rx: f2(r), ry: f2(ry), fill: "#3F7FA6" }, g);
+      el("ellipse", { cx: f2(cx), cy: f2(cy), rx: f2(r - 9), ry: f2(ry - 9), fill: "none", stroke: "#2E5F7D", "stroke-width": 7, opacity: 0.85 }, g);
+      el("ellipse", { cx: f2(cx), cy: f2(cy + ry * 0.06), rx: f2(r * 0.98), ry: f2(ry * 0.3), fill: "none", stroke: "#2E5F7D", "stroke-width": 6, opacity: 0.5 }, g); // costura
+      el("ellipse", { cx: f2(cx - r * 0.28), cy: f2(cy - ry * 0.34), rx: f2(r * 0.3), ry: f2(ry * 0.26), fill: "#7FB2CE", opacity: 0.55 }, g); // brillo
+    }
+    if (pr.type === "preacher") {
+      // Banco Scott de costado (escenario fijo): asiento + almohadilla inclinada para el brazo sobre un bastidor.
+      // seat [x0, x1, y] = borde trasero, delantero y alto del asiento; pad [x, y, len, ang, w] = extremo del pecho,
+      // alto, largo, ángulo bajo la horizontal y ancho de la almohadilla. El codo apoya en el extremo lejano.
+      const [x0, x1, sy] = pr.seat || [-260, 30, -152];
+      const [ax, ay, len, ang, w] = pr.pad || [40, -405, 200, 4, 46];
+      const g = el("g", {}, propStatic);
+      el("rect", { x: x0, y: sy, width: x1 - x0, height: 42, rx: 14, fill: PAD }, g);
+      el("rect", { x: x0 + 14, y: sy + 8, width: x1 - x0 - 28, height: 10, rx: 5, fill: PAD_L }, g);
+      el("rect", { x: (x0 + x1) / 2 - 14, y: sy + 42, width: 28, height: 34 - sy - 42, fill: METAL_D }, g); // pata del asiento
+      el("rect", { x: 12, y: ay, width: 24, height: sy - ay, fill: METAL_D }, g); // parante del pecho (une asiento y almohadilla)
+      const ex = ax + Math.cos(rad(ang)) * len, ey = ay + Math.sin(rad(ang)) * len;
+      el("rect", { x: f2(ex - 13), y: f2(ey + w * 0.4), width: 26, height: 34 - (ey + w * 0.4), fill: METAL_D }, g); // pata de la almohadilla
+      el("rect", { x: ax, y: ay, width: len, height: w, rx: w * 0.4, fill: PAD,
+                   transform: `rotate(${f2(ang)} ${f2(ax)} ${f2(ay)})` }, g);
+      el("rect", { x: ax + 12, y: ay + w - 15, width: len - 24, height: 8, rx: 4, fill: PAD_L,
+                   transform: `rotate(${f2(ang)} ${f2(ax)} ${f2(ay)})` }, g);
+      el("rect", { x: Math.min(x0, ex) - 20, y: 14, width: Math.abs(ex - x0) + 40, height: 20, rx: 8, fill: METAL_D }, g); // base
+    }
     if (pr.type === "rope") {
       // Cuerda fija que cuelga (trepar): x en px rig, de `top` a `bottom`; por delante del torso, debajo del brazo cercano.
       const rx0 = pr.x ?? 0, top = pr.top ?? -2400, bot = pr.bottom ?? 34, w = pr.w ?? 18;

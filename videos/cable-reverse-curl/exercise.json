@@ -1,0 +1,475 @@
+{
+  "slug": "cable-reverse-curl",
+  "name": "Cable Reverse Curl",
+  "maquina": true,
+  "category": "GIMNASIO · BRAZOS",
+  "tags": [
+    "Bíceps",
+    "Antebrazos"
+  ],
+  "descripcion": "Curl inverso con barra en polea baja y agarre prono: subís la barra hacia los hombros con los codos fijos y bajás lento, sumando braquial y antebrazos.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 420,
+    "y": 1509.6,
+    "scale": 0.66
+  },
+  "shadow": false,
+  "initialPose": "DOWN",
+  "props": [
+    {
+      "type": "cable",
+      "x": 400,
+      "top": -1100,
+      "pulley": [
+        230,
+        -70
+      ],
+      "track": 268,
+      "att": "bar",
+      "pin": 6
+    }
+  ],
+  "poses": {
+    "DOWN": {
+      "b": 2,
+      "hd": 2,
+      "g": 0,
+      "ft": 0,
+      "ua": 3,
+      "fa": 8
+    },
+    "MID": {
+      "b": 2,
+      "hd": 2,
+      "g": 0,
+      "ft": 0,
+      "ua": 4,
+      "fa": 80
+    },
+    "UP": {
+      "b": 2,
+      "hd": 2,
+      "g": 0,
+      "ft": 0,
+      "ua": 6,
+      "fa": 140
+    },
+    "ELBOWS_BAD": {
+      "b": 2,
+      "hd": 2,
+      "g": 0,
+      "ft": 0,
+      "ua": 50,
+      "fa": 112
+    },
+    "SWING_BAD": {
+      "b": -18,
+      "hd": -10,
+      "g": 0,
+      "ft": 0,
+      "ua": 12,
+      "fa": 132,
+      "rx": -12
+    },
+    "FAR_BAD": {
+      "b": 10,
+      "hd": 8,
+      "g": 0,
+      "ft": 0,
+      "ua": 26,
+      "fa": 30,
+      "rx": -230
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.6,
+      "badge": "GIMNASIO · BRAZOS",
+      "head": [
+        "REVERSE",
+        "CURL"
+      ],
+      "sub": "Agarre prono en polea",
+      "vo": "Cable Reverse Curl: curl inverso con barra en polea baja y agarre prono.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              1.0
+            ],
+            [
+              "DOWN",
+              2.2
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "min": 7.0,
+      "badge": "LA MÁQUINA",
+      "head": [
+        "LA",
+        "POLEA"
+      ],
+      "sub": "Barra y polea baja",
+      "vo": "Se hace en la polea baja con barra recta. El agarre prono suma braquial y antebrazos.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "min": 7.0,
+      "badge": "AJUSTE 1",
+      "head": [
+        "POLEA",
+        "ABAJO"
+      ],
+      "sub": "Bien abajo y la barra",
+      "vo": "Bajá la polea hasta abajo con la perilla y enganchá la barra recta.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "min": 7.0,
+      "badge": "AJUSTE 2",
+      "head": [
+        "EL",
+        "PESO"
+      ],
+      "sub": "Sin balancear el cuerpo",
+      "vo": "Elegí un peso que puedas subir doce veces sin balancearte.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "min": 6.5,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "CERCA DE",
+        "LA POLEA"
+      ],
+      "sub": "AGARRE PRONO",
+      "vo": "Parate cerca de la polea, pies al ancho de la cadera y agarrá la barra con las palmas hacia abajo.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "min": 6.5,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "SUBÍ",
+        "LAS MANOS"
+      ],
+      "sub": "Codos quietos",
+      "vo": "Paso uno. Flexioná los codos llevando la barra hacia los hombros, sin mover los codos.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "UP",
+          "at": 0.6,
+          "dur": 1.0
+        }
+      ],
+      "numeral": "1",
+      "overlays": []
+    },
+    {
+      "min": 6.5,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "APRETÁ",
+        "ARRIBA"
+      ],
+      "sub": "Muñecas firmes",
+      "vo": "Paso dos. Arriba apretá un segundo con las muñecas firmes y alineadas.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        }
+      ],
+      "numeral": "2",
+      "overlays": []
+    },
+    {
+      "min": 6.5,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "BAJÁ",
+        "EN 3"
+      ],
+      "sub": "Hasta casi estirar",
+      "vo": "Paso tres. Bajá lento, en tres segundos, hasta casi estirar los brazos.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "to": "DOWN",
+          "at": 0.6,
+          "dur": 3.0
+        }
+      ],
+      "numeral": "3",
+      "overlays": []
+    },
+    {
+      "min": 6.0,
+      "badge": "RESPIRACIÓN",
+      "head": [
+        "RESPIRÁ"
+      ],
+      "sub": "Soltá el aire al subir",
+      "vo": "Soltá el aire mientras subís y tomalo mientras bajás.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              1.0
+            ],
+            [
+              "DOWN",
+              2.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 1 / 3",
+      "head": [
+        "CODOS",
+        "ADELANTE"
+      ],
+      "sub": "Quietos al costado",
+      "vo": "Error: llevar los codos hacia adelante al subir. Los codos quedan quietos al costado.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "ELBOWS_BAD",
+          "at": 0.5,
+          "dur": 1.0
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 2 / 3",
+      "head": [
+        "BALANCEAR",
+        "EL TRONCO"
+      ],
+      "sub": "Si te balanceás, es mucho peso",
+      "vo": "Error: tirarte para atrás para subir la barra. Bajá el peso y dejá el tronco quieto.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "SWING_BAD",
+          "at": 0.5,
+          "dur": 0.6
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 3 / 3",
+      "head": [
+        "MUY",
+        "LEJOS"
+      ],
+      "sub": "Cerca de la polea",
+      "vo": "Error: pararte muy lejos de la polea. Acercate hasta que el cable tire casi vertical.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "FAR_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "TIPS DEL PROFE",
+      "head": [
+        "TIPS"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Agarre prono",
+        "Codos pegados",
+        "Muñecas firmes",
+        "Subí en 1, bajá en 3"
+      ],
+      "vo": "Tips: agarre prono, codos pegados a las costillas, muñecas firmes y bajada lenta.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              1.0
+            ],
+            [
+              "DOWN",
+              2.2
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ],
+      "sub": null,
+      "overlays": []
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Cerca de la polea",
+        "Tronco quieto",
+        "Agarre prono",
+        "Casi estirado abajo"
+      ],
+      "vo": "Claves: cerca de la polea, tronco quieto, agarre prono y brazos casi estirados abajo.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0.1
+        }
+      ],
+      "sub": null,
+      "overlays": []
+    },
+    {
+      "kind": "reps",
+      "min": 7.6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 12"
+      ],
+      "sub": "Un minuto de pausa",
+      "vo": "Tres series de diez a doce, con un minuto de pausa. Cuando las doce salen fáciles, subí una placa.",
+      "chips": [
+        {
+          "label": "1 · SUBÍ EN 1",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ EN 3",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              1.0
+            ],
+            [
+              "DOWN",
+              2.2
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ],
+      "overlays": []
+    }
+  ],
+  "miniatura": {
+    "pose": "UP",
+    "grip": 0,
+    "zoom": 1.15,
+    "dy": 120
+  },
+  "youtube": {
+    "titulo": "Cable Reverse Curl 🔥 Curl inverso en polea con agarre prono | Brazos",
+    "tags": [
+      "cable reverse curl",
+      "curl inverso",
+      "reverse curl polea",
+      "antebrazos",
+      "braquial",
+      "brazos"
+    ],
+    "descripcion": "🔥 CABLE REVERSE CURL (curl inverso con barra en polea baja) — bíceps y antebrazos\n\nCon las palmas hacia abajo, subís la barra hacia los hombros. El agarre prono suma braquial y antebrazos. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Polea bien abajo.\n2️⃣ Barra recta enganchada.\n3️⃣ Agarre prono, palmas hacia abajo.\n\n📋 PASO A PASO\n1️⃣ De pie, cerca de la polea, codos pegados.\n2️⃣ Subí la barra hacia los hombros.\n3️⃣ Apretá arriba con las muñecas firmes.\n4️⃣ Bajá en tres segundos.\n5️⃣ Repetí sin balancearte.\n\n❌ ERRORES COMUNES\n• Codos adelante → codos quietos al costado.\n• Balancear el tronco → bajá el peso.\n• Pararte muy lejos → cerca de la polea.\n\n💡 TIPS DEL PROFE\n• Agarre prono.\n• Codos pegados a las costillas.\n• Subí en uno, bajá en tres.\n\n🎯 QUÉ TRABAJA\nBrazos → Bíceps → Braquial y antebrazos\n\n⏱️ CUÁNTO\n3 series de 10–12 repeticiones, con 1 minuto de pausa. Nivel: principiante.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Brazos #Biceps #Antebrazos #Poleas #Entrenamiento"
+  }
+}

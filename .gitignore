@@ -11,7 +11,6 @@ node_modules/
 #   node plantilla/make-exercise.mjs <slug> --render
 # Se versionan solo la descripción de YouTube y la miniatura.
 salida/*.mp4
-salida/repetidos/
 salida/subidos/**/*.mp4
 subidos/**/*.mp4
 

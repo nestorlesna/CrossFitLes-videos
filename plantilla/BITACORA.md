@@ -395,6 +395,9 @@ Problemas encontrados al generar videos, cómo se resolvieron y qué conviene ha
 
 | 11-23 | D142–D154 poleas (lotes D17/D18) | 12 fichas de polea: crunch y remo de deltoides de rodillas, extensión de tríceps de rodillas, elevación lateral, curl de bíceps acostado y con agarre cerrado, pullover acostado, extensión de tríceps acostado, remo inclinado a una mano, curl a una mano, press inclinado a una mano y elevación lateral inclinada (D153 y D157 con balón quedan para después) | poses y props nuevos en `d85_poses.py`. En las bisagras (remo inclinado, elevación inclinada) el torso tiene que estar realmente inclinado (`b 46–48`): con `b 30` el atleta se leía de pie. El error de girar el torso (`cv`) no se ve de perfil: se reemplazó por tirar con el peso del cuerpo (`b`). Los rings de cada escena tienen que salir de la pose que se está viendo (el step "POSICIÓN INICIAL" usa el wrist de la pose inicial, no la cabeza de la final, o queda un círculo en el aire). `weightStack` ocupa y 10..-254: el ring de la pila va en y ≈ -140. 16 escenas, 0 errores, renders de ~115 s. |
 
+| 11-24 | D153/D155–D157 poleas con fitball y banco Scott (cierre D18) | Los 4 ejercicios que faltaban del lote D18: press inclinado a una mano sobre fitball (D153), elevación lateral a una mano (D155), curl a una mano en banco Scott (D156) y press a una mano recostado en el fitball (D157) | props NUEVOS de escenario (fijos, `propStatic`) en `runtime.js`: `stabilityball` (`x`, `r 150`, `squash 0,04`; esfera en el piso y 34 con aro/costura/brillo, no se espeja con `fx` ni desaparece en los `cut`) y `preacher` (`seat [x0,x1,y]`, `pad [x,y,len,ang,w]`; asiento + almohadilla inclinada con parante y patas). `d86_poses.py`/`d86_frames.py` nuevos (17 escenas c/u; D155 16). Poses: `BALL` (hip -50,-240, b -50, hd -52), `PRE` (hip -60,-190, b 12, hd 10). **OJO `sh`**: `N = S0 + up(hd, NECK=32)`, con `hd -52` el head queda ~20 px sobre `S0`, así que un `sh` grande pone el hombro SOBRE la cabeza (se descartó `HOMBRO_BAD` con `sh 34` en D153 y ese error pasó a "MITAD DE CAMINO" con `CODO_BAD`): usar `sh ≤ 28` recostado/sentado. Rings por articulación: la tupla de error lleva un 5º elemento (joint `A,K,H,S,N,E,W`) y `P(k)` lo resuelve; el step POSICIÓN INICIAL usa `i_pt` (D153/D157 apuntan al codo `E`, no a la muñeca). **Label "ASÍ NO"**: con la máquina a la IZQUIERDA (D153/D157) el texto en (240,1240) cae sobre la pila/riel → config `no`/`no_anchor` (`no=(1000,1240), no_anchor="end"`); D155/D156 (máquina a la derecha) quedan con el default. La polea queda dentro del ancho de la pila (= D152 ya publicado): no se cambia por consistencia. 0 errores, checkpoint OK. |
+| 11-24 | props `stabilityball` / `preacher` | Faltaban el fitball y el banco Scott para D153/D156/D157 | documentados en la tabla de Implementos del README. |
+
 ## Pendientes / ideas
 
 - Implementos a dibujar antes de los próximos de la lista: bandas, cuerda para saltar, disco, sandbag (cajón, SkiErg, trineo, balón medicinal, mancuernas y barra en el piso: 10-15)
@@ -403,3 +406,11 @@ Problemas encontrados al generar videos, cómo se resolvieron y qué conviene ha
   laterales —ej. estiramientos de tríceps, muñeca— se leen mal de costado: resolverlo con overlays y texto).
 - ~~Agarre independiente del lado lejano~~: hecho con `g2` (10-15).
 - Personajes en el piso se ven chicos (mucho espacio vacío arriba): se podría subir `scale` a ~0.95 con `x` centrado.
+
+## 2026-11-29 — Prefijo `O_D2_` eliminado de los mp4
+- Los 51 videos `salida/O_D2_<slug>.mp4` se renombraron a `salida/<slug>.mp4` (igual que el resto). No había conflictos de nombre.
+- Actualizado el campo `archivo` en `videos/<slug>/.pipeline.json` y los enlaces en `CHECKLIST.md` y `README.md`.
+
+## 2026-11-29 — Eliminados los REPETIDO_*.mp4
+- Se verificó que los 40 `salida/repetidos/REPETIDO_<slug>.mp4` tenían su original (`salida/<slug>.mp4` o `salida/subidos/EnTikTok/<slug>.mp4`) y se borraron junto con la carpeta `salida/repetidos/`.
+- Documentación (`README.md`, `SUBIR-A-TIKTOK.md`) y `.gitignore` actualizados.

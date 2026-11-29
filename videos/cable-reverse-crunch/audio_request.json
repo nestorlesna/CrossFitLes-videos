@@ -1,0 +1,77 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable Reverse Crunch",
+      "text": "Crunch inverso en el piso con polea baja en los tobillos."
+    },
+    {
+      "id": "02",
+      "text": "La polea corre por el riel y la pila de discos da la resistencia. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "Poné una colchoneta y acostate boca arriba con los pies hacia la polea."
+    },
+    {
+      "id": "04",
+      "text": "La polea queda bien baja y la banda se ata a los tobillos."
+    },
+    {
+      "id": "05",
+      "text": "Acostado boca arriba, rodillas arriba y las manos al costado del cuerpo."
+    },
+    {
+      "id": "06",
+      "text": "Paso uno. Llevá las rodillas al pecho sin tomar impulso."
+    },
+    {
+      "id": "07",
+      "text": "Paso dos. Arriba, curvÁ la pelvis y despegá apenas la cadera de la colchoneta."
+    },
+    {
+      "id": "08",
+      "text": "Paso tres. Bajá lento, sin soltar la banda ni arquear la lumbar."
+    },
+    {
+      "id": "09",
+      "text": "Soltá el aire al curvar y tomá aire al bajar. No aguantes la respiración."
+    },
+    {
+      "id": "10",
+      "text": "Error: tirar con las piernas y tomar impulso. El movimiento sale del abdomen."
+    },
+    {
+      "id": "11",
+      "text": "Error: levantar las piernas sin curvar la pelvis. La cadera se despega al final."
+    },
+    {
+      "id": "12",
+      "text": "Error: arquear la lumbar y despegar la espalda. La zona lumbar queda apoyada."
+    },
+    {
+      "id": "13",
+      "text": "Tips: sin impulso, pelvis curvada, lumbar apoyada y bajada lenta."
+    },
+    {
+      "id": "14",
+      "text": "Claves: polea baja, banda al tobillo, rodillas al pecho y bajada lenta."
+    },
+    {
+      "id": "15",
+      "text": "Tres series de doce a quince repeticiones, con un minuto de pausa."
+    },
+    {
+      "id": "16",
+      "text": "Al terminar, dejá que la banda vuelva sola, soltá el tobillo y alejate sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

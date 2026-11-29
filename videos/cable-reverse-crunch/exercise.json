@@ -1,0 +1,820 @@
+{
+  "slug": "cable-reverse-crunch",
+  "name": "Cable Reverse Crunch",
+  "maquina": true,
+  "category": "GIMNASIO · CORE",
+  "tags": [
+    "Abdominales",
+    "Flexores de cadera"
+  ],
+  "descripcion": "Crunch inverso en el piso con polea baja en los tobillos: llevás las rodillas al pecho y curvás la pelvis contra la banda, con la lumbar apoyada y sin impulso.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 580,
+    "y": 1507.5,
+    "scale": 0.72
+  },
+  "shadow": false,
+  "initialPose": "ESTIRA",
+  "props": [
+    {
+      "type": "bench",
+      "x0": -100,
+      "x1": 450,
+      "h": 45
+    },
+    {
+      "type": "cable",
+      "x": -580,
+      "top": -900,
+      "pulley": [
+        -500,
+        -320
+      ],
+      "track": -500,
+      "att": "strap",
+      "to": "ankle",
+      "pin": 5
+    }
+  ],
+  "poses": {
+    "ESTIRA": {
+      "hip": [
+        0,
+        -41
+      ],
+      "ankle": [
+        -230,
+        -281
+      ],
+      "b": 90,
+      "hd": 92,
+      "ft": 0,
+      "ft2": 0,
+      "ua": -80,
+      "fa": -25,
+      "ua2": -80,
+      "fa2": -25
+    },
+    "MEDIO": {
+      "hip": [
+        18,
+        -80
+      ],
+      "ankle": [
+        -140,
+        -350
+      ],
+      "b": 98,
+      "hd": 100,
+      "ft": 0,
+      "ft2": 0,
+      "ua": -80,
+      "fa": -25,
+      "ua2": -80,
+      "fa2": -25
+    },
+    "CRUNCH": {
+      "hip": [
+        35,
+        -120
+      ],
+      "ankle": [
+        -30,
+        -420
+      ],
+      "b": 106,
+      "hd": 108,
+      "ft": 0,
+      "ft2": 0,
+      "ua": -80,
+      "fa": -25,
+      "ua2": -80,
+      "fa2": -25
+    },
+    "IMPULSO_BAD": {
+      "hip": [
+        0,
+        -41
+      ],
+      "ankle": [
+        -320,
+        -210
+      ],
+      "b": 90,
+      "hd": 92,
+      "ft": 0,
+      "ft2": 0,
+      "ua": -80,
+      "fa": -25,
+      "ua2": -80,
+      "fa2": -25
+    },
+    "SIN_CURL_BAD": {
+      "hip": [
+        0,
+        -41
+      ],
+      "ankle": [
+        -120,
+        -430
+      ],
+      "b": 90,
+      "hd": 92,
+      "ft": 0,
+      "ft2": 0,
+      "ua": -80,
+      "fa": -25,
+      "ua2": -80,
+      "fa2": -25
+    },
+    "LUMBAR_BAD": {
+      "hip": [
+        0,
+        -55
+      ],
+      "ankle": [
+        -230,
+        -281
+      ],
+      "b": 80,
+      "hd": 82,
+      "ft": 0,
+      "ft2": 0,
+      "ua": -80,
+      "fa": -25,
+      "ua2": -80,
+      "fa2": -25
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.6,
+      "badge": "GIMNASIO · CORE",
+      "head": [
+        "CRUNCH",
+        "INVERSO"
+      ],
+      "sub": "Polea baja, en el piso",
+      "vo": "Cable Reverse Crunch: crunch inverso en el piso con polea baja en los tobillos.",
+      "moves": [
+        {
+          "cut": "CRUNCH",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "CRUNCH",
+              1.2
+            ],
+            [
+              "ESTIRA",
+              1.4
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "min": 7.2,
+      "badge": "LA MÁQUINA",
+      "head": [
+        "POLEA",
+        "Y PILA"
+      ],
+      "sub": "Polea y pila",
+      "vo": "La polea corre por el riel y la pila de discos da la resistencia. La perilla elige el peso.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            225,
+            1252
+          ],
+          "r": 58,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEA",
+          "anchor": "start",
+          "at": 0.8
+        },
+        {
+          "type": "ring",
+          "pos": [
+            145,
+            1375
+          ],
+          "r": 64,
+          "at": 1.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            880
+          ],
+          "text": "PILA DE PESO",
+          "anchor": "start",
+          "at": 1.8
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 1 / 2",
+      "head": [
+        "COLCHONETA",
+        "PLANA"
+      ],
+      "sub": "Boca arriba",
+      "vo": "Poné una colchoneta y acostate boca arriba con los pies hacia la polea.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            690,
+            1505
+          ],
+          "r": 70,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "COLCHONETA",
+          "anchor": "start",
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 2 / 2",
+      "head": [
+        "POLEA",
+        "BAJA"
+      ],
+      "sub": "A los tobillos",
+      "vo": "La polea queda bien baja y la banda se ata a los tobillos.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            225,
+            1252
+          ],
+          "r": 56,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEA BAJA",
+          "anchor": "start",
+          "at": 0.8
+        },
+        {
+          "type": "ring",
+          "pos": [
+            430,
+            1275
+          ],
+          "r": 48,
+          "at": 1.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            880
+          ],
+          "text": "BANDA AL TOBILLO",
+          "anchor": "start",
+          "at": 1.8
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "ACOSTADO",
+        "FIRME"
+      ],
+      "sub": "RODILLAS ARRIBA",
+      "vo": "Acostado boca arriba, rodillas arriba y las manos al costado del cuerpo.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            560,
+            1345
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "RODILLAS ARRIBA",
+          "anchor": "start",
+          "at": 0.8
+        },
+        {
+          "type": "ring",
+          "pos": [
+            545,
+            1490
+          ],
+          "r": 48,
+          "at": 1.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            880
+          ],
+          "text": "MANOS AL COSTADO",
+          "anchor": "start",
+          "at": 1.8
+        }
+      ]
+    },
+    {
+      "min": 7.4,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "LLEVÁ",
+        "LAS RODILLAS"
+      ],
+      "sub": "Sin impulso",
+      "vo": "Paso uno. Llevá las rodillas al pecho sin tomar impulso.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "to": "CRUNCH",
+          "at": 0.4,
+          "dur": 1.2
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            650,
+            1320
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "RODILLAS AL PECHO",
+          "anchor": "start",
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "CURVÁ",
+        "LA PELVIS"
+      ],
+      "sub": "Cadera apenas arriba",
+      "vo": "Paso dos. Arriba, curvÁ la pelvis y despegá apenas la cadera de la colchoneta.",
+      "moves": [
+        {
+          "cut": "CRUNCH",
+          "at": 0
+        },
+        {
+          "to": "CRUNCH",
+          "at": 0.2,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            645,
+            1425
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "CURVÁ LA PELVIS",
+          "anchor": "start",
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "BAJÁ",
+        "LENTO"
+      ],
+      "sub": "Sin soltar",
+      "vo": "Paso tres. Bajá lento, sin soltar la banda ni arquear la lumbar.",
+      "moves": [
+        {
+          "cut": "CRUNCH",
+          "at": 0
+        },
+        {
+          "to": "ESTIRA",
+          "at": 0.4,
+          "dur": 1.1
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            490,
+            1245
+          ],
+          "r": 50,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "BAJÁ LENTO",
+          "anchor": "start",
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "min": 6.0,
+      "badge": "RESPIRACIÓN",
+      "head": [
+        "RESPIRÁ"
+      ],
+      "sub": "Respirá parejo",
+      "vo": "Soltá el aire al curvar y tomá aire al bajar. No aguantes la respiración.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ESTIRA",
+              1.2
+            ],
+            [
+              "CRUNCH",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 1 / 3",
+      "head": [
+        "IMPULSO",
+        "DE PIERNA"
+      ],
+      "sub": "Sin tirón",
+      "vo": "Error: tirar con las piernas y tomar impulso. El movimiento sale del abdomen.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "to": "IMPULSO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            420,
+            1335
+          ],
+          "r": 56,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "IMPULSO",
+          "anchor": "start",
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 2 / 3",
+      "head": [
+        "PELVIS",
+        "SIN CURVAR"
+      ],
+      "sub": "Curvá la pelvis",
+      "vo": "Error: levantar las piernas sin curvar la pelvis. La cadera se despega al final.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "to": "SIN_CURL_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            610,
+            1440
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "PELVIS SIN CURVAR",
+          "anchor": "start",
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 3 / 3",
+      "head": [
+        "LUMBAR",
+        "DESPEGADA"
+      ],
+      "sub": "Lumbar apoyada",
+      "vo": "Error: arquear la lumbar y despegar la espalda. La zona lumbar queda apoyada.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "to": "LUMBAR_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            720,
+            1450
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "LUMBAR DESPEGADA",
+          "anchor": "start",
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "TIPS DEL PROFE",
+      "head": [
+        "TIPS"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Sin impulso",
+        "Pelvis curvada",
+        "Lumbar apoyada",
+        "Bajá lento"
+      ],
+      "vo": "Tips: sin impulso, pelvis curvada, lumbar apoyada y bajada lenta.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ESTIRA",
+              1.2
+            ],
+            [
+              "CRUNCH",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ],
+      "sub": null,
+      "overlays": []
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Polea baja",
+        "Banda al tobillo",
+        "Rodillas al pecho",
+        "Bajada lenta"
+      ],
+      "vo": "Claves: polea baja, banda al tobillo, rodillas al pecho y bajada lenta.",
+      "moves": [
+        {
+          "cut": "CRUNCH",
+          "at": 0.1
+        }
+      ],
+      "sub": null,
+      "overlays": []
+    },
+    {
+      "kind": "reps",
+      "min": 7.6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 12–15"
+      ],
+      "sub": "Abdominales",
+      "vo": "Tres series de doce a quince repeticiones, con un minuto de pausa.",
+      "chips": [
+        {
+          "label": "1 · RODILLAS",
+          "at": 0.6
+        },
+        {
+          "label": "2 · CURVÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "CRUNCH",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "CRUNCH",
+              1.2
+            ],
+            [
+              "ESTIRA",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ],
+      "overlays": []
+    },
+    {
+      "min": 6.5,
+      "badge": "AL TERMINAR",
+      "head": [
+        "SOLTÁ",
+        "LA BANDA"
+      ],
+      "sub": "Dejá bajar",
+      "vo": "Al terminar, dejá que la banda vuelva sola, soltá el tobillo y alejate sin apuro.",
+      "moves": [
+        {
+          "cut": "CRUNCH",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.8,
+          "dur": 1.4
+        }
+      ],
+      "overlays": []
+    }
+  ],
+  "miniatura": {
+    "pose": "CRUNCH",
+    "zoom": 1.0,
+    "dy": 120
+  },
+  "youtube": {
+    "titulo": "Cable Reverse Crunch 🔥 Crunch inverso en polea | Core",
+    "tags": [
+      "cable reverse crunch",
+      "crunch inverso",
+      "crunch polea",
+      "abdominales",
+      "core",
+      "poleas"
+    ],
+    "descripcion": "🔥 CABLE REVERSE CRUNCH (crunch inverso con polea en los tobillos) — abdominales\n\nAcostado boca arriba, llevás las rodillas al pecho y curvás la pelvis contra la banda. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Colchoneta plana, boca arriba.\n2️⃣ Polea bien baja.\n3️⃣ Banda atada a los tobillos.\n\n📋 PASO A PASO\n1️⃣ Rodillas arriba, manos al costado.\n2️⃣ Llevá las rodillas al pecho.\n3️⃣ Curvá la pelvis y despegá apenas la cadera.\n4️⃣ Apretá un segundo arriba.\n5️⃣ Bajá lento y repetí.\n\n❌ ERRORES COMUNES\n• Tomar impulso con las piernas → movimiento desde el abdomen.\n• Levantar las piernas sin curvar la pelvis → pelvis curvada.\n• Arquear la lumbar → lumbar apoyada.\n\n💡 TIPS DEL PROFE\n• Sin impulso.\n• Pelvis curvada.\n• Bajada lenta.\n\n🎯 QUÉ TRABAJA\nCore → Abdominales → Flexores de cadera\n\n⏱️ CUÁNTO\n3 series de 12–15 repeticiones, con 1 minuto de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Core #Abdominales #Crunch #Poleas #Entrenamiento"
+  }
+}
