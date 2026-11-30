@@ -219,3 +219,16 @@ Para que el nombre en inglés **se entienda de verdad** se usan **dos voces**:
 - Daniela es CC BY-SA 4.0 → hay que acreditarla en la descripción de YouTube; Kokoro es Apache 2.0.
 - Edge TTS (Tomás/Elena es-AR) se descartó: Microsoft devuelve 403.
 - Kokoro en español sonaba robótico; por eso Piper/Daniela para el castellano y Kokoro solo para el nombre inglés.
+
+---
+
+## 11. Palabras en castellano que Daniela dice mal (probadas 2026-11-29)
+
+Aprobadas por oído con la frase completa (`supinated-band-pull-apart`):
+
+| Palabra | Para la voz | Notas |
+|---|---|---|
+| deltoides | `deltoídes` | Partirla en sílabas sueltas (`del, toi, des`) sonó peor. Acentuar la í y terminar en `des` funcionó. |
+| recorrido | `re corrrido` | La `rr` doble en medio de palabra no se oye si va pegada (`recorrido`, `rrecorrido`): separar `re` y poner `rrr` en la sílaba siguiente. |
+
+Regla general: si una `rr` interior no suena, **separar la sílaba anterior con un espacio** y escribir `rrr`. Para acentos raros, probar poner la tilde en la vocal débil (`í`). Las tandas de prueba están en `videos/_pruebas-voz/<slug>/`.

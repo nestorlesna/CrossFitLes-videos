@@ -63,7 +63,19 @@ musculos_principales, musculos_secundarios, como_se_usa, que_no_hacer, tips_prof
 | `node plantilla/make-exercise.mjs <slug> --miniatura` | solo regenera `salida/<slug>.miniatura.png` (rápido, sin voz ni render) |
 | `node plantilla/pose-lab.mjs <slug> [A,B]` | dibuja todas (o algunas) poses de la ficha en `videos/_poselab/<slug>/snapshots/contact-sheet.jpg` (se pueden correr varios a la vez) — **usarlo antes de escribir las escenas** |
 | `node plantilla/make-exercise.mjs <slug> --info` | muestra la fila del CSV de ese ejercicio |
+| `node plantilla/make-informacion.mjs` | regenera **`informacion.html`** (buscador visual de todos los videos; ver abajo) |
 | `npx hyperframes preview` (dentro de `videos/<slug>`) | revisar en el Studio |
+
+### informacion.html (buscador visual)
+
+Página única y autocontenida (datos embebidos, abre con doble clic, sin servidor) para buscar videos por nombre, slug, id de YouTube, músculo o nota, y ver de un vistazo qué falta: render, miniatura, descripción, largo en YouTube, corto (local y en YouTube), TikTok, miniatura del largo. Debajo del contador hay un cuadro «Archivos del filtro» con los nombres (slug, slug.mp4 o nombre del ejercicio) de **todos** los resultados del filtro, separados por coma, con botón Copiar: sirve para pegarlos en el chat y pedir una acción sobre esos archivos. Tiene filtros rápidos (sin renderizar, falta largo/corto/TikTok, programados, completos…), orden y modo claro/oscuro.
+
+**Cómo regenerarla (hacerlo después de cada tanda de subidas/renders):**
+1. `node plantilla/make-exercise.mjs --checklist` (actualiza `CHECKLIST.md`).
+2. `node plantilla/make-informacion.mjs` (escribe `informacion.html` en la raíz).
+
+**Fuentes que lee** (si cambia el formato de alguna, ajustar `plantilla/make-informacion.mjs`): `CHECKLIST.md` (las 3 tablas: ejercicios, máquinas, dataset; 22 columnas, o 19 en filas pendientes), `vinculos.csv` (id largo/corto), `cortos-subidos.csv`, `programacion-largos-subidos.csv` (fecha/hora programada), `largos-miniatura-pendiente.csv` y `ejercicios/{ejercicios,maquinas,dataset}.csv` (grupo muscular y slug de las filas sin video).
+**Archivos del generador:** `plantilla/make-informacion.mjs` (parsea y arma el JSON) + `plantilla/informacion.template.html` (diseño y buscador; el marcador `/*__DATA__*/null` se reemplaza por los datos). El diseño se cambia en la plantilla, nunca en `informacion.html` (se pisa).
 
 Flags: `--force-tts`, `--no-check`, `--no-snapshot`, `--prefijo=OC` o `--prefijo=OC_2` (con `--render`: el video sale como `salida/OC_<slug>.mp4` / `salida/OC_2_<slug>.mp4`; el `_` final lo agrega el script; el nombre queda en `.pipeline.json` → `archivo` y el CHECKLIST lo encuentra).
 

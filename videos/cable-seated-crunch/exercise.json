@@ -1,0 +1,852 @@
+{
+  "slug": "cable-seated-crunch",
+  "name": "Cable Seated Crunch",
+  "maquina": true,
+  "category": "GIMNASIO · CORE",
+  "tags": [
+    "Abdominales",
+    "Oblicuos"
+  ],
+  "descripcion": "Crunch sentado en polea alta: con la soga detrás de la cabeza y los pies firmes, curvás el torso llevando el pecho a las rodillas. La cadera queda apoyada y el movimiento sale del abdomen.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 560,
+    "y": 1505.5,
+    "scale": 0.78
+  },
+  "shadow": false,
+  "initialPose": "ERGUIDO",
+  "props": [
+    {
+      "type": "bench",
+      "x0": -480,
+      "x1": -140,
+      "h": 200
+    },
+    {
+      "type": "cable",
+      "x": -640,
+      "top": -1320,
+      "pulley": [
+        -640,
+        -1180
+      ],
+      "track": -640,
+      "att": "rope",
+      "pin": 5
+    }
+  ],
+  "poses": {
+    "ERGUIDO": {
+      "hip": [
+        -230,
+        -215
+      ],
+      "ankle": [
+        60,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 10,
+      "b": 6,
+      "hd": 6,
+      "g": 0,
+      "ua": 166,
+      "fa": 118,
+      "ua2": 166,
+      "fa2": 118
+    },
+    "MEDIO": {
+      "hip": [
+        -230,
+        -215
+      ],
+      "ankle": [
+        60,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 10,
+      "b": 32,
+      "hd": 30,
+      "g": 0,
+      "ua": 140,
+      "fa": 118,
+      "ua2": 140,
+      "fa2": 118
+    },
+    "CRUNCH": {
+      "hip": [
+        -230,
+        -215
+      ],
+      "ankle": [
+        60,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 10,
+      "b": 60,
+      "hd": 56,
+      "g": 0,
+      "ua": 106,
+      "fa": 118,
+      "ua2": 106,
+      "fa2": 118
+    },
+    "BRAZOS_BAD": {
+      "hip": [
+        -230,
+        -215
+      ],
+      "ankle": [
+        60,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 10,
+      "b": 6,
+      "hd": 6,
+      "g": 0,
+      "ua": 120,
+      "fa": 60,
+      "ua2": 120,
+      "fa2": 60
+    },
+    "CADERA_BAD": {
+      "hip": [
+        -230,
+        -215
+      ],
+      "ankle": [
+        60,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 10,
+      "b": -14,
+      "hd": -10,
+      "g": 0,
+      "ua": 166,
+      "fa": 118,
+      "ua2": 166,
+      "fa2": 118
+    },
+    "CUELLO_BAD": {
+      "hip": [
+        -230,
+        -215
+      ],
+      "ankle": [
+        60,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 10,
+      "b": 60,
+      "hd": 110,
+      "g": 0,
+      "ua": 106,
+      "fa": 118,
+      "ua2": 106,
+      "fa2": 118
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.6,
+      "badge": "GIMNASIO · CORE",
+      "head": [
+        "CRUNCH",
+        "SENTADO"
+      ],
+      "sub": "Polea alta, soga",
+      "vo": "Cable Seated Crunch: crunch sentado en polea alta, con la soga detrás de la cabeza.",
+      "moves": [
+        {
+          "cut": "CRUNCH",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "CRUNCH",
+              1.2
+            ],
+            [
+              "ERGUIDO",
+              1.4
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "LA MÁQUINA",
+      "head": [
+        "POLEA",
+        "Y PILA"
+      ],
+      "sub": "Polea y pila",
+      "vo": "La polea sube y baja por el riel y la pila de discos da la resistencia. La perilla elige el peso.",
+      "moves": [
+        {
+          "cut": "CRUNCH",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            61,
+            585
+          ],
+          "r": 62,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEA",
+          "anchor": "start",
+          "at": 0.8
+        },
+        {
+          "type": "ring",
+          "pos": [
+            61,
+            1396
+          ],
+          "r": 70,
+          "at": 1.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            880
+          ],
+          "text": "PILA DE PESO",
+          "anchor": "start",
+          "at": 1.8
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "EL EQUIPO",
+      "head": [
+        "BANCO",
+        "PLANO"
+      ],
+      "sub": "Banco firme",
+      "vo": "Apoyá los glúteos y la espalda en el banco, con los pies bien plantados en el piso.",
+      "moves": [
+        {
+          "cut": "ERGUIDO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            318,
+            1357
+          ],
+          "r": 110,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "BANCO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 1 / 2",
+      "head": [
+        "POLEA",
+        "ALTA"
+      ],
+      "sub": "Arriba de la cabeza",
+      "vo": "Poné la polea bien alta, arriba y detrás de la cabeza, y enganchá la soga.",
+      "moves": [
+        {
+          "cut": "CRUNCH",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            84,
+            585
+          ],
+          "r": 50,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEA BIEN ALTA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 2 / 2",
+      "head": [
+        "PESO",
+        "LIVIANO"
+      ],
+      "sub": "Cadera apoyada",
+      "vo": "Peso liviano: la cadera queda apoyada en el banco. Si te levanta, sacá un disco.",
+      "moves": [
+        {
+          "cut": "CRUNCH",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            61,
+            1396
+          ],
+          "r": 62,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "PESO LIVIANO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "SENTADO",
+        "FIRME"
+      ],
+      "sub": "SOGA ATRÁS",
+      "vo": "Sentado con la espalda recta y los pies firmes, la soga detrás de la cabeza y los codos abiertos.",
+      "moves": [
+        {
+          "cut": "ERGUIDO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            315,
+            1021
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "SOGA ATRÁS",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.4,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "ENCOGÉ",
+        "EL TORSO"
+      ],
+      "sub": "Cadera quieta",
+      "vo": "Paso uno. Encogé el torso llevando el pecho hacia las rodillas, sin mover la cadera.",
+      "moves": [
+        {
+          "cut": "ERGUIDO",
+          "at": 0
+        },
+        {
+          "to": "CRUNCH",
+          "at": 0.4,
+          "dur": 1.2
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            612,
+            1102
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "LLEVÁ EL PECHO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "ABAJO",
+        "APRETÁ"
+      ],
+      "sub": "Abdomen firme",
+      "vo": "Paso dos. Abajo, apretá el abdomen un segundo y mantené la soga detrás de la cabeza.",
+      "moves": [
+        {
+          "cut": "CRUNCH",
+          "at": 0
+        },
+        {
+          "to": "CRUNCH",
+          "at": 0.2,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            699,
+            1192
+          ],
+          "r": 52,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "APRETÁ EL ABDOMEN",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "VOLVÉ",
+        "LENTO"
+      ],
+      "sub": "Contra el cable",
+      "vo": "Paso tres. Volvé lento a la posición erguida resistiendo el cable, sin tirar con los brazos.",
+      "moves": [
+        {
+          "cut": "CRUNCH",
+          "at": 0
+        },
+        {
+          "to": "ERGUIDO",
+          "at": 0.4,
+          "dur": 1.1
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            315,
+            1021
+          ],
+          "r": 56,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "VOLVÉ CONTROLADO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 6.0,
+      "badge": "RESPIRACIÓN",
+      "head": [
+        "RESPIRÁ"
+      ],
+      "sub": "Respirá parejo",
+      "vo": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración todo el recorrido.",
+      "moves": [
+        {
+          "cut": "ERGUIDO",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ERGUIDO",
+              1.2
+            ],
+            [
+              "CRUNCH",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 1 / 3",
+      "head": [
+        "BRAZOS",
+        "TIRAN"
+      ],
+      "sub": "Abdomen trabaja",
+      "vo": "Error: tirar con los brazos para bajar. El movimiento sale del abdomen.",
+      "moves": [
+        {
+          "cut": "ERGUIDO",
+          "at": 0
+        },
+        {
+          "to": "BRAZOS_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            520,
+            929
+          ],
+          "r": 52,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 2 / 3",
+      "head": [
+        "CADERA",
+        "ATRÁS"
+      ],
+      "sub": "Cadera apoyada",
+      "vo": "Error: irse atrás con la cadera. La cadera queda apoyada en el banco.",
+      "moves": [
+        {
+          "cut": "ERGUIDO",
+          "at": 0
+        },
+        {
+          "to": "CADERA_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            381,
+            1338
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 3 / 3",
+      "head": [
+        "CUELLO",
+        "DOBLADO"
+      ],
+      "sub": "Cuello neutro",
+      "vo": "Error: doblar el cuello hacia el pecho. La cabeza sigue la línea del torso.",
+      "moves": [
+        {
+          "cut": "ERGUIDO",
+          "at": 0
+        },
+        {
+          "to": "CUELLO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            593,
+            1237
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "TIPS DEL PROFE",
+      "head": [
+        "TIPS"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Cadera apoyada",
+        "Abdomen firme",
+        "Cuello neutro",
+        "Volvé lento"
+      ],
+      "vo": "Tips: cadera apoyada, abdomen firme, cuello neutro y vuelta lenta.",
+      "moves": [
+        {
+          "cut": "ERGUIDO",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ERGUIDO",
+              1.2
+            ],
+            [
+              "CRUNCH",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Polea alta",
+        "Soga",
+        "Cadera apoyada",
+        "Abdomen"
+      ],
+      "vo": "Claves: polea alta, soga, cadera apoyada y abdomen haciendo el trabajo.",
+      "moves": [
+        {
+          "cut": "CRUNCH",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 12–15"
+      ],
+      "sub": "Abdomen y oblicuos",
+      "vo": "Tres series de doce a quince repeticiones, con un minuto de pausa.",
+      "chips": [
+        {
+          "label": "1 · ENCOGÉ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · VOLVÉ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "CRUNCH",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "CRUNCH",
+              1.2
+            ],
+            [
+              "ERGUIDO",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 6.5,
+      "badge": "AL TERMINAR",
+      "head": [
+        "SOLTÁ",
+        "EL PESO"
+      ],
+      "sub": "Dejá bajar",
+      "vo": "Al terminar, dejá que el peso baje solo, soltá la manija y alejate de la polea sin apuro.",
+      "moves": [
+        {
+          "cut": "CRUNCH",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.8,
+          "dur": 1.4
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "SIN APURO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "CRUNCH",
+    "zoom": 1.05,
+    "dy": 40
+  },
+  "youtube": {
+    "titulo": "Cable Seated Crunch 🔥 Crunch sentado en polea | Abdomen",
+    "tags": [
+      "cable seated crunch",
+      "crunch sentado polea",
+      "crunch polea alta",
+      "abdomen",
+      "core",
+      "poleas"
+    ],
+    "descripcion": "🔥 CABLE SEATED CRUNCH (crunch sentado en polea alta) — abdomen\n\nSentado y con la cadera quieta, el abdomen encoge el torso contra el cable. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Poné la polea bien alta.\n2️⃣ Sentate con los pies firmes.\n3️⃣ Pasá la soga detrás de la cabeza.\n\n📋 PASO A PASO\n1️⃣ Sentado, soga detrás de la cabeza.\n2️⃣ Encogé el torso.\n3️⃣ Llevá el pecho a las rodillas.\n4️⃣ Apretá el abdomen.\n5️⃣ Volvé lento.\n\n❌ ERRORES COMUNES\n• Tirar con brazos → abdomen trabaja.\n• Cadera atrás → cadera apoyada.\n• Cuello doblado → cuello neutro.\n\n💡 TIPS DEL PROFE\n• Cadera apoyada.\n• Abdomen firme.\n• Volvé lento.\n\n🎯 QUÉ TRABAJA\nCore → Abdomen → Oblicuos\n\n⏱️ CUÁNTO\n3 series de 12–15 repeticiones, con 1 minuto de pausa. Nivel: principiante.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Core #Abdomen #Crunch #PoleaAlta #Soga #Fuerza"
+  }
+}

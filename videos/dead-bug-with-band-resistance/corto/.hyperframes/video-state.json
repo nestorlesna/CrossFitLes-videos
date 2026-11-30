@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "ddcce7a4-99f0-4fa8-a065-3a2a5768c51a",
-  "currentRevision": null,
+  "currentRevision": "10cafff0-2812-44c1-8a33-3cdb07ad07e3",
   "pendingChanges": false,
   "files": {
     "assets/bgm/track-long.wav": {
@@ -13,8 +13,8 @@
       "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\ddcce7a4-99f0-4fa8-a065-3a2a5768c51a\\blobs\\a3\\a314cd6fdb8296a4b3e7706fdb7c4472a2b79ef56b5685e4e9e117b6b99967af"
     },
     "index.html": {
-      "hash": "e6caeabe38b4d276752b1ca3d17169cc7a6e7eb2d4e06faab2be487f18cdfffd",
-      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\ddcce7a4-99f0-4fa8-a065-3a2a5768c51a\\blobs\\e6\\e6caeabe38b4d276752b1ca3d17169cc7a6e7eb2d4e06faab2be487f18cdfffd"
+      "hash": "4e702b9f1aad709e03c6b0d3995bf0b1af2b265cb19c30d3a1019d83951b1d31",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\ddcce7a4-99f0-4fa8-a065-3a2a5768c51a\\blobs\\4e\\4e702b9f1aad709e03c6b0d3995bf0b1af2b265cb19c30d3a1019d83951b1d31"
     },
     "meta.json": {
       "hash": "d78024f16cb9f91777798e8f29349752bc3cc5fd0655a2b7ab2303763f429b37",
@@ -25,7 +25,23 @@
       "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\ddcce7a4-99f0-4fa8-a065-3a2a5768c51a\\blobs\\1e\\1ebd9957112ecfe3d952f3cad8235199457f476fbc2a31cab318262396bf7211"
     }
   },
-  "revisions": {},
+  "revisions": {
+    "10cafff0-2812-44c1-8a33-3cdb07ad07e3": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795990728069,
+      "endedAt": 1795990728073,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\ddcce7a4-99f0-4fa8-a065-3a2a5768c51a\\blobs\\e6\\e6caeabe38b4d276752b1ca3d17169cc7a6e7eb2d4e06faab2be487f18cdfffd",
+          "after": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\ddcce7a4-99f0-4fa8-a065-3a2a5768c51a\\blobs\\4e\\4e702b9f1aad709e03c6b0d3995bf0b1af2b265cb19c30d3a1019d83951b1d31"
+        }
+      }
+    }
+  },
   "checks": {
     "latest": null,
     "revisions": {},
@@ -38,13 +54,15 @@
   },
   "renders": {
     "latest": {
-      "id": "6a69c9b0-c54b-4a4c-b78f-dd52f2be2a95",
-      "completedAt": 1793839884887,
+      "id": "78fbc3eb-e005-4c8d-940f-5a10d4d695c8",
+      "completedAt": 1795990771909,
       "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\dead-bug-with-band-resistance\\corto\\renders\\corto.mp4",
       "status": "completed",
-      "revision": null
+      "revision": "10cafff0-2812-44c1-8a33-3cdb07ad07e3"
     },
-    "retainedRevisions": []
+    "retainedRevisions": [
+      "10cafff0-2812-44c1-8a33-3cdb07ad07e3"
+    ]
   },
   "pendingArtifactCleanup": []
 }

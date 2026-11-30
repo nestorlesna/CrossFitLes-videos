@@ -9,7 +9,7 @@
   ],
   "descripcion": "De pie con palmas hacia arriba sosteniendo banda al frente, brazos extendidos a la altura del pecho. Separar hasta juntar escápulas.",
   "revisado": false,
-  "notas": "",
+  "notas": "Versión larga de 7 escenas (antes solo había la ficha del corto). Palmas arriba = agarre supinado; el giro de palmas no se ve de perfil, se cuenta con topview front.",
   "music": true,
   "musicVolume": 0.18,
   "rig": {
@@ -97,7 +97,7 @@
         "mode": "front",
         "label": "PALMAS HACIA ARRIBA"
       },
-      "vo": "Supinated Band Pull-Apart: con las palmas hacia arriba y los brazos rectos. Para activar el deltoides posterior.",
+      "vo": "Supinated Band Pull-Apart: abrí la banda con las palmas hacia arriba. Activa el deltoides posterior.",
       "moves": [
         {
           "to": "FRONT_SUP",
@@ -119,6 +119,280 @@
           "until": "end"
         }
       ]
+    },
+    {
+      "min": 5.4,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "PALMAS",
+        "ARRIBA"
+      ],
+      "sub": "Banda al frente, brazos rectos",
+      "vo": "Parate derecho, tomá la banda con las palmas hacia arriba y los brazos estirados al frente, a la altura del pecho.",
+      "moves": [
+        {
+          "cut": "FRONT_SUP",
+          "at": 0
+        },
+        {
+          "to": "APART_SUP",
+          "at": 0.7,
+          "dur": 0.8
+        },
+        {
+          "to": "FRONT_SUP",
+          "at": 2.0,
+          "dur": 0.8
+        }
+      ],
+      "topview": {
+        "mode": "front",
+        "label": "PALMAS HACIA ARRIBA"
+      },
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            690,
+            1330
+          ],
+          "text": "PALMAS ARRIBA",
+          "anchor": "end",
+          "at": 2.2
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "ABRÍ LOS",
+        "BRAZOS"
+      ],
+      "sub": "Hasta el pecho",
+      "vo": "Paso uno. Abrí los brazos hacia los costados hasta que la banda toque el pecho, sin mover el resto del cuerpo.",
+      "moves": [
+        {
+          "cut": "FRONT_SUP",
+          "at": 0
+        },
+        {
+          "to": "APART_SUP",
+          "at": 0.7,
+          "dur": 1.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            690,
+            890
+          ],
+          "text": "AFUERA",
+          "anchor": "end",
+          "at": 1.4
+        }
+      ],
+      "topview": {
+        "mode": "front",
+        "label": "SEPARÁ LOS BRAZOS"
+      }
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "CODOS",
+        "EXTENDIDOS"
+      ],
+      "sub": "No los dobles nunca",
+      "vo": "Paso dos. Los codos quedan estirados todo el tiempo: si los doblás, deja de trabajar el deltoides posterior.",
+      "moves": [
+        {
+          "cut": "FRONT_SUP",
+          "at": 0
+        },
+        {
+          "to": "APART_SUP",
+          "at": 0.5,
+          "dur": 0.8
+        },
+        {
+          "to": "ELBOW_BAD",
+          "at": 2.0,
+          "dur": 0.6
+        },
+        {
+          "to": "APART_SUP",
+          "at": 3.4,
+          "dur": 0.6
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            500,
+            552
+          ],
+          "text": "CODO RECTO",
+          "anchor": "middle",
+          "at": 0.8,
+          "out": 2.0
+        },
+        {
+          "type": "label",
+          "pos": [
+            500,
+            552
+          ],
+          "text": "CODO DOBLADO NO",
+          "anchor": "middle",
+          "at": 2.4,
+          "out": 3.4
+        }
+      ],
+      "topview": {
+        "mode": "front",
+        "label": "CODOS RECTOS"
+      }
+    },
+    {
+      "min": 5.6,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "HOMBROS",
+        "ABAJO"
+      ],
+      "sub": "Juntá las escápulas",
+      "vo": "Paso tres. Hombros lejos de las orejas y juntá las escápulas al final del recorrido: ahí está el trabajo.",
+      "moves": [
+        {
+          "cut": "APART_SUP",
+          "at": 0
+        },
+        {
+          "to": "SHRUG_BAD",
+          "at": 1.4,
+          "dur": 0.5
+        },
+        {
+          "to": "APART_SUP",
+          "at": 2.8,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            242,
+            911
+          ],
+          "text": "HOMBROS ABAJO",
+          "anchor": "middle",
+          "at": 0.8,
+          "out": 1.4
+        },
+        {
+          "type": "label",
+          "pos": [
+            242,
+            911
+          ],
+          "text": "HOMBROS ARRIBA NO",
+          "anchor": "middle",
+          "at": 1.8,
+          "out": 2.8
+        }
+      ],
+      "topview": {
+        "mode": "front",
+        "label": "HOMBROS ABAJO"
+      }
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Palmas hacia arriba",
+        "Codos extendidos siempre",
+        "Hombros lejos de las orejas",
+        "Volvé sin tirones"
+      ],
+      "vo": "Claves: palmas hacia arriba, codos extendidos siempre, hombros lejos de las orejas y volvés sin tirones.",
+      "moves": [
+        {
+          "cut": "APART_SUP",
+          "at": 0.1
+        },
+        {
+          "seq": [
+            [
+              "FRONT_SUP",
+              0.8
+            ],
+            [
+              "APART_SUP",
+              0.8
+            ]
+          ],
+          "at": 0.7,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "10 REPS"
+      ],
+      "sub": "Sin mover el torso",
+      "vo": "Diez repeticiones controladas. Si es muy liviano, usá una banda más gruesa o agarrala más corta.",
+      "chips": [
+        {
+          "label": "1 · ABRÍ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · ESCÁPULAS",
+          "at": 1.1
+        },
+        {
+          "label": "3 · VOLVÉ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "FRONT_SUP",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "APART_SUP",
+              0.8
+            ],
+            [
+              "FRONT_SUP",
+              0.8
+            ]
+          ],
+          "at": 0.7,
+          "until": "end"
+        }
+      ]
     }
   ],
   "miniatura": {
@@ -127,18 +401,25 @@
     "dy": 200
   },
   "youtube": {
-    "titulo": "Supinated Band Pull-Apart | CrossFit",
+    "titulo": "Supinated Band Pull-Apart 🔥 Palmas arriba: hombros y espalda alta activos | CrossFit",
     "tags": [
       "supinated band pull apart",
+      "band pull apart agarre supino",
       "banda elástica",
       "deltoides posterior",
       "hombros",
+      "espalda alta",
+      "romboides",
+      "postura",
+      "entrada en calor",
       "activación",
       "crossfit"
     ],
-    "descripcion": "TEST"
+    "descripcion": "🔥 SUPINATED BAND PULL-APART — Palmas arriba, banda al pecho: deltoides posterior y espalda alta\n\n¿Hombros fríos antes del WOD? Con las palmas hacia arriba la banda trabaja más el deltoides posterior y la rotación externa. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Parate derecho con la banda tomada, palmas hacia arriba y brazos estirados al frente.\n2️⃣ Abrí los brazos hacia los costados hasta que la banda toque el pecho.\n3️⃣ Los codos quedan extendidos todo el tiempo.\n4️⃣ Hombros lejos de las orejas y juntá las escápulas al final.\n5️⃣ Volvé controlado, sin tirones, y repetí.\n\n✅ CLAVES DE TÉCNICA\n• Palmas hacia arriba\n• Codos extendidos siempre\n• Hombros lejos de las orejas\n• Volvé sin tirones\n\n🎯 QUÉ TRABAJA\nDeltoides posterior · Romboides · Trapecio medio · Bíceps\n\n⏱️ CUÁNTO\n10 repeticiones. Va en la entrada en calor y la activación, antes de press, dominadas o remo.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi sentís dolor de hombro, usá una banda más liviana o hacelo con menos rango.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #EntradaEnCalor #SupinatedBandPullApart #Hombros #Entrenamiento"
   },
   "pronuncia": {
-    "Supinated Band Pull-Apart": "Supineited band pul apárt"
+    "Supinated Band Pull-Apart": "Supineited band pul apárt",
+    "deltoides": "deltoídes",
+    "recorrido": "re corrrido"
   }
 }

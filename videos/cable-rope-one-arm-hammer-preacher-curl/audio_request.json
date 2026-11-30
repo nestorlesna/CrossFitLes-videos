@@ -1,0 +1,81 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable Rope One Arm Hammer Preacher Curl",
+      "text": "Curl martillo a una mano con soga en banco Scott."
+    },
+    {
+      "id": "02",
+      "text": "La polea sube y baja por el riel y la pila de discos da la resistencia. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "Apoyá todo el brazo en la almohadilla, con el codo en el borde de arriba y el pecho contra el banco."
+    },
+    {
+      "id": "04",
+      "text": "Poné la polea bien baja, al frente del banco, y agarrá la soga con una mano."
+    },
+    {
+      "id": "05",
+      "text": "Peso liviano y el codo apoyado en el borde de la almohadilla, sin despegarlo."
+    },
+    {
+      "id": "06",
+      "text": "Sentado con el pecho contra el banco, el brazo apoyado y estirado, la mano en la soga."
+    },
+    {
+      "id": "07",
+      "text": "Paso uno. Subí el antebrazo doblando el codo, sin despegar el brazo de la almohadilla."
+    },
+    {
+      "id": "08",
+      "text": "Paso dos. Arriba, apretá el bíceps un segundo con la palma neutra y el codo quieto."
+    },
+    {
+      "id": "09",
+      "text": "Paso tres. Bajá lento resistiendo el cable hasta estirar el brazo y cambiá de mano."
+    },
+    {
+      "id": "10",
+      "text": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración todo el recorrido."
+    },
+    {
+      "id": "11",
+      "text": "Error: despegar el codo de la almohadilla. El codo queda apoyado en el borde."
+    },
+    {
+      "id": "12",
+      "text": "Error: encoger el hombro para terminar el curl. El hombro queda abajo."
+    },
+    {
+      "id": "13",
+      "text": "Error: irse atrás con el torso para ayudar. El pecho queda contra el banco."
+    },
+    {
+      "id": "14",
+      "text": "Tips: brazo apoyado, codo fijo, hombro abajo y bajada lenta."
+    },
+    {
+      "id": "15",
+      "text": "Claves: polea baja, banco Scott, una mano y codo fijo en la almohadilla."
+    },
+    {
+      "id": "16",
+      "text": "Tres series de diez a doce repeticiones por brazo, con un minuto de pausa."
+    },
+    {
+      "id": "17",
+      "text": "Al terminar, dejá que el peso baje solo, soltá la manija y alejate de la polea sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

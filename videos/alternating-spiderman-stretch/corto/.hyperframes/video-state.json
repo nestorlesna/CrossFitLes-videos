@@ -1,20 +1,20 @@
 {
   "version": 1,
   "historyId": "cbf695a3-e457-4187-9ec0-d318137fe03d",
-  "currentRevision": null,
+  "currentRevision": "45f3974c-3662-4816-b2f5-eb6a56903f5d",
   "pendingChanges": false,
   "files": {
     "assets/bgm/track-long.wav": {
-      "hash": "218b41207956a6f1b72108f2de3b46bba0dabd8d5a90cdfc808f4e1b98d0a3b8",
-      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\cbf695a3-e457-4187-9ec0-d318137fe03d\\blobs\\21\\218b41207956a6f1b72108f2de3b46bba0dabd8d5a90cdfc808f4e1b98d0a3b8"
+      "hash": "50b2e1b3b6895a34ffe11f338583fe3afda9e5663cd9e1b32980fdbeee0c4c32",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\cbf695a3-e457-4187-9ec0-d318137fe03d\\blobs\\50\\50b2e1b3b6895a34ffe11f338583fe3afda9e5663cd9e1b32980fdbeee0c4c32"
     },
     "hyperframes.json": {
       "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
       "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\cbf695a3-e457-4187-9ec0-d318137fe03d\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
     },
     "index.html": {
-      "hash": "99fc54c71f905c054bbc880152d4de53497bd4cb0b932b38d18472c039e41371",
-      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\cbf695a3-e457-4187-9ec0-d318137fe03d\\blobs\\99\\99fc54c71f905c054bbc880152d4de53497bd4cb0b932b38d18472c039e41371"
+      "hash": "666b8526ff2ddfe2e5398ea15661e7682d41f0f276e28010164e2b1dda115052",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\cbf695a3-e457-4187-9ec0-d318137fe03d\\blobs\\66\\666b8526ff2ddfe2e5398ea15661e7682d41f0f276e28010164e2b1dda115052"
     },
     "meta.json": {
       "hash": "4881a4c9dd5496d3d7044331fc37a79e8e02f6c29617ff442935c573f6911238",
@@ -25,7 +25,27 @@
       "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\cbf695a3-e457-4187-9ec0-d318137fe03d\\blobs\\5e\\5ee2700e296c5524a4bcb39912a5da4294cb774193c002443d6d4266ce88a486"
     }
   },
-  "revisions": {},
+  "revisions": {
+    "45f3974c-3662-4816-b2f5-eb6a56903f5d": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795991778406,
+      "endedAt": 1795991778460,
+      "files": {
+        "assets/bgm/track-long.wav": {
+          "before": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\cbf695a3-e457-4187-9ec0-d318137fe03d\\blobs\\21\\218b41207956a6f1b72108f2de3b46bba0dabd8d5a90cdfc808f4e1b98d0a3b8",
+          "after": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\cbf695a3-e457-4187-9ec0-d318137fe03d\\blobs\\50\\50b2e1b3b6895a34ffe11f338583fe3afda9e5663cd9e1b32980fdbeee0c4c32"
+        },
+        "index.html": {
+          "before": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\cbf695a3-e457-4187-9ec0-d318137fe03d\\blobs\\99\\99fc54c71f905c054bbc880152d4de53497bd4cb0b932b38d18472c039e41371",
+          "after": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\cbf695a3-e457-4187-9ec0-d318137fe03d\\blobs\\66\\666b8526ff2ddfe2e5398ea15661e7682d41f0f276e28010164e2b1dda115052"
+        }
+      }
+    }
+  },
   "checks": {
     "latest": null,
     "revisions": {},
@@ -38,13 +58,15 @@
   },
   "renders": {
     "latest": {
-      "id": "355906b7-c669-49be-8e1e-c72dbe92ed96",
-      "completedAt": 1793875420269,
+      "id": "6c964d29-0aea-45fc-9112-d69dd03cc24b",
+      "completedAt": 1795991822264,
       "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\alternating-spiderman-stretch\\corto\\renders\\corto.mp4",
       "status": "completed",
-      "revision": null
+      "revision": "45f3974c-3662-4816-b2f5-eb6a56903f5d"
     },
-    "retainedRevisions": []
+    "retainedRevisions": [
+      "45f3974c-3662-4816-b2f5-eb6a56903f5d"
+    ]
   },
   "pendingArtifactCleanup": []
 }

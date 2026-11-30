@@ -1,1 +1,326 @@
-{"slug":"90-90-hip-internal-rotation-lift-off","name":"90/90 Hip Internal Rotation Lift-Off","category":"CROSSFIT · ENTRADA EN CALOR","tags":["Cadera","Movilidad"],"descripcion":"Sentado en 90/90, elevar la espinilla trasera rotando internamente la cadera.","revisado":false,"notas":"","music":true,"musicVolume":0.18,"rig":{"x":520,"y":1504,"scale":0.82},"initialPose":"NINETY","props":[],"poses":{"NINETY":{"hip":[-50,-40],"s":90,"t":45,"s2":45,"t2":90,"b":10,"hd":10,"lr":60,"ll":0.9,"ll2":0.9,"g":0,"ua":4,"fa":6},"LIFT":{"hip":[-50,-40],"s":90,"t":45,"s2":45,"t2":90,"b":15,"hd":15,"lr":60,"ll":0.9,"ll2":0.9,"g":0,"ua":4,"fa":6,"ankle2":[-200,-30]},"HOLD":{"hip":[-50,-40],"s":90,"t":45,"s2":45,"t2":90,"b":15,"hd":15,"lr":60,"ll":0.9,"ll2":0.9,"g":0,"ua":4,"fa":6,"ankle2":[-200,-10]}},"frames":[{"kind":"hook","min":4.8,"badge":"CROSSFIT · ENTRADA EN CALOR","head":["90/90 HIP","INTERNAL ROTATION"],"topview":{"mode":"9090","label":"ROTACIÓN INTERNA"},"vo":"90/90 Hip Internal Rotation Lift-Off: elevar la espinilla trasera rotando desde la cadera.","moves":[{"cut":"NINETY","at":0},{"seq":[["LIFT",0.6],["HOLD",1.0]],"at":0.8,"until":"end"}]}],"miniatura":{"pose":"HOLD","zoom":1.0,"dy":150},"youtube":{"titulo":"90/90 Hip Internal Rotation Lift-Off | CrossFit","tags":["90/90","cadera","movilidad","rotación interna","crossfit"],"descripcion":"TEST"},"pronuncia":{"90/90 Hip Internal Rotation Lift-Off":"Ninety ninety hip internal rotation lift off"}}
+{
+  "slug": "90-90-hip-internal-rotation-lift-off",
+  "name": "90/90 Hip Internal Rotation Lift-Off",
+  "category": "CROSSFIT · ENTRADA EN CALOR",
+  "tags": [
+    "Cadera",
+    "Movilidad"
+  ],
+  "descripcion": "Sentado en 90/90, elevar la espinilla trasera rotando internamente la cadera.",
+  "revisado": false,
+  "notas": "Versión larga de 7 escenas (antes solo la ficha del corto). Se ajustó la altura de la espinilla elevada (LIFT/HOLD) para que se note; la rotación interna se cuenta con topview 9090.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 520,
+    "y": 1504,
+    "scale": 0.82
+  },
+  "initialPose": "NINETY",
+  "props": [],
+  "poses": {
+    "NINETY": {
+      "hip": [
+        -50,
+        -40
+      ],
+      "s": 90,
+      "t": 45,
+      "s2": 45,
+      "t2": 90,
+      "b": 10,
+      "hd": 10,
+      "lr": 60,
+      "ll": 0.9,
+      "ll2": 0.9,
+      "g": 0,
+      "ua": 4,
+      "fa": 6
+    },
+    "LIFT": {
+      "hip": [
+        -50,
+        -40
+      ],
+      "s": 90,
+      "t": 45,
+      "s2": 40,
+      "t2": 90,
+      "b": 15,
+      "hd": 15,
+      "lr": 60,
+      "ll": 0.9,
+      "ll2": 0.9,
+      "g": 0,
+      "ua": 4,
+      "fa": 6
+    },
+    "HOLD": {
+      "hip": [
+        -50,
+        -40
+      ],
+      "s": 90,
+      "t": 45,
+      "s2": 30,
+      "t2": 90,
+      "b": 15,
+      "hd": 15,
+      "lr": 60,
+      "ll": 0.9,
+      "ll2": 0.9,
+      "g": 0,
+      "ua": 4,
+      "fa": 6
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "CROSSFIT · ENTRADA EN CALOR",
+      "head": [
+        "90/90 HIP",
+        "INTERNAL ROTATION"
+      ],
+      "topview": {
+        "mode": "9090",
+        "label": "ROTACIÓN INTERNA"
+      },
+      "vo": "90/90 Hip Internal Rotation Lift-Off: levantá la espinilla de atrás rotando desde la cadera.",
+      "moves": [
+        {
+          "cut": "NINETY",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "LIFT",
+              0.6
+            ],
+            [
+              "HOLD",
+              1.0
+            ]
+          ],
+          "at": 0.8,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "SENTADO",
+        "EN 90/90"
+      ],
+      "sub": "Las dos piernas a 90°",
+      "vo": "Sentate en el piso con las dos rodillas a noventa grados: una pierna adelante y la otra al costado.",
+      "moves": [
+        {
+          "cut": "NINETY",
+          "at": 0
+        }
+      ],
+      "topview": {
+        "mode": "9090",
+        "label": "RODILLAS A 90°"
+      }
+    },
+    {
+      "min": 5.6,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "TRONCO",
+        "ERGUIDO"
+      ],
+      "sub": "Manos apoyadas atrás",
+      "vo": "Paso uno. Mantené el tronco erguido y, si hace falta, apoyá las manos atrás para sostenerte.",
+      "moves": [
+        {
+          "cut": "NINETY",
+          "at": 0
+        }
+      ],
+      "topview": {
+        "mode": "9090",
+        "label": "TRONCO ERGUIDO"
+      }
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "LEVANTÁ LA",
+        "ESPINILLA"
+      ],
+      "sub": "Rotando desde la cadera",
+      "vo": "Paso dos. Despegá la espinilla de atrás del piso rotando la cadera hacia adentro, sin inclinarte hacia el otro lado.",
+      "moves": [
+        {
+          "cut": "NINETY",
+          "at": 0
+        },
+        {
+          "to": "LIFT",
+          "at": 0.6,
+          "dur": 1.0
+        }
+      ],
+      "topview": {
+        "mode": "9090",
+        "label": "ROTACIÓN INTERNA"
+      }
+    },
+    {
+      "min": 5.6,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "SOSTENÉ",
+        "1–2 SEG"
+      ],
+      "sub": "Y bajá controlado",
+      "vo": "Paso tres. Sostené arriba uno o dos segundos y bajá controlado. El movimiento es chico y activo.",
+      "moves": [
+        {
+          "cut": "LIFT",
+          "at": 0
+        },
+        {
+          "to": "HOLD",
+          "at": 0.4,
+          "dur": 0.5
+        },
+        {
+          "to": "LIFT",
+          "at": 2.0,
+          "dur": 0.5
+        },
+        {
+          "to": "NINETY",
+          "at": 2.8,
+          "dur": 0.8
+        }
+      ],
+      "topview": {
+        "mode": "9090",
+        "label": "SOSTENÉ ARRIBA"
+      }
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Tronco erguido",
+        "Despegá desde la cadera",
+        "Sin inclinarte",
+        "Sostené 1–2 segundos"
+      ],
+      "vo": "Claves: tronco erguido, despegás desde la cadera, sin inclinarte hacia el otro lado y sostenés uno o dos segundos.",
+      "moves": [
+        {
+          "cut": "NINETY",
+          "at": 0.1
+        },
+        {
+          "seq": [
+            [
+              "LIFT",
+              0.6
+            ],
+            [
+              "HOLD",
+              1.0
+            ],
+            [
+              "NINETY",
+              0.7
+            ]
+          ],
+          "at": 0.7,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "30 SEG"
+      ],
+      "sub": "Por lado",
+      "vo": "Treinta segundos por lado. Muy bueno antes de sentadillas profundas, como entrada en calor de cadera.",
+      "chips": [
+        {
+          "label": "1 · TRONCO ERGUIDO",
+          "at": 0.6
+        },
+        {
+          "label": "2 · LEVANTÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · SOSTENÉ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "NINETY",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "LIFT",
+              0.6
+            ],
+            [
+              "HOLD",
+              1.0
+            ],
+            [
+              "NINETY",
+              0.7
+            ]
+          ],
+          "at": 0.7,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "HOLD",
+    "zoom": 1.0,
+    "dy": 150
+  },
+  "youtube": {
+    "titulo": "90/90 Hip Internal Rotation Lift-Off 🔥 Activá la rotación interna de cadera | CrossFit",
+    "tags": [
+      "90/90 hip internal rotation lift off",
+      "90/90 cadera",
+      "rotación interna de cadera",
+      "movilidad de cadera",
+      "movilidad",
+      "glúteos",
+      "sentadilla profunda",
+      "entrada en calor",
+      "crossfit"
+    ],
+    "descripcion": "🔥 90/90 HIP INTERNAL ROTATION LIFT-OFF — Movilidad activa de cadera en 90/90\n\n¿Te cuesta rotar la cadera hacia adentro en la sentadilla? Este lift-off la activa en serio, con control. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Sentate en el piso con las dos rodillas a 90°: una pierna adelante y la otra al costado.\n2️⃣ Mantené el tronco erguido; si hace falta, apoyá las manos atrás.\n3️⃣ Despegá la espinilla de atrás rotando la cadera hacia adentro.\n4️⃣ Sostené uno o dos segundos arriba, sin inclinarte.\n5️⃣ Bajá controlado y repetí, después cambiá de lado.\n\n✅ CLAVES DE TÉCNICA\n• Tronco erguido\n• Despegá desde la cadera\n• Sin inclinarte hacia el otro lado\n• Movimiento chico y controlado\n\n🎯 QUÉ TRABAJA\nGlúteo mayor · Bíceps femoral · Recto abdominal · Movilidad de cadera\n\n⏱️ CUÁNTO\n30 segundos por lado. Va en la entrada en calor, antes de sentadillas profundas o trabajo de cadera.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi sentís dolor en la rodilla o la cadera, achicá el recorrido o apoyá más las manos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #EntradaEnCalor #Movilidad #Cadera #Entrenamiento"
+  },
+  "pronuncia": {
+    "90/90 Hip Internal Rotation Lift-Off": "Ninety ninety hip internal rotation lift off"
+  }
+}

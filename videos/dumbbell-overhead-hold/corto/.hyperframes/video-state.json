@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "1c95c88d-c85a-4438-a018-7696d3121280",
-  "currentRevision": null,
+  "currentRevision": "1f7269f9-bbc5-4ddf-8696-d3b583f40f38",
   "pendingChanges": false,
   "files": {
     "assets/bgm/track-long.wav": {
@@ -13,8 +13,8 @@
       "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\1c95c88d-c85a-4438-a018-7696d3121280\\blobs\\a3\\a314cd6fdb8296a4b3e7706fdb7c4472a2b79ef56b5685e4e9e117b6b99967af"
     },
     "index.html": {
-      "hash": "86dd7a79df1ea486bbc6fe6988fa222aefe81cc114cfbc57b4fc5a9a08a1800b",
-      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\1c95c88d-c85a-4438-a018-7696d3121280\\blobs\\86\\86dd7a79df1ea486bbc6fe6988fa222aefe81cc114cfbc57b4fc5a9a08a1800b"
+      "hash": "02744597eb9fa3db36b9f38ef6164fac5cdc235849b07d0092925d853dae8077",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\1c95c88d-c85a-4438-a018-7696d3121280\\blobs\\02\\02744597eb9fa3db36b9f38ef6164fac5cdc235849b07d0092925d853dae8077"
     },
     "meta.json": {
       "hash": "deb30dec89be9dbea2f0493a21a515dc31b75acd728a07dfae89018b91632b3b",
@@ -25,7 +25,23 @@
       "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\1c95c88d-c85a-4438-a018-7696d3121280\\blobs\\18\\18be9bf1d611b7f7a5f011e59a27be5f48b5e22677969f5c00760320a916a091"
     }
   },
-  "revisions": {},
+  "revisions": {
+    "1f7269f9-bbc5-4ddf-8696-d3b583f40f38": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795991243938,
+      "endedAt": 1795991243940,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\1c95c88d-c85a-4438-a018-7696d3121280\\blobs\\86\\86dd7a79df1ea486bbc6fe6988fa222aefe81cc114cfbc57b4fc5a9a08a1800b",
+          "after": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\1c95c88d-c85a-4438-a018-7696d3121280\\blobs\\02\\02744597eb9fa3db36b9f38ef6164fac5cdc235849b07d0092925d853dae8077"
+        }
+      }
+    }
+  },
   "checks": {
     "latest": null,
     "revisions": {},
@@ -38,13 +54,15 @@
   },
   "renders": {
     "latest": {
-      "id": "cbadce05-890d-46eb-80ed-35ac66089ddf",
-      "completedAt": 1793840287030,
+      "id": "ee39fc44-59fe-4f22-9088-ff0c060929db",
+      "completedAt": 1795991286214,
       "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\dumbbell-overhead-hold\\corto\\renders\\corto.mp4",
       "status": "completed",
-      "revision": null
+      "revision": "1f7269f9-bbc5-4ddf-8696-d3b583f40f38"
     },
-    "retainedRevisions": []
+    "retainedRevisions": [
+      "1f7269f9-bbc5-4ddf-8696-d3b583f40f38"
+    ]
   },
   "pendingArtifactCleanup": []
 }

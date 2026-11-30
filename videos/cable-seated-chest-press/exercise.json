@@ -1,0 +1,845 @@
+{
+  "slug": "cable-seated-chest-press",
+  "name": "Cable Seated Chest Press",
+  "maquina": true,
+  "category": "GIMNASIO · PECHO",
+  "tags": [
+    "Pectorales",
+    "Deltoides anterior",
+    "Tríceps"
+  ],
+  "descripcion": "Press de pecho sentado en poleas: con la espalda recta y las manijas a la altura del hombro, empujás al frente hasta estirar los brazos. Volvés lento sin mover el torso.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 560,
+    "y": 1505.5,
+    "scale": 0.78
+  },
+  "shadow": false,
+  "initialPose": "ABAJO",
+  "props": [
+    {
+      "type": "bench",
+      "x0": -480,
+      "x1": -140,
+      "h": 200
+    },
+    {
+      "type": "cablecrossover",
+      "x": -660,
+      "top": -1100,
+      "pulley": [
+        -540,
+        -420
+      ],
+      "pin": 5
+    }
+  ],
+  "poses": {
+    "ABAJO": {
+      "hip": [
+        -230,
+        -215
+      ],
+      "ankle": [
+        60,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 10,
+      "b": 8,
+      "hd": 8,
+      "g": 1,
+      "ed": 1,
+      "hx": -120,
+      "hy": -440
+    },
+    "MEDIO": {
+      "hip": [
+        -230,
+        -215
+      ],
+      "ankle": [
+        60,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 10,
+      "b": 8,
+      "hd": 8,
+      "g": 1,
+      "ed": 1,
+      "hx": 0,
+      "hy": -470
+    },
+    "ARRIBA": {
+      "hip": [
+        -230,
+        -215
+      ],
+      "ankle": [
+        60,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 10,
+      "b": 8,
+      "hd": 8,
+      "g": 1,
+      "ed": 1,
+      "hx": 130,
+      "hy": -490
+    },
+    "CORTO_BAD": {
+      "hip": [
+        -230,
+        -215
+      ],
+      "ankle": [
+        60,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 10,
+      "b": 8,
+      "hd": 8,
+      "g": 1,
+      "ed": 1,
+      "hx": 60,
+      "hy": -490
+    },
+    "CUELLO_BAD": {
+      "hip": [
+        -230,
+        -215
+      ],
+      "ankle": [
+        60,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 10,
+      "b": 8,
+      "hd": 8,
+      "g": 1,
+      "ed": 1,
+      "hx": 130,
+      "hy": -420
+    },
+    "CADERA_BAD": {
+      "hip": [
+        -230,
+        -215
+      ],
+      "ankle": [
+        60,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 10,
+      "b": -10,
+      "hd": -8,
+      "g": 1,
+      "ed": 1,
+      "hx": 50,
+      "hy": -490
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.6,
+      "badge": "GIMNASIO · PECHO",
+      "head": [
+        "PRESS DE PECHO",
+        "SENTADO"
+      ],
+      "sub": "Dos poleas",
+      "vo": "Cable Seated Chest Press: press de pecho sentado en poleas, con las manijas a la altura del hombro.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ARRIBA",
+              1.2
+            ],
+            [
+              "ABAJO",
+              1.4
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "LA MÁQUINA",
+      "head": [
+        "POLEA",
+        "Y PILA"
+      ],
+      "sub": "Dos poleas y pilas",
+      "vo": "Las dos poleas suben y bajan por los rieles y las pilas de discos dan la resistencia. La perilla elige el peso.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            139,
+            1178
+          ],
+          "r": 62,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEA",
+          "anchor": "start",
+          "at": 0.8
+        },
+        {
+          "type": "ring",
+          "pos": [
+            45,
+            1396
+          ],
+          "r": 70,
+          "at": 1.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            880
+          ],
+          "text": "PILA DE PESO",
+          "anchor": "start",
+          "at": 1.8
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "EL EQUIPO",
+      "head": [
+        "BANCO",
+        "PLANO"
+      ],
+      "sub": "Banco firme",
+      "vo": "Apoyá los glúteos y la espalda en el banco, con los pies bien plantados en el piso.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            318,
+            1357
+          ],
+          "r": 110,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "BANCO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 1 / 2",
+      "head": [
+        "POLEAS",
+        "AL HOMBRO"
+      ],
+      "sub": "Altura del hombro",
+      "vo": "Ajustá las poleas a la altura del hombro y sentate con la espalda recta.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            162,
+            1178
+          ],
+          "r": 50,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEAS AL HOMBRO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 2 / 2",
+      "head": [
+        "PESO",
+        "MEDIO"
+      ],
+      "sub": "Torso quieto",
+      "vo": "Peso moderado: si tenés que irte atrás para empujar, bajá un disco.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            45,
+            1396
+          ],
+          "r": 62,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "PESO MODERADO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "SENTADO",
+        "FIRME"
+      ],
+      "sub": "MANIJAS AL PECHO",
+      "vo": "Sentado con la espalda recta y los pies firmes, las manijas a la altura del pecho y los codos doblados.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            466,
+            1162
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "MANIJAS AL PECHO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.4,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "EMPUJÁ",
+        "AL FRENTE"
+      ],
+      "sub": "Sin mover el torso",
+      "vo": "Paso uno. Empujá las manijas al frente hasta estirar los brazos, sin mover el torso.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        },
+        {
+          "to": "ARRIBA",
+          "at": 0.4,
+          "dur": 1.2
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            661,
+            1123
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "ESTIRÁ LOS BRAZOS",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "ARRIBA",
+        "APRETÁ"
+      ],
+      "sub": "Codos debajo",
+      "vo": "Paso dos. Arriba, los codos quedan debajo de las manos y el pecho aprieta un segundo.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "ARRIBA",
+          "at": 0.2,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            541,
+            1089
+          ],
+          "r": 52,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "APRETÁ EL PECHO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "VOLVÉ",
+        "LENTO"
+      ],
+      "sub": "Contra el cable",
+      "vo": "Paso tres. Volvé lento hasta que los codos queden a la altura del pecho, sin soltar la tensión.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "ABAJO",
+          "at": 0.4,
+          "dur": 1.1
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            466,
+            1162
+          ],
+          "r": 56,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "VOLVÉ CONTROLADO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 6.0,
+      "badge": "RESPIRACIÓN",
+      "head": [
+        "RESPIRÁ"
+      ],
+      "sub": "Respirá parejo",
+      "vo": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración todo el recorrido.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ABAJO",
+              1.2
+            ],
+            [
+              "ARRIBA",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 1 / 3",
+      "head": [
+        "RANGO",
+        "CORTO"
+      ],
+      "sub": "Estirá completo",
+      "vo": "Error: cortar el recorrido antes de estirar. Los brazos se estiran al frente.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        },
+        {
+          "to": "CORTO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            607,
+            1123
+          ],
+          "r": 52,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 2 / 3",
+      "head": [
+        "CUELLO",
+        "ABAJO"
+      ],
+      "sub": "Manijas al hombro",
+      "vo": "Error: empujar a la altura del cuello. Las manijas salen a la altura del hombro.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        },
+        {
+          "to": "CUELLO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            661,
+            1178
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 3 / 3",
+      "head": [
+        "CADERA",
+        "ATRÁS"
+      ],
+      "sub": "Espalda recta",
+      "vo": "Error: irse atrás con el torso para empujar. La espalda queda recta y quieta.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        },
+        {
+          "to": "CADERA_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            343,
+            1123
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "TIPS DEL PROFE",
+      "head": [
+        "TIPS"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Espalda recta",
+        "Manijas al hombro",
+        "Estirá completo",
+        "Volvé lento"
+      ],
+      "vo": "Tips: espalda recta, manijas a la altura del hombro, estirá completo y volvé lento.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ABAJO",
+              1.2
+            ],
+            [
+              "ARRIBA",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Dos poleas",
+        "Banco plano",
+        "Manijas al hombro",
+        "Torso quieto"
+      ],
+      "vo": "Claves: dos poleas, banco plano, manijas a la altura del hombro y torso quieto.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 10–12"
+      ],
+      "sub": "Pectorales y tríceps",
+      "vo": "Tres series de diez a doce repeticiones, con un minuto de pausa.",
+      "chips": [
+        {
+          "label": "1 · EMPUJÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · VOLVÉ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ARRIBA",
+              1.2
+            ],
+            [
+              "ABAJO",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 6.5,
+      "badge": "AL TERMINAR",
+      "head": [
+        "SOLTÁ",
+        "EL PESO"
+      ],
+      "sub": "Dejá bajar",
+      "vo": "Al terminar, dejá que el peso baje solo, soltá la manija y alejate de la polea sin apuro.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.8,
+          "dur": 1.4
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "SIN APURO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "ARRIBA",
+    "zoom": 1.05,
+    "dy": 40
+  },
+  "youtube": {
+    "titulo": "Cable Seated Chest Press 🔥 Press de pecho sentado | Pectorales",
+    "tags": [
+      "cable seated chest press",
+      "press pecho sentado polea",
+      "press poleas",
+      "pectorales",
+      "pecho",
+      "poleas"
+    ],
+    "descripcion": "🔥 CABLE SEATED CHEST PRESS (press de pecho sentado en poleas) — pecho\n\nSentado y con la espalda recta, el pecho empuja las manijas al frente sin ayuda del torso. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Ajustá las poleas a la altura del hombro.\n2️⃣ Sentate con la espalda recta.\n3️⃣ Agarrá una manija con cada mano.\n\n📋 PASO A PASO\n1️⃣ Sentado, manijas al pecho.\n2️⃣ Empujá al frente.\n3️⃣ Estirá los brazos sin moverte.\n4️⃣ Apretá el pecho.\n5️⃣ Volvé lento.\n\n❌ ERRORES COMUNES\n• Rango corto → estirá completo.\n• Manijas al cuello → al hombro.\n• Irse atrás → espalda recta.\n\n💡 TIPS DEL PROFE\n• Espalda recta.\n• Manijas al hombro.\n• Volvé lento.\n\n🎯 QUÉ TRABAJA\nPecho → Pectorales → Deltoides anterior → Tríceps\n\n⏱️ CUÁNTO\n3 series de 10–12 repeticiones, con 1 minuto de pausa. Nivel: principiante.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Pecho #Pectorales #PressPolea #Sentado #Poleas #Fuerza"
+  }
+}

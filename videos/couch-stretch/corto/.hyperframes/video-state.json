@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "6d60543c-c00e-4ddf-be59-2ab6669c386d",
-  "currentRevision": null,
+  "currentRevision": "76d2cf61-bfdc-4b47-bfc1-67428a46c14d",
   "pendingChanges": false,
   "files": {
     "assets/bgm/track-long.wav": {
@@ -13,8 +13,8 @@
       "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\6d60543c-c00e-4ddf-be59-2ab6669c386d\\blobs\\a3\\a314cd6fdb8296a4b3e7706fdb7c4472a2b79ef56b5685e4e9e117b6b99967af"
     },
     "index.html": {
-      "hash": "8e4700894911f6b214fe8530408b4625b9f19c4cd2ba5d312bcc6cd8505a5541",
-      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\6d60543c-c00e-4ddf-be59-2ab6669c386d\\blobs\\8e\\8e4700894911f6b214fe8530408b4625b9f19c4cd2ba5d312bcc6cd8505a5541"
+      "hash": "90ba47cc2b47cb4b8984b58dc3d4e2f702a8c7a6b557c815fa3bfa609604c747",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\6d60543c-c00e-4ddf-be59-2ab6669c386d\\blobs\\90\\90ba47cc2b47cb4b8984b58dc3d4e2f702a8c7a6b557c815fa3bfa609604c747"
     },
     "meta.json": {
       "hash": "1696b483e4b0b13bc826cdb02722f1b4fe171551ae26422e9ce743e3284a192d",
@@ -25,7 +25,23 @@
       "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\6d60543c-c00e-4ddf-be59-2ab6669c386d\\blobs\\f7\\f73aca9733f3c7b364dcd802223cf438b1fd2e7de1a807980a366167fb2de4ef"
     }
   },
-  "revisions": {},
+  "revisions": {
+    "76d2cf61-bfdc-4b47-bfc1-67428a46c14d": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795990999042,
+      "endedAt": 1795990999045,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\6d60543c-c00e-4ddf-be59-2ab6669c386d\\blobs\\8e\\8e4700894911f6b214fe8530408b4625b9f19c4cd2ba5d312bcc6cd8505a5541",
+          "after": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\6d60543c-c00e-4ddf-be59-2ab6669c386d\\blobs\\90\\90ba47cc2b47cb4b8984b58dc3d4e2f702a8c7a6b557c815fa3bfa609604c747"
+        }
+      }
+    }
+  },
   "checks": {
     "latest": null,
     "revisions": {},
@@ -38,13 +54,15 @@
   },
   "renders": {
     "latest": {
-      "id": "f1ce78bc-2151-4105-9b98-9354476176f0",
-      "completedAt": 1793840162280,
+      "id": "951f9fa6-a6a7-4e86-9e15-01cebc2749b2",
+      "completedAt": 1795991050240,
       "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\couch-stretch\\corto\\renders\\corto.mp4",
       "status": "completed",
-      "revision": null
+      "revision": "76d2cf61-bfdc-4b47-bfc1-67428a46c14d"
     },
-    "retainedRevisions": []
+    "retainedRevisions": [
+      "76d2cf61-bfdc-4b47-bfc1-67428a46c14d"
+    ]
   },
   "pendingArtifactCleanup": []
 }

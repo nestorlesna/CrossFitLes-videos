@@ -1,1 +1,323 @@
-{"slug":"wall-shoulder-external-rotation","name":"Wall Shoulder External Rotation","category":"CROSSFIT · ENTRADA EN CALOR","tags":["Hombros","Manguito rotador"],"descripcion":"De pie de lado a la pared, codo a 90° apoyado. Rotar el antebrazo hacia afuera.","revisado":false,"notas":"","music":true,"musicVolume":0.18,"rig":{"x":400,"y":1500,"scale":0.9},"initialPose":"WALL_START","props":[{"type":"wall","x":200,"h":900}],"poses":{"STAND":{"s":0,"t":0,"b":0,"hd":0,"g":0,"ua":4,"fa":6},"WALL_START":{"s":0,"t":0,"b":-5,"hd":0,"g":0,"ua":90,"fa":90,"hx":200,"hy":-900},"WALL_ROT":{"s":0,"t":0,"b":-5,"hd":0,"g":0,"ua":60,"fa":90,"hx":200,"hy":-900},"WALL_BAD":{"s":0,"t":0,"b":-5,"hd":10,"g":0,"ua":90,"fa":60,"hx":200,"hy":-900}},"frames":[{"kind":"hook","min":4.8,"badge":"CROSSFIT · ENTRADA EN CALOR","head":["WALL SHOULDER","EXTERNAL ROTATION"],"topview":{"mode":"front","label":"CODO PEGADO A LA PARED"},"vo":"Wall Shoulder External Rotation: codo apoyado, rotar el antebrazo hacia afuera para activar el manguito.","moves":[{"cut":"WALL_START","at":0},{"seq":[["WALL_ROT",0.8],["WALL_START",0.8]],"at":0.6,"until":"end"}]}],"miniatura":{"pose":"WALL_ROT","zoom":1.0,"dy":200},"youtube":{"titulo":"Wall Shoulder External Rotation | CrossFit","tags":["wall shoulder external rotation","manguito rotador","hombros","activación","crossfit"],"descripcion":"TEST"},"pronuncia":{"Wall Shoulder External Rotation":"Wall shoulder external rotation"}}
+{
+  "slug": "wall-shoulder-external-rotation",
+  "name": "Wall Shoulder External Rotation",
+  "category": "CROSSFIT · ENTRADA EN CALOR",
+  "tags": [
+    "Hombros",
+    "Manguito rotador"
+  ],
+  "descripcion": "De pie de lado a la pared, codo a 90° apoyado. Rotar el antebrazo hacia afuera.",
+  "revisado": false,
+  "notas": "Versión larga de 7 escenas (antes solo la ficha del corto). Pared como prop fijo, rotación del antebrazo con ua/fa.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 400,
+    "y": 1500,
+    "scale": 0.9
+  },
+  "initialPose": "WALL_START",
+  "props": [
+    {
+      "type": "wall",
+      "x": 200,
+      "h": 900
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 4,
+      "fa": 6
+    },
+    "WALL_START": {
+      "s": 0,
+      "t": 0,
+      "b": -5,
+      "hd": 0,
+      "g": 0,
+      "ua": 90,
+      "fa": 90,
+      "hx": 200,
+      "hy": -900
+    },
+    "WALL_ROT": {
+      "s": 0,
+      "t": 0,
+      "b": -5,
+      "hd": 0,
+      "g": 0,
+      "ua": 60,
+      "fa": 90,
+      "hx": 200,
+      "hy": -900
+    },
+    "WALL_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": -5,
+      "hd": 10,
+      "g": 0,
+      "ua": 90,
+      "fa": 60,
+      "hx": 200,
+      "hy": -900
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "CROSSFIT · ENTRADA EN CALOR",
+      "head": [
+        "WALL SHOULDER",
+        "EXTERNAL ROTATION"
+      ],
+      "topview": {
+        "mode": "front",
+        "label": "CODO EN LA PARED"
+      },
+      "vo": "Wall Shoulder External Rotation: codo apoyado, girá el antebrazo hacia afuera. Activa el manguito rotador.",
+      "moves": [
+        {
+          "cut": "WALL_START",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "WALL_ROT",
+              0.8
+            ],
+            [
+              "WALL_START",
+              0.8
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "CODO EN",
+        "LA PARED"
+      ],
+      "sub": "A 90° y a la altura del hombro",
+      "vo": "Parate de lado a la pared y apoyá el codo en ella, doblado a noventa grados y a la altura del hombro.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "WALL_START",
+          "at": 0.6,
+          "dur": 1.0
+        }
+      ],
+      "topview": {
+        "mode": "front",
+        "label": "CODO A 90°"
+      }
+    },
+    {
+      "min": 5.6,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "ROTÁ EL",
+        "ANTEBRAZO"
+      ],
+      "sub": "Alejándolo de la pared",
+      "vo": "Paso uno. Girá despacio el antebrazo hacia afuera, alejándolo de la pared, con el codo siempre apoyado.",
+      "moves": [
+        {
+          "cut": "WALL_START",
+          "at": 0
+        },
+        {
+          "to": "WALL_ROT",
+          "at": 0.7,
+          "dur": 1.2
+        }
+      ],
+      "topview": {
+        "mode": "front",
+        "label": "ROTÁ HACIA AFUERA"
+      }
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "HOMBRO",
+        "QUIETO"
+      ],
+      "sub": "Sin adelantarlo ni subirlo",
+      "vo": "Paso dos. El hombro no se adelanta ni se eleva: se mueve solo el antebrazo. Si se escapa, achicá el recorrido.",
+      "moves": [
+        {
+          "cut": "WALL_START",
+          "at": 0
+        },
+        {
+          "to": "WALL_BAD",
+          "at": 1.4,
+          "dur": 0.5
+        },
+        {
+          "to": "WALL_START",
+          "at": 2.8,
+          "dur": 0.6
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            500,
+            700
+          ],
+          "text": "SIN SUBIR EL HOMBRO",
+          "anchor": "middle",
+          "at": 1.8,
+          "out": 2.8
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "VOLVÉ",
+        "CONTROLADO"
+      ],
+      "sub": "Hasta donde no moleste",
+      "vo": "Paso tres. Volvé a la posición inicial con control. Andá solo hasta donde no haya molestia.",
+      "moves": [
+        {
+          "cut": "WALL_ROT",
+          "at": 0
+        },
+        {
+          "to": "WALL_START",
+          "at": 0.8,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Codo pegado a la pared",
+        "Altura del hombro",
+        "Rotá solo el antebrazo",
+        "Sin molestia"
+      ],
+      "vo": "Claves: codo pegado a la pared, a la altura del hombro, rotás solo el antebrazo y sin molestia.",
+      "moves": [
+        {
+          "cut": "WALL_START",
+          "at": 0.1
+        },
+        {
+          "seq": [
+            [
+              "WALL_ROT",
+              0.8
+            ],
+            [
+              "WALL_START",
+              0.8
+            ]
+          ],
+          "at": 0.7,
+          "until": "end"
+        }
+      ],
+      "shrink": 0.7
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "30 SEG"
+      ],
+      "sub": "Por lado",
+      "vo": "Treinta segundos por lado, lento y controlado. Ideal antes de press, empujes o trabajo sobre la cabeza.",
+      "chips": [
+        {
+          "label": "1 · CODO APOYADO",
+          "at": 0.6
+        },
+        {
+          "label": "2 · ROTÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · VOLVÉ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "WALL_START",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "WALL_ROT",
+              0.8
+            ],
+            [
+              "WALL_START",
+              0.8
+            ]
+          ],
+          "at": 0.7,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "WALL_ROT",
+    "zoom": 1.0,
+    "dy": 200
+  },
+  "youtube": {
+    "titulo": "Wall Shoulder External Rotation 🔥 Despertá el manguito rotador en la pared | CrossFit",
+    "tags": [
+      "wall shoulder external rotation",
+      "rotación externa de hombro",
+      "manguito rotador",
+      "hombros",
+      "pared",
+      "prevención de lesiones",
+      "entrada en calor",
+      "activación",
+      "crossfit"
+    ],
+    "descripcion": "🔥 WALL SHOULDER EXTERNAL ROTATION — Activá el manguito rotador con la pared\n\n¿Hombros cargados antes de empujar? Esta rotación externa en la pared despierta el manguito rotador con muy poco esfuerzo. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Parate de lado a la pared con el codo apoyado, a 90° y a la altura del hombro.\n2️⃣ Girá despacio el antebrazo hacia afuera, alejándolo de la pared.\n3️⃣ El hombro no se adelanta ni se eleva: se mueve solo el antebrazo.\n4️⃣ Volvé a la posición inicial con control.\n5️⃣ Repetí y cambiá de lado, sin llegar a molestia.\n\n✅ CLAVES DE TÉCNICA\n• Codo pegado a la pared\n• Altura del hombro\n• Rotá solo el antebrazo\n• Andá hasta donde no moleste\n\n🎯 QUÉ TRABAJA\nManguito rotador · Deltoides posterior · Trapecio · Hombro\n\n⏱️ CUÁNTO\n30 segundos por lado. Va en la entrada en calor, antes de press, dominadas o trabajo sobre la cabeza.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi sentís dolor de hombro, achicá el recorrido o consultá con un profesional.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #EntradaEnCalor #Hombros #ManguitoRotador #Entrenamiento"
+  },
+  "pronuncia": {
+    "Wall Shoulder External Rotation": "Wall shoulder external rotation"
+  }
+}

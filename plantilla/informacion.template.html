@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Información de videos</title>
+<style>
+:root{--bg:#0f1420;--card:#171e2e;--card2:#1e2740;--tx:#e8ecf4;--mut:#8b96ad;--ln:#2a3550;--ac:#ff6b35;--ok:#2fbf71;--warn:#f5b73b;--bad:#e5484d;--yt:#ff3b3b;--tt:#25f4ee}
+:root[data-theme=light]{--bg:#f3f5f9;--card:#fff;--card2:#eef1f7;--tx:#1b2233;--mut:#667089;--ln:#d9deea}
+@media(prefers-color-scheme:light){:root:not([data-theme=dark]){--bg:#f3f5f9;--card:#fff;--card2:#eef1f7;--tx:#1b2233;--mut:#667089;--ln:#d9deea}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.4 system-ui,Segoe UI,sans-serif}
+header{padding:20px 16px 8px;max-width:1300px;margin:auto}h1{margin:0;font-size:24px}h1 span{color:var(--ac)}
+.sub{color:var(--mut);font-size:13px;margin-top:2px}
+main{max-width:1300px;margin:auto;padding:0 16px 40px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin:14px 0}
+.st{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:12px 14px}
+.st h3{margin:0 0 8px;font-size:14px}.bar{margin:5px 0;font-size:12px;color:var(--mut)}
+.bar i{display:block;height:6px;border-radius:4px;background:var(--card2);margin-top:3px;overflow:hidden}.bar i b{display:block;height:100%;background:var(--ok)}
+.tools{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0;border-bottom:1px solid var(--ln)}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+input[type=search],select{background:var(--card);color:var(--tx);border:1px solid var(--ln);border-radius:10px;padding:9px 12px;font:inherit}
+input[type=search]{flex:1;min-width:200px}
+.chip{border:1px solid var(--ln);background:var(--card);color:var(--tx);border-radius:999px;padding:5px 12px;font:inherit;font-size:13px;cursor:pointer}
+.chip.on{background:var(--ac);border-color:var(--ac);color:#fff}
+.cnt{color:var(--mut);font-size:13px;margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(360px,100%),1fr));gap:10px}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;gap:8px}
+.top{display:flex;gap:8px;justify-content:space-between;align-items:flex-start}
+.nm{font-weight:600}.sl{color:var(--mut);font-size:12px;font-family:ui-monospace,Consolas,monospace;word-break:break-all}
+.tag{font-size:11px;background:var(--card2);border-radius:6px;padding:2px 7px;color:var(--mut);white-space:nowrap}
+.bd{display:flex;flex-wrap:wrap;gap:5px}
+.b{font-size:12px;padding:3px 8px;border-radius:7px;background:var(--card2);color:var(--mut);text-decoration:none;display:inline-flex;gap:4px}
+.b.ok{background:rgba(47,191,113,.15);color:var(--ok)}.b.warn{background:rgba(245,183,59,.15);color:var(--warn)}.b.no{background:rgba(229,72,77,.12);color:var(--bad)}
+a.b:hover{filter:brightness(1.3)}.b.yt.ok{background:rgba(255,59,59,.15);color:var(--yt)}.b.tt.ok{background:rgba(37,244,238,.15);color:var(--tt)}
+.fl{font-size:12px;color:var(--warn)}.fl.done{color:var(--ok)}.nt{font-size:12px;color:var(--mut)}
+.out{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:10px 12px;margin:10px 0}.out textarea{width:100%;height:70px;background:var(--bg);color:var(--tx);border:1px solid var(--ln);border-radius:8px;padding:8px;font:12px ui-monospace,Consolas,monospace;resize:vertical}.out .row{margin:0 0 6px}.out label{font-size:13px;color:var(--mut)}
+.more{display:block;margin:16px auto;padding:10px 24px}
+#th{margin-left:auto}
+</style></head><body>
+<header><h1>Videos de <span>ejercicios</span> — información</h1>
+<div class="sub" id="gen"></div></header>
+<main>
+<div class="stats" id="stats"></div>
+<div class="tools">
+ <div class="row"><input type="search" id="q" placeholder="Buscar por nombre, slug, id de YouTube, músculo, nota…  (ej: squat, 4SzP3PEkNXA, glúteo)" autofocus>
+ <select id="sec"><option value="">Todas las secciones</option><option>Ejercicios</option><option>Máquinas</option><option>Dataset</option></select>
+ <select id="grp"><option value="">Todo grupo muscular</option></select>
+ <select id="ord"><option value="n">Orden de lista</option><option value="a">A-Z</option><option value="f">Fecha de render</option><option value="m">Más faltantes</option></select>
+ <button class="chip" id="th">☀/☾</button></div>
+ <div class="row" id="chips"></div>
+</div>
+<div class="cnt" id="cnt"></div>
+<div class="out"><div class="row"><b>Archivos del filtro</b><select id="fmt"><option value="slug">slug (nombre de archivo)</option><option value="mp4">slug.mp4</option><option value="nombre">Nombre del ejercicio</option></select><button class="chip" id="cp">Copiar</button><label id="cpm"></label></div><textarea id="lst" readonly></textarea></div>
+<div class="grid" id="grid"></div>
+<button class="chip more" id="more">Mostrar más</button>
+</main>
+<script>
+const D=/*__DATA__*/null;
+const FILT=[["falta_render","Sin renderizar",r=>!r.render],["falta_largo","Falta largo en YouTube",r=>!r.pendiente&&!r.idLargo],["falta_corto","Falta corto",r=>!r.pendiente&&!r.corto],["falta_cyt","Corto sin subir a YouTube",r=>r.corto&&!r.idCorto],["falta_tt","Falta TikTok",r=>!r.pendiente&&r.tiktok==="no"],["tt_borr","TikTok borrador",r=>r.tiktok==="borrador"],["falta_mini","Falta miniatura",r=>!r.pendiente&&!r.mini],["falta_minil","Largo sin miniatura",r=>r.falta.includes("miniatura del largo")],["prog","Largo programado",r=>!!r.progLargo],["completo","Completos",r=>!r.pendiente&&!r.falta.length],["incompleto","Con faltantes",r=>r.falta.length>0]];
+const $=s=>document.querySelector(s),on=new Set();let lim=60,list=[];
+const norm=s=>(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+D.rows.forEach(r=>{r._t=norm([r.nombre,r.slug,r.idLargo,r.idCorto,r.zona,r.grupo,r.impl,r.notas,r.sec,r.n].join(" "))});
+$("#gen").textContent="Generado "+D.gen+" · desde CHECKLIST.md y los CSV de vínculos · regenerar: node plantilla/make-informacion.mjs";
+[...new Set(D.rows.map(r=>r.grupo).filter(Boolean))].sort().forEach(g=>$("#grp").add(new Option(g,g)));
+$("#stats").innerHTML=Object.entries(D.stats).map(([k,s])=>{const bar=(l,v)=>`<div class="bar">${l}: ${v}/${s.total}<i><b style="width:${s.total?100*v/s.total:0}%"></b></i></div>`;return `<div class="st"><h3>${k} · ${s.total}</h3>${bar("Renderizados",s.render)}${bar("Largo en YouTube",s.largo)}${bar("Corto en YouTube",s.corto)}${bar("En TikTok",s.tiktok)}</div>`}).join("");
+$("#chips").innerHTML=FILT.map(f=>`<button class="chip" data-k="${f[0]}">${f[1]}</button>`).join("");
+$("#chips").onclick=e=>{const k=e.target.dataset.k;if(!k)return;on.has(k)?on.delete(k):on.add(k);e.target.classList.toggle("on");lim=60;draw()};
+["q","sec","grp","ord"].forEach(i=>$("#"+i).oninput=()=>{lim=60;draw()});
+$("#more").onclick=()=>{lim+=120;render()};
+$("#th").onclick=()=>{const d=document.documentElement,l=d.dataset.theme==="light"||(!d.dataset.theme&&matchMedia("(prefers-color-scheme:light)").matches);d.dataset.theme=l?"dark":"light"};
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function badge(t,cls,href,title){const tg=href?"a":"span",at=(href?` href="${esc(href)}" target="_blank" rel="noopener"`:"")+(title?` title="${esc(title)}"`:"");return `<${tg} class="b ${cls}"${at}>${t}</${tg}>`}
+function card(r){
+ const yl=r.idLargo?badge("▶ Largo","yt ok","https://www.youtube.com/watch?v="+r.idLargo,r.idLargo):badge("Largo","no");
+ const yc=r.idCorto?badge("▶ Corto","yt ok","https://www.youtube.com/shorts/"+r.idCorto,r.idCorto):badge("Corto YT","no");
+ const tt={ok:["♪ TikTok","tt ok"],borrador:["♪ Borrador","warn"],resubir:["♪ Re-subir","warn"],no:["♪ TikTok","no"]}[r.tiktok]||["♪ TikTok","no"];
+ const loc=r.archivo?badge("📁 "+esc(r.archivo.replace(/^salida\//,"")),"",r.archivo,"Archivo local"):"";
+ const pr=r.progLargo?badge("📅 "+esc(r.progLargo),"warn",null,"Largo programado"):"";
+ return `<div class="card"><div class="top"><div><div class="nm">${esc(r.nombre)}</div><div class="sl">${esc(r.slug||"(sin slug)")}</div></div><span class="tag">${esc(r.sec)}${r.n&&r.n!=="—"?" · "+esc(r.n):""}</span></div>
+ <div class="bd">${badge("Render",r.render?"ok":"no",null,r.fecha)}${badge("Miniatura",r.mini?"ok":"no")}${badge("Corto local",r.corto?"ok":"no",r.cortoArchivo||null)}${yl}${yc}${badge(tt[0],tt[1])}${pr}${r.dur?badge("⏱ "+esc(r.dur),""):""}</div>
+ ${loc?`<div class="bd">${loc}</div>`:""}
+ ${r.falta.length?`<div class="fl">Falta: ${esc(r.falta.join(" · "))}</div>`:'<div class="fl done">✔ Todo completo</div>'}
+ ${r.impl&&r.impl!=="Ninguno"?`<div class="nt">Implemento: ${esc(r.impl)}</div>`:""}${r.grupo?`<div class="nt">${esc(r.grupo)}${r.zona?" · "+esc(r.zona):""}</div>`:""}${r.notas?`<div class="nt">${esc(r.notas)}</div>`:""}</div>`}
+function draw(){
+ const q=norm($("#q").value).split(/\s+/).filter(Boolean),s=$("#sec").value,g=$("#grp").value,fs=FILT.filter(f=>on.has(f[0]));
+ list=D.rows.filter(r=>(!s||r.sec===s)&&(!g||r.grupo===g)&&q.every(w=>r._t.includes(w))&&fs.every(f=>f[2](r)));
+ const o=$("#ord").value;if(o==="a")list.sort((a,b)=>a.nombre.localeCompare(b.nombre));else if(o==="f")list.sort((a,b)=>(b.fecha||"").localeCompare(a.fecha||""));else if(o==="m")list.sort((a,b)=>b.falta.length-a.falta.length);
+ render()}
+function names(){const f=$("#fmt").value;return list.map(r=>f==="nombre"?r.nombre:f==="mp4"?(r.slug||r.nombre)+".mp4":(r.slug||r.nombre)).join(", ")}
+$("#fmt").onchange=()=>{$("#lst").value=names()};
+$("#cp").onclick=async()=>{const a=$("#lst");a.select();try{await navigator.clipboard.writeText(a.value)}catch(e){document.execCommand("copy")}$("#cpm").textContent="Copiado ("+list.length+")";setTimeout(()=>$("#cpm").textContent="",2500)};
+function render(){$("#lst").value=names();$("#cnt").textContent=list.length+" de "+D.rows.length+" videos";$("#grid").innerHTML=list.slice(0,lim).map(card).join("");$("#more").style.display=list.length>lim?"":"none"}
+draw();
+</script></body></html>

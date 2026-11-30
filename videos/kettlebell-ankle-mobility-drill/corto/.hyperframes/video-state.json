@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "7bb43718-66d9-4102-ba66-dcf3ae5a8f2e",
-  "currentRevision": null,
+  "currentRevision": "789d87f5-4064-4ff2-937d-31815c6cd0a8",
   "pendingChanges": false,
   "files": {
     "assets/bgm/track-long.wav": {
@@ -13,8 +13,8 @@
       "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7bb43718-66d9-4102-ba66-dcf3ae5a8f2e\\blobs\\a3\\a314cd6fdb8296a4b3e7706fdb7c4472a2b79ef56b5685e4e9e117b6b99967af"
     },
     "index.html": {
-      "hash": "80426e6dc6a4b652abcf3acb8dfe522373905af2cb42484a023f8321d7b3e56a",
-      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7bb43718-66d9-4102-ba66-dcf3ae5a8f2e\\blobs\\80\\80426e6dc6a4b652abcf3acb8dfe522373905af2cb42484a023f8321d7b3e56a"
+      "hash": "d9611c3f63f10c01d0c26383b92b7bdfe35a8c303ff36ecb44e40a67ba93c47e",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7bb43718-66d9-4102-ba66-dcf3ae5a8f2e\\blobs\\d9\\d9611c3f63f10c01d0c26383b92b7bdfe35a8c303ff36ecb44e40a67ba93c47e"
     },
     "meta.json": {
       "hash": "19e662479e099d0eea046414144ffdb50d7b473b3244a922163973d94f2d469c",
@@ -25,7 +25,23 @@
       "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7bb43718-66d9-4102-ba66-dcf3ae5a8f2e\\blobs\\92\\929eb2f08659b2bb5b098abf5f49d4c55f6c33df332798c3326e5fdebae03461"
     }
   },
-  "revisions": {},
+  "revisions": {
+    "789d87f5-4064-4ff2-937d-31815c6cd0a8": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795991114730,
+      "endedAt": 1795991114732,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7bb43718-66d9-4102-ba66-dcf3ae5a8f2e\\blobs\\80\\80426e6dc6a4b652abcf3acb8dfe522373905af2cb42484a023f8321d7b3e56a",
+          "after": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7bb43718-66d9-4102-ba66-dcf3ae5a8f2e\\blobs\\d9\\d9611c3f63f10c01d0c26383b92b7bdfe35a8c303ff36ecb44e40a67ba93c47e"
+        }
+      }
+    }
+  },
   "checks": {
     "latest": null,
     "revisions": {},
@@ -38,13 +54,15 @@
   },
   "renders": {
     "latest": {
-      "id": "1957c5f0-79f8-4466-8432-662e8c8ad379",
-      "completedAt": 1793840204454,
+      "id": "2cab23a3-3d68-4448-93f3-46cd16564982",
+      "completedAt": 1795991156747,
       "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\kettlebell-ankle-mobility-drill\\corto\\renders\\corto.mp4",
       "status": "completed",
-      "revision": null
+      "revision": "789d87f5-4064-4ff2-937d-31815c6cd0a8"
     },
-    "retainedRevisions": []
+    "retainedRevisions": [
+      "789d87f5-4064-4ff2-937d-31815c6cd0a8"
+    ]
   },
   "pendingArtifactCleanup": []
 }

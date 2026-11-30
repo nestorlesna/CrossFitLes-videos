@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Wall Shoulder External Rotation",
+      "text": "Codo apoyado, girá el antebrazo hacia afuera. Activa el manguito rotador."
+    },
+    {
+      "id": "02",
+      "text": "Parate de lado a la pared y apoyá el codo en ella, doblado a noventa grados y a la altura del hombro."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Girá despacio el antebrazo hacia afuera, alejándolo de la pared, con el codo siempre apoyado."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. El hombro no se adelanta ni se eleva: se mueve solo el antebrazo. Si se escapa, achicá el recorrido."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Volvé a la posición inicial con control. Andá solo hasta donde no haya molestia."
+    },
+    {
+      "id": "06",
+      "text": "Claves: codo pegado a la pared, a la altura del hombro, rotás solo el antebrazo y sin molestia."
+    },
+    {
+      "id": "07",
+      "text": "Treinta segundos por lado, lento y controlado. Ideal antes de press, empujes o trabajo sobre la cabeza."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

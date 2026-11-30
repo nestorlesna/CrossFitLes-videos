@@ -1,0 +1,77 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable rope extension incline bench row",
+      "text": "Remo en banco inclinado con cuerda y polea baja."
+    },
+    {
+      "id": "02",
+      "text": "La polea sube y baja por el riel y la pila de discos da la resistencia. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "Ajustá el banco a unos cuarenta y cinco grados y apoyá el pecho: así la espalda no ayuda."
+    },
+    {
+      "id": "04",
+      "text": "Poné la polea baja y agarrá la cuerda con las dos manos, con los brazos estirados hacia el piso."
+    },
+    {
+      "id": "05",
+      "text": "Con el pecho apoyado en el banco, los brazos estirados hacia el piso y las dos manos en la cuerda."
+    },
+    {
+      "id": "06",
+      "text": "Paso uno. Tirá la cuerda hacia el pecho llevando los codos atrás, pegados al cuerpo."
+    },
+    {
+      "id": "07",
+      "text": "Paso dos. Arriba, apretá los omóplatos un segundo sin levantar el hombro ni el pecho del banco."
+    },
+    {
+      "id": "08",
+      "text": "Paso tres. Soltá lento hasta estirar los brazos, sin dejar caer el peso de golpe."
+    },
+    {
+      "id": "09",
+      "text": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración todo el recorrido."
+    },
+    {
+      "id": "10",
+      "text": "Error: abrir los codos hacia afuera. Los codos van atrás, pegados al cuerpo."
+    },
+    {
+      "id": "11",
+      "text": "Error: encoger los hombros al tirar. Los hombros quedan abajo, lejos de las orejas."
+    },
+    {
+      "id": "12",
+      "text": "Error: sentarse para tirar. El pecho no se despega del banco."
+    },
+    {
+      "id": "13",
+      "text": "Tips: pecho apoyado, codos pegados, hombro abajo y bajada lenta."
+    },
+    {
+      "id": "14",
+      "text": "Claves: banco a cuarenta y cinco, pecho apoyado, codos atrás y sin sentarse."
+    },
+    {
+      "id": "15",
+      "text": "Tres series de diez a doce repeticiones, con un minuto de pausa."
+    },
+    {
+      "id": "16",
+      "text": "Al terminar, dejá que el peso baje solo, soltá la cuerda y alejate de la polea sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

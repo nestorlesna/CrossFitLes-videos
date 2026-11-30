@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "68f581d6-9e94-442f-a4ca-544782d6e1c9",
-  "currentRevision": null,
+  "currentRevision": "66de03d6-3ddb-4db3-adac-f03c52441cba",
   "pendingChanges": false,
   "files": {
     "assets/bgm/track-long.wav": {
@@ -13,8 +13,8 @@
       "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\68f581d6-9e94-442f-a4ca-544782d6e1c9\\blobs\\a3\\a314cd6fdb8296a4b3e7706fdb7c4472a2b79ef56b5685e4e9e117b6b99967af"
     },
     "index.html": {
-      "hash": "9c4040565f2e663c72ba448d07e5566fe6ba69489772107acaac8dcd6f6d5088",
-      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\68f581d6-9e94-442f-a4ca-544782d6e1c9\\blobs\\9c\\9c4040565f2e663c72ba448d07e5566fe6ba69489772107acaac8dcd6f6d5088"
+      "hash": "a0258b62ccda893ce4da476d7e4edcbfd003cf67a12aa29b6d4ba21d867bd858",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\68f581d6-9e94-442f-a4ca-544782d6e1c9\\blobs\\a0\\a0258b62ccda893ce4da476d7e4edcbfd003cf67a12aa29b6d4ba21d867bd858"
     },
     "meta.json": {
       "hash": "a517fdf0d3a3f3e54cd37f3cf33b5a03f787db88716b529ff77aa2d519b96ef2",
@@ -25,7 +25,23 @@
       "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\68f581d6-9e94-442f-a4ca-544782d6e1c9\\blobs\\3a\\3a636adf292fe4db98532f5583ac0a42598541ae050be10203079ae732a58f0a"
     }
   },
-  "revisions": {},
+  "revisions": {
+    "66de03d6-3ddb-4db3-adac-f03c52441cba": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795990728508,
+      "endedAt": 1795990728510,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\68f581d6-9e94-442f-a4ca-544782d6e1c9\\blobs\\9c\\9c4040565f2e663c72ba448d07e5566fe6ba69489772107acaac8dcd6f6d5088",
+          "after": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\68f581d6-9e94-442f-a4ca-544782d6e1c9\\blobs\\a0\\a0258b62ccda893ce4da476d7e4edcbfd003cf67a12aa29b6d4ba21d867bd858"
+        }
+      }
+    }
+  },
   "checks": {
     "latest": null,
     "revisions": {},
@@ -38,13 +54,15 @@
   },
   "renders": {
     "latest": {
-      "id": "9b215d80-890e-4e1e-a7a3-051d5f7a0a74",
-      "completedAt": 1793839885688,
+      "id": "65d1d994-c648-403a-85c7-da132a52b990",
+      "completedAt": 1795990770932,
       "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\power-clean\\corto\\renders\\corto.mp4",
       "status": "completed",
-      "revision": null
+      "revision": "66de03d6-3ddb-4db3-adac-f03c52441cba"
     },
-    "retainedRevisions": []
+    "retainedRevisions": [
+      "66de03d6-3ddb-4db3-adac-f03c52441cba"
+    ]
   },
   "pendingArtifactCleanup": []
 }

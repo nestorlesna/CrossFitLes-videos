@@ -1,1 +1,375 @@
-{"slug":"alternating-spiderman-stretch","name":"Alternating Spiderman Stretch","category":"CROSSFIT · ACTIVACIÓN","tags":["Cadera","Glúteos","Movilidad"],"descripcion":"Desde plancha alta, llevar un pie junto a la mano del mismo lado abriendo la cadera, alternando.","revisado":false,"notas":"","music":true,"musicVolume":0.18,"rig":{"x":470,"y":1500,"scale":0.9},"initialPose":"PLANK","props":[],"poses":{"PLANK":{"hip":[0,-231],"s":90,"t":0,"ft":172,"b":72,"g":1,"hx":268,"hy":15,"ua":90,"fa":0,"ua2":90,"fa2":0},"SPID_L":{"hip":[-60,-200],"s":40,"t":-40,"s2":90,"t2":0,"ft":172,"ft2":172,"b":72,"g":1,"hx":250,"hy":15,"ua":90,"fa":0,"ua2":90,"fa2":0,"rx":50},"SPID_R":{"hip":[-60,-200],"s":90,"t":0,"s2":40,"t2":-40,"ft":172,"ft2":172,"b":72,"g":1,"hx":268,"hy":15,"ua":90,"fa":0,"ua2":90,"fa2":0,"rx":-50},"SPID_BAD":{"hip":[-30,-200],"s":60,"t":-20,"s2":80,"t2":-10,"ft":172,"ft2":172,"b":60,"g":1,"hx":268,"hy":15,"ua":90,"fa":0,"ua2":90,"fa2":0}},"frames":[{"kind":"hook","min":4.8,"badge":"CROSSFIT · ACTIVACIÓN","head":["ALTERNATING","SPIDERMAN STRETCH"],"vo":"Alternating Spiderman Stretch: desde plancha, llevá el pie junto a la mano abriendo la cadera, alternando.","moves":[{"cut":"PLANK","at":0},{"seq":[["SPID_L",0.8],["PLANK",0.6],["SPID_R",0.8],["PLANK",0.6]],"at":0.6,"until":"end"}]}],"miniatura":{"pose":"SPID_L","zoom":1.0,"dy":200},"youtube":{"titulo":"Alternating Spiderman Stretch | CrossFit","tags":["spiderman stretch","cadera","movilidad","activación","crossfit"],"descripcion":"TEST"},"pronuncia":{"Alternating Spiderman Stretch":"Alternating spiderman stretch"}}
+{
+  "slug": "alternating-spiderman-stretch",
+  "name": "Alternating Spiderman Stretch",
+  "category": "CROSSFIT · ACTIVACIÓN",
+  "tags": [
+    "Cadera",
+    "Glúteos",
+    "Movilidad"
+  ],
+  "descripcion": "Desde plancha alta, llevar un pie junto a la mano del mismo lado abriendo la cadera, alternando.",
+  "revisado": false,
+  "notas": "Versión larga de 7 escenas (antes solo la ficha del corto). Poses rehechas con la plancha de mountain-climbers (el pie atravesaba el piso); el cambio de pierna alterna cuál pie va adelante.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 320,
+    "y": 1504,
+    "scale": 0.8
+  },
+  "initialPose": "PLANK",
+  "props": [],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 4,
+      "fa": 6
+    },
+    "PLANK": {
+      "s": 68.41,
+      "t": 68.41,
+      "rx": -20,
+      "ry": -40,
+      "ft": 118,
+      "b": 68.41,
+      "g": 1,
+      "ed": 1,
+      "hx": 675,
+      "hy": 15,
+      "hd": 78
+    },
+    "SPID_L": {
+      "hip": [
+        400,
+        -170
+      ],
+      "ankle": [
+        610,
+        -14
+      ],
+      "ft": 90,
+      "ankle2": [
+        -20,
+        -40
+      ],
+      "ft2": 118,
+      "b": 68.41,
+      "hd": 84,
+      "g": 1,
+      "ed": 1,
+      "hx": 675,
+      "hy": 15
+    },
+    "SPID_R": {
+      "hip": [
+        400,
+        -170
+      ],
+      "ankle": [
+        -20,
+        -40
+      ],
+      "ft": 118,
+      "ankle2": [
+        610,
+        -14
+      ],
+      "ft2": 90,
+      "b": 68.41,
+      "hd": 84,
+      "g": 1,
+      "ed": 1,
+      "hx": 675,
+      "hy": 15
+    },
+    "HIGH_BAD": {
+      "hip": [
+        400,
+        -270
+      ],
+      "ankle": [
+        610,
+        -14
+      ],
+      "ft": 90,
+      "ankle2": [
+        -20,
+        -40
+      ],
+      "ft2": 118,
+      "b": 74,
+      "hd": 84,
+      "g": 1,
+      "ed": 1,
+      "hx": 675,
+      "hy": 15
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "CROSSFIT · ACTIVACIÓN",
+      "head": [
+        "ALTERNATING",
+        "SPIDERMAN STRETCH"
+      ],
+      "vo": "Alternating Spiderman Stretch: llevá un pie junto a la mano abriendo la cadera, alternando.",
+      "moves": [
+        {
+          "cut": "PLANK",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "SPID_L",
+              0.9
+            ],
+            [
+              "PLANK",
+              0.6
+            ],
+            [
+              "SPID_R",
+              0.9
+            ],
+            [
+              "PLANK",
+              0.6
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "PLANCHA",
+        "ALTA"
+      ],
+      "sub": "Manos bajo los hombros",
+      "vo": "Empezá en plancha alta, con las manos bajo los hombros, el cuerpo en línea y el abdomen firme.",
+      "moves": [
+        {
+          "cut": "PLANK",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "PIE JUNTO",
+        "A LA MANO"
+      ],
+      "sub": "Del mismo lado",
+      "vo": "Paso uno. Llevá un pie hacia afuera, junto a la mano del mismo lado, con la rodilla apuntando afuera.",
+      "moves": [
+        {
+          "cut": "PLANK",
+          "at": 0
+        },
+        {
+          "to": "SPID_L",
+          "at": 0.7,
+          "dur": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "CADERA",
+        "ABAJO Y ACTIVA"
+      ],
+      "sub": "Abrí la cadera",
+      "vo": "Paso dos. Bajá la cadera y abrila hacia ese lado, sosteniendo un segundo. El core sigue firme.",
+      "moves": [
+        {
+          "cut": "SPID_L",
+          "at": 0
+        },
+        {
+          "to": "HIGH_BAD",
+          "at": 1.2,
+          "dur": 0.5
+        },
+        {
+          "to": "SPID_L",
+          "at": 2.6,
+          "dur": 0.6
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            500,
+            720
+          ],
+          "text": "CADERA ARRIBA NO",
+          "anchor": "middle",
+          "at": 1.6,
+          "out": 2.6
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "VOLVÉ Y",
+        "CAMBIÁ"
+      ],
+      "sub": "Alterná de lado",
+      "vo": "Paso tres. Volvé a la plancha y repetí con el otro pie, alternando de lado en cada repetición.",
+      "moves": [
+        {
+          "cut": "SPID_L",
+          "at": 0
+        },
+        {
+          "to": "PLANK",
+          "at": 0.6,
+          "dur": 0.7
+        },
+        {
+          "to": "SPID_R",
+          "at": 1.6,
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Cadera baja y activa",
+        "Rodilla hacia afuera",
+        "Core firme",
+        "Alterná cada rep"
+      ],
+      "vo": "Claves: cadera baja y activa, rodilla hacia afuera en línea con el pie, core firme y alternás de lado en cada repetición.",
+      "moves": [
+        {
+          "cut": "PLANK",
+          "at": 0.1
+        },
+        {
+          "seq": [
+            [
+              "SPID_L",
+              0.9
+            ],
+            [
+              "PLANK",
+              0.6
+            ],
+            [
+              "SPID_R",
+              0.9
+            ],
+            [
+              "PLANK",
+              0.6
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "12 REPS"
+      ],
+      "sub": "Alternando lados",
+      "vo": "Doce repeticiones alternando lados, sin apuro. Ideal en la entrada en calor antes de sentadillas o carreras.",
+      "chips": [
+        {
+          "label": "1 · PIE A LA MANO",
+          "at": 0.6
+        },
+        {
+          "label": "2 · ABRÍ LA CADERA",
+          "at": 1.1
+        },
+        {
+          "label": "3 · CAMBIÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "PLANK",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "SPID_L",
+              0.9
+            ],
+            [
+              "PLANK",
+              0.6
+            ],
+            [
+              "SPID_R",
+              0.9
+            ],
+            [
+              "PLANK",
+              0.6
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "SPID_L",
+    "zoom": 1.0,
+    "dy": 200
+  },
+  "youtube": {
+    "titulo": "Alternating Spiderman Stretch 🔥 Abrí la cadera con el Spiderman alternado | CrossFit",
+    "tags": [
+      "alternating spiderman stretch",
+      "spiderman stretch",
+      "movilidad de cadera",
+      "glúteos",
+      "core",
+      "plancha",
+      "entrada en calor",
+      "activación",
+      "crossfit"
+    ],
+    "descripcion": "🔥 ALTERNATING SPIDERMAN STRETCH — Movilidad de cadera y core en plancha\n\n¿Cadera dura antes de sentadillas o carreras? El Spiderman alternado abre cadera y glúteos mientras el core trabaja. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Empezá en plancha alta con las manos bajo los hombros.\n2️⃣ Llevá un pie hacia afuera, junto a la mano del mismo lado.\n3️⃣ Bajá la cadera y abrila, sosteniendo un segundo.\n4️⃣ Volvé a la plancha.\n5️⃣ Repetí con el otro pie, alternando de lado.\n\n✅ CLAVES DE TÉCNICA\n• Cadera baja y activa, no colgada\n• Rodilla hacia afuera, en línea con el pie\n• Core firme durante la transición\n• Alterná de lado en cada repetición\n\n🎯 QUÉ TRABAJA\nGlúteos · Core · Isquiotibiales · Movilidad de cadera\n\n⏱️ CUÁNTO\n12 repeticiones alternando. Va en la entrada en calor, antes de sentadillas, estocadas o carreras.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi sentís molestia en muñecas u hombros, hacelo sobre los antebrazos o con menos recorrido.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #Activación #Spiderman #Movilidad #Entrenamiento"
+  },
+  "pronuncia": {
+    "Alternating Spiderman Stretch": "Alternating spiderman stretch"
+  }
+}

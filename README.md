@@ -36,7 +36,7 @@ Todo el contenido (voz TTS, imagen generada) se marca en YouTube como **«conten
 |---|---|---|---|---|
 | **Normales** | Ejercicios de la app FitLesUY (CrossFit, movilidad, cardio…). | `ejercicios/ejercicios.csv` | `GENERAR_VIDEOS.md` | 339 fichas; **327 con largo renderizado** (auditoría 2026-11-23: ver §9 para los 12 que faltan, los cortos pendientes y desactualizados). Pueden aparecer nuevos. |
 | **Máquinas** | Ejercicios de máquinas de gimnasio más usadas. Una fila por video. | `ejercicios/maquinas.csv` (`M1, M2…`) | `GENERAR_VIDEOS_MAQUINAS.md` | **36/36 completos.** |
-| **Dataset** | Ejercicios de un proyecto externo público con miles de ejercicios, pasados a video. | `ejercicios/dataset.csv` (`D1, D2…`, lotes `Dxx`) | `GENERAR_VIDEOS_DATASET.md` (usa los dos anteriores según la columna `formato`) | **153/1227 (~12 %)**, sigue por `D153`. Hay props (implementos) sin dibujar que se listan en el CHECKLIST. |
+| **Dataset** | Ejercicios de un proyecto externo público con miles de ejercicios, pasados a video. | `ejercicios/dataset.csv` (`D1, D2…`, lotes `Dxx`) | `GENERAR_VIDEOS_DATASET.md` (usa los dos anteriores según la columna `formato`) | **187/1222 (~15 %)**, sigue por `D188`. Hay props (implementos) sin dibujar que se listan en el CHECKLIST. |
 
 Cada ejercicio es un **slug** (ej. `air-squat`, `barbell-bench-press`); es la clave que une todos los archivos y
 registros. Una ficha JSON por ejercicio en `ejercicios/<slug>.json` es lo único que se escribe a mano; el resto se genera.
@@ -89,6 +89,7 @@ memoria de la herramienta.
 ```
 VidesoEjercicios/
 ├─ README.md                  ← este mapa
+├─ informacion.html           ← buscador visual de todo (autogenerado: node plantilla/make-informacion.mjs)
 ├─ CHECKLIST.md               ← estado de TODOS los ejercicios (autogenerado; no editar a mano)
 ├─ ejercicios/                ← listas maestras (*.csv) + una ficha <slug>.json por ejercicio
 ├─ videos/<slug>/             ← proyecto HyperFrames generado (no editar a mano); .pipeline.json = estado de ese video
@@ -228,7 +229,7 @@ node plantilla/largo/make-largo.mjs --lista           # regenerar videos-largos/
 - **Normales — largos:** 327/339 renderizados. **Faltan 12** (tienen ficha pero no hay largo válido): `supinated-band-pull-apart`, `alternating-heel-touches`, `90-90-hip-internal-rotation-lift-off` (solo existe un render viejo de ~6,8 s, no sirve), y `wall-shoulder-external-rotation`, `alternating-spiderman-stretch`, `shoulder-press`, `single-leg-v-up`, `snatch`, `snatch-with-pause-at-knee`, `split-squat-calf-raise`, `dumbbell-front-rack-lunge`, `nordic-hamstring-curl` (nunca se renderizó el largo; su corto sí está subido). Además `descanso`: largo desactualizado respecto de la ficha (render del 16-10).
 - **Normales — cortos:** 328 existen. **Faltan 11** (los ejercicios 328–338, que sí tienen largo): `open-the-gate`, `candlestick-to-straddle-stretch`, `barbell-cluster`, `thoracic-wall-sweep`, `clean-drop-drill`, `leg-swing`, `kneeling-weighted-shoulder-car`, `dumbbell-around-the-world`, `banded-pull-up`, `dumbbell-standing-calf-raise`, `plank-hip-dips`. **25 cortos «desactualizados»**: el corto es del 5-11 y el largo se volvió a renderizar el 6–7-11 con cambios en la ficha; esos cortos **ya están publicados** en YouTube con la versión anterior.
 - **Máquinas:** 36/36 largos y 36/36 cortos, sin diferencias.
-- **Dataset:** 153/1227 renderizados (próximo `D153`).
+- **Dataset:** 187/1222 renderizados (actualizado 2026-11-30; próximo `D188`).
 - **Duplicados (resueltos 2026-11-23):** de los 12 dobles renders se quedó el `OC_2_` (voz con el nombre en inglés) **renombrado sin prefijo** (`<slug>.mp4`, y el `archivo` de su `.pipeline.json`); las copias viejas (`OC_`, `EnTikTok/viejos/`, antes en `salida/repetidos/REPETIDO_*`) se eliminaron el 2026-11-29 (los 40 tenían su original). 10 quedaron **desmarcados para subir otra vez** (volvieron a `salida/`; marcados «↻ RE-SUBIR» en `SUBIR-A-TIKTOK.md`): `general-stretching`, `rowing`, `air-squat`, `kettlebell-windmill`, `weighted-side-plank`, `clamshell-hold`, `core-overhead-hold-with-side-bend`, `half-kneeling-ankle-dorsiflexion-stretch`, `half-kneeling-windmill-rotation-and-side-bend`, `overhead-squat`. Sus versiones anteriores siguen publicadas en YouTube/TikTok (hay que reemplazarlas o borrarlas a mano). `barbell-bicep-curl` era una copia idéntica (la sobrante pasó a `repetidos/`). `barbell-hang-power-snatch` sigue con dos versiones: pendiente de decidir.
 - **Dónde está cada largo:** `salida/` (raíz) = generado, aún no movido; **los largos programados en YouTube siguen en la raíz hasta publicarse** (por eso «Subido» del CHECKLIST no equivale a «está en YouTube»); `subidos/EnYoutube/` = ya en YouTube (solo largos de máquinas/viejos y todos los cortos: 354); `subidos/EnTikTok/` = ya en YouTube **y** TikTok (129 largos). Los 30 borradores de TikTok del plan 12-2026 y 87 videos «Plan 4/día (sin subir)» **no se movieron** de la raíz.
 - **Cortos en YouTube:** 354 en `cortos-subidos.csv` = 354 archivos en `subidos/EnYoutube/`. ~221 sin miniatura (se cargan por tandas).

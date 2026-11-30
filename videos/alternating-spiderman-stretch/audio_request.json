@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Alternating Spiderman Stretch",
+      "text": "Llevá un pie junto a la mano abriendo la cadera, alternando."
+    },
+    {
+      "id": "02",
+      "text": "Empezá en plancha alta, con las manos bajo los hombros, el cuerpo en línea y el abdomen firme."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Llevá un pie hacia afuera, junto a la mano del mismo lado, con la rodilla apuntando afuera."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Bajá la cadera y abrila hacia ese lado, sosteniendo un segundo. El core sigue firme."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Volvé a la plancha y repetí con el otro pie, alternando de lado en cada repetición."
+    },
+    {
+      "id": "06",
+      "text": "Claves: cadera baja y activa, rodilla hacia afuera en línea con el pie, core firme y alternás de lado en cada repetición."
+    },
+    {
+      "id": "07",
+      "text": "Doce repeticiones alternando lados, sin apuro. Ideal en la entrada en calor antes de sentadillas o carreras."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

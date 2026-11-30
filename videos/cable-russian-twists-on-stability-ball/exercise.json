@@ -1,0 +1,883 @@
+{
+  "slug": "cable-russian-twists-on-stability-ball",
+  "name": "Cable Russian Twists (On Stability Ball)",
+  "maquina": true,
+  "category": "GIMNASIO · CORE",
+  "tags": [
+    "Oblicuos",
+    "Abdominales",
+    "Core"
+  ],
+  "descripcion": "Giros rusos con cable en fitball: sentado en la pelota con los brazos extendidos al frente, girás el torso de un lado al otro llevando la manija a la cadera. El movimiento sale del core.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 540,
+    "y": 1504.1,
+    "scale": 0.82
+  },
+  "shadow": false,
+  "initialPose": "CENTRO",
+  "props": [
+    {
+      "type": "stabilityball",
+      "x": -85,
+      "r": 150
+    },
+    {
+      "type": "cable",
+      "x": -560,
+      "top": -900,
+      "pulley": [
+        -520,
+        -520
+      ],
+      "track": -520,
+      "att": "handle",
+      "pin": 5
+    }
+  ],
+  "poses": {
+    "CENTRO": {
+      "hip": [
+        -55,
+        -255
+      ],
+      "ankle": [
+        140,
+        0
+      ],
+      "ankle2": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": -10,
+      "hd": -6,
+      "g": 1,
+      "ed": 1,
+      "hx": 220,
+      "hy": -500
+    },
+    "DER": {
+      "hip": [
+        -55,
+        -255
+      ],
+      "ankle": [
+        140,
+        0
+      ],
+      "ankle2": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 12,
+      "hd": 16,
+      "g": 1,
+      "ed": 1,
+      "hx": 200,
+      "hy": -300
+    },
+    "IZQ": {
+      "hip": [
+        -55,
+        -255
+      ],
+      "ankle": [
+        140,
+        0
+      ],
+      "ankle2": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 12,
+      "hd": 16,
+      "g": 1,
+      "ed": 1,
+      "hx": 200,
+      "hy": -300,
+      "cv": 20
+    },
+    "SIN_GIRO_BAD": {
+      "hip": [
+        -55,
+        -255
+      ],
+      "ankle": [
+        140,
+        0
+      ],
+      "ankle2": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": -10,
+      "hd": -6,
+      "g": 1,
+      "ed": 1,
+      "hx": 150,
+      "hy": -340
+    },
+    "BRAZOS_BAD": {
+      "hip": [
+        -55,
+        -255
+      ],
+      "ankle": [
+        140,
+        0
+      ],
+      "ankle2": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": -10,
+      "hd": -6,
+      "g": 1,
+      "ed": 1,
+      "hx": 120,
+      "hy": -450
+    },
+    "BALON_BAD": {
+      "hip": [
+        -95,
+        -255
+      ],
+      "ankle": [
+        140,
+        0
+      ],
+      "ankle2": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": -10,
+      "hd": -6,
+      "g": 1,
+      "ed": 1,
+      "hx": 180,
+      "hy": -500
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.6,
+      "badge": "GIMNASIO · CORE",
+      "head": [
+        "GIROS RUSOS",
+        "EN FITBALL"
+      ],
+      "sub": "Cable, core",
+      "vo": "Cable Russian Twists on Stability Ball: giros rusos con cable sentado en el fitball.",
+      "moves": [
+        {
+          "cut": "DER",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "DER",
+              1.2
+            ],
+            [
+              "IZQ",
+              1.4
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "LA MÁQUINA",
+      "head": [
+        "POLEA",
+        "Y PILA"
+      ],
+      "sub": "Polea y pila",
+      "vo": "La polea sube y baja por el riel y la pila de discos da la resistencia. La perilla elige el peso.",
+      "moves": [
+        {
+          "cut": "DER",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            114,
+            1078
+          ],
+          "r": 62,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEA",
+          "anchor": "start",
+          "at": 0.8
+        },
+        {
+          "type": "ring",
+          "pos": [
+            81,
+            1389
+          ],
+          "r": 70,
+          "at": 1.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            880
+          ],
+          "text": "PILA DE PESO",
+          "anchor": "start",
+          "at": 1.8
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "EL EQUIPO",
+      "head": [
+        "EL",
+        "FITBALL"
+      ],
+      "sub": "Pelota firme",
+      "vo": "Sentate en el fitball con los pies bien plantados. La pelota queda firme, sin moverse.",
+      "moves": [
+        {
+          "cut": "IZQ",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            470,
+            1409
+          ],
+          "r": 128,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "FITBALL",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 1 / 2",
+      "head": [
+        "POLEA",
+        "AL PECHO"
+      ],
+      "sub": "Altura del pecho",
+      "vo": "Poné la polea a la altura del pecho y sentate en el fitball con los pies firmes.",
+      "moves": [
+        {
+          "cut": "DER",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            138,
+            1078
+          ],
+          "r": 50,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEA AL PECHO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 2 / 2",
+      "head": [
+        "PESO",
+        "LIVIANO"
+      ],
+      "sub": "Core activo",
+      "vo": "Peso liviano: el giro sale del torso, no de los brazos. Si te vence, sacá un disco.",
+      "moves": [
+        {
+          "cut": "DER",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            81,
+            1389
+          ],
+          "r": 62,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "PESO LIVIANO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "SENTADO",
+        "FIRME"
+      ],
+      "sub": "BRAZOS AL FRENTE",
+      "vo": "Sentado en la pelota, inclinate apenas atrás con la espalda recta y los brazos extendidos al frente.",
+      "moves": [
+        {
+          "cut": "IZQ",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            704,
+            1258
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "BRAZOS AL FRENTE",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.4,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "GIRÁ",
+        "A LA DERECHA"
+      ],
+      "sub": "Torso, no brazos",
+      "vo": "Paso uno. Girá el torso a la derecha y llevá la manija hacia la cadera, con los brazos extendidos.",
+      "moves": [
+        {
+          "cut": "IZQ",
+          "at": 0
+        },
+        {
+          "to": "DER",
+          "at": 0.4,
+          "dur": 1.2
+        }
+      ],
+      "topview": {
+        "mode": "twist",
+        "angle": 34,
+        "dur": 0.9,
+        "at": 1
+      },
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            704,
+            1258
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "GIRÁ EL TORSO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "PASÁ",
+        "POR EL CENTRO"
+      ],
+      "sub": "Controlado",
+      "vo": "Paso dos. Pasá por el centro sin soltar la tensión y sin mover los pies.",
+      "moves": [
+        {
+          "cut": "DER",
+          "at": 0
+        },
+        {
+          "to": "DER",
+          "at": 0.2,
+          "dur": 0.5
+        }
+      ],
+      "topview": {
+        "mode": "twist",
+        "angle": 34,
+        "dur": 0.9,
+        "at": 1
+      },
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            670,
+            1131
+          ],
+          "r": 52,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "VOLVÉ AL CENTRO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "GIRÁ",
+        "A LA IZQUIERDA"
+      ],
+      "sub": "Mismo recorrido",
+      "vo": "Paso tres. Girá al otro lado llevando la manija a la cadera izquierda y seguí alternando.",
+      "moves": [
+        {
+          "cut": "DER",
+          "at": 0
+        },
+        {
+          "to": "IZQ",
+          "at": 0.4,
+          "dur": 1.1
+        }
+      ],
+      "topview": {
+        "mode": "twist",
+        "angle": 34,
+        "dur": 0.9,
+        "at": 1
+      },
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            704,
+            1258
+          ],
+          "r": 56,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "GIRÁ AL OTRO LADO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 6.0,
+      "badge": "RESPIRACIÓN",
+      "head": [
+        "RESPIRÁ"
+      ],
+      "sub": "Respirá parejo",
+      "vo": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración todo el recorrido.",
+      "moves": [
+        {
+          "cut": "IZQ",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "IZQ",
+              1.2
+            ],
+            [
+              "DER",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 1 / 3",
+      "head": [
+        "SIN",
+        "GIRO"
+      ],
+      "sub": "Girás el torso",
+      "vo": "Error: mover solo los brazos sin girar el torso. El giro sale del core.",
+      "moves": [
+        {
+          "cut": "IZQ",
+          "at": 0
+        },
+        {
+          "to": "SIN_GIRO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "topview": {
+        "mode": "twist",
+        "angle": 34,
+        "dur": 0.9,
+        "at": 1
+      },
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            663,
+            1225
+          ],
+          "r": 52,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 2 / 3",
+      "head": [
+        "BRAZOS",
+        "DOBLADOS"
+      ],
+      "sub": "Brazos extendidos",
+      "vo": "Error: doblar los codos para tirar. Los brazos quedan extendidos al frente.",
+      "moves": [
+        {
+          "cut": "IZQ",
+          "at": 0
+        },
+        {
+          "to": "BRAZOS_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "topview": {
+        "mode": "twist",
+        "angle": 34,
+        "dur": 0.9,
+        "at": 1
+      },
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            638,
+            1135
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 3 / 3",
+      "head": [
+        "BALÓN",
+        "MÓVIL"
+      ],
+      "sub": "Pelota firme",
+      "vo": "Error: dejar que la pelota ruede. La pelota queda firme bajo la cadera.",
+      "moves": [
+        {
+          "cut": "IZQ",
+          "at": 0
+        },
+        {
+          "to": "BALON_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "topview": {
+        "mode": "twist",
+        "angle": 34,
+        "dur": 0.9,
+        "at": 1
+      },
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            462,
+            1295
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "TIPS DEL PROFE",
+      "head": [
+        "TIPS"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Torso gira",
+        "Brazos extendidos",
+        "Pelota firme",
+        "Pies plantados"
+      ],
+      "vo": "Tips: el torso gira, los brazos quedan extendidos, la pelota firme y los pies plantados.",
+      "moves": [
+        {
+          "cut": "IZQ",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "IZQ",
+              1.2
+            ],
+            [
+              "DER",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Polea al pecho",
+        "Fitball",
+        "Giro del torso",
+        "Brazos extendidos"
+      ],
+      "vo": "Claves: polea al pecho, fitball, giro del torso y brazos extendidos.",
+      "moves": [
+        {
+          "cut": "DER",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 12–16"
+      ],
+      "sub": "Oblicuos y core",
+      "vo": "Tres series de doce a dieciséis giros por lado, con un minuto de pausa.",
+      "chips": [
+        {
+          "label": "1 · GIRÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · VOLVÉ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "DER",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "DER",
+              1.2
+            ],
+            [
+              "IZQ",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 6.5,
+      "badge": "AL TERMINAR",
+      "head": [
+        "SOLTÁ",
+        "EL PESO"
+      ],
+      "sub": "Dejá bajar",
+      "vo": "Al terminar, dejá que el peso baje solo, soltá la manija y alejate de la polea sin apuro.",
+      "moves": [
+        {
+          "cut": "DER",
+          "at": 0
+        },
+        {
+          "to": "CENTRO",
+          "at": 0.8,
+          "dur": 1.4
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "SIN APURO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "DER",
+    "zoom": 1.0,
+    "dy": 40
+  },
+  "youtube": {
+    "titulo": "Cable Russian Twists en Fitball 🔥 Giros rusos | Core y oblicuos",
+    "tags": [
+      "cable russian twists stability ball",
+      "giros rusos fitball",
+      "giros rusos polea",
+      "oblicuos",
+      "core",
+      "poleas"
+    ],
+    "descripcion": "🔥 CABLE RUSSIAN TWISTS (ON STABILITY BALL) (giros rusos con cable en fitball) — core y oblicuos\n\nSentado en la pelota, el torso gira contra el cable y el core sostiene todo el movimiento. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Poné la polea a la altura del pecho.\n2️⃣ Sentate en el fitball con los pies firmes.\n3️⃣ Agarrá la manija con las dos manos.\n\n📋 PASO A PASO\n1️⃣ Sentado, brazos extendidos al frente.\n2️⃣ Girá el torso a un lado.\n3️⃣ Llevá la manija a la cadera.\n4️⃣ Pasá por el centro.\n5️⃣ Girá al otro lado.\n\n❌ ERRORES COMUNES\n• Solo brazos → girás el torso.\n• Brazos doblados → brazos extendidos.\n• Pelota móvil → pelota firme.\n\n💡 TIPS DEL PROFE\n• Torso gira.\n• Brazos extendidos.\n• Pelota firme.\n\n🎯 QUÉ TRABAJA\nCore → Oblicuos → Abdominales → Lumbares\n\n⏱️ CUÁNTO\n3 series de 12–16 giros por lado, con 1 minuto de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Core #Oblicuos #GirosRusos #Fitball #Poleas #Fuerza"
+  }
+}

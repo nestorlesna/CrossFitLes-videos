@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "4d3cea62-25c4-4195-9cd6-fa9c3096406e",
-  "currentRevision": null,
+  "currentRevision": "5298fb84-5d37-41c4-b72d-8dbf6a976b05",
   "pendingChanges": false,
   "files": {
     "assets/bgm/track-long.wav": {
@@ -13,8 +13,8 @@
       "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\4d3cea62-25c4-4195-9cd6-fa9c3096406e\\blobs\\a3\\a314cd6fdb8296a4b3e7706fdb7c4472a2b79ef56b5685e4e9e117b6b99967af"
     },
     "index.html": {
-      "hash": "5d8216cad1c10af3420855427e965e9e94591fa83bb49b4482598acfe7b185f6",
-      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\4d3cea62-25c4-4195-9cd6-fa9c3096406e\\blobs\\5d\\5d8216cad1c10af3420855427e965e9e94591fa83bb49b4482598acfe7b185f6"
+      "hash": "0a8466d1bda5328577f0bb3f973954f700dd4fb9b52c4c9d37f864e7149e6f14",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\4d3cea62-25c4-4195-9cd6-fa9c3096406e\\blobs\\0a\\0a8466d1bda5328577f0bb3f973954f700dd4fb9b52c4c9d37f864e7149e6f14"
     },
     "meta.json": {
       "hash": "43c5b6620da11dedd74220c0f15491711545fbce7b8778d02dbaad39b381cc4f",
@@ -25,7 +25,23 @@
       "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\4d3cea62-25c4-4195-9cd6-fa9c3096406e\\blobs\\74\\74226f1d7dc9bc8dcf052a9d9ec39cd5fd852d75a89d38cfe59b175e55c0eaf0"
     }
   },
-  "revisions": {},
+  "revisions": {
+    "5298fb84-5d37-41c4-b72d-8dbf6a976b05": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795991153971,
+      "endedAt": 1795991153974,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\4d3cea62-25c4-4195-9cd6-fa9c3096406e\\blobs\\5d\\5d8216cad1c10af3420855427e965e9e94591fa83bb49b4482598acfe7b185f6",
+          "after": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\4d3cea62-25c4-4195-9cd6-fa9c3096406e\\blobs\\0a\\0a8466d1bda5328577f0bb3f973954f700dd4fb9b52c4c9d37f864e7149e6f14"
+        }
+      }
+    }
+  },
   "checks": {
     "latest": null,
     "revisions": {},
@@ -38,13 +54,15 @@
   },
   "renders": {
     "latest": {
-      "id": "5dda57ca-2f44-427c-b95b-fe490ad78970",
-      "completedAt": 1793840246539,
+      "id": "978643e3-bb61-45db-a652-c6723f9db833",
+      "completedAt": 1795991182277,
       "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\doorway-chest-stretch\\corto\\renders\\corto.mp4",
       "status": "completed",
-      "revision": null
+      "revision": "5298fb84-5d37-41c4-b72d-8dbf6a976b05"
     },
-    "retainedRevisions": []
+    "retainedRevisions": [
+      "5298fb84-5d37-41c4-b72d-8dbf6a976b05"
+    ]
   },
   "pendingArtifactCleanup": []
 }

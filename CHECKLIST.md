@@ -5,13 +5,13 @@ La lista y su orden salen de `ejercicios/ejercicios.csv`; el estado, de `ejercic
 `videos/<clave>/.pipeline.json` y `salida/`. Para aprobar un video: `"revisado": true` en su JSON; las notas salen de `"notas"`.
 Subido = el .mp4 está en `salida/subidos/` (se mueve a mano después de publicarlo en YouTube).
 
-**Renderizados:** 337 / 342 · **Fichas:** 342 · **Descripción YouTube:** 342 · **Subidos:** 131 · **Cortos:** 339
+**Renderizados:** 342 / 342 · **Fichas:** 342 · **Descripción YouTube:** 342 · **Subidos:** 131 · **Cortos:** 342
 
 | # | Ejercicio | Implemento | Ficha | Voz | Composición | Check | Render | YouTube | Miniatura | Duración | Archivo | Nombre EN | Revisado | Subido | TikTok | Corto | Corto subido | Corto miniatura | Corto vinculado | Fecha render | Notas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| — | Cable One Arm Straight Back High Row (Kneeling) | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-one-arm-straight-back-high-row.youtube.txt) | [✅](salida/cable-one-arm-straight-back-high-row.miniatura.png) | 117.6 s | [cable-one-arm-straight-back-high-row.mp4](salida/cable-one-arm-straight-back-high-row.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-25 |  |
-| — | Cable Overhead Triceps Extension (Rope Attachment) | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-overhead-triceps-extension.youtube.txt) | [✅](salida/cable-overhead-triceps-extension.miniatura.png) | 118.6 s | [cable-overhead-triceps-extension.mp4](salida/cable-overhead-triceps-extension.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-26 |  |
-| — | Cable Pull Through (With Rope) | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-pull-through.youtube.txt) | [✅](salida/cable-pull-through.miniatura.png) | 116.6 s | [cable-pull-through.mp4](salida/cable-pull-through.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-26 |  |
+| — | Cable One Arm Straight Back High Row (Kneeling) | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-one-arm-straight-back-high-row.youtube.txt) | [✅](salida/cable-one-arm-straight-back-high-row.miniatura.png) | 117.6 s | [cable-one-arm-straight-back-high-row.mp4](salida/cable-one-arm-straight-back-high-row.mp4) | ✅ | ⬜ | ⬜ | ⬜ | [✅ 9.0 s](salida/cable-one-arm-straight-back-high-row.corto.mp4) | ⬜ | — | — | 2026-11-25 |  |
+| — | Cable Overhead Triceps Extension (Rope Attachment) | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-overhead-triceps-extension.youtube.txt) | [✅](salida/cable-overhead-triceps-extension.miniatura.png) | 118.6 s | [cable-overhead-triceps-extension.mp4](salida/cable-overhead-triceps-extension.mp4) | ✅ | ⬜ | ⬜ | ⬜ | [✅ 9.0 s](salida/cable-overhead-triceps-extension.corto.mp4) | ⬜ | — | — | 2026-11-26 |  |
+| — | Cable Pull Through (With Rope) | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-pull-through.youtube.txt) | [✅](salida/cable-pull-through.miniatura.png) | 116.6 s | [cable-pull-through.mp4](salida/cable-pull-through.mp4) | ✅ | ⬜ | ⬜ | ⬜ | [✅ 9.0 s](salida/cable-pull-through.corto.mp4) | ⬜ | — | — | 2026-11-26 |  |
 | — | Squat to Stand | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnYoutube/squat-to-stand.youtube.txt) | [✅](salida/subidos/EnYoutube/squat-to-stand.miniatura.png) | 45.6 s | [squat-to-stand.mp4](salida/subidos/EnYoutube/squat-to-stand.mp4) | — | ✅ | ✅ | ⬜ | [✅ 8.0 s](salida/subidos/EnYoutube/squat-to-stand.corto.mp4) | [✅](https://youtu.be/9LxVm7AX5kQ) | ✅ | ✅ | 2026-10-12 | Primer video; define la plantilla. |
 | 1 | Running | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnYoutube/running.youtube.txt) | [✅](salida/subidos/EnYoutube/running.miniatura.png) | 38.8 s | [running.mp4](salida/subidos/EnYoutube/running.mp4) | — | ✅ | ✅ | ⬜ | [✅ 8.3 s](salida/subidos/EnYoutube/running.corto.mp4) | [✅](https://youtu.be/fgxHzg3KtVU) | ✅ | ✅ | 2026-10-12 | Corre en el lugar; el piso que se desplaza (floorScroll) da la sensación de avance. |
 | 2 | General Stretching | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/general-stretching.youtube.txt) | [✅](salida/general-stretching.miniatura.png) | 46.2 s | [general-stretching.mp4](salida/general-stretching.mp4) | ✅ | ✅ | ⬜ | ↻ re-subir | [✅ 12.3 s](salida/subidos/EnYoutube/general-stretching.corto.mp4) | [✅](https://youtu.be/hIEwkbTUVrY) | ✅ | ✅ | 2026-10-28 | Circuito de 4 estiramientos (uno por zona del CSV) con cortes entre posiciones. |
@@ -83,33 +83,33 @@ Subido = el .mp4 está en `salida/subidos/` (se mueve a mano después de publica
 | 68 | Cossack Squat | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/cossack-squat.youtube.txt) | [✅](salida/subidos/EnTikTok/cossack-squat.miniatura.png) | 52.4 s | [cossack-squat.mp4](salida/subidos/EnTikTok/cossack-squat.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 14.0 s](salida/subidos/EnYoutube/cossack-squat.corto.mp4) | [✅](https://youtu.be/ZSkCYZ0fnYU) | ✅ | ⚠️ parcial | 2026-10-21 | Movimiento lateral: de perfil la pierna estirada se ve corta (ll/ll2) y la tarjeta vista de frente (topview mode cossack) muestra el cambio de lado (clave cs). |
 | 69 | Descanso | Ninguno | ✅ | ✅ | ✅ | ✅ | ⚠️ desactualizado | [✅](salida/subidos/EnTikTok/descanso.youtube.txt) | [✅](salida/subidos/EnTikTok/descanso.miniatura.png) | 49.3 s | [descanso.mp4](salida/subidos/EnTikTok/descanso.mp4) | — | ⬜ | ✅ | ✅ | [✅ 12.7 s](salida/subidos/EnYoutube/descanso.corto.mp4) | [✅](https://youtu.be/2n0akWNX4_Y) | ✅ | ⚠️ parcial | 2026-10-16 | Video de la pausa: respiración con manos en la cadera, caminata suave y vuelta al trabajo. |
 | 70 | Dynamic Hollow Hold | Disco | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/dynamic-hollow-hold.youtube.txt) | [✅](salida/subidos/EnTikTok/dynamic-hollow-hold.miniatura.png) | 51.3 s | [dynamic-hollow-hold.mp4](salida/subidos/EnTikTok/dynamic-hollow-hold.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 9.0 s](salida/subidos/EnYoutube/dynamic-hollow-hold.corto.mp4) | [✅](https://youtu.be/N9ug7uc1jrI) | ✅ | ✅ | 2026-10-21 | Disco liviano en las manos (prop barbell r 52); hollow con el torso curvo (cv +) y la lumbar contra el piso. |
-| 71 | Goblet Squat Hold Press | Kettlebell | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/goblet-squat-hold-press.youtube.txt) | [✅](salida/subidos/EnTikTok/goblet-squat-hold-press.miniatura.png) | 51.5 s | [goblet-squat-hold-press.mp4](salida/subidos/EnTikTok/goblet-squat-hold-press.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/lKfwtSvjmXE) | ✅ | ⚠️ parcial | 2026-11-06 | Sentadilla goblet (kettlebell pegada al pecho) con press-out al frente en el fondo; brazos libres relativos al tronco (ua = -b + 12). |
-| 72 | Scapular Wall Slides | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/scapular-wall-slides.youtube.txt) | [✅](salida/subidos/EnTikTok/scapular-wall-slides.miniatura.png) | 50.7 s | [scapular-wall-slides.mp4](salida/subidos/EnTikTok/scapular-wall-slides.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/-tfX1OQVyaI) | ✅ | ✅ | 2026-11-06 | De perfil los brazos van hacia los costados (apuntan a la cámara): el recorrido W → Y se cuenta con la tarjeta "vista de frente" (topview mode front) y ult 0.32/0.72. Pared como prop fijo. |
-| 73 | Spiderman Stretch Rotation | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/spiderman-stretch-rotation.youtube.txt) | [✅](salida/subidos/EnTikTok/spiderman-stretch-rotation.miniatura.png) | 44.6 s | [spiderman-stretch-rotation.mp4](salida/subidos/EnTikTok/spiderman-stretch-rotation.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/Kwk8fB8evF4) | ✅ | ✅ | 2026-11-06 | Estocada con rotación: la apertura del pecho no se ve de perfil, se cuenta con tarjeta topview mode front (un brazo al cielo). |
-| 74 | Dead Bug with Band Resistance | Banda elástica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/dead-bug-with-band-resistance.youtube.txt) | [✅](salida/subidos/EnTikTok/dead-bug-with-band-resistance.miniatura.png) | 45.6 s | [dead-bug-with-band-resistance.mp4](salida/subidos/EnTikTok/dead-bug-with-band-resistance.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/f-phCrhbh2I) | ✅ | ✅ | 2026-11-06 |  |
-| 75 | Power Clean | Barra olímpica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/power-clean.youtube.txt) | [✅](salida/subidos/EnTikTok/power-clean.miniatura.png) | 47.9 s | [power-clean.mp4](salida/subidos/EnTikTok/power-clean.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/emIOlqYeQvk) | ✅ | ⚠️ parcial | 2026-11-06 | Barra con blend: manos (bf 0) → rack (bf 1). Variante 'sin apellido' del barbell-power-clean. |
-| 76 | Barbell Squat Clean | Barra olímpica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/barbell-squat-clean.youtube.txt) | [✅](salida/subidos/EnTikTok/barbell-squat-clean.miniatura.png) | 53.7 s | [barbell-squat-clean.mp4](salida/subidos/EnTikTok/barbell-squat-clean.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/O2dOfJQVvhI) | ✅ | ✅ | 2026-11-06 | Barra con blend: manos (bf 0) → rack (bf 1). Recepción en sentadilla completa (CATCH) distinta del power clean. |
-| 77 | Barbell Romanian Deadlift | Barra olímpica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/barbell-romanian-deadlift.youtube.txt) | [✅](salida/subidos/EnTikTok/barbell-romanian-deadlift.miniatura.png) | 52.0 s | [barbell-romanian-deadlift.mp4](salida/subidos/EnTikTok/barbell-romanian-deadlift.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/SESAGXaV2TU) | ✅ | ✅ | 2026-11-06 | Bisagra de cadera: hip/ankle IK (rodillas casi fijas) y brazos colgando (ua/fa, g 0) para que la barra siga la mano pegada a la pierna. |
-| 78 | Partner Wall Ball Over Bar | Wall ball, Barra olímpica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/partner-wall-ball-over-bar.youtube.txt) | [✅](salida/subidos/EnTikTok/partner-wall-ball-over-bar.miniatura.png) | 52.8 s | [partner-wall-ball-over-bar.mp4](salida/subidos/EnTikTok/partner-wall-ball-over-bar.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/8YeUpC0JkME) | ✅ | ✅ | 2026-11-06 | Pareja espejada (partner x 265) con pase del balón (wallball mirror 265) y barra floorbar centrada en el mismo eje para que la copia espejada de la barra coincida exactamente. |
-| 79 | Barbell Sumo Deadlift High Pull | Barra olímpica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/barbell-sumo-deadlift-high-pull.youtube.txt) | [✅](salida/subidos/EnTikTok/barbell-sumo-deadlift-high-pull.miniatura.png) | 53.7 s | [barbell-sumo-deadlift-high-pull.mp4](salida/subidos/EnTikTok/barbell-sumo-deadlift-high-pull.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/Whxg74rTC-c) | ✅ | ✅ | 2026-11-06 | Stance ancho con tarjeta stance; barra por grip IK (hx/hy) en despegue/extensión y brazos explícitos (ua 100 / fa -200) en el tirón alto. SETUP con cadera más baja y torso más horizontal para que la barra toque el piso. |
-| 80 | Front Rack Reverse Lunge | Barra olímpica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/barbell-front-rack-reverse-lunge.youtube.txt) | [✅](salida/subidos/EnTikTok/barbell-front-rack-reverse-lunge.miniatura.png) | 48.9 s | [barbell-front-rack-reverse-lunge.mp4](salida/subidos/EnTikTok/barbell-front-rack-reverse-lunge.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/UN8DMC8HBN0) | ✅ | ⚠️ parcial | 2026-11-07 | Igual que zancada pero al revés: el pie de adelante queda fijo (rx 290) y el pie de atrás es la pierna lejana (s2/t2). Barra en rack frontal (prop torso). |
-| 81 | Wall Ball Box Over | Wall ball, Box de salto | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/wall-ball-box-over.youtube.txt) | [✅](salida/subidos/EnTikTok/wall-ball-box-over.miniatura.png) | 45.9 s | [wall-ball-box-over.mp4](salida/subidos/EnTikTok/wall-ball-box-over.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/cgjlp8n5HIM) | ⬜ | ✅ | 2026-11-07 | Pelota al pecho con grip IK (hb 1) + prop wallball (wall:false). Salto sobre el cajón (prop box) moviendo la cadera sobre él; aterrizaje con rodillas semiflexionadas. |
+| 71 | Goblet Squat Hold Press | Kettlebell | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/goblet-squat-hold-press.youtube.txt) | [✅](salida/subidos/EnTikTok/goblet-squat-hold-press.miniatura.png) | 51.5 s | [goblet-squat-hold-press.mp4](salida/subidos/EnTikTok/goblet-squat-hold-press.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 10.1 s](salida/subidos/EnYoutube/goblet-squat-hold-press.corto.mp4) | [✅](https://youtu.be/lKfwtSvjmXE) | ✅ | ⚠️ parcial | 2026-11-06 | Sentadilla goblet (kettlebell pegada al pecho) con press-out al frente en el fondo; brazos libres relativos al tronco (ua = -b + 12). |
+| 72 | Scapular Wall Slides | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/scapular-wall-slides.youtube.txt) | [✅](salida/subidos/EnTikTok/scapular-wall-slides.miniatura.png) | 50.7 s | [scapular-wall-slides.mp4](salida/subidos/EnTikTok/scapular-wall-slides.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 8.2 s](salida/subidos/EnYoutube/scapular-wall-slides.corto.mp4) | [✅](https://youtu.be/-tfX1OQVyaI) | ✅ | ✅ | 2026-11-06 | De perfil los brazos van hacia los costados (apuntan a la cámara): el recorrido W → Y se cuenta con la tarjeta "vista de frente" (topview mode front) y ult 0.32/0.72. Pared como prop fijo. |
+| 73 | Spiderman Stretch Rotation | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/spiderman-stretch-rotation.youtube.txt) | [✅](salida/subidos/EnTikTok/spiderman-stretch-rotation.miniatura.png) | 44.6 s | [spiderman-stretch-rotation.mp4](salida/subidos/EnTikTok/spiderman-stretch-rotation.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 13.9 s](salida/subidos/EnYoutube/spiderman-stretch-rotation.corto.mp4) | [✅](https://youtu.be/Kwk8fB8evF4) | ✅ | ✅ | 2026-11-06 | Estocada con rotación: la apertura del pecho no se ve de perfil, se cuenta con tarjeta topview mode front (un brazo al cielo). |
+| 74 | Dead Bug with Band Resistance | Banda elástica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/dead-bug-with-band-resistance.youtube.txt) | [✅](salida/subidos/EnTikTok/dead-bug-with-band-resistance.miniatura.png) | 45.6 s | [dead-bug-with-band-resistance.mp4](salida/subidos/EnTikTok/dead-bug-with-band-resistance.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 12.4 s](salida/subidos/EnYoutube/dead-bug-with-band-resistance.corto.mp4) | [✅](https://youtu.be/f-phCrhbh2I) | ✅ | ✅ | 2026-11-06 |  |
+| 75 | Power Clean | Barra olímpica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/power-clean.youtube.txt) | [✅](salida/subidos/EnTikTok/power-clean.miniatura.png) | 47.9 s | [power-clean.mp4](salida/subidos/EnTikTok/power-clean.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 11.7 s](salida/subidos/EnYoutube/power-clean.corto.mp4) | [✅](https://youtu.be/emIOlqYeQvk) | ✅ | ⚠️ parcial | 2026-11-06 | Barra con blend: manos (bf 0) → rack (bf 1). Variante 'sin apellido' del barbell-power-clean. |
+| 76 | Barbell Squat Clean | Barra olímpica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/barbell-squat-clean.youtube.txt) | [✅](salida/subidos/EnTikTok/barbell-squat-clean.miniatura.png) | 53.7 s | [barbell-squat-clean.mp4](salida/subidos/EnTikTok/barbell-squat-clean.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 12.6 s](salida/subidos/EnYoutube/barbell-squat-clean.corto.mp4) | [✅](https://youtu.be/O2dOfJQVvhI) | ✅ | ✅ | 2026-11-06 | Barra con blend: manos (bf 0) → rack (bf 1). Recepción en sentadilla completa (CATCH) distinta del power clean. |
+| 77 | Barbell Romanian Deadlift | Barra olímpica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/barbell-romanian-deadlift.youtube.txt) | [✅](salida/subidos/EnTikTok/barbell-romanian-deadlift.miniatura.png) | 52.0 s | [barbell-romanian-deadlift.mp4](salida/subidos/EnTikTok/barbell-romanian-deadlift.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 14.7 s](salida/subidos/EnYoutube/barbell-romanian-deadlift.corto.mp4) | [✅](https://youtu.be/SESAGXaV2TU) | ✅ | ✅ | 2026-11-06 | Bisagra de cadera: hip/ankle IK (rodillas casi fijas) y brazos colgando (ua/fa, g 0) para que la barra siga la mano pegada a la pierna. |
+| 78 | Partner Wall Ball Over Bar | Wall ball, Barra olímpica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/partner-wall-ball-over-bar.youtube.txt) | [✅](salida/subidos/EnTikTok/partner-wall-ball-over-bar.miniatura.png) | 52.8 s | [partner-wall-ball-over-bar.mp4](salida/subidos/EnTikTok/partner-wall-ball-over-bar.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 15.6 s](salida/subidos/EnYoutube/partner-wall-ball-over-bar.corto.mp4) | [✅](https://youtu.be/8YeUpC0JkME) | ✅ | ✅ | 2026-11-06 | Pareja espejada (partner x 265) con pase del balón (wallball mirror 265) y barra floorbar centrada en el mismo eje para que la copia espejada de la barra coincida exactamente. |
+| 79 | Barbell Sumo Deadlift High Pull | Barra olímpica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/barbell-sumo-deadlift-high-pull.youtube.txt) | [✅](salida/subidos/EnTikTok/barbell-sumo-deadlift-high-pull.miniatura.png) | 53.7 s | [barbell-sumo-deadlift-high-pull.mp4](salida/subidos/EnTikTok/barbell-sumo-deadlift-high-pull.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 12.6 s](salida/subidos/EnYoutube/barbell-sumo-deadlift-high-pull.corto.mp4) | [✅](https://youtu.be/Whxg74rTC-c) | ✅ | ✅ | 2026-11-06 | Stance ancho con tarjeta stance; barra por grip IK (hx/hy) en despegue/extensión y brazos explícitos (ua 100 / fa -200) en el tirón alto. SETUP con cadera más baja y torso más horizontal para que la barra toque el piso. |
+| 80 | Front Rack Reverse Lunge | Barra olímpica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/barbell-front-rack-reverse-lunge.youtube.txt) | [✅](salida/subidos/EnTikTok/barbell-front-rack-reverse-lunge.miniatura.png) | 48.9 s | [barbell-front-rack-reverse-lunge.mp4](salida/subidos/EnTikTok/barbell-front-rack-reverse-lunge.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 11.4 s](salida/subidos/EnYoutube/barbell-front-rack-reverse-lunge.corto.mp4) | [✅](https://youtu.be/UN8DMC8HBN0) | ✅ | ⚠️ parcial | 2026-11-07 | Igual que zancada pero al revés: el pie de adelante queda fijo (rx 290) y el pie de atrás es la pierna lejana (s2/t2). Barra en rack frontal (prop torso). |
+| 81 | Wall Ball Box Over | Wall ball, Box de salto | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/wall-ball-box-over.youtube.txt) | [✅](salida/subidos/EnTikTok/wall-ball-box-over.miniatura.png) | 45.9 s | [wall-ball-box-over.mp4](salida/subidos/EnTikTok/wall-ball-box-over.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 12.6 s](salida/subidos/EnYoutube/wall-ball-box-over.corto.mp4) | [✅](https://youtu.be/cgjlp8n5HIM) | ⬜ | ✅ | 2026-11-07 | Pelota al pecho con grip IK (hb 1) + prop wallball (wall:false). Salto sobre el cajón (prop box) moviendo la cadera sobre él; aterrizaje con rodillas semiflexionadas. |
 | 82 | Barbell Push Press | Barra olímpica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/barbell-push-press.youtube.txt) | [✅](salida/subidos/EnTikTok/barbell-push-press.miniatura.png) | 53.0 s | [barbell-push-press.mp4](salida/subidos/EnTikTok/barbell-push-press.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 9.3 s](salida/subidos/EnYoutube/barbell-push-press.corto.mp4) | [✅](https://youtu.be/ATRHMrIXTGc) | ✅ | ✅ | 2026-11-07 | Barra en rack frontal (prop torso + blend, bf 1) que pasa a las manos (bf 0) al bloquear. Dip corto con rodillas adelante y tronco recto. |
-| 83 | Couch Stretch | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/couch-stretch.youtube.txt) | [✅](salida/subidos/EnTikTok/couch-stretch.miniatura.png) | 59.3 s | [couch-stretch.mp4](salida/subidos/EnTikTok/couch-stretch.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/YaKkWRDLzMU) | ✅ | ✅ | 2026-11-07 | Rodilla trasera en el piso (shin vertical contra la pared: s2 180 con el tobillo arriba) y pierna delantera resuelta con IK (hip+ankle, pie fijo en (250,-0.5)). La rodilla trasera se mantiene en el piso recalculando t2 por pose. |
-| 84 | Isometric Lunge | Mancuernas | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/isometric-lunge.youtube.txt) | [✅](salida/subidos/EnTikTok/isometric-lunge.miniatura.png) | 53.3 s | [isometric-lunge.mp4](salida/subidos/EnTikTok/isometric-lunge.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/Ad3u-jMm4MI) | ✅ | ⚠️ parcial | 2026-11-07 | Misma geometría de zancada que weighted-lunge (rx 290). La isometría se lee con una oscilación mínima (LUNGE/TENSE en loop). Mancuernas de costado (prop dumbbell near/far). |
-| 85 | Ankle Mobility Drill | Kettlebell | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/kettlebell-ankle-mobility-drill.youtube.txt) | [✅](salida/subidos/EnTikTok/kettlebell-ankle-mobility-drill.miniatura.png) | 55.6 s | [kettlebell-ankle-mobility-drill.mp4](salida/subidos/EnTikTok/kettlebell-ankle-mobility-drill.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/Ef0JDPSbNhg) | ✅ | ⚠️ parcial | 2026-11-07 | Medio-arrodillado: pierna delantera (cercana) resuelta con IK a pie fijo en (250,-0.5); rodilla trasera en el piso recalculando t2 por pose, con la canilla tendida hacia atrás (s2 ~96). Kettlebell estática como referencia de distancia (prop static en x 420). |
-| 86 | Doorway Stretch | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/doorway-chest-stretch.youtube.txt) | [✅](salida/subidos/EnTikTok/doorway-chest-stretch.miniatura.png) | 57.9 s | [doorway-chest-stretch.mp4](salida/subidos/EnTikTok/doorway-chest-stretch.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/_jrDHH3vwII) | ✅ | ⚠️ parcial | 2026-11-07 | Marco de puerta como pared vertical (prop wall en x 250). El antebrazo queda apoyado: la mano se fija con grip IK en (250,-880) y el cuerpo se aleja con rx negativo (el pie acompaña). Errores: codo por encima del hombro (hy más alto) y tronco caído adelante. |
-| 87 | Supine Figure-4 | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/supine-figure-4-stretch.youtube.txt) | [✅](salida/subidos/EnTikTok/supine-figure-4-stretch.miniatura.png) | 58.0 s | [supine-figure-4-stretch.mp4](salida/subidos/EnTikTok/supine-figure-4-stretch.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/DIOKGYNCj5Q) | ⬜ | ✅ | 2026-11-07 | Supino: torso con b -90 y cadera en (0,-22). Pierna cercana (la del 4) con t/s explicitos de cadera para abajo; la pierna lejana se resuelve con IK de cadera al tobillo apoyado sobre la rodilla cercana. Las manos agarran el detras del muslo (objetivo por pose, g/g2). |
-| 88 | Dumbbell Overhead Hold | Mancuernas | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/dumbbell-overhead-hold.youtube.txt) | [✅](salida/subidos/EnTikTok/dumbbell-overhead-hold.miniatura.png) | 55.3 s | [dumbbell-overhead-hold.mp4](salida/subidos/EnTikTok/dumbbell-overhead-hold.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/BBLvdf1evAw) | ✅ | ✅ | 2026-11-07 | Isometría overhead: mismas convenciones de brazos que dumbbell-push-press (rack ua 14/fa 160, bloqueo ua 180/fa 0) con mancuernas de costado (side). Error tipico: codos sin bloquear y lumbar arqueada. |
+| 83 | Couch Stretch | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/couch-stretch.youtube.txt) | [✅](salida/subidos/EnTikTok/couch-stretch.miniatura.png) | 59.3 s | [couch-stretch.mp4](salida/subidos/EnTikTok/couch-stretch.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 9.7 s](salida/subidos/EnYoutube/couch-stretch.corto.mp4) | [✅](https://youtu.be/YaKkWRDLzMU) | ✅ | ✅ | 2026-11-07 | Rodilla trasera en el piso (shin vertical contra la pared: s2 180 con el tobillo arriba) y pierna delantera resuelta con IK (hip+ankle, pie fijo en (250,-0.5)). La rodilla trasera se mantiene en el piso recalculando t2 por pose. |
+| 84 | Isometric Lunge | Mancuernas | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/isometric-lunge.youtube.txt) | [✅](salida/subidos/EnTikTok/isometric-lunge.miniatura.png) | 53.3 s | [isometric-lunge.mp4](salida/subidos/EnTikTok/isometric-lunge.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 10.3 s](salida/subidos/EnYoutube/isometric-lunge.corto.mp4) | [✅](https://youtu.be/Ad3u-jMm4MI) | ✅ | ⚠️ parcial | 2026-11-07 | Misma geometría de zancada que weighted-lunge (rx 290). La isometría se lee con una oscilación mínima (LUNGE/TENSE en loop). Mancuernas de costado (prop dumbbell near/far). |
+| 85 | Ankle Mobility Drill | Kettlebell | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/kettlebell-ankle-mobility-drill.youtube.txt) | [✅](salida/subidos/EnTikTok/kettlebell-ankle-mobility-drill.miniatura.png) | 55.6 s | [kettlebell-ankle-mobility-drill.mp4](salida/subidos/EnTikTok/kettlebell-ankle-mobility-drill.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 9.7 s](salida/subidos/EnYoutube/kettlebell-ankle-mobility-drill.corto.mp4) | [✅](https://youtu.be/Ef0JDPSbNhg) | ✅ | ⚠️ parcial | 2026-11-07 | Medio-arrodillado: pierna delantera (cercana) resuelta con IK a pie fijo en (250,-0.5); rodilla trasera en el piso recalculando t2 por pose, con la canilla tendida hacia atrás (s2 ~96). Kettlebell estática como referencia de distancia (prop static en x 420). |
+| 86 | Doorway Stretch | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/doorway-chest-stretch.youtube.txt) | [✅](salida/subidos/EnTikTok/doorway-chest-stretch.miniatura.png) | 57.9 s | [doorway-chest-stretch.mp4](salida/subidos/EnTikTok/doorway-chest-stretch.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 9.7 s](salida/subidos/EnYoutube/doorway-chest-stretch.corto.mp4) | [✅](https://youtu.be/_jrDHH3vwII) | ✅ | ⚠️ parcial | 2026-11-07 | Marco de puerta como pared vertical (prop wall en x 250). El antebrazo queda apoyado: la mano se fija con grip IK en (250,-880) y el cuerpo se aleja con rx negativo (el pie acompaña). Errores: codo por encima del hombro (hy más alto) y tronco caído adelante. |
+| 87 | Supine Figure-4 | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/supine-figure-4-stretch.youtube.txt) | [✅](salida/subidos/EnTikTok/supine-figure-4-stretch.miniatura.png) | 58.0 s | [supine-figure-4-stretch.mp4](salida/subidos/EnTikTok/supine-figure-4-stretch.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 10.9 s](salida/subidos/EnYoutube/supine-figure-4-stretch.corto.mp4) | [✅](https://youtu.be/DIOKGYNCj5Q) | ⬜ | ✅ | 2026-11-07 | Supino: torso con b -90 y cadera en (0,-22). Pierna cercana (la del 4) con t/s explicitos de cadera para abajo; la pierna lejana se resuelve con IK de cadera al tobillo apoyado sobre la rodilla cercana. Las manos agarran el detras del muslo (objetivo por pose, g/g2). |
+| 88 | Dumbbell Overhead Hold | Mancuernas | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/dumbbell-overhead-hold.youtube.txt) | [✅](salida/subidos/EnTikTok/dumbbell-overhead-hold.miniatura.png) | 55.3 s | [dumbbell-overhead-hold.mp4](salida/subidos/EnTikTok/dumbbell-overhead-hold.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 10.0 s](salida/subidos/EnYoutube/dumbbell-overhead-hold.corto.mp4) | [✅](https://youtu.be/BBLvdf1evAw) | ✅ | ✅ | 2026-11-07 | Isometría overhead: mismas convenciones de brazos que dumbbell-push-press (rack ua 14/fa 160, bloqueo ua 180/fa 0) con mancuernas de costado (side). Error tipico: codos sin bloquear y lumbar arqueada. |
 | 89 | Single-Leg Calf Raise | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/single-leg-calf-raise.youtube.txt) | [✅](salida/subidos/EnTikTok/single-leg-calf-raise.miniatura.png) | 43.6 s | [single-leg-calf-raise.mp4](salida/subidos/EnTikTok/single-leg-calf-raise.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 8.4 s](salida/subidos/EnYoutube/single-leg-calf-raise.corto.mp4) | [✅](https://youtu.be/3xcok2-AEbc) | ✅ | ⚠️ parcial | 2026-11-07 |  |
 | 90 | Tibialis Raise | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/tibialis-raise.youtube.txt) | [✅](salida/subidos/EnTikTok/tibialis-raise.miniatura.png) | 43.3 s | [tibialis-raise.mp4](salida/subidos/EnTikTok/tibialis-raise.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 8.9 s](salida/subidos/EnYoutube/tibialis-raise.corto.mp4) | [✅](https://youtu.be/wlPOU_ygytk) | ⬜ | ⚠️ parcial | 2026-11-07 |  |
-| 91 | Bar Pull Up | Pull-up bar | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/bar-pull-up.youtube.txt) | [✅](salida/subidos/EnTikTok/bar-pull-up.miniatura.png) | 43.3 s | [bar-pull-up.mp4](salida/subidos/EnTikTok/bar-pull-up.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/nj1exWu_CMA) | ✅ | ✅ | 2026-11-07 |  |
-| 92 | Handstand Push-Up | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/bodyweight-handstand-push-up.youtube.txt) | [✅](salida/subidos/EnTikTok/bodyweight-handstand-push-up.miniatura.png) | 43.3 s | [bodyweight-handstand-push-up.mp4](salida/subidos/EnTikTok/bodyweight-handstand-push-up.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/-gWRmi8gaa0) | ✅ | ⚠️ parcial | 2026-11-07 | Primera figura invertida (180°): el pino se arma con b/hd/t/s en 180 y el agarre en el piso (hx/hy), el hip a 612 del piso. |
-| 93 | Plank Hold | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/plank-hold.youtube.txt) | [✅](salida/subidos/EnTikTok/plank-hold.miniatura.png) | 42.8 s | [plank-hold.mp4](salida/subidos/EnTikTok/plank-hold.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/GHYOm2fZKS4) | ✅ | ✅ | 2026-11-07 |  |
+| 91 | Bar Pull Up | Pull-up bar | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/bar-pull-up.youtube.txt) | [✅](salida/subidos/EnTikTok/bar-pull-up.miniatura.png) | 43.3 s | [bar-pull-up.mp4](salida/subidos/EnTikTok/bar-pull-up.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 9.4 s](salida/subidos/EnYoutube/bar-pull-up.corto.mp4) | [✅](https://youtu.be/nj1exWu_CMA) | ✅ | ✅ | 2026-11-07 |  |
+| 92 | Handstand Push-Up | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/bodyweight-handstand-push-up.youtube.txt) | [✅](salida/subidos/EnTikTok/bodyweight-handstand-push-up.miniatura.png) | 43.3 s | [bodyweight-handstand-push-up.mp4](salida/subidos/EnTikTok/bodyweight-handstand-push-up.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 8.6 s](salida/subidos/EnYoutube/bodyweight-handstand-push-up.corto.mp4) | [✅](https://youtu.be/-gWRmi8gaa0) | ✅ | ⚠️ parcial | 2026-11-07 | Primera figura invertida (180°): el pino se arma con b/hd/t/s en 180 y el agarre en el piso (hx/hy), el hip a 612 del piso. |
+| 93 | Plank Hold | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/plank-hold.youtube.txt) | [✅](salida/subidos/EnTikTok/plank-hold.miniatura.png) | 42.8 s | [plank-hold.mp4](salida/subidos/EnTikTok/plank-hold.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 8.3 s](salida/subidos/EnYoutube/plank-hold.corto.mp4) | [✅](https://youtu.be/GHYOm2fZKS4) | ✅ | ✅ | 2026-11-07 |  |
 | 94 | Superman Hold | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/superman-hold.youtube.txt) | [✅](salida/subidos/EnTikTok/superman-hold.miniatura.png) | 48.1 s | [superman-hold.mp4](salida/subidos/EnTikTok/superman-hold.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 9.4 s](salida/subidos/EnYoutube/superman-hold.corto.mp4) | [✅](https://youtu.be/Qv3wjfo5yKo) | ⬜ | ⚠️ parcial | 2026-11-07 | Boca abajo (hip + s/t 90 en el piso, 120 arriba) y brazos en línea con el torso (ua = 180 - b). |
-| 95 | Hollow Hold | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/hollow-hold.youtube.txt) | [✅](salida/subidos/EnTikTok/hollow-hold.miniatura.png) | 47.1 s | [hollow-hold.mp4](salida/subidos/EnTikTok/hollow-hold.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/cLM5Pr0-bgc) | ✅ | ✅ | 2026-11-07 | Poses del hollow copiadas de dynamic-hollow-hold, sin el disco: boca arriba con lumbar pegada y cv + en la banana. |
-| 96 | Band Pull-Apart | Banda elástica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/band-pull-apart.youtube.txt) | [✅](salida/subidos/EnTikTok/band-pull-apart.miniatura.png) | 47.1 s | [band-pull-apart.mp4](salida/subidos/EnTikTok/band-pull-apart.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/i3xY-I07r8Y) | ✅ | ✅ | 2026-11-07 | De frente: brazos al frente a la altura del pecho (ua 70) que se abren a la altura de los hombros (ua 90) + tarjeta topview front. La banda va con hand both desde un ancla fija al frente (sin anilla visible). |
-| 97 | Dynamic Warm-Up | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/dynamic-warm-up.youtube.txt) | [✅](salida/subidos/EnTikTok/dynamic-warm-up.miniatura.png) | 57.1 s | [dynamic-warm-up.mp4](salida/subidos/EnTikTok/dynamic-warm-up.mp4) | ✅ | ⬜ | ✅ | ✅ | ⚠️ desactualizado | [✅](https://youtu.be/DDdHGUAjipE) | ✅ | ✅ | 2026-11-08 | Tres bloques en un video: círculos de brazos con la tarjeta topview front (como arm-circles), sentadilla con {hip,ankle} y rodillas altas alternando (la pierna lejana con t2/s2 + 180). |
+| 95 | Hollow Hold | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/hollow-hold.youtube.txt) | [✅](salida/subidos/EnTikTok/hollow-hold.miniatura.png) | 47.1 s | [hollow-hold.mp4](salida/subidos/EnTikTok/hollow-hold.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 9.4 s](salida/subidos/EnYoutube/hollow-hold.corto.mp4) | [✅](https://youtu.be/cLM5Pr0-bgc) | ✅ | ✅ | 2026-11-07 | Poses del hollow copiadas de dynamic-hollow-hold, sin el disco: boca arriba con lumbar pegada y cv + en la banana. |
+| 96 | Band Pull-Apart | Banda elástica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/band-pull-apart.youtube.txt) | [✅](salida/subidos/EnTikTok/band-pull-apart.miniatura.png) | 47.1 s | [band-pull-apart.mp4](salida/subidos/EnTikTok/band-pull-apart.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 9.4 s](salida/subidos/EnYoutube/band-pull-apart.corto.mp4) | [✅](https://youtu.be/i3xY-I07r8Y) | ✅ | ✅ | 2026-11-07 | De frente: brazos al frente a la altura del pecho (ua 70) que se abren a la altura de los hombros (ua 90) + tarjeta topview front. La banda va con hand both desde un ancla fija al frente (sin anilla visible). |
+| 97 | Dynamic Warm-Up | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/dynamic-warm-up.youtube.txt) | [✅](salida/subidos/EnTikTok/dynamic-warm-up.miniatura.png) | 57.1 s | [dynamic-warm-up.mp4](salida/subidos/EnTikTok/dynamic-warm-up.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 8.5 s](salida/subidos/EnYoutube/dynamic-warm-up.corto.mp4) | [✅](https://youtu.be/DDdHGUAjipE) | ✅ | ✅ | 2026-11-08 | Tres bloques en un video: círculos de brazos con la tarjeta topview front (como arm-circles), sentadilla con {hip,ankle} y rodillas altas alternando (la pierna lejana con t2/s2 + 180). |
 | 98 | 4-6 Breathing | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/4-6-breathing.youtube.txt) | [✅](salida/subidos/EnTikTok/4-6-breathing.miniatura.png) | 47.5 s | [4-6-breathing.mp4](salida/subidos/EnTikTok/4-6-breathing.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 12.8 s](salida/subidos/EnYoutube/4-6-breathing.corto.mp4) | [✅](https://youtu.be/bJYnB3PtLtU) | ✅ | ⚠️ parcial | 2026-10-21 | Boca arriba con la mano en la panza (g 1 a hx/hy): la mano sube y baja con el aire y el pecho apenas se abre (b -84 / -94). |
 | 99 | Band Pass-Through | Banda elástica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/band-pass-through.youtube.txt) | [✅](salida/subidos/EnTikTok/band-pass-through.miniatura.png) | 43.8 s | [band-pass-through.mp4](salida/subidos/EnTikTok/band-pass-through.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 9.8 s](salida/subidos/EnYoutube/band-pass-through.corto.mp4) | [✅](https://youtu.be/GvZNyZRaIvA) | ✅ | ✅ | 2026-10-21 | De costado: los brazos trazan el arco adelante→arriba→atrás (ua 96→176→262). La banda va anclada arriba-detrás de la cabeza, a los dos manos. |
 | 100 | Dead Bug Hold with Dumbbell | Mancuernas | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/subidos/EnTikTok/dead-bug-hold-with-dumbbell.youtube.txt) | [✅](salida/subidos/EnTikTok/dead-bug-hold-with-dumbbell.miniatura.png) | 47.1 s | [dead-bug-hold-with-dumbbell.mp4](salida/subidos/EnTikTok/dead-bug-hold-with-dumbbell.mp4) | ✅ | ⬜ | ✅ | ✅ | [✅ 10.4 s](salida/subidos/EnYoutube/dead-bug-hold-with-dumbbell.corto.mp4) | [✅](https://youtu.be/UHU5PpEitio) | ✅ | ✅ | 2026-10-21 | Supino boca arriba: brazos rectos hacia el techo (ua 180) con la mancuerna en la mano cercana; rodillas a 90° por IK (ankle a la derecha y arriba del hip); la pierna estirada va al piso. |
@@ -162,18 +162,18 @@ Subido = el .mp4 está en `salida/subidos/` (se mueve a mano después de publica
 | 147 | Quadruped Rotation | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/quadruped-thoracic-rotation.youtube.txt) | [✅](salida/quadruped-thoracic-rotation.miniatura.png) | 44.9 s | [quadruped-thoracic-rotation.mp4](salida/quadruped-thoracic-rotation.mp4) | ✅ | ⬜ | ⬜ | 📝 borrador | [✅ 11.2 s](salida/subidos/EnYoutube/quadruped-thoracic-rotation.corto.mp4) | [✅](https://youtu.be/BtSvRnPSlyQ) | ✅ | ⚠️ parcial | 2026-10-23 |  |
 | 148 | Sandbag Carry | Sandbag | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/sandbag-carry.youtube.txt) | [✅](salida/sandbag-carry.miniatura.png) | 50.6 s | [sandbag-carry.mp4](salida/sandbag-carry.mp4) | ✅ | ⬜ | ⬜ | ⬜ | [✅ 8.7 s](salida/subidos/EnYoutube/sandbag-carry.corto.mp4) | [✅](https://youtu.be/__Ujy19CiG0) | ✅ | ⚠️ parcial | 2026-11-04 |  |
 | 149 | Single-Leg Wall Sit | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/single-leg-wall-sit.youtube.txt) | [✅](salida/single-leg-wall-sit.miniatura.png) | 45.8 s | [single-leg-wall-sit.mp4](salida/single-leg-wall-sit.mp4) | ✅ | ⬜ | ⬜ | 📝 borrador | [✅ 13.8 s](salida/subidos/EnYoutube/single-leg-wall-sit.corto.mp4) | [✅](https://youtu.be/7kR6hAQPSGg) | ✅ | ⚠️ parcial | 2026-10-23 |  |
-| 150 | Supinated Band Pull-Apart | Banda elástica | ✅ | ✅ | ✅ | ✅ | ⬜ | [✅](salida/supinated-band-pull-apart.youtube.txt) | [✅](salida/supinated-band-pull-apart.miniatura.png) | — | — | — | ⬜ | ⬜ | ⬜ | [✅ 9.4 s](salida/subidos/EnYoutube/supinated-band-pull-apart.corto.mp4) | [✅](https://youtu.be/t3RE6maZbvo) | ⬜ | ⚠️ parcial | 2026-10-28 |  |
+| 150 | Supinated Band Pull-Apart | Banda elástica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/supinated-band-pull-apart.youtube.txt) | [✅](salida/supinated-band-pull-apart.miniatura.png) | 46.2 s | [supinated-band-pull-apart.mp4](salida/supinated-band-pull-apart.mp4) | ✅ | ⬜ | ⬜ | ⬜ | [✅ 9.4 s](salida/subidos/EnYoutube/supinated-band-pull-apart.corto.mp4) | [✅](https://youtu.be/t3RE6maZbvo) | ⬜ | ⚠️ parcial | 2026-11-29 | Versión larga de 7 escenas (antes solo había la ficha del corto). Palmas arriba = agarre supinado; el giro de palmas no se ve de perfil, se cuenta con topview front. |
 | 151 | Towel Isometric Curl | Toalla | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/towel-isometric-curl.youtube.txt) | [✅](salida/towel-isometric-curl.miniatura.png) | 44.7 s | [towel-isometric-curl.mp4](salida/towel-isometric-curl.mp4) | ✅ | ⬜ | ⬜ | 📝 borrador | [✅ 8.1 s](salida/subidos/EnYoutube/towel-isometric-curl.corto.mp4) | [✅](https://youtu.be/sSkgDiw0Fb0) | ⬜ | ⚠️ parcial | 2026-10-23 |  |
 | 152 | World's Greatest Stretch | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/world-s-greatest-stretch.youtube.txt) | [✅](salida/world-s-greatest-stretch.miniatura.png) | 44.8 s | [world-s-greatest-stretch.mp4](salida/world-s-greatest-stretch.mp4) | ✅ | ⬜ | ⬜ | 📝 borrador | [✅ 9.5 s](salida/subidos/EnYoutube/world-s-greatest-stretch.corto.mp4) | [✅](https://youtu.be/8Fp1PXkjlkk) | ⬜ | ⚠️ parcial | 2026-10-23 |  |
 | 153 | Bodyweight Push Up | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/bodyweight-push-up.youtube.txt) | [✅](salida/bodyweight-push-up.miniatura.png) | 44.4 s | [bodyweight-push-up.mp4](salida/bodyweight-push-up.mp4) | ✅ | ⬜ | ⬜ | 📝 borrador | [✅ 9.9 s](salida/subidos/EnYoutube/bodyweight-push-up.corto.mp4) | [✅](https://youtu.be/U1-iqVD7yyU) | ✅ | ⚠️ parcial | 2026-10-23 |  |
 | 154 | Plank Shoulder Taps | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/plank-shoulder-taps.youtube.txt) | [✅](salida/plank-shoulder-taps.miniatura.png) | 43.9 s | [plank-shoulder-taps.mp4](salida/plank-shoulder-taps.mp4) | ✅ | ⬜ | ⬜ | 📝 borrador | [✅ 8.7 s](salida/subidos/EnYoutube/plank-shoulder-taps.corto.mp4) | [✅](https://youtu.be/PGMgyTeq_vY) | ✅ | ⚠️ parcial | 2026-10-23 |  |
 | 155 | Side Plank | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/side-plank.youtube.txt) | [✅](salida/side-plank.miniatura.png) | 43.8 s | [side-plank.mp4](salida/side-plank.mp4) | ✅ | ⬜ | ⬜ | 📝 borrador | [✅ 8.7 s](salida/subidos/EnYoutube/side-plank.corto.mp4) | [✅](https://youtu.be/zXixhinzTXA) | ✅ | ⚠️ parcial | 2026-10-24 |  |
 | 156 | Hanging Knees to Elbows | Pull-up bar | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/hanging-knees-to-elbows.youtube.txt) | [✅](salida/hanging-knees-to-elbows.miniatura.png) | 44.0 s | [hanging-knees-to-elbows.mp4](salida/hanging-knees-to-elbows.mp4) | ✅ | ⬜ | ⬜ | 📝 borrador | [✅ 8.7 s](salida/subidos/EnYoutube/hanging-knees-to-elbows.corto.mp4) | [✅](https://youtu.be/knTH0EVFd1w) | ✅ | ⚠️ parcial | 2026-10-26 |  |
-| 157 | Alternating Heel Touches | Ninguno | ✅ | ✅ | ✅ | ✅ | ⬜ | [✅](salida/alternating-heel-touches.youtube.txt) | [✅](salida/alternating-heel-touches.miniatura.png) | — | — | — | ⬜ | ⬜ | ⬜ | [✅ 9.4 s](salida/subidos/EnYoutube/alternating-heel-touches.corto.mp4) | [✅](https://youtu.be/5KlbrVTxNTA) | ✅ | ⚠️ parcial | 2026-10-28 |  |
+| 157 | Alternating Heel Touches | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/alternating-heel-touches.youtube.txt) | [✅](salida/alternating-heel-touches.miniatura.png) | 44.9 s | [alternating-heel-touches.mp4](salida/alternating-heel-touches.mp4) | ✅ | ⬜ | ⬜ | ⬜ | [✅ 9.4 s](salida/subidos/EnYoutube/alternating-heel-touches.corto.mp4) | [✅](https://youtu.be/5KlbrVTxNTA) | ✅ | ⚠️ parcial | 2026-11-29 | Versión larga de 7 escenas (antes solo la ficha del corto). Acostado: pose LYING nueva con hombros apoyados; la mano alterna hacia el talón. |
 | 158 | Bodyweight Glute Bridge | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/bodyweight-glute-bridge.youtube.txt) | [✅](salida/bodyweight-glute-bridge.miniatura.png) | 44.2 s | [bodyweight-glute-bridge.mp4](salida/bodyweight-glute-bridge.mp4) | ✅ | ⬜ | ⬜ | 📝 borrador | [✅ 8.7 s](salida/subidos/EnYoutube/bodyweight-glute-bridge.corto.mp4) | [✅](https://youtu.be/zPy-10qtNnE) | ✅ | ⚠️ parcial | 2026-10-26 |  |
 | 159 | Mountain Climbers | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/mountain-climbers.youtube.txt) | [✅](salida/mountain-climbers.miniatura.png) | 44.3 s | [mountain-climbers.mp4](salida/mountain-climbers.mp4) | ✅ | ⬜ | ⬜ | 📝 borrador | [✅ 8.7 s](salida/subidos/EnYoutube/mountain-climbers.corto.mp4) | [✅](https://youtu.be/bkLDgMAvRfU) | ✅ | ⚠️ parcial | 2026-10-26 |  |
 | 160 | Kettlebell Front Squat | Kettlebell | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/kettlebell-front-squat.youtube.txt) | [✅](salida/kettlebell-front-squat.miniatura.png) | 44.4 s | [kettlebell-front-squat.mp4](salida/kettlebell-front-squat.mp4) | ✅ | ⬜ | ⬜ | 📝 borrador | [✅ 9.0 s](salida/subidos/EnYoutube/kettlebell-front-squat.corto.mp4) | [✅](https://youtu.be/sjmKjdK-TW0) | ✅ | ⚠️ parcial | 2026-10-26 |  |
-| 161 | 90/90 Hip Internal Rotation Lift-Off | Ninguno | ✅ | ✅ | ✅ | ✅ | ⬜ | [✅](salida/90-90-hip-internal-rotation-lift-off.youtube.txt) | [✅](salida/90-90-hip-internal-rotation-lift-off.miniatura.png) | — | — | — | ⬜ | ⬜ | ⬜ | [✅ 8.0 s](salida/subidos/EnYoutube/90-90-hip-internal-rotation-lift-off.corto.mp4) | [✅](https://youtu.be/nkalPsz40FY) | ✅ | ⚠️ parcial | 2026-10-28 |  |
+| 161 | 90/90 Hip Internal Rotation Lift-Off | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/90-90-hip-internal-rotation-lift-off.youtube.txt) | [✅](salida/90-90-hip-internal-rotation-lift-off.miniatura.png) | 46.2 s | [90-90-hip-internal-rotation-lift-off.mp4](salida/90-90-hip-internal-rotation-lift-off.mp4) | ✅ | ⬜ | ⬜ | ⬜ | [✅ 8.0 s](salida/subidos/EnYoutube/90-90-hip-internal-rotation-lift-off.corto.mp4) | [✅](https://youtu.be/nkalPsz40FY) | ✅ | ⚠️ parcial | 2026-11-29 | Versión larga de 7 escenas (antes solo la ficha del corto). Se ajustó la altura de la espinilla elevada (LIFT/HOLD) para que se note; la rotación interna se cuenta con topview 9090. |
 | 162 | Barbell Bent Over Row | Barra olímpica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/barbell-bent-over-row.youtube.txt) | [✅](salida/barbell-bent-over-row.miniatura.png) | 43.9 s | [barbell-bent-over-row.mp4](salida/barbell-bent-over-row.mp4) | ✅ | ⬜ | ⬜ | 📝 borrador | [✅ 8.1 s](salida/subidos/EnYoutube/barbell-bent-over-row.corto.mp4) | [✅](https://youtu.be/gfyD240IyDo) | ✅ | ⚠️ parcial | 2026-10-26 |  |
 | 163 | Bodyweight Hollow Body Hold | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/bodyweight-hollow-body-hold.youtube.txt) | [✅](salida/bodyweight-hollow-body-hold.miniatura.png) | 44.4 s | [bodyweight-hollow-body-hold.mp4](salida/bodyweight-hollow-body-hold.mp4) | ✅ | ⬜ | ⬜ | 📝 borrador | [✅ 8.7 s](salida/subidos/EnYoutube/bodyweight-hollow-body-hold.corto.mp4) | [✅](https://youtu.be/dJ4soxphRhc) | ✅ | ⚠️ parcial | 2026-10-26 |  |
 | 164 | High Pull + External Rotation | Disco | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/high-pull-external-rotation.youtube.txt) | [✅](salida/high-pull-external-rotation.miniatura.png) | 46.8 s | [high-pull-external-rotation.mp4](salida/high-pull-external-rotation.mp4) | ✅ | ⬜ | ⬜ | 📝 borrador | [✅ 9.5 s](salida/subidos/EnYoutube/high-pull-external-rotation.corto.mp4) | [✅](https://youtu.be/_-ZKHpLyVH8) | ✅ | ⚠️ parcial | 2026-10-26 |  |
@@ -182,18 +182,18 @@ Subido = el .mp4 está en `salida/subidos/` (se mueve a mano después de publica
 | 167 | Single-Arm Dumbbell Push Press | Mancuernas | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/single-arm-dumbbell-push-press.youtube.txt) | [✅](salida/single-arm-dumbbell-push-press.miniatura.png) | 43.8 s | [single-arm-dumbbell-push-press.mp4](salida/single-arm-dumbbell-push-press.mp4) | ✅ | ⬜ | ⬜ | 📝 borrador | [✅ 8.3 s](salida/subidos/EnYoutube/single-arm-dumbbell-push-press.corto.mp4) | [✅](https://youtu.be/9R02wIh3oEI) | ✅ | ⚠️ parcial | 2026-10-26 |  |
 | 168 | Single-Leg Dumbbell Romanian Deadlift | Mancuernas | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/single-leg-dumbbell-romanian-deadlift.youtube.txt) | [✅](salida/single-leg-dumbbell-romanian-deadlift.miniatura.png) | 50.4 s | [single-leg-dumbbell-romanian-deadlift.mp4](salida/single-leg-dumbbell-romanian-deadlift.mp4) | ✅ | ⬜ | ⬜ | 📝 borrador | [✅ 12.0 s](salida/subidos/EnYoutube/single-leg-dumbbell-romanian-deadlift.corto.mp4) | [✅](https://youtu.be/FEKVJoVjFrA) | ✅ | ⚠️ parcial | 2026-10-26 | Bisagra con hip/ankle IK de la pierna de apoyo; la pierna libre va con t2/s2 fijos (extendida atrás) y la mancuerna cuelga de la mano cercana. |
 | 169 | Toe Touch Crunch | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/toe-touch-crunch.youtube.txt) | [✅](salida/toe-touch-crunch.miniatura.png) | 45.5 s | [toe-touch-crunch.mp4](salida/toe-touch-crunch.mp4) | ✅ | ⬜ | ⬜ | 📝 borrador | [✅ 10.8 s](salida/subidos/EnYoutube/toe-touch-crunch.corto.mp4) | [✅](https://youtu.be/D5CGLHyCYvA) | ⬜ | ⚠️ parcial | 2026-10-26 | Misma convención supina que `toe-touch-sit-up`: hip [0,-12], piernas verticales con t/s 180 y las manos con grip (g 1) al objetivo de los pies. |
-| 170 | Wall Shoulder External Rotation | Ninguno | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/wall-shoulder-external-rotation.youtube.txt) | [✅](salida/wall-shoulder-external-rotation.miniatura.png) | — | — | — | ⬜ | ⬜ | ⬜ | [✅ 9.4 s](salida/subidos/EnYoutube/wall-shoulder-external-rotation.corto.mp4) | [✅](https://youtu.be/OUz45G6PwiE) | ⬜ | ⚠️ parcial | — |  |
+| 170 | Wall Shoulder External Rotation | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/wall-shoulder-external-rotation.youtube.txt) | [✅](salida/wall-shoulder-external-rotation.miniatura.png) | 45.9 s | [wall-shoulder-external-rotation.mp4](salida/wall-shoulder-external-rotation.mp4) | ✅ | ⬜ | ⬜ | ⬜ | [✅ 9.4 s](salida/subidos/EnYoutube/wall-shoulder-external-rotation.corto.mp4) | [✅](https://youtu.be/OUz45G6PwiE) | ⬜ | ⚠️ parcial | 2026-11-29 | Versión larga de 7 escenas (antes solo la ficha del corto). Pared como prop fijo, rotación del antebrazo con ua/fa. |
 | 171 | Ab Wheel Kneeling Rollout | Rueda abdominal | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/ab-wheel-kneeling-rollout.youtube.txt) | [✅](salida/ab-wheel-kneeling-rollout.miniatura.png) | 45.5 s | [ab-wheel-kneeling-rollout.mp4](salida/ab-wheel-kneeling-rollout.mp4) | ✅ | ⬜ | ⬜ | ⬜ plan | [✅ 12.6 s](salida/subidos/EnYoutube/ab-wheel-kneeling-rollout.corto.mp4) | [✅](https://youtu.be/Wz1wJz79AMY) | ✅ | ⚠️ parcial | 2026-10-26 | La rueda es un `plate` con `hand: "near"` (r 52): el centro de la rueda queda en la mano y el borde toca el piso. Rodillas apoyadas con t/s calculados (cadera sola) y las dos manos con grip al mismo punto. |
 | 172 | Alternating Kettlebell Clean and Press | Kettlebell | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/alternating-kettlebell-clean-and-press.youtube.txt) | [✅](salida/alternating-kettlebell-clean-and-press.miniatura.png) | 51.8 s | [alternating-kettlebell-clean-and-press.mp4](salida/alternating-kettlebell-clean-and-press.mp4) | ✅ | ⬜ | ⬜ | ⬜ plan | [✅ 12.3 s](salida/subidos/EnYoutube/alternating-kettlebell-clean-and-press.corto.mp4) | [✅](https://youtu.be/794o0fw7cKo) | ✅ | ⚠️ parcial | 2026-10-26 | Una sola kettlebell con `swing: true`: la pesa sigue la línea hombro-mano (en el piso queda apoyada en la bisagra y arriba pasa por encima de la mano). El brazo lejano cuelga con `g2 0`. |
 | 173 | Alternating Kettlebell Row | Kettlebell | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/alternating-kettlebell-row.youtube.txt) | [✅](salida/alternating-kettlebell-row.miniatura.png) | 45.2 s | [alternating-kettlebell-row.mp4](salida/alternating-kettlebell-row.mp4) | ✅ | ⬜ | ⬜ | ⬜ plan | [✅ 10.8 s](salida/subidos/EnYoutube/alternating-kettlebell-row.corto.mp4) | [✅](https://youtu.be/Fy6wxkRgTRo) | ✅ | ⚠️ parcial | 2026-10-26 | Base de `barbell-bent-over-row` (bisagra con hip/ankle) con la kettlebell de la mano cercana y el brazo lejano colgando (`g2 0`). En la bisagra la pesa apoya en el piso (centro 136 px bajo la mano). |
-| 174 | Alternating Spiderman Stretch | Ninguno | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | [✅](salida/alternating-spiderman-stretch.youtube.txt) | [✅](salida/alternating-spiderman-stretch.miniatura.png) | — | — | — | ⬜ | ⬜ | ⬜ | [✅ 9.8 s](salida/subidos/EnYoutube/alternating-spiderman-stretch.corto.mp4) | [✅](https://youtu.be/vjSg5_55XLo) | ✅ | ⚠️ parcial | — |  |
+| 174 | Alternating Spiderman Stretch | Ninguno | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/alternating-spiderman-stretch.youtube.txt) | [✅](salida/alternating-spiderman-stretch.miniatura.png) | 44.6 s | [alternating-spiderman-stretch.mp4](salida/alternating-spiderman-stretch.mp4) | ✅ | ⬜ | ⬜ | ⬜ | [✅ 9.8 s](salida/subidos/EnYoutube/alternating-spiderman-stretch.corto.mp4) | [✅](https://youtu.be/vjSg5_55XLo) | ✅ | ⚠️ parcial | 2026-11-29 | Versión larga de 7 escenas (antes solo la ficha del corto). Poses rehechas con la plancha de mountain-climbers (el pie atravesaba el piso); el cambio de pierna alterna cuál pie va adelante. |
 | 175 | American Kettlebell Swing | Kettlebell | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/american-kettlebell-swing.youtube.txt) | [✅](salida/american-kettlebell-swing.miniatura.png) | 45.6 s | [american-kettlebell-swing.mp4](salida/american-kettlebell-swing.mp4) | ✅ | ⬜ | ⬜ | ⬜ plan | [✅ 8.8 s](salida/subidos/EnYoutube/american-kettlebell-swing.corto.mp4) | [✅](https://youtu.be/IAhu0WpdDKY) | ✅ | ⚠️ parcial | 2026-10-26 | Misma geometría que kettlebell-swing (rig chico 0.68, swing:true) pero el tope es OH (ua 184) y el error es quedar corto en la altura de los ojos o doblar los codos. |
 | 176 | Band Alternating Pass-Through | Banda elástica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/band-alternating-pass-through.youtube.txt) | [✅](salida/band-alternating-pass-through.miniatura.png) | 44.1 s | [band-alternating-pass-through.mp4](salida/band-alternating-pass-through.mp4) | ✅ | ⬜ | ⬜ | ⬜ plan | [✅ 9.0 s](salida/subidos/EnYoutube/band-alternating-pass-through.corto.mp4) | [✅](https://youtu.be/-3Eaphlb9Bk) | ✅ | ⚠️ parcial | 2026-10-26 | El prop dibuja la banda del ancla a la mano cercana, así que la pasada se muestra con un brazo (el lejano queda al costado) y la alternancia se cuenta en la VO. |
 | 177 | Band Row | Banda elástica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/band-row.youtube.txt) | [✅](salida/band-row.miniatura.png) | 42.9 s | [band-row.mp4](salida/band-row.mp4) | ✅ | ⬜ | ⬜ | ⬜ plan | [✅ 8.8 s](salida/subidos/EnYoutube/band-row.corto.mp4) | [✅](https://youtu.be/UphbuYr8v_k) | ✅ | ⚠️ parcial | 2026-10-26 | Bisagra de barbell-bent-over-row (hip+ankle) sin barra: la mano se ubica con g 1 + hx/hy y la banda va del ancla frontal a las dos manos. |
 | 178 | Band Scapular Retraction Row | Banda elástica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/band-scapular-retraction-row.youtube.txt) | [✅](salida/band-scapular-retraction-row.miniatura.png) | 44.6 s | [band-scapular-retraction-row.mp4](salida/band-scapular-retraction-row.mp4) | ✅ | ⬜ | ⬜ | ⬜ plan | [✅ 8.9 s](salida/subidos/EnYoutube/band-scapular-retraction-row.corto.mp4) | [✅](https://youtu.be/H_zr6KI-oTY) | ✅ | ⚠️ parcial | 2026-10-26 | El recorrido es chico (hx 120→40 y cv 10→-6): sirve abrir el pecho para que se lea el retraer escapular; el error es doblar los codos. |
-| 179 | Banded Ankle Dorsiflexion Stretch | Banda elástica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/banded-ankle-dorsiflexion-stretch.youtube.txt) | [✅](salida/banded-ankle-dorsiflexion-stretch.miniatura.png) | 52.1 s | [banded-ankle-dorsiflexion-stretch.mp4](salida/banded-ankle-dorsiflexion-stretch.mp4) | ✅ | ⬜ | ⬜ | ⬜ plan | ⚠️ desactualizado | [✅](https://youtu.be/8xGFHtN6Q7U) | ✅ | ⚠️ parcial | 2026-11-06 | Con banda baja anclada al suelo alrededor del tobillo (prop band hand ankle); talón apoyado y rodilla que avanza sobre los dedos. |
+| 179 | Banded Ankle Dorsiflexion Stretch | Banda elástica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/banded-ankle-dorsiflexion-stretch.youtube.txt) | [✅](salida/banded-ankle-dorsiflexion-stretch.miniatura.png) | 52.1 s | [banded-ankle-dorsiflexion-stretch.mp4](salida/banded-ankle-dorsiflexion-stretch.mp4) | ✅ | ⬜ | ⬜ | ⬜ plan | [✅ 10.0 s](salida/subidos/EnYoutube/banded-ankle-dorsiflexion-stretch.corto.mp4) | [✅](https://youtu.be/8xGFHtN6Q7U) | ✅ | ⚠️ parcial | 2026-11-06 | Con banda baja anclada al suelo alrededor del tobillo (prop band hand ankle); talón apoyado y rodilla que avanza sobre los dedos. |
 | 180 | Banded Lat Pulldown | Banda elástica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/banded-lat-pulldown.youtube.txt) | [✅](salida/banded-lat-pulldown.miniatura.png) | 43.1 s | [banded-lat-pulldown.mp4](salida/banded-lat-pulldown.mp4) | ✅ | ⬜ | ⬜ | ⬜ plan | [✅ 8.9 s](salida/subidos/EnYoutube/banded-lat-pulldown.corto.mp4) | [✅](https://youtu.be/ijWUDWYE8L0) | ✅ | ⚠️ parcial | 2026-10-26 | Banda anclada arriba (post 1400) y manos con ua/fa: UP brazos extendidos sobre la cabeza, DOWN codos abajo con las manos al pecho (ua 120 / fa 140). |
-| 181 | Banded Prone Leg Curl | Banda elástica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/banded-prone-leg-curl.youtube.txt) | [✅](salida/banded-prone-leg-curl.miniatura.png) | 51.1 s | [banded-prone-leg-curl.mp4](salida/banded-prone-leg-curl.mp4) | ✅ | ⬜ | ⬜ | ⬜ plan | ⚠️ desactualizado | [✅](https://youtu.be/L2_wFqip_g0) | ✅ | ⚠️ parcial | 2026-11-06 | Prono en el piso con banda al tobillo cerca (prop band hand ankle). El ancla va baja detrás de los pies, a la izquierda; el cuerpo se ubica con hip [100,-20] para dejar visible el ancla. Muslo y cadera pegados al piso; solo flexiona la rodilla. |
+| 181 | Banded Prone Leg Curl | Banda elástica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/banded-prone-leg-curl.youtube.txt) | [✅](salida/banded-prone-leg-curl.miniatura.png) | 51.1 s | [banded-prone-leg-curl.mp4](salida/banded-prone-leg-curl.mp4) | ✅ | ⬜ | ⬜ | ⬜ plan | [✅ 8.6 s](salida/subidos/EnYoutube/banded-prone-leg-curl.corto.mp4) | [✅](https://youtu.be/L2_wFqip_g0) | ✅ | ⚠️ parcial | 2026-11-06 | Prono en el piso con banda al tobillo cerca (prop band hand ankle). El ancla va baja detrás de los pies, a la izquierda; el cuerpo se ubica con hip [100,-20] para dejar visible el ancla. Muslo y cadera pegados al piso; solo flexiona la rodilla. |
 | 182 | Barbell Low Hang Power Clean | Barra olímpica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/barbell-low-hang-power-clean.youtube.txt) | [✅](salida/barbell-low-hang-power-clean.miniatura.png) | 43.8 s | [barbell-low-hang-power-clean.mp4](salida/barbell-low-hang-power-clean.mp4) | ✅ | ⬜ | ⬜ | ⬜ plan | [✅ 8.5 s](salida/subidos/EnYoutube/barbell-low-hang-power-clean.corto.mp4) | [✅](https://youtu.be/ng3uSlzBDaw) | ✅ | ⚠️ parcial | 2026-10-28 | Copia de barbell-hang-power-clean (rig 0.66, barbell con torso/blend) con el hang más bajo: LOW_HANG hy -180 y b 45; la recepción es RACK sin sentadilla. |
 | 183 | Barbell Shrug | Barra olímpica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/barbell-shrug.youtube.txt) | [✅](salida/barbell-shrug.miniatura.png) | 51.2 s | [barbell-shrug.mp4](salida/barbell-shrug.mp4) | ✅ | ⬜ | ⬜ | ⬜ plan | [✅ 10.3 s](salida/subidos/EnYoutube/barbell-shrug.corto.mp4) | [✅](https://youtu.be/FGll7P0OZnA) | ✅ | ⚠️ parcial | 2026-10-27 | Los hombros no suben en el rig: el encogimiento se muestra acortando el brazo libre (al 0.82) + flecha y label. |
 | 184 | Barbell Stiff-Leg Deadlift | Barra olímpica | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/barbell-stiff-leg-deadlift.youtube.txt) | [✅](salida/barbell-stiff-leg-deadlift.miniatura.png) | 43.5 s | [barbell-stiff-leg-deadlift.mp4](salida/barbell-stiff-leg-deadlift.mp4) | ✅ | ⬜ | ⬜ | ⬜ plan | [✅ 12.0 s](salida/subidos/EnYoutube/barbell-stiff-leg-deadlift.corto.mp4) | [✅](https://youtu.be/Crln6_n_0XA) | ✅ | ⚠️ parcial | 2026-10-28 | Misma receta que barbell-romanian-deadlift pero con las rodillas más extendidas: BOTTOM hip [-260,-380] (460 px del tobillo, casi estiradas) y b 68. |
@@ -363,7 +363,7 @@ Implemento distinto de "Ninguno": el personaje todavía no lo tiene; hay que agr
 ## Plan: nombre en inglés en los videos ya renderizados
 
 Los videos de `salida/` (no los subidos) se re-renderizan para que el nombre lo diga la voz en inglés.
-Hechos: **380** · Pendientes: **3** en 1 lotes. Próximo lote: `node plantilla/revoz-en.mjs --lotes=1`.
+Hechos: **398** · Pendientes: **3** en 1 lotes. Próximo lote: `node plantilla/revoz-en.mjs --lotes=1`.
 El archivo conserva su nombre (los `OC_` siguen siendo `OC_`).
 
 - **Lote 1:** burpee-to-bar, cross-body-mountain-climbers, db-lateral-step-over
@@ -422,7 +422,7 @@ Ejercicios del dataset externo (exercises-dataset, 1324 ejercicios) que no está
 `node plantilla/dataset-import.mjs`; los que ya tenemos con otro nombre van en `ejercicios/dataset-equivalencias.csv`).
 Notas: lote, formato (máquina 90–150 s · corto 40–52 s) y el ejercicio nuestro más parecido (pista, no equivalencia).
 
-**Renderizados:** 174 / 1224 · **Fichas:** 175 · **Descripción YouTube:** 175 · **Subidos:** 0 · **Cortos:** 0 · **Próximo:** D176 · Cable Reverse-grip Pushdown · **Props sin dibujar:** 11 (handbike, trapbar, ezbar, dipbars, bosu, abwheel, battlerope, foamroller, sledgehammer, tire, strap)
+**Renderizados:** 187 / 1222 · **Fichas:** 187 · **Descripción YouTube:** 187 · **Subidos:** 0 · **Cortos:** 0 · **Próximo:** D188 · Cable Seated Shoulder Internal Rotation · **Props sin dibujar:** 11 (handbike, trapbar, ezbar, dipbars, bosu, abwheel, battlerope, foamroller, sledgehammer, tire, strap)
 
 | # | Ejercicio | Implemento | Ficha | Voz | Composición | Check | Render | YouTube | Miniatura | Duración | Archivo | Nombre EN | Revisado | Subido | TikTok | Corto | Corto subido | Corto miniatura | Corto vinculado | Fecha render | Notas |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -600,1053 +600,1051 @@ Notas: lote, formato (máquina 90–150 s · corto 40–52 s) y el ejercicio nue
 | D172 | Cable Reverse Grip Triceps Pushdown (Sz-bar) (With Arm Blaster) | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-reverse-grip-triceps-pushdown-sz-bar-with-arm-blaster.youtube.txt) | [✅](salida/cable-reverse-grip-triceps-pushdown-sz-bar-with-arm-blaster.miniatura.png) | 109.3 s | [cable-reverse-grip-triceps-pushdown-sz-bar-with-arm-blaster.mp4](salida/cable-reverse-grip-triceps-pushdown-sz-bar-with-arm-blaster.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-28 |  |
 | D173 | Cable Reverse One Arm Curl | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-reverse-one-arm-curl.youtube.txt) | [✅](salida/cable-reverse-one-arm-curl.miniatura.png) | 117.3 s | [cable-reverse-one-arm-curl.mp4](salida/cable-reverse-one-arm-curl.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-28 |  |
 | D174 | Cable Reverse Preacher Curl | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-reverse-preacher-curl.youtube.txt) | [✅](salida/cable-reverse-preacher-curl.miniatura.png) | 125.7 s | [cable-reverse-preacher-curl.mp4](salida/cable-reverse-preacher-curl.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-28 |  |
-| D175 | Cable Reverse Wrist Curl | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ⬜ | [✅](salida/cable-reverse-wrist-curl.youtube.txt) | [✅](salida/cable-reverse-wrist-curl.miniatura.png) | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — |  |
-| D176 | Cable Reverse-grip Pushdown | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D20 · formato máquina |
-| D177 | Cable Rope Extension Incline Bench Row | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D20 · formato máquina |
-| D178 | Cable Rope Hammer Preacher Curl | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D21 · formato máquina |
-| D179 | Cable Rope High Pulley Overhead Tricep Extension | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D21 · formato máquina |
-| D180 | Cable Rope Incline Tricep Extension | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D21 · formato máquina |
-| D181 | Cable Rope Lying on Floor Tricep Extension | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D21 · formato máquina |
-| D182 | Cable Rope One Arm Hammer Preacher Curl | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D21 · formato máquina |
-| D183 | Cable Russian Twists (On Stability Ball) | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D21 · formato máquina |
-| D184 | Cable Seated Chest Press | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D21 · formato máquina |
-| D185 | Cable Seated Crunch | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D21 · formato máquina · parecido a seated-cable-row |
-| D186 | Cable Seated Curl | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D21 · formato máquina · parecido a seated-leg-curl |
-| D187 | Cable Seated One Arm Concentration Curl | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D21 · formato máquina |
-| D188 | Cable Seated Overhead Curl | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D22 · formato máquina |
-| D189 | Cable Seated Rear Lateral Raise | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D22 · formato máquina |
-| D190 | Cable Seated Shoulder Internal Rotation | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D22 · formato máquina |
-| D191 | Cable Seated Twist | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D22 · formato máquina · parecido a seated-cable-row |
-| D192 | Cable Shoulder Press | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D22 · formato máquina · parecido a shoulder-press |
-| D193 | Cable Shrug | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D22 · formato máquina |
-| D194 | Cable Side Bend | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D22 · formato máquina |
-| D195 | Cable Side Bend Crunch (Bosu Ball) | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D22 · formato máquina |
-| D196 | Cable Side Crunch | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D22 · formato máquina |
-| D197 | Cable Squat Row (With Rope Attachment) | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D22 · formato máquina |
-| D198 | Cable Squatting Curl | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D23 · formato máquina · parecido a cable-bicep-curl |
-| D199 | Cable Standing Back Wrist Curl | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D23 · formato máquina |
-| D200 | Cable Standing Calf Raise | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D23 · formato máquina · parecido a dumbbell-standing-calf-raise |
-| D201 | Cable Standing Crunch | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D23 · formato máquina · parecido a standing-cross-crunch |
-| D202 | Cable Standing Crunch (With Rope Attachment) | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D23 · formato máquina |
-| D203 | Cable Standing Hip Extension | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D23 · formato máquina |
-| D204 | Cable Standing Inner Curl | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D23 · formato máquina |
-| D205 | Cable Standing Lift | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D23 · formato máquina |
-| D206 | Cable Standing One Arm Triceps Extension | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D23 · formato máquina |
-| D207 | Cable Standing One Leg Calf Raise | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D23 · formato máquina |
-| D208 | Cable Standing Rear Delt Row (With Rope) | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D24 · formato máquina |
-| D209 | Cable Standing Reverse Grip One Arm Overhead Tricep Extension | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D24 · formato máquina |
-| D210 | Cable Standing Row (V-Bar) | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D24 · formato máquina |
-| D211 | Cable Standing Shoulder External Rotation | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D24 · formato máquina · parecido a wall-shoulder-external-rotation |
-| D212 | Cable Standing Twist Row (V-Bar) | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D24 · formato máquina |
-| D213 | Cable Thibaudeau Kayak Row | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D24 · formato máquina |
-| D214 | Cable Triceps Pushdown (V-Bar) | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D24 · formato máquina · parecido a cable-triceps-pushdown |
-| D215 | Cable Triceps Pushdown (V-Bar) (With Arm Blaster) | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D24 · formato máquina · parecido a cable-triceps-pushdown |
-| D216 | Cable Tuck Reverse Crunch | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D24 · formato máquina |
-| D217 | Cable Twist | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D24 · formato máquina |
-| D218 | Cable Twist (Up-down) | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D25 · formato máquina |
-| D219 | Cable Twisting Pull | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D25 · formato máquina · parecido a cable-face-pull |
-| D220 | Cable Two Arm Curl on Incline Bench | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D25 · formato máquina |
-| D221 | Cable Two Arm Tricep Kickback | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D25 · formato máquina |
-| D222 | Cable Upper Row | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D25 · formato máquina · parecido a seated-cable-row |
-| D223 | Cable Upright Row | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D25 · formato máquina · parecido a kettlebell-upright-row |
-| D224 | Cable Wrist Curl | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D25 · formato máquina · parecido a cable-bicep-curl |
-| D225 | Cable Cross-over Lateral Pulldown | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D25 · formato máquina |
-| D226 | Cable Cross-over Revers Fly | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D25 · formato máquina |
-| D227 | Cable Cross-over Variation | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D25 · formato máquina |
-| D228 | Cable Decline Fly | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D26 · formato máquina |
-| D229 | Cable Incline Fly | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D26 · formato máquina |
-| D230 | Cable Incline Fly (On Stability Ball) | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D26 · formato máquina |
-| D231 | Cable Low Fly | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D26 · formato máquina |
-| D232 | Cable Lying Fly | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D26 · formato máquina |
-| D233 | Cable Middle Fly | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D26 · formato máquina |
-| D234 | Cable One Arm Decline Chest Fly | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D26 · formato máquina |
-| D235 | Cable One Arm Fly on Exercise Ball | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D26 · formato máquina |
-| D236 | Cable One Arm Incline Fly on Exercise Ball | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D26 · formato máquina |
-| D237 | Cable Rope Crossover Seated Row | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D26 · formato máquina · parecido a seated-cable-row |
-| D238 | Cable Standing Cross-over High Reverse Fly | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D27 · formato máquina |
-| D239 | Cable Standing Fly | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D27 · formato máquina |
-| D240 | Cable Standing Up Straight Crossovers | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D27 · formato máquina |
-| D241 | Cable Supine Reverse Fly | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D27 · formato máquina |
-| D242 | Cable Upper Chest Crossovers | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D27 · formato máquina |
-| D243 | Cable Decline Seated Wide-grip Row | Polea · `cablerow` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D27 · formato máquina · parecido a seated-cable-row |
-| D244 | Cable Floor Seated Wide-grip Row | Polea · `cablerow` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D27 · formato máquina · parecido a seated-cable-row |
-| D245 | Cable Reverse-grip Straight Back Seated High Row | Polea · `cablerow` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D27 · formato máquina |
-| D246 | Cable Rope Elevated Seated Row | Polea · `cablerow` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D27 · formato máquina · parecido a seated-cable-row |
-| D247 | Cable Rope Seated Row | Polea · `cablerow` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D27 · formato máquina · parecido a seated-cable-row |
-| D248 | Cable Seated High Row (V-Bar) | Polea · `cablerow` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D28 · formato máquina · parecido a seated-cable-row |
-| D249 | Cable Seated One Arm Alternate Row | Polea · `cablerow` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D28 · formato máquina · parecido a seated-cable-row |
-| D250 | Cable Seated Wide-grip Row | Polea · `cablerow` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D28 · formato máquina · parecido a seated-cable-row |
-| D251 | Cable Straight Back Seated Row | Polea · `cablerow` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D28 · formato máquina · parecido a seated-cable-row |
-| D252 | Alternate Lateral Pulldown | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D28 · formato máquina |
-| D253 | Cable Bar Lateral Pulldown | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D28 · formato máquina |
-| D254 | Cable Lateral Pulldown (With Rope Attachment) | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D28 · formato máquina |
-| D255 | Cable Lateral Pulldown with V-Bar | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D28 · formato máquina |
-| D256 | Cable One Arm Pulldown | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D28 · formato máquina |
-| D257 | Cable Pulldown (Pro Lat Bar) | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D28 · formato máquina |
-| D258 | Cable Pulldown Bicep Curl | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D29 · formato máquina · parecido a cable-bicep-curl |
-| D259 | Cable Rear Pulldown | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D29 · formato máquina |
-| D260 | Cable Standing Pulldown (With Rope) | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D29 · formato máquina |
-| D261 | Cable Straight Arm Pulldown | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D29 · formato máquina |
-| D262 | Cable Straight Arm Pulldown (With Rope) | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D29 · formato máquina |
-| D263 | Cable Underhand Pulldown | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D29 · formato máquina |
-| D264 | Cable Wide Grip Rear Pulldown Behind Neck | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D29 · formato máquina |
-| D265 | Twin Handle Parallel Grip Lat Pulldown | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D29 · formato máquina |
-| D266 | Hands Bike | Ergómetro de brazos · `handbike` (falta dibujar handbike) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D30 · formato máquina |
-| D267 | Barbell Alternate Biceps Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D31 · formato corto · parecido a barbell-bicep-curl |
-| D268 | Barbell Biceps Curl (With Arm Blaster) | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D31 · formato corto · parecido a barbell-bicep-curl |
-| D269 | Barbell Clean and Press | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D31 · formato corto · parecido a barbell-hang-muscle-clean-and-press |
-| D270 | Barbell Clean-grip Front Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D31 · formato corto · parecido a barbell-front-squat |
-| D271 | Barbell Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D31 · formato corto · parecido a barbell-bicep-curl |
-| D272 | Barbell Drag Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D31 · formato corto · parecido a barbell-bicep-curl |
-| D273 | Barbell Floor Calf Raise | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D31 · formato corto · parecido a calf-raise |
-| D274 | Barbell Front Chest Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D31 · formato corto · parecido a barbell-front-squat |
-| D275 | Barbell Front Raise | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D31 · formato corto · parecido a barbell-front-squat |
-| D276 | Barbell Full Zercher Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D31 · formato corto |
-| D277 | Barbell Glute Bridge | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D32 · formato corto · parecido a bodyweight-glute-bridge |
-| D278 | Barbell Hack Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D32 · formato corto · parecido a hack-squat |
-| D279 | Barbell High Bar Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D32 · formato corto · parecido a barbell-high-hang-squat-clean |
-| D280 | Barbell Jefferson Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D32 · formato corto · parecido a barbell-front-squat |
-| D281 | Barbell Jump Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D32 · formato corto · parecido a jump-squat |
-| D282 | Barbell Lateral Lunge | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D32 · formato corto · parecido a lateral-lunge |
-| D283 | Barbell Low Bar Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D32 · formato corto |
-| D284 | Barbell Narrow Stance Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D32 · formato corto |
-| D285 | Barbell One Arm Bent Over Row | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D32 · formato corto · parecido a barbell-bent-over-row |
-| D286 | Barbell One Arm Floor Press | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D32 · formato corto |
-| D287 | Barbell One Arm Side Deadlift | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D33 · formato corto |
-| D288 | Barbell One Arm Snatch | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D33 · formato corto |
-| D289 | Barbell One Leg Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D33 · formato corto |
-| D290 | Barbell Pendlay Row | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D33 · formato corto · parecido a barbell-upright-row |
-| D291 | Barbell Pin Presses | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D33 · formato corto |
-| D292 | Barbell Press Sit-up | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D33 · formato corto |
-| D293 | Barbell Rack Pull | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D33 · formato corto |
-| D294 | Barbell Rear Delt Raise | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D33 · formato corto |
-| D295 | Barbell Rear Delt Row | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D33 · formato corto |
-| D296 | Barbell Rear Lunge | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D33 · formato corto · parecido a barbell-lunge |
-| D297 | Barbell Rear Lunge v. 2 | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D34 · formato corto · parecido a barbell-lunge |
-| D298 | Barbell Revers Wrist Curl v. 2 | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D34 · formato corto |
-| D299 | Barbell Reverse Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D34 · formato corto · parecido a barbell-bicep-curl |
-| D300 | Barbell Reverse Grip Bent Over Row | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D34 · formato corto · parecido a barbell-bent-over-row |
-| D301 | Barbell Reverse Wrist Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D34 · formato corto |
-| D302 | Barbell Rollerout | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D34 · formato corto |
-| D303 | Barbell Side Bent v. 2 | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D34 · formato corto |
-| D304 | Barbell Side Split Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D34 · formato corto |
-| D305 | Barbell Side Split Squat v. 2 | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D34 · formato corto |
-| D306 | Barbell Single Leg Deadlift | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D34 · formato corto · parecido a barbell-stiff-leg-deadlift |
-| D307 | Barbell Single Leg Split Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D35 · formato corto |
-| D308 | Barbell Sitted Alternate Leg Raise | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D35 · formato corto |
-| D309 | Barbell Skier | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D35 · formato corto |
-| D310 | Barbell Speed Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D35 · formato corto · parecido a barbell-front-squat |
-| D311 | Barbell Split Squat v. 2 | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D35 · formato corto |
-| D312 | Barbell Squat (On Knees) | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D35 · formato corto · parecido a barbell-front-squat |
-| D313 | Barbell Squat Jump Step Rear Lunge | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D35 · formato corto |
-| D314 | Barbell Standing Ab Rollerout | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D35 · formato corto |
-| D315 | Barbell Standing Back Wrist Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D35 · formato corto |
-| D316 | Barbell Standing Bradford Press | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D35 · formato corto |
-| D317 | Barbell Standing Calf Raise | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D36 · formato corto · parecido a dumbbell-standing-calf-raise |
-| D318 | Barbell Standing Close Grip Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D36 · formato corto |
-| D319 | Barbell Standing Close Grip Military Press | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D36 · formato corto |
-| D320 | Barbell Standing Concentration Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D36 · formato corto |
-| D321 | Barbell Standing Front Raise Over Head | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D36 · formato corto |
-| D322 | Barbell Standing Leg Calf Raise | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D36 · formato corto · parecido a single-leg-calf-raise |
-| D323 | Barbell Standing Overhead Triceps Extension | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D36 · formato corto |
-| D324 | Barbell Standing Reverse Grip Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D36 · formato corto |
-| D325 | Barbell Standing Rocking Leg Calf Raise | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D36 · formato corto |
-| D326 | Barbell Standing Twist | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D36 · formato corto |
-| D327 | Barbell Standing Wide Grip Biceps Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D37 · formato corto · parecido a barbell-bicep-curl |
-| D328 | Barbell Standing Wide Military Press | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D37 · formato corto |
-| D329 | Barbell Standing Wide-grip Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D37 · formato corto |
-| D330 | Barbell Step-up | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D37 · formato corto · parecido a box-step-up |
-| D331 | Barbell Stiff Leg Good Morning | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D37 · formato corto · parecido a barbell-good-morning |
-| D332 | Barbell Straight Leg Deadlift | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D37 · formato corto · parecido a barbell-stiff-leg-deadlift |
-| D333 | Barbell Sumo Deadlift | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D37 · formato corto · parecido a barbell-deadlift |
-| D334 | Barbell Upright Row v. 2 | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D37 · formato corto · parecido a barbell-upright-row |
-| D335 | Barbell Upright Row v. 3 | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D37 · formato corto · parecido a barbell-upright-row |
-| D336 | Barbell Wide Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D37 · formato corto · parecido a barbell-front-squat |
-| D337 | Barbell Wide-grip Upright Row | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D38 · formato corto · parecido a barbell-upright-row |
-| D338 | Barbell Wrist Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D38 · formato corto · parecido a barbell-bicep-curl |
-| D339 | Barbell Wrist Curl v. 2 | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D38 · formato corto |
-| D340 | Barbell Zercher Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D38 · formato corto · parecido a barbell-front-squat |
-| D341 | Finger Curls | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D38 · formato corto |
-| D342 | Floor Fly (With Barbell) | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D38 · formato corto |
-| D343 | Frankenstein Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D38 · formato corto |
-| D344 | Kneeling Jump Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D38 · formato corto · parecido a jump-squat |
-| D345 | Landmine 180 | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D38 · formato corto |
-| D346 | Landmine Lateral Raise | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D38 · formato corto · parecido a lateral-raise-to-overhead |
-| D347 | Lever Bent Over Row | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D39 · formato corto · parecido a barbell-bent-over-row |
-| D348 | Lever One Arm Bent Over Row | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D39 · formato corto |
-| D349 | Olympic Barbell Hammer Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D39 · formato corto |
-| D350 | Olympic Barbell Triceps Extension | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D39 · formato corto |
-| D351 | Snatch Pull | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D39 · formato corto · parecido a snatch-high-pull |
-| D352 | Squat Jerk | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D39 · formato corto |
-| D353 | Standing Behind Neck Press | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D39 · formato corto · parecido a push-press-behind-the-neck |
-| D354 | Barbell Bench Front Squat | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D39 · formato corto · parecido a barbell-front-squat |
-| D355 | Barbell Bench Squat | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D39 · formato corto · parecido a barbell-front-squat |
-| D356 | Barbell Bent Arm Pullover | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D39 · formato corto |
-| D357 | Barbell Close-grip Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D40 · formato corto · parecido a barbell-bench-press |
-| D358 | Barbell Decline Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D40 · formato corto · parecido a barbell-bench-press |
-| D359 | Barbell Decline Bent Arm Pullover | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D40 · formato corto |
-| D360 | Barbell Decline Close Grip to Skull Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D40 · formato corto |
-| D361 | Barbell Decline Pullover | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D40 · formato corto |
-| D362 | Barbell Decline Wide-grip Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D40 · formato corto |
-| D363 | Barbell Decline Wide-grip Pullover | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D40 · formato corto |
-| D364 | Barbell Front Raise and Pullover | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D40 · formato corto |
-| D365 | Barbell Glute Bridge Two Legs on Bench | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D40 · formato corto |
-| D366 | Barbell Guillotine Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D40 · formato corto · parecido a barbell-bench-press |
-| D367 | Barbell Incline Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D41 · formato corto · parecido a barbell-bench-press |
-| D368 | Barbell Incline Close Grip Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D41 · formato corto · parecido a barbell-bench-press |
-| D369 | Barbell Incline Reverse-grip Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D41 · formato corto |
-| D370 | Barbell Incline Row | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D41 · formato corto · parecido a barbell-upright-row |
-| D371 | Barbell Incline Shoulder Raise | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D41 · formato corto |
-| D372 | Barbell JM Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D41 · formato corto · parecido a barbell-bench-press |
-| D373 | Barbell Lying Back of the Head Tricep Extension | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D41 · formato corto |
-| D374 | Barbell Lying Close-grip Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D41 · formato corto |
-| D375 | Barbell Lying Close-grip Triceps Extension | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D41 · formato corto |
-| D376 | Barbell Lying Extension | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D41 · formato corto |
-| D377 | Barbell Lying Lifting (On Hip) | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D42 · formato corto |
-| D378 | Barbell Lying Preacher Curl | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D42 · formato corto |
-| D379 | Barbell Lying Triceps Extension | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D42 · formato corto |
-| D380 | Barbell Lying Triceps Extension Skull Crusher | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D42 · formato corto |
-| D381 | Barbell Palms Down Wrist Curl Over a Bench | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D42 · formato corto |
-| D382 | Barbell Palms Up Wrist Curl Over a Bench | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D42 · formato corto |
-| D383 | Barbell Preacher Curl | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D42 · formato corto · parecido a barbell-bicep-curl |
-| D384 | Barbell Prone Incline Curl | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D42 · formato corto |
-| D385 | Barbell Pullover | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D42 · formato corto |
-| D386 | Barbell Pullover to Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D42 · formato corto · parecido a barbell-push-press |
-| D387 | Barbell Reverse Close-grip Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D43 · formato corto · parecido a barbell-bench-press |
-| D388 | Barbell Reverse Grip Decline Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D43 · formato corto · parecido a barbell-bench-press |
-| D389 | Barbell Reverse Grip Incline Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D43 · formato corto · parecido a barbell-bench-press |
-| D390 | Barbell Reverse Grip Incline Bench Row | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D43 · formato corto |
-| D391 | Barbell Reverse Grip Skullcrusher | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D43 · formato corto |
-| D392 | Barbell Reverse Preacher Curl | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D43 · formato corto |
-| D393 | Barbell Rollerout From Bench | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D43 · formato corto |
-| D394 | Barbell Seated Behind Head Military Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D43 · formato corto |
-| D395 | Barbell Seated Bradford Rocky Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D43 · formato corto |
-| D396 | Barbell Seated Calf Raise | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D43 · formato corto · parecido a seated-calf-raise-machine |
-| D397 | Barbell Seated Close Grip Behind Neck Triceps Extension | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D44 · formato corto |
-| D398 | Barbell Seated Close-grip Concentration Curl | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D44 · formato corto |
-| D399 | Barbell Seated Good Morning | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D44 · formato corto · parecido a barbell-good-morning |
-| D400 | Barbell Seated Overhead Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D44 · formato corto |
-| D401 | Barbell Seated Overhead Triceps Extension | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D44 · formato corto |
-| D402 | Barbell Seated Twist | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D44 · formato corto |
-| D403 | Barbell Wide Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D44 · formato corto · parecido a barbell-bench-press |
-| D404 | Barbell Wide Reverse Grip Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D44 · formato corto · parecido a barbell-bench-press |
-| D405 | Cambered Bar Lying Row | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D44 · formato corto |
-| D406 | Trap Bar Deadlift | Barra hexagonal · `trapbar` (falta dibujar trapbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D44 · formato corto |
-| D407 | EZ Bar French Press on Exercise Ball | Barra Z · `ezbar` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D45 · formato corto |
-| D408 | EZ Bar Reverse Grip Bent Over Row | Barra Z · `ezbar` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D45 · formato corto |
-| D409 | EZ Bar Standing French Press | Barra Z · `ezbar` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D45 · formato corto |
-| D410 | EZ Barbell Anti Gravity Press | Barra Z · `ezbar` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D45 · formato corto |
-| D411 | EZ Barbell Close-grip Curl | Barra Z · `ezbar` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D45 · formato corto |
-| D412 | EZ Barbell Curl | Barra Z · `ezbar` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D45 · formato corto · parecido a barbell-bicep-curl |
-| D413 | EZ Barbell Reverse Grip Curl | Barra Z · `ezbar` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D45 · formato corto |
-| D414 | EZ Barbell Spider Curl | Barra Z · `ezbar` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D45 · formato corto |
-| D415 | EZ-bar Biceps Curl (With Arm Blaster) | Barra Z · `ezbar` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D45 · formato corto |
-| D416 | EZ-barbell Standing Wide Grip Biceps Curl | Barra Z · `ezbar` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D45 · formato corto |
-| D417 | EZ Bar Lying Bent Arms Pullover | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D46 · formato corto |
-| D418 | EZ Bar Lying Close Grip Triceps Extension Behind Head | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D46 · formato corto |
-| D419 | EZ Bar Seated Close Grip Concentration Curl | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D46 · formato corto |
-| D420 | EZ Barbell Close Grip Preacher Curl | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D46 · formato corto |
-| D421 | EZ Barbell Decline Close Grip Face Press | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D46 · formato corto |
-| D422 | EZ Barbell Decline Triceps Extension | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D46 · formato corto |
-| D423 | EZ Barbell Incline Triceps Extension | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D46 · formato corto |
-| D424 | EZ Barbell JM Bench Press | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D46 · formato corto · parecido a barbell-bench-press |
-| D425 | EZ Barbell Reverse Grip Preacher Curl | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D46 · formato corto |
-| D426 | EZ Barbell Seated Curls | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D46 · formato corto |
-| D427 | EZ Barbell Seated Triceps Extension | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D47 · formato corto |
-| D428 | EZ-bar Close-grip Bench Press | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D47 · formato corto |
-| D429 | Deep Push Up | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D48 · formato corto · parecido a yoga-push-up |
-| D430 | Dumbbell Alternate Biceps Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D48 · formato corto · parecido a dumbbell-bicep-curl |
-| D431 | Dumbbell Alternate Biceps Curl (With Arm Blaster) | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D48 · formato corto · parecido a dumbbell-bicep-curl |
-| D432 | Dumbbell Alternate Side Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D48 · formato corto |
-| D433 | Dumbbell Alternating Bicep Curl with Leg Raised on Exercise Ball | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D48 · formato corto |
-| D434 | Dumbbell Arnold Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D48 · formato corto · parecido a dumbbell-push-press |
-| D435 | Dumbbell Arnold Press v. 2 | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D48 · formato corto |
-| D436 | Dumbbell Bent Over Row | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D48 · formato corto · parecido a barbell-bent-over-row |
-| D437 | Dumbbell Bicep Curl Lunge with Bowling Motion | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D48 · formato corto · parecido a dumbbell-bicep-curl |
-| D438 | Dumbbell Bicep Curl on Exercise Ball with Leg Raised | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D48 · formato corto |
-| D439 | Dumbbell Bicep Curl with Stork Stance | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D49 · formato corto · parecido a dumbbell-bicep-curl |
-| D440 | Dumbbell Biceps Curl (With Arm Blaster) | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D49 · formato corto · parecido a dumbbell-bicep-curl |
-| D441 | Dumbbell Biceps Curl Reverse | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D49 · formato corto · parecido a dumbbell-bicep-curl |
-| D442 | Dumbbell Biceps Curl Squat | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D49 · formato corto · parecido a dumbbell-bicep-curl |
-| D443 | Dumbbell Biceps Curl V Sit on Bosu Ball | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D49 · formato corto · parecido a dumbbell-bicep-curl |
-| D444 | Dumbbell Burpee | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D49 · formato corto · parecido a dumbbell-burpee-snatch |
-| D445 | Dumbbell Clean | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D49 · formato corto · parecido a dumbbell-split-clean |
-| D446 | Dumbbell Close Grip Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D49 · formato corto |
-| D447 | Dumbbell Close-grip Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D49 · formato corto |
-| D448 | Dumbbell Concentration Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D49 · formato corto · parecido a dumbbell-bicep-curl |
-| D449 | Dumbbell Contralateral Forward Lunge | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D50 · formato corto |
-| D450 | Dumbbell Cross Body Hammer Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D50 · formato corto |
-| D451 | Dumbbell Cross Body Hammer Curl v. 2 | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D50 · formato corto |
-| D452 | Dumbbell Cuban Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D50 · formato corto · parecido a cuban-press |
-| D453 | Dumbbell Cuban Press v. 2 | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D50 · formato corto · parecido a cuban-press |
-| D454 | Dumbbell Finger Curls | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D50 · formato corto · parecido a dumbbell-bicep-curl |
-| D455 | Dumbbell Forward Lunge Triceps Extension | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D50 · formato corto |
-| D456 | Dumbbell Front Raise v. 2 | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D50 · formato corto · parecido a dumbbell-front-raise |
-| D457 | Dumbbell Full Can Lateral Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D50 · formato corto |
-| D458 | Dumbbell Goblet Squat | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D50 · formato corto · parecido a goblet-squat |
-| D459 | Dumbbell Hammer Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D51 · formato corto · parecido a dumbbell-bicep-curl |
-| D460 | Dumbbell Hammer Curl on Exercise Ball | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D51 · formato corto |
-| D461 | Dumbbell Hammer Curl v. 2 | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D51 · formato corto |
-| D462 | Dumbbell Hammer Curls (With Arm Blaster) | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D51 · formato corto |
-| D463 | Dumbbell High Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D51 · formato corto · parecido a dumbbell-bicep-curl |
-| D464 | Dumbbell Iron Cross | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D51 · formato corto |
-| D465 | Dumbbell Kickback | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D51 · formato corto |
-| D466 | Dumbbell Kickbacks on Exercise Ball | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D51 · formato corto |
-| D467 | Dumbbell Kneeling Bicep Curl Exercise Ball | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D51 · formato corto · parecido a dumbbell-bicep-curl |
-| D468 | Dumbbell Lateral Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D51 · formato corto · parecido a bent-over-dumbbell-lateral-raise |
-| D469 | Dumbbell Lateral to Front Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D52 · formato corto · parecido a dumbbell-front-raise |
-| D470 | Dumbbell Lunge | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D52 · formato corto · parecido a dumbbell-reverse-lunge |
-| D471 | Dumbbell Lunge with Bicep Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D52 · formato corto · parecido a dumbbell-bicep-curl |
-| D472 | Dumbbell Lying on Floor Rear Delt Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D52 · formato corto |
-| D473 | Dumbbell Lying Pronation on Floor | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D52 · formato corto |
-| D474 | Dumbbell Lying Supination on Floor | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D52 · formato corto |
-| D475 | Dumbbell One Arm Bent-over Row | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D52 · formato corto |
-| D476 | Dumbbell One Arm Concentration Curl (On Stability Ball) | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D52 · formato corto |
-| D477 | Dumbbell One Arm French Press on Exercise Ball | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D52 · formato corto |
-| D478 | Dumbbell One Arm Hammer Press on Exercise Ball | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D52 · formato corto |
-| D479 | Dumbbell One Arm Kickback | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D53 · formato corto · parecido a dumbbell-one-arm-overhead-lunge |
-| D480 | Dumbbell One Arm Lateral Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D53 · formato corto |
-| D481 | Dumbbell One Arm Lateral Raise with Support | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D53 · formato corto |
-| D482 | Dumbbell One Arm Press on Exercise Ball | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D53 · formato corto |
-| D483 | Dumbbell One Arm Prone Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D53 · formato corto |
-| D484 | Dumbbell One Arm Prone Hammer Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D53 · formato corto |
-| D485 | Dumbbell One Arm Reverse Grip Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D53 · formato corto |
-| D486 | Dumbbell One Arm Reverse Spider Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D53 · formato corto |
-| D487 | Dumbbell One Arm Reverse Wrist Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D53 · formato corto |
-| D488 | Dumbbell One Arm Shoulder Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D53 · formato corto |
-| D489 | Dumbbell One Arm Shoulder Press v. 2 | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D54 · formato corto |
-| D490 | Dumbbell One Arm Snatch | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D54 · formato corto · parecido a dumbbell-one-arm-overhead-lunge |
-| D491 | Dumbbell One Arm Standing Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D54 · formato corto |
-| D492 | Dumbbell One Arm Standing Hammer Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D54 · formato corto |
-| D493 | Dumbbell One Arm Upright Row | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D54 · formato corto |
-| D494 | Dumbbell One Arm Wrist Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D54 · formato corto |
-| D495 | Dumbbell Palm Rotational Bent Over Row | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D54 · formato corto |
-| D496 | Dumbbell Peacher Hammer Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D54 · formato corto |
-| D497 | Dumbbell Plyo Squat | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D54 · formato corto |
-| D498 | Dumbbell Press on Exercise Ball | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D54 · formato corto |
-| D499 | Dumbbell Pronate-grip Triceps Extension | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D55 · formato corto |
-| D500 | Dumbbell Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D55 · formato corto · parecido a dumbbell-front-raise |
-| D501 | Dumbbell Rear Delt Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D55 · formato corto |
-| D502 | Dumbbell Rear Delt Row_shoulder | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D55 · formato corto |
-| D503 | Dumbbell Rear Lateral Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D55 · formato corto · parecido a bent-over-dumbbell-lateral-raise |
-| D504 | Dumbbell Rear Lateral Raise (Support Head) | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D55 · formato corto |
-| D505 | Dumbbell Rear Lunge | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D55 · formato corto · parecido a dumbbell-reverse-lunge |
-| D506 | Dumbbell Revers Grip Biceps Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D55 · formato corto · parecido a dumbbell-bicep-curl |
-| D507 | Dumbbell Reverse Grip Row | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D55 · formato corto · parecido a dumbbell-row |
-| D508 | Dumbbell Reverse Spider Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D55 · formato corto |
-| D509 | Dumbbell Reverse Wrist Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D56 · formato corto |
-| D510 | Dumbbell Scott Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D56 · formato corto · parecido a dumbbell-push-press |
-| D511 | Dumbbell Shrug | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D56 · formato corto |
-| D512 | Dumbbell Side Bend | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D56 · formato corto |
-| D513 | Dumbbell Single Arm Overhead Carry | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D56 · formato corto |
-| D514 | Dumbbell Single Leg Calf Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D56 · formato corto · parecido a single-leg-calf-raise |
-| D515 | Dumbbell Single Leg Deadlift | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D56 · formato corto · parecido a single-leg-dumbbell-romanian-deadlift |
-| D516 | Dumbbell Single Leg Deadlift with Stepbox Support | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D56 · formato corto · parecido a single-leg-dumbbell-romanian-deadlift |
-| D517 | Dumbbell Single Leg Split Squat | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D56 · formato corto |
-| D518 | Dumbbell Single Leg Squat | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D56 · formato corto · parecido a single-leg-dumbbell-romanian-deadlift |
-| D519 | Dumbbell Squat | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D57 · formato corto |
-| D520 | Dumbbell Standing Alternate Hammer Curl and Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D57 · formato corto |
-| D521 | Dumbbell Standing Alternate Overhead Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D57 · formato corto |
-| D522 | Dumbbell Standing Alternate Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D57 · formato corto · parecido a dumbbell-standing-calf-raise |
-| D523 | Dumbbell Standing Alternating Tricep Kickback | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D57 · formato corto |
-| D524 | Dumbbell Standing Around World | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D57 · formato corto · parecido a dumbbell-around-the-world |
-| D525 | Dumbbell Standing Bent Over One Arm Triceps Extension | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D57 · formato corto |
-| D526 | Dumbbell Standing Bent Over Two Arm Triceps Extension | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D57 · formato corto |
-| D527 | Dumbbell Standing Biceps Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D57 · formato corto · parecido a dumbbell-bicep-curl |
-| D528 | Dumbbell Standing Calf Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D57 · formato corto · parecido a dumbbell-standing-calf-raise |
-| D529 | Dumbbell Standing Concentration Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D58 · formato corto |
-| D530 | Dumbbell Standing Front Raise Above Head | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D58 · formato corto · parecido a dumbbell-front-raise |
-| D531 | Dumbbell Standing Inner Biceps Curl v. 2 | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D58 · formato corto · parecido a dumbbell-bicep-curl |
-| D532 | Dumbbell Standing Kickback | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D58 · formato corto |
-| D533 | Dumbbell Standing One Arm Concentration Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D58 · formato corto |
-| D534 | Dumbbell Standing One Arm Extension | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D58 · formato corto |
-| D535 | Dumbbell Standing One Arm Palm in Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D58 · formato corto |
-| D536 | Dumbbell Standing One Arm Reverse Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D58 · formato corto |
-| D537 | Dumbbell Standing Overhead Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D58 · formato corto |
-| D538 | Dumbbell Standing Palms in Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D58 · formato corto |
-| D539 | Dumbbell Standing Reverse Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D59 · formato corto |
-| D540 | Dumbbell Standing Triceps Extension | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D59 · formato corto |
-| D541 | Dumbbell Step Up Single Leg Balance with Bicep Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D59 · formato corto |
-| D542 | Dumbbell Step-up | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D59 · formato corto · parecido a box-step-up |
-| D543 | Dumbbell Step-up Lunge | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D59 · formato corto |
-| D544 | Dumbbell Step-up Split Squat | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D59 · formato corto |
-| D545 | Dumbbell Stiff Leg Deadlift | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D59 · formato corto · parecido a barbell-stiff-leg-deadlift |
-| D546 | Dumbbell Straight Leg Deadlift | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D59 · formato corto · parecido a single-leg-dumbbell-romanian-deadlift |
-| D547 | Dumbbell Sumo Pull Through | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D59 · formato corto |
-| D548 | Dumbbell Supported Squat | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D59 · formato corto |
-| D549 | Dumbbell Tate Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D60 · formato corto · parecido a dumbbell-push-press |
-| D550 | Dumbbell Tricep Kickback with Stork Stance | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D60 · formato corto |
-| D551 | Dumbbell Upright Row | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D60 · formato corto · parecido a dumbbell-row |
-| D552 | Dumbbell Upright Shoulder External Rotation | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D60 · formato corto · parecido a wall-shoulder-external-rotation |
-| D553 | Dumbbell W-press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D60 · formato corto · parecido a dumbbell-push-press |
-| D554 | Dumbbell Waiter Biceps Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D60 · formato corto · parecido a dumbbell-bicep-curl |
-| D555 | Dumbbell Zottman Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D60 · formato corto · parecido a dumbbell-bicep-curl |
-| D556 | Exercise Ball on the Wall Calf Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D60 · formato corto |
-| D557 | Exercise Ball on the Wall Calf Raise (Tennis Ball Between Ankles) | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D60 · formato corto |
-| D558 | Exercise Ball on the Wall Calf Raise (Tennis Ball Between Knees) | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D60 · formato corto |
-| D559 | Exercise Ball Supine Triceps Extension | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D61 · formato corto |
-| D560 | Push-up Close-grip Off Dumbbell | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D61 · formato corto |
-| D561 | Single Leg Calf Raise (On a Dumbbell) | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D61 · formato corto · parecido a single-leg-calf-raise |
-| D562 | Spell Caster | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D61 · formato corto |
-| D563 | Dumbbell Alternate Hammer Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D61 · formato corto |
-| D564 | Dumbbell Alternate Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D61 · formato corto |
-| D565 | Dumbbell Alternate Seated Hammer Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D61 · formato corto |
-| D566 | Dumbbell Alternating Seated Bicep Curl on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D61 · formato corto |
-| D567 | Dumbbell Around Pullover | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D61 · formato corto · parecido a dumbbell-around-the-world |
-| D568 | Dumbbell Bench Seated Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D61 · formato corto · parecido a dumbbell-bench-press |
-| D569 | Dumbbell Bench Squat | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D62 · formato corto · parecido a dumbbell-bench-press |
-| D570 | Dumbbell Decline Bench Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D62 · formato corto · parecido a dumbbell-bench-press |
-| D571 | Dumbbell Decline Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D62 · formato corto |
-| D572 | Dumbbell Decline Hammer Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D62 · formato corto |
-| D573 | Dumbbell Decline One Arm Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D62 · formato corto |
-| D574 | Dumbbell Decline One Arm Hammer Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D62 · formato corto |
-| D575 | Dumbbell Decline Shrug | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D62 · formato corto |
-| D576 | Dumbbell Decline Shrug v. 2 | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D62 · formato corto |
-| D577 | Dumbbell Decline Triceps Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D62 · formato corto |
-| D578 | Dumbbell Decline Twist Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D62 · formato corto |
-| D579 | Dumbbell Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D63 · formato corto |
-| D580 | Dumbbell Fly on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D63 · formato corto |
-| D581 | Dumbbell Incline Alternate Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D63 · formato corto |
-| D582 | Dumbbell Incline Bench Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D63 · formato corto · parecido a dumbbell-bench-press |
-| D583 | Dumbbell Incline Biceps Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D63 · formato corto · parecido a dumbbell-bicep-curl |
-| D584 | Dumbbell Incline Breeding | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D63 · formato corto |
-| D585 | Dumbbell Incline Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D63 · formato corto · parecido a dumbbell-bicep-curl |
-| D586 | Dumbbell Incline Curl v. 2 | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D63 · formato corto |
-| D587 | Dumbbell Incline Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D63 · formato corto |
-| D588 | Dumbbell Incline Fly on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D63 · formato corto |
-| D589 | Dumbbell Incline Hammer Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D64 · formato corto |
-| D590 | Dumbbell Incline Hammer Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D64 · formato corto |
-| D591 | Dumbbell Incline Hammer Press on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D64 · formato corto |
-| D592 | Dumbbell Incline Inner Biceps Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D64 · formato corto · parecido a dumbbell-bicep-curl |
-| D593 | Dumbbell Incline One Arm Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D64 · formato corto |
-| D594 | Dumbbell Incline One Arm Fly on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D64 · formato corto |
-| D595 | Dumbbell Incline One Arm Hammer Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D64 · formato corto |
-| D596 | Dumbbell Incline One Arm Hammer Press on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D64 · formato corto |
-| D597 | Dumbbell Incline One Arm Lateral Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D64 · formato corto |
-| D598 | Dumbbell Incline One Arm Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D64 · formato corto |
-| D599 | Dumbbell Incline One Arm Press on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D65 · formato corto |
-| D600 | Dumbbell Incline Palm-in Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D65 · formato corto |
-| D601 | Dumbbell Incline Press on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D65 · formato corto |
-| D602 | Dumbbell Incline Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D65 · formato corto · parecido a dumbbell-front-raise |
-| D603 | Dumbbell Incline Rear Lateral Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D65 · formato corto |
-| D604 | Dumbbell Incline Row | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D65 · formato corto · parecido a dumbbell-row |
-| D605 | Dumbbell Incline Shoulder Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D65 · formato corto |
-| D606 | Dumbbell Incline Shrug | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D65 · formato corto |
-| D607 | Dumbbell Incline T-raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D65 · formato corto |
-| D608 | Dumbbell Incline Triceps Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D65 · formato corto |
-| D609 | Dumbbell Incline Twisted Flyes | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D66 · formato corto |
-| D610 | Dumbbell Incline Two Arm Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D66 · formato corto |
-| D611 | Dumbbell Incline Y-raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D66 · formato corto · parecido a y-raises |
-| D612 | Dumbbell Lying Alternate Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D66 · formato corto |
-| D613 | Dumbbell Lying Elbow Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D66 · formato corto |
-| D614 | Dumbbell Lying Extension (Across Face) | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D66 · formato corto |
-| D615 | Dumbbell Lying External Shoulder Rotation | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D66 · formato corto · parecido a wall-shoulder-external-rotation |
-| D616 | Dumbbell Lying Femoral | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D66 · formato corto |
-| D617 | Dumbbell Lying Hammer Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D66 · formato corto |
-| D618 | Dumbbell Lying One Arm Deltoid Rear | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D66 · formato corto |
-| D619 | Dumbbell Lying One Arm Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D67 · formato corto |
-| D620 | Dumbbell Lying One Arm Press v. 2 | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D67 · formato corto |
-| D621 | Dumbbell Lying One Arm Pronated Triceps Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D67 · formato corto |
-| D622 | Dumbbell Lying One Arm Rear Lateral Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D67 · formato corto |
-| D623 | Dumbbell Lying One Arm Supinated Triceps Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D67 · formato corto |
-| D624 | Dumbbell Lying Pronation | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D67 · formato corto |
-| D625 | Dumbbell Lying Pullover on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D67 · formato corto |
-| D626 | Dumbbell Lying Rear Delt Row | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D67 · formato corto |
-| D627 | Dumbbell Lying Rear Lateral Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D67 · formato corto |
-| D628 | Dumbbell Lying Single Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D67 · formato corto |
-| D629 | Dumbbell Lying Supination | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D68 · formato corto |
-| D630 | Dumbbell Lying Supine Biceps Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D68 · formato corto · parecido a dumbbell-bicep-curl |
-| D631 | Dumbbell Lying Supine Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D68 · formato corto |
-| D632 | Dumbbell Lying Triceps Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D68 · formato corto |
-| D633 | Dumbbell Lying Wide Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D68 · formato corto |
-| D634 | Dumbbell Neutral Grip Bench Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D68 · formato corto · parecido a dumbbell-bench-press |
-| D635 | Dumbbell One Arm Bench Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D68 · formato corto |
-| D636 | Dumbbell One Arm Chest Fly on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D68 · formato corto |
-| D637 | Dumbbell One Arm Decline Chest Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D68 · formato corto |
-| D638 | Dumbbell One Arm Fly on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D68 · formato corto |
-| D639 | Dumbbell One Arm Hammer Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D69 · formato corto |
-| D640 | Dumbbell One Arm Incline Chest Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D69 · formato corto |
-| D641 | Dumbbell One Arm Pullover on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D69 · formato corto |
-| D642 | Dumbbell One Arm Reverse Fly (With Support) | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D69 · formato corto |
-| D643 | Dumbbell One Arm Reverse Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D69 · formato corto |
-| D644 | Dumbbell One Arm Seated Bicep Curl on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D69 · formato corto |
-| D645 | Dumbbell One Arm Seated Hammer Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D69 · formato corto |
-| D646 | Dumbbell One Arm Seated Neutral Wrist Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D69 · formato corto |
-| D647 | Dumbbell One Arm Triceps Extension (On Bench) | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D69 · formato corto |
-| D648 | Dumbbell One Arm Zottman Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D69 · formato corto |
-| D649 | Dumbbell One Leg Fly on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D70 · formato corto |
-| D650 | Dumbbell Over Bench Neutral Wrist Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D70 · formato corto |
-| D651 | Dumbbell Over Bench One Arm Neutral Wrist Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D70 · formato corto |
-| D652 | Dumbbell Over Bench One Arm Reverse Wrist Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D70 · formato corto |
-| D653 | Dumbbell Over Bench One Arm Wrist Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D70 · formato corto |
-| D654 | Dumbbell Over Bench Revers Wrist Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D70 · formato corto |
-| D655 | Dumbbell Over Bench Wrist Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D70 · formato corto |
-| D656 | Dumbbell Palms in Incline Bench Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D70 · formato corto · parecido a dumbbell-bench-press |
-| D657 | Dumbbell Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D70 · formato corto · parecido a dumbbell-bicep-curl |
-| D658 | Dumbbell Preacher Curl Over Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D70 · formato corto |
-| D659 | Dumbbell Prone Incline Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D71 · formato corto |
-| D660 | Dumbbell Prone Incline Hammer Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D71 · formato corto |
-| D661 | Dumbbell Pullover | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D71 · formato corto |
-| D662 | Dumbbell Pullover Hip Extension on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D71 · formato corto |
-| D663 | Dumbbell Pullover on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D71 · formato corto |
-| D664 | Dumbbell Rear Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D71 · formato corto |
-| D665 | Dumbbell Reverse Bench Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D71 · formato corto · parecido a dumbbell-bench-press |
-| D666 | Dumbbell Reverse Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D71 · formato corto · parecido a dumbbell-reverse-lunge |
-| D667 | Dumbbell Reverse Grip Incline Bench One Arm Row | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D71 · formato corto |
-| D668 | Dumbbell Reverse Grip Incline Bench Two Arm Row | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D71 · formato corto |
-| D669 | Dumbbell Reverse Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D72 · formato corto |
-| D670 | Dumbbell Rotation Reverse Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D72 · formato corto |
-| D671 | Dumbbell Seated Alternate Front Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D72 · formato corto · parecido a dumbbell-front-raise |
-| D672 | Dumbbell Seated Alternate Hammer Curl on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D72 · formato corto |
-| D673 | Dumbbell Seated Alternate Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D72 · formato corto |
-| D674 | Dumbbell Seated Alternate Shoulder | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D72 · formato corto |
-| D675 | Dumbbell Seated Bench Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D72 · formato corto |
-| D676 | Dumbbell Seated Bent Arm Lateral Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D72 · formato corto · parecido a bent-over-dumbbell-lateral-raise |
-| D677 | Dumbbell Seated Bent Over Alternate Kickback | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D72 · formato corto |
-| D678 | Dumbbell Seated Bent Over Triceps Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D72 · formato corto |
-| D679 | Dumbbell Seated Bicep Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D73 · formato corto · parecido a dumbbell-bicep-curl |
-| D680 | Dumbbell Seated Biceps Curl (On Stability Ball) | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D73 · formato corto · parecido a dumbbell-bicep-curl |
-| D681 | Dumbbell Seated Biceps Curl to Shoulder Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D73 · formato corto · parecido a dumbbell-bicep-curl |
-| D682 | Dumbbell Seated Calf Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D73 · formato corto · parecido a dumbbell-standing-calf-raise |
-| D683 | Dumbbell Seated Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D73 · formato corto · parecido a dumbbell-bicep-curl |
-| D684 | Dumbbell Seated Front Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D73 · formato corto · parecido a dumbbell-front-raise |
-| D685 | Dumbbell Seated Hammer Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D73 · formato corto |
-| D686 | Dumbbell Seated Inner Biceps Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D73 · formato corto · parecido a dumbbell-bicep-curl |
-| D687 | Dumbbell Seated Kickback | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D73 · formato corto |
-| D688 | Dumbbell Seated Lateral Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D73 · formato corto · parecido a bent-over-dumbbell-lateral-raise |
-| D689 | Dumbbell Seated Lateral Raise v. 2 | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D74 · formato corto |
-| D690 | Dumbbell Seated Neutral Wrist Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D74 · formato corto |
-| D691 | Dumbbell Seated One Arm Bicep Curl on Exercise Ball with Leg Raised | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D74 · formato corto |
-| D692 | Dumbbell Seated One Arm Kickback | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D74 · formato corto |
-| D693 | Dumbbell Seated One Arm Rotate | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D74 · formato corto |
-| D694 | Dumbbell Seated One Leg Calf Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D74 · formato corto |
-| D695 | Dumbbell Seated One Leg Calf Raise - Hammer Grip | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D74 · formato corto |
-| D696 | Dumbbell Seated One Leg Calf Raise - Palm Up | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D74 · formato corto |
-| D697 | Dumbbell Seated Palms Up Wrist Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D74 · formato corto |
-| D698 | Dumbbell Seated Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D74 · formato corto |
-| D699 | Dumbbell Seated Revers Grip Concentration Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D75 · formato corto |
-| D700 | Dumbbell Seated Reverse Grip One Arm Overhead Tricep Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D75 · formato corto |
-| D701 | Dumbbell Seated Shoulder Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D75 · formato corto · parecido a shoulder-press |
-| D702 | Dumbbell Seated Shoulder Press (Parallel Grip) | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D75 · formato corto |
-| D703 | Dumbbell Seated Triceps Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D75 · formato corto |
-| D704 | Dumbbell Side Lying One Hand Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D75 · formato corto |
-| D705 | Dumbbell Side Plank with Rear Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D75 · formato corto |
-| D706 | Dumbbell Standing One Arm Curl (Over Incline Bench) | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D75 · formato corto |
-| D707 | Dumbbell Standing One Arm Curl Over Incline Bench | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D75 · formato corto |
-| D708 | Dumbbell Standing Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D75 · formato corto |
-| D709 | Dumbbell Standing Zottman Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D76 · formato corto |
-| D710 | Dumbbell Straight Arm Pullover | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D76 · formato corto |
-| D711 | Dumbbell Twisting Bench Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D76 · formato corto · parecido a dumbbell-bench-press |
-| D712 | Dumbbell Zottman Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D76 · formato corto |
-| D713 | Dumbbells Seated Triceps Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D76 · formato corto |
-| D714 | Hyght Dumbbell Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D76 · formato corto |
-| D715 | Kettlebell Advanced Windmill | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D77 · formato corto · parecido a kettlebell-windmill |
-| D716 | Kettlebell Alternating Hang Clean | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D77 · formato corto · parecido a alternating-kettlebell-clean-and-press |
-| D717 | Kettlebell Alternating Press | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D77 · formato corto · parecido a alternating-kettlebell-clean-and-press |
-| D718 | Kettlebell Alternating Press on Floor | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D77 · formato corto · parecido a alternating-kettlebell-clean-and-press |
-| D719 | Kettlebell Alternating Renegade Row | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D77 · formato corto · parecido a alternating-kettlebell-row |
-| D720 | Kettlebell Arnold Press | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D77 · formato corto |
-| D721 | Kettlebell Bent Press | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D77 · formato corto |
-| D722 | Kettlebell Bottoms Up Clean From the Hang Position | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D77 · formato corto |
-| D723 | Kettlebell Double Alternating Hang Clean | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D77 · formato corto · parecido a alternating-kettlebell-clean-and-press |
-| D724 | Kettlebell Double Jerk | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D77 · formato corto · parecido a kettlebell-clean-and-jerk |
-| D725 | Kettlebell Double Push Press | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D78 · formato corto |
-| D726 | Kettlebell Double Snatch | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D78 · formato corto · parecido a kettlebell-snatch |
-| D727 | Kettlebell Double Windmill | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D78 · formato corto · parecido a kettlebell-windmill |
-| D728 | Kettlebell Extended Range One Arm Press on Floor | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D78 · formato corto |
-| D729 | Kettlebell Figure 8 | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D78 · formato corto |
-| D730 | Kettlebell Hang Clean | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D78 · formato corto · parecido a barbell-hang-clean |
-| D731 | Kettlebell Lunge Pass Through | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D78 · formato corto |
-| D732 | Kettlebell One Arm Clean and Jerk | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D78 · formato corto · parecido a kettlebell-clean-and-jerk |
-| D733 | Kettlebell One Arm Floor Press | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D78 · formato corto |
-| D734 | Kettlebell One Arm Jerk | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D78 · formato corto |
-| D735 | Kettlebell One Arm Military Press to the Side | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D79 · formato corto |
-| D736 | Kettlebell One Arm Push Press | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D79 · formato corto |
-| D737 | Kettlebell One Arm Row | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D79 · formato corto |
-| D738 | Kettlebell Pirate Supper Legs | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D79 · formato corto |
-| D739 | Kettlebell Pistol Squat | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D79 · formato corto · parecido a kettlebell-front-squat |
-| D740 | Kettlebell Plyo Push-up | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D79 · formato corto · parecido a kettlebell-push-up |
-| D741 | Kettlebell Seated Press | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D79 · formato corto |
-| D742 | Kettlebell Seated Two Arm Military Press | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D79 · formato corto |
-| D743 | Kettlebell Seesaw Press | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D79 · formato corto |
-| D744 | Kettlebell Sumo High Pull | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D79 · formato corto · parecido a kettlebell-sumo-deadlift-high-pull |
-| D745 | Kettlebell Thruster | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D80 · formato corto |
-| D746 | Kettlebell Turkish Get Up (Squat Style) | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D80 · formato corto |
-| D747 | Kettlebell Two Arm Clean | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D80 · formato corto |
-| D748 | Kettlebell Two Arm Military Press | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D80 · formato corto |
-| D749 | Kettlebell Two Arm Row | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D80 · formato corto |
-| D750 | Band Alternating Biceps Curl | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D81 · formato corto |
-| D751 | Band Alternating V-up | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D81 · formato corto |
-| D752 | Band Assisted Pull-up | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D81 · formato corto · parecido a assisted-pull-up-machine |
-| D753 | Band Assisted Wheel Rollerout | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D81 · formato corto |
-| D754 | Band Bench Press | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D81 · formato corto · parecido a dumbbell-bench-press |
-| D755 | Band Bent-over Hip Extension | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D81 · formato corto |
-| D756 | Band Bicycle Crunch | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D81 · formato corto · parecido a bicycle-crunch |
-| D757 | Band Close-grip Pulldown | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D81 · formato corto |
-| D758 | Band Close-grip Push-up | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D81 · formato corto |
-| D759 | Band Concentration Curl | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D81 · formato corto |
-| D760 | Band Fixed Back Close Grip Pulldown | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D82 · formato corto |
-| D761 | Band Fixed Back Underhand Pulldown | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D82 · formato corto |
-| D762 | Band Front Lateral Raise | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D82 · formato corto · parecido a band-squat-to-front-raise |
-| D763 | Band Front Raise | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D82 · formato corto · parecido a band-squat-to-front-raise |
-| D764 | Band Hip Lift | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D82 · formato corto |
-| D765 | Band Horizontal Pallof Press | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D82 · formato corto |
-| D766 | Band Jack Knife Sit-up | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D82 · formato corto |
-| D767 | Band Kneeling One Arm Pulldown | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D82 · formato corto |
-| D768 | Band Kneeling Twisting Crunch | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D82 · formato corto |
-| D769 | Band Lying Hip Internal Rotation | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D82 · formato corto |
-| D770 | Band Lying Straight Leg Raise | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D83 · formato corto · parecido a lying-leg-raise |
-| D771 | Band One Arm Overhead Biceps Curl | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D83 · formato corto |
-| D772 | Band One Arm Single Leg Split Squat | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D83 · formato corto |
-| D773 | Band One Arm Standing Low Row | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D83 · formato corto |
-| D774 | Band One Arm Twisting Chest Press | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D83 · formato corto |
-| D775 | Band One Arm Twisting Seated Row | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D83 · formato corto |
-| D776 | Band Pull Through | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D83 · formato corto · parecido a band-pull-apart |
-| D777 | Band Push Sit-up | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D83 · formato corto |
-| D778 | Band Reverse Fly | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D83 · formato corto |
-| D779 | Band Reverse Wrist Curl | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D83 · formato corto |
-| D780 | Band Seated Hip Internal Rotation | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D84 · formato corto |
-| D781 | Band Seated Twist | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D84 · formato corto |
-| D782 | Band Shoulder Press | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D84 · formato corto · parecido a shoulder-press |
-| D783 | Band Shrug | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D84 · formato corto |
-| D784 | Band Side Triceps Extension | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D84 · formato corto |
-| D785 | Band Single Leg Calf Raise | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D84 · formato corto · parecido a single-leg-calf-raise |
-| D786 | Band Single Leg Reverse Calf Raise | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D84 · formato corto · parecido a single-leg-calf-raise |
-| D787 | Band Single Leg Split Squat | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D84 · formato corto |
-| D788 | Band Squat | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D84 · formato corto · parecido a band-squat-to-front-raise |
-| D789 | Band Squat Row | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D84 · formato corto · parecido a band-row |
-| D790 | Band Standing Crunch | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D85 · formato corto · parecido a standing-cross-crunch |
-| D791 | Band Standing Rear Delt Row | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D85 · formato corto |
-| D792 | Band Standing Twisting Crunch | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D85 · formato corto |
-| D793 | Band Step-up | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D85 · formato corto · parecido a box-step-up |
-| D794 | Band Stiff Leg Deadlift | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D85 · formato corto · parecido a barbell-stiff-leg-deadlift |
-| D795 | Band Straight Back Stiff Leg Deadlift | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D85 · formato corto |
-| D796 | Band Straight Leg Deadlift | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D85 · formato corto |
-| D797 | Band Twisting Overhead Press | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D85 · formato corto |
-| D798 | Band Two Legs Calf Raise - (Band Under Both Legs) v. 2 | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D85 · formato corto |
-| D799 | Band Underhand Pulldown | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D85 · formato corto |
-| D800 | Band V-up | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D86 · formato corto · parecido a v-up |
-| D801 | Band Vertical Pallof Press | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D86 · formato corto |
-| D802 | Band Wrist Curl | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D86 · formato corto |
-| D803 | Band Y-raise | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D86 · formato corto · parecido a y-raises |
-| D804 | Resistance Band Hip Thrusts on Knees | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D86 · formato corto |
-| D805 | Resistance Band Leg Extension | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D86 · formato corto · parecido a leg-extension |
-| D806 | Resistance Band Seated Biceps Curl | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D86 · formato corto |
-| D807 | Resistance Band Seated Chest Press | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D86 · formato corto |
-| D808 | Resistance Band Seated Hip Abduction | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D86 · formato corto |
-| D809 | Resistance Band Seated Shoulder Press | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D86 · formato corto |
-| D810 | Resistance Band Seated Straight Back Row | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D87 · formato corto |
-| D811 | Otis Up | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D88 · formato corto · parecido a v-up |
-| D812 | Weighted Cossack Squats | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D88 · formato corto · parecido a cossack-squat |
-| D813 | Weighted Crunch | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D88 · formato corto |
-| D814 | Weighted Donkey Calf Raise | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D88 · formato corto · parecido a calf-raise |
-| D815 | Weighted Drop Push Up | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D88 · formato corto |
-| D816 | Weighted Front Raise | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D88 · formato corto · parecido a dumbbell-front-raise |
-| D817 | Weighted Hyperextension (On Stability Ball) | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D88 · formato corto |
-| D818 | Weighted Kneeling Step with Swing | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D88 · formato corto |
-| D819 | Weighted Lunge with Swing | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D88 · formato corto · parecido a weighted-lunge |
-| D820 | Weighted One Hand Pull Up | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D88 · formato corto |
-| D821 | Weighted Overhead Crunch (On Stability Ball) | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D89 · formato corto · parecido a stability-ball-plate-crunch |
-| D822 | Weighted Round Arm | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D89 · formato corto |
-| D823 | Weighted Russian Twist (Legs Up) | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D89 · formato corto |
-| D824 | Weighted Russian Twist v. 2 | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D89 · formato corto · parecido a russian-twist |
-| D825 | Weighted Side Bend (On Stability Ball) | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D89 · formato corto |
-| D826 | Weighted Sissy Squat | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D89 · formato corto |
-| D827 | Weighted Squat | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D89 · formato corto |
-| D828 | Weighted Standing Curl | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D89 · formato corto |
-| D829 | Weighted Standing Hand Squeeze | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D89 · formato corto |
-| D830 | Weighted Stretch Lunge | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D89 · formato corto · parecido a weighted-lunge |
-| D831 | Weighted Svend Press | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D90 · formato corto |
-| D832 | Wrist Rollerer | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D90 · formato corto |
-| D833 | Weighted Decline Sit-up | Disco / lastre · `plate + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D90 · formato corto · parecido a weighted-sit-up |
-| D834 | Weighted Seated Twist (On Stability Ball) | Disco / lastre · `plate + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D90 · formato corto |
-| D835 | Weighted Close Grip Chin-up on Dip Cage | Disco / lastre · `pullupbar + plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D90 · formato corto |
-| D836 | Weighted Hanging Leg-hip Raise | Disco / lastre · `pullupbar + plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D90 · formato corto |
-| D837 | Weighted Muscle Up | Disco / lastre · `pullupbar + plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D90 · formato corto · parecido a weighted-sit-up |
-| D838 | Weighted Muscle Up (On Bar) | Disco / lastre · `pullupbar + plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D90 · formato corto · parecido a bar-muscle-up |
-| D839 | Weighted Pull-up | Disco / lastre · `pullupbar + plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D90 · formato corto · parecido a bar-pull-up |
-| D840 | Weighted Bench Dip | Disco / lastre · `dipbars + plate` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D90 · formato corto |
-| D841 | Weighted Straight Bar Dip | Disco / lastre · `dipbars + plate` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D91 · formato corto |
-| D842 | Weighted Three Bench Dips | Disco / lastre · `dipbars + plate` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D91 · formato corto |
-| D843 | Weighted Tricep Dips | Disco / lastre · `dipbars + plate` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D91 · formato corto |
-| D844 | Weighted Triceps Dip on High Parallel Bars | Disco / lastre · `dipbars + plate` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D91 · formato corto |
-| D845 | Back Extension on Exercise Ball | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D92 · formato corto |
-| D846 | Chest Stretch with Exercise Ball | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D92 · formato corto |
-| D847 | Crunch (On Stability Ball, Arms Straight) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D92 · formato corto · parecido a stability-ball-plate-crunch |
-| D848 | Crunch (On Stability Ball) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D92 · formato corto · parecido a stability-ball-plate-crunch |
-| D849 | Exercise Ball Alternating Arm Ups | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D92 · formato corto |
-| D850 | Exercise Ball Back Extension with Arms Extended | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D92 · formato corto |
-| D851 | Exercise Ball Back Extension with Hands Behind Head | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D92 · formato corto |
-| D852 | Exercise Ball Back Extension with Knees Off Ground | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D92 · formato corto |
-| D853 | Exercise Ball Back Extension with Rotation | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D92 · formato corto |
-| D854 | Exercise Ball Dip | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D92 · formato corto |
-| D855 | Exercise Ball Hip Flexor Stretch | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D93 · formato corto |
-| D856 | Exercise Ball Hug | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D93 · formato corto |
-| D857 | Exercise Ball Lat Stretch | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D93 · formato corto |
-| D858 | Exercise Ball Lower Back Stretch (Pyramid) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D93 · formato corto |
-| D859 | Exercise Ball Lying Side Lat Stretch | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D93 · formato corto |
-| D860 | Exercise Ball One Leg Prone Lower Body Rotation | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D93 · formato corto |
-| D861 | Exercise Ball One Legged Diagonal Kick Hamstring Curl | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D93 · formato corto |
-| D862 | Exercise Ball Pike Push Up | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D93 · formato corto |
-| D863 | Exercise Ball Prone Leg Raise | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D93 · formato corto |
-| D864 | Exercise Ball Seated Hamstring Stretch | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D93 · formato corto |
-| D865 | Exercise Ball Seated Triceps Stretch | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
-| D866 | Narrow Push-up on Exercise Ball | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
-| D867 | Prone Twist on Stability Ball | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
-| D868 | Pull-in (On Stability Ball) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
-| D869 | Push-up (On Stability Ball) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
-| D870 | Reverse Hyper Extension (On Stability Ball) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
-| D871 | Stability Ball Crunch (Full Range Hands Behind Head) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
-| D872 | Assisted Motion Russian Twist | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto · parecido a russian-twist |
-| D873 | Medicine Ball Catch and Overhead Throw | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
-| D874 | Medicine Ball Chest Pass | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
-| D875 | Medicine Ball Chest Push From 3 Point Stance | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
-| D876 | Medicine Ball Chest Push Multiple Response | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
-| D877 | Medicine Ball Chest Push Single Response | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
-| D878 | Medicine Ball Chest Push with Run Release | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
-| D879 | Medicine Ball Close Grip Push Up | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
-| D880 | Medicine Ball Overhead Slam | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
-| D881 | Medicine Ball Supine Chest Throw | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
-| D882 | One Arm Slam (With Medicine Ball) | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
-| D883 | Push-up Medicine Ball | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
-| D884 | Weighted Seated Bicep Curl (On Stability Ball) | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
-| D885 | Push Up on Bosu Ball | Bosu · `bosu` (falta dibujar bosu) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
-| D886 | Push-up (Bosu Ball) | Bosu · `bosu` (falta dibujar bosu) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
-| D887 | Squat on Bosu Ball | Bosu · `bosu` (falta dibujar bosu) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
-| D888 | Standing Wheel Rollerout | Rueda abdominal · `abwheel` (falta dibujar abwheel) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
-| D889 | Battling Ropes | Soga · `battlerope` (falta dibujar battlerope) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
-| D890 | Roller Back Stretch | Rodillo de espuma · `foamroller` (falta dibujar foamroller) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
-| D891 | Roller Body Saw | Rodillo de espuma · `foamroller` (falta dibujar foamroller) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
-| D892 | Roller Hip Lat Stretch | Rodillo de espuma · `foamroller` (falta dibujar foamroller) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
-| D893 | Roller Hip Stretch | Rodillo de espuma · `foamroller` (falta dibujar foamroller) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
-| D894 | Roller Reverse Crunch | Rodillo de espuma · `foamroller` (falta dibujar foamroller) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
-| D895 | Roller Seated Shoulder Flexor Depresor Retractor | Rodillo de espuma · `foamroller` (falta dibujar foamroller) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
-| D896 | Roller Seated Single Leg Shoulder Flexor Depresor Retractor | Rodillo de espuma · `foamroller` (falta dibujar foamroller) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
-| D897 | Roller Side Lat Stretch | Rodillo de espuma · `foamroller` (falta dibujar foamroller) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
-| D898 | Sledge Hammer | Maza · `sledgehammer + tire` (falta dibujar sledgehammer, tire) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto |
-| D899 | Calf Stretch with Rope | Soga · `strap` (falta dibujar strap) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto |
-| D900 | Intermediate Hip Flexor and Quad Stretch | Soga · `strap` (falta dibujar strap) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto |
-| D901 | London Bridge | Soga · `strap` (falta dibujar strap) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto |
-| D902 | Peroneals Stretch | Soga · `strap` (falta dibujar strap) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto |
-| D903 | Posterior Tibialis Stretch | Soga · `strap` (falta dibujar strap) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto |
-| D904 | Reclining Big Toe Pose with Rope | Soga · `strap` (falta dibujar strap) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto |
-| D905 | Standing Hamstring and Calf Stretch with Strap | Soga · `strap` (falta dibujar strap) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto · parecido a standing-hamstring-stretch |
-| D906 | Tire Flip | Cubierta de tractor · `tire` (falta dibujar tire) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto |
-| D907 | Assisted Lying Calves Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D99 · formato corto |
-| D908 | Assisted Lying Glutes Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D99 · formato corto |
-| D909 | Assisted Lying Gluteus and Piriformis Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D99 · formato corto |
-| D910 | Assisted Lying Leg Raise with Lateral Throw Down | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D99 · formato corto |
-| D911 | Assisted Lying Leg Raise with Throw Down | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D99 · formato corto · parecido a lying-leg-raise |
-| D912 | Assisted Prone Hamstring | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D99 · formato corto |
-| D913 | Assisted Prone Lying Quads Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D99 · formato corto |
-| D914 | Assisted Prone Rectus Femoris Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D99 · formato corto |
-| D915 | Assisted Seated Pectoralis Major Stretch with Stability Ball | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D99 · formato corto |
-| D916 | Assisted Side Lying Adductor Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D99 · formato corto |
-| D917 | Assisted Sit-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D100 · formato corto · parecido a weighted-sit-up |
-| D918 | Assisted Standing Triceps Extension (With Towel) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D100 · formato corto |
-| D919 | Behind Head Chest Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D100 · formato corto |
-| D920 | Assisted Hanging Knee Raise | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D100 · formato corto |
-| D921 | Assisted Hanging Knee Raise with Throw Down | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D100 · formato corto |
-| D922 | 3/4 Sit-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D101 · formato corto |
-| D923 | 45° Side Bend | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D101 · formato corto |
-| D924 | All Fours Squad Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D101 · formato corto |
-| D925 | Alternate Heel Touchers | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D101 · formato corto |
-| D926 | Ankle Circles | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D101 · formato corto |
-| D927 | Archer Pull Up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D101 · formato corto · parecido a bar-pull-up |
-| D928 | Archer Push Up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D101 · formato corto · parecido a yoga-push-up |
-| D929 | Arms Apart Circular Toe Touch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D101 · formato corto |
-| D930 | Arms Overhead Full Sit-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D101 · formato corto |
-| D931 | Astride Jumps | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D101 · formato corto |
-| D932 | Back and Forth Step | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D102 · formato corto |
-| D933 | Back Lever | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D102 · formato corto |
-| D934 | Back Pec Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D102 · formato corto |
-| D935 | Backward Jump | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D102 · formato corto |
-| D936 | Balance Board | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D102 · formato corto |
-| D937 | Basic Toe Touch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D102 · formato corto · parecido a toe-touch-crunch |
-| D938 | Bear Crawl | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D102 · formato corto · parecido a bear-crawl-hold |
-| D939 | Bent Knee Lying Twist | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D102 · formato corto |
-| D940 | Biceps Leg Concentration Curl | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D102 · formato corto |
-| D941 | Body-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D102 · formato corto · parecido a v-up |
-| D942 | Bodyweight Drop Jump Squat | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D103 · formato corto · parecido a jump-squat |
-| D943 | Bodyweight Incline Side Plank | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D103 · formato corto · parecido a side-plank |
-| D944 | Bodyweight Kneeling Triceps Extension | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D103 · formato corto |
-| D945 | Bodyweight Side Lying Biceps Curl | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D103 · formato corto |
-| D946 | Bodyweight Squatting Row | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D103 · formato corto |
-| D947 | Bodyweight Squatting Row (With Towel) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D103 · formato corto |
-| D948 | Bodyweight Standing Close-grip One Arm Row | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D103 · formato corto |
-| D949 | Bodyweight Standing Close-grip Row | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D103 · formato corto |
-| D950 | Bodyweight Standing One Arm Row | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D103 · formato corto |
-| D951 | Bodyweight Standing One Arm Row (With Towel) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D103 · formato corto |
-| D952 | Bodyweight Standing Row | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D104 · formato corto |
-| D953 | Bodyweight Standing Row (With Towel) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D104 · formato corto |
-| D954 | Bottoms-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D104 · formato corto · parecido a v-up |
-| D955 | Bridge - Mountain Climber (Cross Body) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D104 · formato corto · parecido a cross-body-mountain-climbers |
-| D956 | Butt-ups | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D104 · formato corto |
-| D957 | Butterfly Yoga Pose | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D104 · formato corto |
-| D958 | Captains Chair Straight Leg Raise | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D104 · formato corto |
-| D959 | Chair Leg Extended Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D104 · formato corto |
-| D960 | Chest and Front of Shoulder Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D104 · formato corto |
-| D961 | Chest Tap Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D104 · formato corto |
-| D962 | Circles Knee Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D105 · formato corto |
-| D963 | Clap Push Up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D105 · formato corto · parecido a yoga-push-up |
-| D964 | Clock Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D105 · formato corto · parecido a yoga-push-up |
-| D965 | Close-grip Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D105 · formato corto |
-| D966 | Close-grip Push-up (On Knees) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D105 · formato corto |
-| D967 | Cocoons | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D105 · formato corto |
-| D968 | Crab Twist Toe Touch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D105 · formato corto |
-| D969 | Cross Body Crunch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D105 · formato corto · parecido a standing-cross-crunch |
-| D970 | Crunch (Hands Overhead) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D105 · formato corto |
-| D971 | Crunch Floor | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D105 · formato corto |
-| D972 | Curl-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D106 · formato corto · parecido a v-up |
-| D973 | Curtsey Squat | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D106 · formato corto |
-| D974 | Decline Crunch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D106 · formato corto |
-| D975 | Decline Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D106 · formato corto · parecido a yoga-push-up |
-| D976 | Decline Sit-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D106 · formato corto · parecido a weighted-sit-up |
-| D977 | Diamond Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D106 · formato corto · parecido a yoga-push-up |
-| D978 | Donkey Calf Raise | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D106 · formato corto · parecido a calf-raise |
-| D979 | Drop Push Up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D106 · formato corto · parecido a yoga-push-up |
-| D980 | Dynamic Chest Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D106 · formato corto · parecido a doorway-chest-stretch |
-| D981 | Elbow Dips | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D106 · formato corto |
-| D982 | Elbow Lift - Reverse Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D107 · formato corto |
-| D983 | Elbow-to-knee | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D107 · formato corto |
-| D984 | Elevator | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D107 · formato corto |
-| D985 | Flag | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D107 · formato corto |
-| D986 | Flexion Leg Sit Up (Bent Knee) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D107 · formato corto |
-| D987 | Flexion Leg Sit Up (Straight Arm) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D107 · formato corto |
-| D988 | Flutter Kicks | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D107 · formato corto · parecido a hanging-flutter-kicks |
-| D989 | Forward Jump | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D107 · formato corto |
-| D990 | Forward Lunge | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D107 · formato corto |
-| D991 | Frog Crunch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D107 · formato corto |
-| D992 | Frog Planche | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D108 · formato corto |
-| D993 | Front Lever | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D108 · formato corto |
-| D994 | Front Lever Reps | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D108 · formato corto |
-| D995 | Front Plank with Twist | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D108 · formato corto |
-| D996 | Full Maltese | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D108 · formato corto |
-| D997 | Full Planche | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D108 · formato corto |
-| D998 | Full Planche Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D108 · formato corto |
-| D999 | Gironda Sternum Chin | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D108 · formato corto |
-| D1000 | Glute Bridge March | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D108 · formato corto · parecido a bodyweight-glute-bridge |
-| D1001 | Glute-ham Raise | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D108 · formato corto |
-| D1002 | Gorilla Chin | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D109 · formato corto |
-| D1003 | Groin Crunch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D109 · formato corto |
-| D1004 | Half Knee Bends | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D109 · formato corto |
-| D1005 | Half Sit-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D109 · formato corto · parecido a weighted-sit-up |
-| D1006 | Hamstring Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D109 · formato corto · parecido a standing-hamstring-stretch |
-| D1007 | Hands Clasped Circular Toe Touch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D109 · formato corto |
-| D1008 | Hands Reversed Clasped Circular Toe Touch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D109 · formato corto |
-| D1009 | Handstand | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D109 · formato corto |
-| D1010 | Handstand Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D109 · formato corto · parecido a bodyweight-handstand-push-up |
-| D1011 | Hip Raise (Bent Knee) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D109 · formato corto |
-| D1012 | Hug Keens to Chest | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D110 · formato corto |
-| D1013 | Inchworm v. 2 | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D110 · formato corto · parecido a inchworm |
-| D1014 | Incline Close-grip Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D110 · formato corto |
-| D1015 | Incline Leg Hip Raise (Leg Straight) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D110 · formato corto |
-| D1016 | Incline Push Up Depth Jump | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D110 · formato corto |
-| D1017 | Incline Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D110 · formato corto · parecido a yoga-push-up |
-| D1018 | Incline Reverse Grip Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D110 · formato corto |
-| D1019 | Incline Scapula Push Up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D110 · formato corto |
-| D1020 | Incline Twisting Sit-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D110 · formato corto |
-| D1021 | Inverted Row Bent Knees | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D110 · formato corto |
-| D1022 | Inverted Row v. 2 | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D111 · formato corto · parecido a barbell-inverted-row |
-| D1023 | Inverted Row with Straps | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D111 · formato corto · parecido a barbell-inverted-row |
-| D1024 | Iron Cross Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D111 · formato corto |
-| D1025 | Isometric Chest Squeeze | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D111 · formato corto |
-| D1026 | Isometric Wipers | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D111 · formato corto |
-| D1027 | Jack Burpee | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D111 · formato corto |
-| D1028 | Jack Jump | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D111 · formato corto |
-| D1029 | Jackknife Sit-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D111 · formato corto · parecido a weighted-sit-up |
-| D1030 | Janda Sit-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D111 · formato corto · parecido a weighted-sit-up |
-| D1031 | Jump Squat v. 2 | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D111 · formato corto · parecido a jump-squat |
-| D1032 | Kick Out Sit | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D112 · formato corto |
-| D1033 | Knee Touch Crunch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D112 · formato corto · parecido a toe-touch-crunch |
-| D1034 | Kneeling Lat Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D112 · formato corto · parecido a wall-lat-stretch |
-| D1035 | Kneeling Plank Tap Shoulder | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D112 · formato corto |
-| D1036 | Kneeling Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D112 · formato corto · parecido a yoga-push-up |
-| D1037 | L-sit on Floor | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D112 · formato corto · parecido a l-sit-hold |
-| D1038 | Lean Planche | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D112 · formato corto |
-| D1039 | Leg Up Hamstring Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D112 · formato corto |
-| D1040 | Low Glute Bridge on Floor | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D112 · formato corto |
-| D1041 | Lower Back Curl | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D112 · formato corto |
-| D1042 | Lunge with Jump | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D113 · formato corto |
-| D1043 | Lunge with Twist | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D113 · formato corto |
-| D1044 | Lying (Side) Quads Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D113 · formato corto |
-| D1045 | Lying Elbow to Knee | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D113 · formato corto |
-| D1046 | Lying Leg-hip Raise | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D113 · formato corto · parecido a lying-leg-raise |
-| D1047 | Modified Hindu Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D113 · formato corto |
-| D1048 | Modified Push Up to Lower Arms | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D113 · formato corto |
-| D1049 | Monster Walk | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D113 · formato corto |
-| D1050 | Neck Side Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D113 · formato corto |
-| D1051 | Negative Crunch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D113 · formato corto |
-| D1052 | Oblique Crunch v. 2 | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D114 · formato corto · parecido a oblique-crunch |
-| D1053 | Oblique Crunches Floor | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D114 · formato corto |
-| D1054 | One Arm Dip | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D114 · formato corto |
-| D1055 | One Arm Towel Row | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D114 · formato corto |
-| D1056 | One Leg Donkey Calf Raise | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D114 · formato corto · parecido a single-leg-calf-raise |
-| D1057 | One Leg Floor Calf Raise | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D114 · formato corto · parecido a single-leg-calf-raise |
-| D1058 | One Leg Squat | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D114 · formato corto |
-| D1059 | Outside Leg Kick Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D114 · formato corto |
-| D1060 | Pelvic Tilt | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D114 · formato corto |
-| D1061 | Pelvic Tilt Into Bridge | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D114 · formato corto |
-| D1062 | Pike-to-cobra Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D115 · formato corto |
-| D1063 | Plyo Push Up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D115 · formato corto · parecido a yoga-push-up |
-| D1064 | Posterior Step to Overhead Reach | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D115 · formato corto |
-| D1065 | Potty Squat | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D115 · formato corto |
-| D1066 | Potty Squat with Support | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D115 · formato corto |
-| D1067 | Power Point Plank | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D115 · formato corto |
-| D1068 | Prisoner Half Sit-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D115 · formato corto |
-| D1069 | Pull Up (Neutral Grip) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D115 · formato corto |
-| D1070 | Push and Pull Bodyweight | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D115 · formato corto · parecido a sled-push-pull |
-| D1071 | Push to Run | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D115 · formato corto |
-| D1072 | Push-up Inside Leg Kick | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D116 · formato corto |
-| D1073 | Push-up on Lower Arms | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D116 · formato corto |
-| D1074 | Push-up Plus | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D116 · formato corto · parecido a yoga-push-up |
-| D1075 | Push-up to Side Plank | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D116 · formato corto · parecido a side-plank |
-| D1076 | Quads | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D116 · formato corto |
-| D1077 | Quarter Sit-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D116 · formato corto · parecido a weighted-sit-up |
-| D1078 | Quick Feet v. 2 | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D116 · formato corto |
-| D1079 | Raise Single Arm Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D116 · formato corto |
-| D1080 | Rear Decline Bridge | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D116 · formato corto |
-| D1081 | Rear Deltoid Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D116 · formato corto |
-| D1082 | Reverse Crunch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D117 · formato corto |
-| D1083 | Reverse Dip | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D117 · formato corto |
-| D1084 | Reverse Plank with Leg Lift | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D117 · formato corto |
-| D1085 | Rocking Frog Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D117 · formato corto |
-| D1086 | Runners Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D117 · formato corto |
-| D1087 | Scapula Dips | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D117 · formato corto |
-| D1088 | Scapula Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D117 · formato corto · parecido a yoga-push-up |
-| D1089 | Scissor Jumps | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D117 · formato corto |
-| D1090 | Seated Calf Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D117 · formato corto · parecido a seated-quad-stretch |
-| D1091 | Seated Glute Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D117 · formato corto · parecido a seated-quad-stretch |
-| D1092 | Seated Leg Raise | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D118 · formato corto · parecido a seated-leg-tucks |
-| D1093 | Seated Lower Back Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D118 · formato corto |
-| D1094 | Seated Piriformis Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D118 · formato corto · parecido a seated-quad-stretch |
-| D1095 | Seated Wide Angle Pose Sequence | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D118 · formato corto |
-| D1096 | Self Assisted Inverse Leg Curl | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D118 · formato corto |
-| D1097 | Self Assisted Inverse Leg Curl (On Floor) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D118 · formato corto |
-| D1098 | Semi Squat Jump | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D118 · formato corto · parecido a jump-squat |
-| D1099 | Short Stride Run | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D118 · formato corto |
-| D1100 | Shoulder Tap | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D118 · formato corto |
-| D1101 | Shoulder Tap Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D118 · formato corto |
-| D1102 | Side Bridge Hip Abduction | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D119 · formato corto |
-| D1103 | Side Bridge v. 2 | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D119 · formato corto |
-| D1104 | Side Hip Abduction | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D119 · formato corto · parecido a hip-abduction-machine |
-| D1105 | Side Lying Floor Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D119 · formato corto |
-| D1106 | Side Lying Hip Adduction | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D119 · formato corto |
-| D1107 | Side Plank Hip Adduction | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D119 · formato corto · parecido a side-plank |
-| D1108 | Side Push Neck Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D119 · formato corto |
-| D1109 | Side Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D119 · formato corto · parecido a yoga-push-up |
-| D1110 | Side Wrist Pull Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D119 · formato corto |
-| D1111 | Side-to-side Chin | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D119 · formato corto |
-| D1112 | Side-to-side Toe Touch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D120 · formato corto · parecido a toe-touch-crunch |
-| D1113 | Single Arm Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D120 · formato corto · parecido a single-arm-dumbbell-push-press |
-| D1114 | Single Leg Bridge with Outstretched Leg | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D120 · formato corto |
-| D1115 | Single Leg Platform Slide | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D120 · formato corto |
-| D1116 | Single Leg Squat (Pistol) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D120 · formato corto |
-| D1117 | Sissy Squat | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D120 · formato corto |
-| D1118 | Sit-up v. 2 | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D120 · formato corto · parecido a weighted-sit-up |
-| D1119 | Sit-up with Arms on Chest | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D120 · formato corto |
-| D1120 | Skater Hops | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D120 · formato corto |
-| D1121 | Ski Step | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D120 · formato corto |
-| D1122 | Sphinx | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D121 · formato corto |
-| D1123 | Spider Crawl Push Up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D121 · formato corto |
-| D1124 | Spine Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D121 · formato corto |
-| D1125 | Spine Twist | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D121 · formato corto |
-| D1126 | Split Squats | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D121 · formato corto · parecido a bulgarian-split-squat |
-| D1127 | Squat to Overhead Reach | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D121 · formato corto · parecido a overhead-squat |
-| D1128 | Squat to Overhead Reach with Twist | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D121 · formato corto · parecido a overhead-squat |
-| D1129 | Stalder Press | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D121 · formato corto |
-| D1130 | Standing Archer | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D121 · formato corto |
-| D1131 | Standing Calf Raise (On a Staircase) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D121 · formato corto · parecido a dumbbell-standing-calf-raise |
-| D1132 | Standing Calves | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D122 · formato corto |
-| D1133 | Standing Calves Calf Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D122 · formato corto |
-| D1134 | Standing Lateral Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D122 · formato corto · parecido a standing-biceps-stretch |
-| D1135 | Standing Pelvic Tilt | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D122 · formato corto |
-| D1136 | Standing Single Leg Curl | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D122 · formato corto |
-| D1137 | Star Jump | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D122 · formato corto |
-| D1138 | Straddle Maltese | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D122 · formato corto |
-| D1139 | Straddle Planche | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D122 · formato corto |
-| D1140 | Straight Leg Outer Hip Abductor | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D122 · formato corto |
-| D1141 | Superman Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D122 · formato corto · parecido a yoga-push-up |
-| D1142 | Suspended Abdominal Fallout | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D123 · formato corto |
-| D1143 | Suspended Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D123 · formato corto · parecido a yoga-push-up |
-| D1144 | Suspended Reverse Crunch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D123 · formato corto |
-| D1145 | Suspended Row | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D123 · formato corto |
-| D1146 | Suspended Split Squat | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D123 · formato corto · parecido a bulgarian-split-squat |
-| D1147 | Swimmer Kicks v. 2 | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D123 · formato corto |
-| D1148 | Swing 360 | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D123 · formato corto |
-| D1149 | Triceps Dip | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D123 · formato corto |
-| D1150 | Triceps Dips Floor | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D123 · formato corto |
-| D1151 | Triceps Press | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D123 · formato corto |
-| D1152 | Tuck Crunch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D124 · formato corto |
-| D1153 | Twist Hip Lift | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D124 · formato corto |
-| D1154 | Twisted Leg Raise | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D124 · formato corto · parecido a lying-leg-raise |
-| D1155 | Two Toe Touch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D124 · formato corto · parecido a toe-touch-crunch |
-| D1156 | Upper Back Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D124 · formato corto |
-| D1157 | Upward Facing Dog | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D124 · formato corto · parecido a upward-to-downward-dog |
-| D1158 | V-sit on Floor | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D124 · formato corto |
-| D1159 | Walking High Knees Lunge | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D124 · formato corto · parecido a walking-lunge |
-| D1160 | Wheel Run | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D124 · formato corto |
-| D1161 | Wide Hand Push Up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D124 · formato corto · parecido a wide-negative-push-up |
-| D1162 | Wind Sprints | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D125 · formato corto |
-| D1163 | Wrist Circles | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D125 · formato corto |
-| D1164 | Bench Dip (Knees Bent) | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D125 · formato corto |
-| D1165 | Bench Dip on Floor | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D125 · formato corto |
-| D1166 | Bench Hip Extension | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D125 · formato corto |
-| D1167 | Glute Bridge Two Legs on Bench | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D125 · formato corto |
-| D1168 | Hyperextension (On Bench) | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D125 · formato corto |
-| D1169 | Inverse Leg Curl (Bench Support) | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D125 · formato corto |
-| D1170 | Inverted Row on Bench | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D125 · formato corto · parecido a barbell-inverted-row |
-| D1171 | Leg Pull in Flat Bench | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D125 · formato corto |
-| D1172 | Lying Leg Raise Flat Bench | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D126 · formato corto · parecido a lying-leg-raise |
-| D1173 | Reverse Hyper on Flat Bench | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D126 · formato corto |
-| D1174 | Three Bench Dip | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D126 · formato corto |
-| D1175 | Triceps Dip (Bench Leg) | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D126 · formato corto |
-| D1176 | Triceps Dip (Between Benches) | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D126 · formato corto |
-| D1177 | Box Jump Down with One Leg Stabilization | Ninguno · `box` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D126 · formato corto |
-| D1178 | Incline Push-up (On Box) | Ninguno · `box` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D126 · formato corto |
-| D1179 | Left Hook. Boxing | Ninguno · `box` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D126 · formato corto |
-| D1180 | Arm Slingers Hanging Bent Knee Legs | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D126 · formato corto |
-| D1181 | Arm Slingers Hanging Straight Legs | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D126 · formato corto |
-| D1182 | Bench Pull-ups | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D127 · formato corto |
-| D1183 | Biceps Narrow Pull-ups | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D127 · formato corto |
-| D1184 | Biceps Pull-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D127 · formato corto · parecido a bar-pull-up |
-| D1185 | Chest Dip (On Dip-pull-up Cage) | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D127 · formato corto · parecido a chest-to-bar-pull-up |
-| D1186 | Chin-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D127 · formato corto · parecido a v-up |
-| D1187 | Chin-ups (Narrow Parallel Grip) | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D127 · formato corto |
-| D1188 | Close Grip Chin-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D127 · formato corto |
-| D1189 | Hanging Leg Hip Raise | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D127 · formato corto |
-| D1190 | Hanging Leg Raise | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D127 · formato corto · parecido a hanging-leg-raise-with-rotation-over-box |
-| D1191 | Hanging Oblique Knee Raise | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D127 · formato corto |
-| D1192 | Hanging Pike | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D128 · formato corto |
-| D1193 | Hanging Straight Leg Hip Raise | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D128 · formato corto |
-| D1194 | Hanging Straight Leg Raise | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D128 · formato corto |
-| D1195 | Hanging Straight Twisting Leg Hip Raise | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D128 · formato corto |
-| D1196 | Inverse Leg Curl (On Pull-up Cable Machine) | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D128 · formato corto |
-| D1197 | Kipping Muscle Up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D128 · formato corto · parecido a bar-muscle-up |
-| D1198 | L-pull-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D128 · formato corto · parecido a bar-pull-up |
-| D1199 | Mixed Grip Chin-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D128 · formato corto |
-| D1200 | Muscle-up (On Vertical Bar) | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D128 · formato corto · parecido a bar-muscle-up |
-| D1201 | One Arm Chin-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D128 · formato corto |
-| D1202 | Rear Pull-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D129 · formato corto · parecido a bar-pull-up |
-| D1203 | Reverse Grip Pull-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D129 · formato corto |
-| D1204 | Rocky Pull-up Pulldown | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D129 · formato corto |
-| D1205 | Scapular Pull-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D129 · formato corto · parecido a scapular-push-up |
-| D1206 | Shoulder Grip Pull-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D129 · formato corto |
-| D1207 | Skin the Cat | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D129 · formato corto |
-| D1208 | Wide Grip Pull-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D129 · formato corto |
-| D1209 | Wide Grip Rear Pull-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D129 · formato corto |
-| D1210 | Calf Push Stretch with Hands Against Wall | Ninguno · `wall` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D129 · formato corto |
-| D1211 | Calf Stretch with Hands Against Wall | Ninguno · `wall` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D129 · formato corto |
-| D1212 | High Knee Against Wall | Ninguno · `wall` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D130 · formato corto |
-| D1213 | March Sit (Wall) | Ninguno · `wall` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D130 · formato corto · parecido a wall-sit |
-| D1214 | One Arm Against Wall | Ninguno · `wall` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D130 · formato corto |
-| D1215 | Push-up (Wall) | Ninguno · `wall` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D130 · formato corto · parecido a yoga-push-up |
-| D1216 | Push-up (Wall) v. 2 | Ninguno · `wall` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D130 · formato corto |
-| D1217 | Seated Side Crunch (Wall) | Ninguno · `wall` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D130 · formato corto |
-| D1218 | Chest Dip | Ninguno · `dipbars` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D130 · formato corto |
-| D1219 | Chest Dip on Straight Bar | Ninguno · `dipbars` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D130 · formato corto |
-| D1220 | Impossible Dips | Ninguno · `dipbars` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D130 · formato corto |
-| D1221 | Korean Dips | Ninguno · `dipbars` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D130 · formato corto |
-| D1222 | Side Hip (On Parallel Bars) | Ninguno · `dipbars` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D131 · formato corto |
-| D1223 | Vertical Leg Raise (On Parallel Bars) | Ninguno · `dipbars` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D131 · formato corto |
-| D1224 | Wide-grip Chest Dip on High Parallel Bars | Ninguno · `dipbars` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D131 · formato corto |
+| D175 | Cable Reverse Wrist Curl | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-reverse-wrist-curl.youtube.txt) | [✅](salida/cable-reverse-wrist-curl.miniatura.png) | 116.8 s | [cable-reverse-wrist-curl.mp4](salida/cable-reverse-wrist-curl.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-30 |  |
+| D176 | Cable Reverse-grip Pushdown | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-reverse-grip-pushdown.youtube.txt) | [✅](salida/cable-reverse-grip-pushdown.miniatura.png) | 105.6 s | [cable-reverse-grip-pushdown.mp4](salida/cable-reverse-grip-pushdown.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-29 |  |
+| D177 | Cable Rope Extension Incline Bench Row | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-rope-extension-incline-bench-row.youtube.txt) | [✅](salida/cable-rope-extension-incline-bench-row.miniatura.png) | 115.6 s | [cable-rope-extension-incline-bench-row.mp4](salida/cable-rope-extension-incline-bench-row.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-29 |  |
+| D178 | Cable Rope Hammer Preacher Curl | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-rope-hammer-preacher-curl.youtube.txt) | [✅](salida/cable-rope-hammer-preacher-curl.miniatura.png) | 122.3 s | [cable-rope-hammer-preacher-curl.mp4](salida/cable-rope-hammer-preacher-curl.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-30 |  |
+| D179 | Cable Rope Incline Tricep Extension | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-rope-incline-tricep-extension.youtube.txt) | [✅](salida/cable-rope-incline-tricep-extension.miniatura.png) | 123.2 s | [cable-rope-incline-tricep-extension.mp4](salida/cable-rope-incline-tricep-extension.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-30 |  |
+| D180 | Cable Rope Lying on Floor Tricep Extension | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-rope-lying-on-floor-tricep-extension.youtube.txt) | [✅](salida/cable-rope-lying-on-floor-tricep-extension.miniatura.png) | 116.1 s | [cable-rope-lying-on-floor-tricep-extension.mp4](salida/cable-rope-lying-on-floor-tricep-extension.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-30 |  |
+| D181 | Cable Rope One Arm Hammer Preacher Curl | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-rope-one-arm-hammer-preacher-curl.youtube.txt) | [✅](salida/cable-rope-one-arm-hammer-preacher-curl.miniatura.png) | 122.6 s | [cable-rope-one-arm-hammer-preacher-curl.mp4](salida/cable-rope-one-arm-hammer-preacher-curl.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-30 |  |
+| D182 | Cable Russian Twists (On Stability Ball) | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-russian-twists-on-stability-ball.youtube.txt) | [✅](salida/cable-russian-twists-on-stability-ball.miniatura.png) | 124.5 s | [cable-russian-twists-on-stability-ball.mp4](salida/cable-russian-twists-on-stability-ball.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-30 |  |
+| D183 | Cable Seated Chest Press | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-seated-chest-press.youtube.txt) | [✅](salida/cable-seated-chest-press.miniatura.png) | 122.7 s | [cable-seated-chest-press.mp4](salida/cable-seated-chest-press.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-30 |  |
+| D184 | Cable Seated Crunch | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-seated-crunch.youtube.txt) | [✅](salida/cable-seated-crunch.miniatura.png) | 122.3 s | [cable-seated-crunch.mp4](salida/cable-seated-crunch.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-30 |  |
+| D185 | Cable Seated Curl | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-seated-curl.youtube.txt) | [✅](salida/cable-seated-curl.miniatura.png) | 122.3 s | [cable-seated-curl.mp4](salida/cable-seated-curl.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-30 |  |
+| D186 | Cable Seated Overhead Curl | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-seated-overhead-curl.youtube.txt) | [✅](salida/cable-seated-overhead-curl.miniatura.png) | 122.3 s | [cable-seated-overhead-curl.mp4](salida/cable-seated-overhead-curl.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-30 |  |
+| D187 | Cable Seated Rear Lateral Raise | Polea · `cable` | ✅ | ✅ | ✅ | ✅ | ✅ | [✅](salida/cable-seated-rear-lateral-raise.youtube.txt) | [✅](salida/cable-seated-rear-lateral-raise.miniatura.png) | 122.6 s | [cable-seated-rear-lateral-raise.mp4](salida/cable-seated-rear-lateral-raise.mp4) | ✅ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | 2026-11-30 |  |
+| D188 | Cable Seated Shoulder Internal Rotation | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D22 · formato máquina |
+| D189 | Cable Seated Twist | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D22 · formato máquina · parecido a seated-cable-row |
+| D190 | Cable Shoulder Press | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D22 · formato máquina · parecido a shoulder-press |
+| D191 | Cable Shrug | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D22 · formato máquina |
+| D192 | Cable Side Bend | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D22 · formato máquina |
+| D193 | Cable Side Bend Crunch (Bosu Ball) | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D22 · formato máquina |
+| D194 | Cable Side Crunch | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D22 · formato máquina |
+| D195 | Cable Squat Row (With Rope Attachment) | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D22 · formato máquina |
+| D196 | Cable Squatting Curl | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D22 · formato máquina · parecido a cable-bicep-curl |
+| D197 | Cable Standing Back Wrist Curl | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D22 · formato máquina |
+| D198 | Cable Standing Calf Raise | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D23 · formato máquina · parecido a dumbbell-standing-calf-raise |
+| D199 | Cable Standing Crunch | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D23 · formato máquina · parecido a standing-cross-crunch |
+| D200 | Cable Standing Crunch (With Rope Attachment) | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D23 · formato máquina |
+| D201 | Cable Standing Hip Extension | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D23 · formato máquina |
+| D202 | Cable Standing Inner Curl | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D23 · formato máquina |
+| D203 | Cable Standing Lift | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D23 · formato máquina |
+| D204 | Cable Standing One Arm Triceps Extension | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D23 · formato máquina |
+| D205 | Cable Standing One Leg Calf Raise | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D23 · formato máquina |
+| D206 | Cable Standing Rear Delt Row (With Rope) | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D23 · formato máquina |
+| D207 | Cable Standing Reverse Grip One Arm Overhead Tricep Extension | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D23 · formato máquina |
+| D208 | Cable Standing Row (V-Bar) | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D24 · formato máquina |
+| D209 | Cable Standing Shoulder External Rotation | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D24 · formato máquina · parecido a wall-shoulder-external-rotation |
+| D210 | Cable Standing Twist Row (V-Bar) | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D24 · formato máquina |
+| D211 | Cable Thibaudeau Kayak Row | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D24 · formato máquina |
+| D212 | Cable Triceps Pushdown (V-Bar) | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D24 · formato máquina · parecido a cable-triceps-pushdown |
+| D213 | Cable Triceps Pushdown (V-Bar) (With Arm Blaster) | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D24 · formato máquina · parecido a cable-triceps-pushdown |
+| D214 | Cable Tuck Reverse Crunch | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D24 · formato máquina |
+| D215 | Cable Twist | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D24 · formato máquina |
+| D216 | Cable Twist (Up-down) | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D24 · formato máquina |
+| D217 | Cable Twisting Pull | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D24 · formato máquina · parecido a cable-face-pull |
+| D218 | Cable Two Arm Curl on Incline Bench | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D25 · formato máquina |
+| D219 | Cable Two Arm Tricep Kickback | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D25 · formato máquina |
+| D220 | Cable Upper Row | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D25 · formato máquina · parecido a seated-cable-row |
+| D221 | Cable Upright Row | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D25 · formato máquina · parecido a kettlebell-upright-row |
+| D222 | Cable Wrist Curl | Polea · `cable` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D25 · formato máquina · parecido a cable-bicep-curl |
+| D223 | Cable Cross-over Lateral Pulldown | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D25 · formato máquina |
+| D224 | Cable Cross-over Revers Fly | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D25 · formato máquina |
+| D225 | Cable Cross-over Variation | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D25 · formato máquina |
+| D226 | Cable Decline Fly | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D25 · formato máquina |
+| D227 | Cable Incline Fly | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D25 · formato máquina |
+| D228 | Cable Incline Fly (On Stability Ball) | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D26 · formato máquina |
+| D229 | Cable Low Fly | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D26 · formato máquina |
+| D230 | Cable Lying Fly | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D26 · formato máquina |
+| D231 | Cable Middle Fly | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D26 · formato máquina |
+| D232 | Cable One Arm Decline Chest Fly | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D26 · formato máquina |
+| D233 | Cable One Arm Fly on Exercise Ball | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D26 · formato máquina |
+| D234 | Cable One Arm Incline Fly on Exercise Ball | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D26 · formato máquina |
+| D235 | Cable Rope Crossover Seated Row | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D26 · formato máquina · parecido a seated-cable-row |
+| D236 | Cable Standing Cross-over High Reverse Fly | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D26 · formato máquina |
+| D237 | Cable Standing Fly | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D26 · formato máquina |
+| D238 | Cable Standing Up Straight Crossovers | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D27 · formato máquina |
+| D239 | Cable Supine Reverse Fly | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D27 · formato máquina |
+| D240 | Cable Upper Chest Crossovers | Polea · `cablecrossover` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D27 · formato máquina |
+| D241 | Cable Decline Seated Wide-grip Row | Polea · `cablerow` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D27 · formato máquina · parecido a seated-cable-row |
+| D242 | Cable Floor Seated Wide-grip Row | Polea · `cablerow` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D27 · formato máquina · parecido a seated-cable-row |
+| D243 | Cable Reverse-grip Straight Back Seated High Row | Polea · `cablerow` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D27 · formato máquina |
+| D244 | Cable Rope Elevated Seated Row | Polea · `cablerow` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D27 · formato máquina · parecido a seated-cable-row |
+| D245 | Cable Rope Seated Row | Polea · `cablerow` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D27 · formato máquina · parecido a seated-cable-row |
+| D246 | Cable Seated High Row (V-Bar) | Polea · `cablerow` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D27 · formato máquina · parecido a seated-cable-row |
+| D247 | Cable Seated One Arm Alternate Row | Polea · `cablerow` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D27 · formato máquina · parecido a seated-cable-row |
+| D248 | Cable Seated Wide-grip Row | Polea · `cablerow` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D28 · formato máquina · parecido a seated-cable-row |
+| D249 | Cable Straight Back Seated Row | Polea · `cablerow` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D28 · formato máquina · parecido a seated-cable-row |
+| D250 | Alternate Lateral Pulldown | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D28 · formato máquina |
+| D251 | Cable Bar Lateral Pulldown | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D28 · formato máquina |
+| D252 | Cable Lateral Pulldown (With Rope Attachment) | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D28 · formato máquina |
+| D253 | Cable Lateral Pulldown with V-Bar | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D28 · formato máquina |
+| D254 | Cable One Arm Pulldown | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D28 · formato máquina |
+| D255 | Cable Pulldown (Pro Lat Bar) | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D28 · formato máquina |
+| D256 | Cable Pulldown Bicep Curl | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D28 · formato máquina · parecido a cable-bicep-curl |
+| D257 | Cable Rear Pulldown | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D28 · formato máquina |
+| D258 | Cable Standing Pulldown (With Rope) | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D29 · formato máquina |
+| D259 | Cable Straight Arm Pulldown | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D29 · formato máquina |
+| D260 | Cable Straight Arm Pulldown (With Rope) | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D29 · formato máquina |
+| D261 | Cable Underhand Pulldown | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D29 · formato máquina |
+| D262 | Cable Wide Grip Rear Pulldown Behind Neck | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D29 · formato máquina |
+| D263 | Twin Handle Parallel Grip Lat Pulldown | Polea · `latpulldown` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D29 · formato máquina |
+| D264 | Hands Bike | Ergómetro de brazos · `handbike` (falta dibujar handbike) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D30 · formato máquina |
+| D265 | Barbell Alternate Biceps Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D31 · formato corto · parecido a barbell-bicep-curl |
+| D266 | Barbell Biceps Curl (With Arm Blaster) | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D31 · formato corto · parecido a barbell-bicep-curl |
+| D267 | Barbell Clean and Press | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D31 · formato corto · parecido a barbell-hang-muscle-clean-and-press |
+| D268 | Barbell Clean-grip Front Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D31 · formato corto · parecido a barbell-front-squat |
+| D269 | Barbell Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D31 · formato corto · parecido a barbell-bicep-curl |
+| D270 | Barbell Drag Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D31 · formato corto · parecido a barbell-bicep-curl |
+| D271 | Barbell Floor Calf Raise | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D31 · formato corto · parecido a calf-raise |
+| D272 | Barbell Front Chest Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D31 · formato corto · parecido a barbell-front-squat |
+| D273 | Barbell Front Raise | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D31 · formato corto · parecido a barbell-front-squat |
+| D274 | Barbell Full Zercher Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D31 · formato corto |
+| D275 | Barbell Glute Bridge | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D32 · formato corto · parecido a bodyweight-glute-bridge |
+| D276 | Barbell Hack Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D32 · formato corto · parecido a hack-squat |
+| D277 | Barbell High Bar Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D32 · formato corto · parecido a barbell-high-hang-squat-clean |
+| D278 | Barbell Jefferson Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D32 · formato corto · parecido a barbell-front-squat |
+| D279 | Barbell Jump Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D32 · formato corto · parecido a jump-squat |
+| D280 | Barbell Lateral Lunge | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D32 · formato corto · parecido a lateral-lunge |
+| D281 | Barbell Low Bar Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D32 · formato corto |
+| D282 | Barbell Narrow Stance Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D32 · formato corto |
+| D283 | Barbell One Arm Bent Over Row | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D32 · formato corto · parecido a barbell-bent-over-row |
+| D284 | Barbell One Arm Floor Press | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D32 · formato corto |
+| D285 | Barbell One Arm Side Deadlift | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D33 · formato corto |
+| D286 | Barbell One Arm Snatch | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D33 · formato corto |
+| D287 | Barbell One Leg Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D33 · formato corto |
+| D288 | Barbell Pendlay Row | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D33 · formato corto · parecido a barbell-upright-row |
+| D289 | Barbell Pin Presses | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D33 · formato corto |
+| D290 | Barbell Press Sit-up | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D33 · formato corto |
+| D291 | Barbell Rack Pull | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D33 · formato corto |
+| D292 | Barbell Rear Delt Raise | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D33 · formato corto |
+| D293 | Barbell Rear Delt Row | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D33 · formato corto |
+| D294 | Barbell Rear Lunge | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D33 · formato corto · parecido a barbell-lunge |
+| D295 | Barbell Rear Lunge v. 2 | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D34 · formato corto · parecido a barbell-lunge |
+| D296 | Barbell Revers Wrist Curl v. 2 | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D34 · formato corto |
+| D297 | Barbell Reverse Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D34 · formato corto · parecido a barbell-bicep-curl |
+| D298 | Barbell Reverse Grip Bent Over Row | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D34 · formato corto · parecido a barbell-bent-over-row |
+| D299 | Barbell Reverse Wrist Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D34 · formato corto |
+| D300 | Barbell Rollerout | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D34 · formato corto |
+| D301 | Barbell Side Bent v. 2 | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D34 · formato corto |
+| D302 | Barbell Side Split Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D34 · formato corto |
+| D303 | Barbell Side Split Squat v. 2 | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D34 · formato corto |
+| D304 | Barbell Single Leg Deadlift | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D34 · formato corto · parecido a barbell-stiff-leg-deadlift |
+| D305 | Barbell Single Leg Split Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D35 · formato corto |
+| D306 | Barbell Sitted Alternate Leg Raise | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D35 · formato corto |
+| D307 | Barbell Skier | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D35 · formato corto |
+| D308 | Barbell Speed Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D35 · formato corto · parecido a barbell-front-squat |
+| D309 | Barbell Split Squat v. 2 | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D35 · formato corto |
+| D310 | Barbell Squat (On Knees) | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D35 · formato corto · parecido a barbell-front-squat |
+| D311 | Barbell Squat Jump Step Rear Lunge | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D35 · formato corto |
+| D312 | Barbell Standing Ab Rollerout | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D35 · formato corto |
+| D313 | Barbell Standing Back Wrist Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D35 · formato corto |
+| D314 | Barbell Standing Bradford Press | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D35 · formato corto |
+| D315 | Barbell Standing Calf Raise | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D36 · formato corto · parecido a dumbbell-standing-calf-raise |
+| D316 | Barbell Standing Close Grip Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D36 · formato corto |
+| D317 | Barbell Standing Close Grip Military Press | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D36 · formato corto |
+| D318 | Barbell Standing Concentration Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D36 · formato corto |
+| D319 | Barbell Standing Front Raise Over Head | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D36 · formato corto |
+| D320 | Barbell Standing Leg Calf Raise | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D36 · formato corto · parecido a single-leg-calf-raise |
+| D321 | Barbell Standing Overhead Triceps Extension | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D36 · formato corto |
+| D322 | Barbell Standing Reverse Grip Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D36 · formato corto |
+| D323 | Barbell Standing Rocking Leg Calf Raise | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D36 · formato corto |
+| D324 | Barbell Standing Twist | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D36 · formato corto |
+| D325 | Barbell Standing Wide Grip Biceps Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D37 · formato corto · parecido a barbell-bicep-curl |
+| D326 | Barbell Standing Wide Military Press | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D37 · formato corto |
+| D327 | Barbell Standing Wide-grip Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D37 · formato corto |
+| D328 | Barbell Step-up | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D37 · formato corto · parecido a box-step-up |
+| D329 | Barbell Stiff Leg Good Morning | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D37 · formato corto · parecido a barbell-good-morning |
+| D330 | Barbell Straight Leg Deadlift | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D37 · formato corto · parecido a barbell-stiff-leg-deadlift |
+| D331 | Barbell Sumo Deadlift | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D37 · formato corto · parecido a barbell-deadlift |
+| D332 | Barbell Upright Row v. 2 | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D37 · formato corto · parecido a barbell-upright-row |
+| D333 | Barbell Upright Row v. 3 | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D37 · formato corto · parecido a barbell-upright-row |
+| D334 | Barbell Wide Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D37 · formato corto · parecido a barbell-front-squat |
+| D335 | Barbell Wide-grip Upright Row | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D38 · formato corto · parecido a barbell-upright-row |
+| D336 | Barbell Wrist Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D38 · formato corto · parecido a barbell-bicep-curl |
+| D337 | Barbell Wrist Curl v. 2 | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D38 · formato corto |
+| D338 | Barbell Zercher Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D38 · formato corto · parecido a barbell-front-squat |
+| D339 | Finger Curls | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D38 · formato corto |
+| D340 | Floor Fly (With Barbell) | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D38 · formato corto |
+| D341 | Frankenstein Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D38 · formato corto |
+| D342 | Kneeling Jump Squat | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D38 · formato corto · parecido a jump-squat |
+| D343 | Landmine 180 | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D38 · formato corto |
+| D344 | Landmine Lateral Raise | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D38 · formato corto · parecido a lateral-raise-to-overhead |
+| D345 | Lever Bent Over Row | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D39 · formato corto · parecido a barbell-bent-over-row |
+| D346 | Lever One Arm Bent Over Row | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D39 · formato corto |
+| D347 | Olympic Barbell Hammer Curl | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D39 · formato corto |
+| D348 | Olympic Barbell Triceps Extension | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D39 · formato corto |
+| D349 | Snatch Pull | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D39 · formato corto · parecido a snatch-high-pull |
+| D350 | Squat Jerk | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D39 · formato corto |
+| D351 | Standing Behind Neck Press | Barra olímpica · `barbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D39 · formato corto · parecido a push-press-behind-the-neck |
+| D352 | Barbell Bench Front Squat | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D39 · formato corto · parecido a barbell-front-squat |
+| D353 | Barbell Bench Squat | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D39 · formato corto · parecido a barbell-front-squat |
+| D354 | Barbell Bent Arm Pullover | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D39 · formato corto |
+| D355 | Barbell Close-grip Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D40 · formato corto · parecido a barbell-bench-press |
+| D356 | Barbell Decline Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D40 · formato corto · parecido a barbell-bench-press |
+| D357 | Barbell Decline Bent Arm Pullover | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D40 · formato corto |
+| D358 | Barbell Decline Close Grip to Skull Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D40 · formato corto |
+| D359 | Barbell Decline Pullover | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D40 · formato corto |
+| D360 | Barbell Decline Wide-grip Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D40 · formato corto |
+| D361 | Barbell Decline Wide-grip Pullover | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D40 · formato corto |
+| D362 | Barbell Front Raise and Pullover | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D40 · formato corto |
+| D363 | Barbell Glute Bridge Two Legs on Bench | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D40 · formato corto |
+| D364 | Barbell Guillotine Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D40 · formato corto · parecido a barbell-bench-press |
+| D365 | Barbell Incline Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D41 · formato corto · parecido a barbell-bench-press |
+| D366 | Barbell Incline Close Grip Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D41 · formato corto · parecido a barbell-bench-press |
+| D367 | Barbell Incline Reverse-grip Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D41 · formato corto |
+| D368 | Barbell Incline Row | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D41 · formato corto · parecido a barbell-upright-row |
+| D369 | Barbell Incline Shoulder Raise | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D41 · formato corto |
+| D370 | Barbell JM Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D41 · formato corto · parecido a barbell-bench-press |
+| D371 | Barbell Lying Back of the Head Tricep Extension | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D41 · formato corto |
+| D372 | Barbell Lying Close-grip Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D41 · formato corto |
+| D373 | Barbell Lying Close-grip Triceps Extension | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D41 · formato corto |
+| D374 | Barbell Lying Extension | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D41 · formato corto |
+| D375 | Barbell Lying Lifting (On Hip) | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D42 · formato corto |
+| D376 | Barbell Lying Preacher Curl | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D42 · formato corto |
+| D377 | Barbell Lying Triceps Extension | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D42 · formato corto |
+| D378 | Barbell Lying Triceps Extension Skull Crusher | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D42 · formato corto |
+| D379 | Barbell Palms Down Wrist Curl Over a Bench | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D42 · formato corto |
+| D380 | Barbell Palms Up Wrist Curl Over a Bench | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D42 · formato corto |
+| D381 | Barbell Preacher Curl | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D42 · formato corto · parecido a barbell-bicep-curl |
+| D382 | Barbell Prone Incline Curl | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D42 · formato corto |
+| D383 | Barbell Pullover | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D42 · formato corto |
+| D384 | Barbell Pullover to Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D42 · formato corto · parecido a barbell-push-press |
+| D385 | Barbell Reverse Close-grip Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D43 · formato corto · parecido a barbell-bench-press |
+| D386 | Barbell Reverse Grip Decline Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D43 · formato corto · parecido a barbell-bench-press |
+| D387 | Barbell Reverse Grip Incline Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D43 · formato corto · parecido a barbell-bench-press |
+| D388 | Barbell Reverse Grip Incline Bench Row | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D43 · formato corto |
+| D389 | Barbell Reverse Grip Skullcrusher | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D43 · formato corto |
+| D390 | Barbell Reverse Preacher Curl | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D43 · formato corto |
+| D391 | Barbell Rollerout From Bench | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D43 · formato corto |
+| D392 | Barbell Seated Behind Head Military Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D43 · formato corto |
+| D393 | Barbell Seated Bradford Rocky Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D43 · formato corto |
+| D394 | Barbell Seated Calf Raise | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D43 · formato corto · parecido a seated-calf-raise-machine |
+| D395 | Barbell Seated Close Grip Behind Neck Triceps Extension | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D44 · formato corto |
+| D396 | Barbell Seated Close-grip Concentration Curl | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D44 · formato corto |
+| D397 | Barbell Seated Good Morning | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D44 · formato corto · parecido a barbell-good-morning |
+| D398 | Barbell Seated Overhead Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D44 · formato corto |
+| D399 | Barbell Seated Overhead Triceps Extension | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D44 · formato corto |
+| D400 | Barbell Seated Twist | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D44 · formato corto |
+| D401 | Barbell Wide Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D44 · formato corto · parecido a barbell-bench-press |
+| D402 | Barbell Wide Reverse Grip Bench Press | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D44 · formato corto · parecido a barbell-bench-press |
+| D403 | Cambered Bar Lying Row | Barra olímpica · `barbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D44 · formato corto |
+| D404 | Trap Bar Deadlift | Barra hexagonal · `trapbar` (falta dibujar trapbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D44 · formato corto |
+| D405 | EZ Bar French Press on Exercise Ball | Barra Z · `ezbar` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D45 · formato corto |
+| D406 | EZ Bar Reverse Grip Bent Over Row | Barra Z · `ezbar` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D45 · formato corto |
+| D407 | EZ Bar Standing French Press | Barra Z · `ezbar` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D45 · formato corto |
+| D408 | EZ Barbell Anti Gravity Press | Barra Z · `ezbar` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D45 · formato corto |
+| D409 | EZ Barbell Close-grip Curl | Barra Z · `ezbar` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D45 · formato corto |
+| D410 | EZ Barbell Curl | Barra Z · `ezbar` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D45 · formato corto · parecido a barbell-bicep-curl |
+| D411 | EZ Barbell Reverse Grip Curl | Barra Z · `ezbar` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D45 · formato corto |
+| D412 | EZ Barbell Spider Curl | Barra Z · `ezbar` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D45 · formato corto |
+| D413 | EZ-bar Biceps Curl (With Arm Blaster) | Barra Z · `ezbar` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D45 · formato corto |
+| D414 | EZ-barbell Standing Wide Grip Biceps Curl | Barra Z · `ezbar` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D45 · formato corto |
+| D415 | EZ Bar Lying Bent Arms Pullover | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D46 · formato corto |
+| D416 | EZ Bar Lying Close Grip Triceps Extension Behind Head | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D46 · formato corto |
+| D417 | EZ Bar Seated Close Grip Concentration Curl | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D46 · formato corto |
+| D418 | EZ Barbell Close Grip Preacher Curl | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D46 · formato corto |
+| D419 | EZ Barbell Decline Close Grip Face Press | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D46 · formato corto |
+| D420 | EZ Barbell Decline Triceps Extension | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D46 · formato corto |
+| D421 | EZ Barbell Incline Triceps Extension | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D46 · formato corto |
+| D422 | EZ Barbell JM Bench Press | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D46 · formato corto · parecido a barbell-bench-press |
+| D423 | EZ Barbell Reverse Grip Preacher Curl | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D46 · formato corto |
+| D424 | EZ Barbell Seated Curls | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D46 · formato corto |
+| D425 | EZ Barbell Seated Triceps Extension | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D47 · formato corto |
+| D426 | EZ-bar Close-grip Bench Press | Barra Z · `ezbar + bench` (falta dibujar ezbar) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D47 · formato corto |
+| D427 | Deep Push Up | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D48 · formato corto · parecido a yoga-push-up |
+| D428 | Dumbbell Alternate Biceps Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D48 · formato corto · parecido a dumbbell-bicep-curl |
+| D429 | Dumbbell Alternate Biceps Curl (With Arm Blaster) | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D48 · formato corto · parecido a dumbbell-bicep-curl |
+| D430 | Dumbbell Alternate Side Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D48 · formato corto |
+| D431 | Dumbbell Alternating Bicep Curl with Leg Raised on Exercise Ball | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D48 · formato corto |
+| D432 | Dumbbell Arnold Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D48 · formato corto · parecido a dumbbell-push-press |
+| D433 | Dumbbell Arnold Press v. 2 | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D48 · formato corto |
+| D434 | Dumbbell Bent Over Row | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D48 · formato corto · parecido a barbell-bent-over-row |
+| D435 | Dumbbell Bicep Curl Lunge with Bowling Motion | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D48 · formato corto · parecido a dumbbell-bicep-curl |
+| D436 | Dumbbell Bicep Curl on Exercise Ball with Leg Raised | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D48 · formato corto |
+| D437 | Dumbbell Bicep Curl with Stork Stance | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D49 · formato corto · parecido a dumbbell-bicep-curl |
+| D438 | Dumbbell Biceps Curl (With Arm Blaster) | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D49 · formato corto · parecido a dumbbell-bicep-curl |
+| D439 | Dumbbell Biceps Curl Reverse | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D49 · formato corto · parecido a dumbbell-bicep-curl |
+| D440 | Dumbbell Biceps Curl Squat | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D49 · formato corto · parecido a dumbbell-bicep-curl |
+| D441 | Dumbbell Biceps Curl V Sit on Bosu Ball | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D49 · formato corto · parecido a dumbbell-bicep-curl |
+| D442 | Dumbbell Burpee | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D49 · formato corto · parecido a dumbbell-burpee-snatch |
+| D443 | Dumbbell Clean | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D49 · formato corto · parecido a dumbbell-split-clean |
+| D444 | Dumbbell Close Grip Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D49 · formato corto |
+| D445 | Dumbbell Close-grip Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D49 · formato corto |
+| D446 | Dumbbell Concentration Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D49 · formato corto · parecido a dumbbell-bicep-curl |
+| D447 | Dumbbell Contralateral Forward Lunge | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D50 · formato corto |
+| D448 | Dumbbell Cross Body Hammer Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D50 · formato corto |
+| D449 | Dumbbell Cross Body Hammer Curl v. 2 | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D50 · formato corto |
+| D450 | Dumbbell Cuban Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D50 · formato corto · parecido a cuban-press |
+| D451 | Dumbbell Cuban Press v. 2 | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D50 · formato corto · parecido a cuban-press |
+| D452 | Dumbbell Finger Curls | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D50 · formato corto · parecido a dumbbell-bicep-curl |
+| D453 | Dumbbell Forward Lunge Triceps Extension | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D50 · formato corto |
+| D454 | Dumbbell Front Raise v. 2 | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D50 · formato corto · parecido a dumbbell-front-raise |
+| D455 | Dumbbell Full Can Lateral Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D50 · formato corto |
+| D456 | Dumbbell Goblet Squat | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D50 · formato corto · parecido a goblet-squat |
+| D457 | Dumbbell Hammer Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D51 · formato corto · parecido a dumbbell-bicep-curl |
+| D458 | Dumbbell Hammer Curl on Exercise Ball | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D51 · formato corto |
+| D459 | Dumbbell Hammer Curl v. 2 | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D51 · formato corto |
+| D460 | Dumbbell Hammer Curls (With Arm Blaster) | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D51 · formato corto |
+| D461 | Dumbbell High Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D51 · formato corto · parecido a dumbbell-bicep-curl |
+| D462 | Dumbbell Iron Cross | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D51 · formato corto |
+| D463 | Dumbbell Kickback | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D51 · formato corto |
+| D464 | Dumbbell Kickbacks on Exercise Ball | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D51 · formato corto |
+| D465 | Dumbbell Kneeling Bicep Curl Exercise Ball | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D51 · formato corto · parecido a dumbbell-bicep-curl |
+| D466 | Dumbbell Lateral Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D51 · formato corto · parecido a bent-over-dumbbell-lateral-raise |
+| D467 | Dumbbell Lateral to Front Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D52 · formato corto · parecido a dumbbell-front-raise |
+| D468 | Dumbbell Lunge | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D52 · formato corto · parecido a dumbbell-reverse-lunge |
+| D469 | Dumbbell Lunge with Bicep Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D52 · formato corto · parecido a dumbbell-bicep-curl |
+| D470 | Dumbbell Lying on Floor Rear Delt Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D52 · formato corto |
+| D471 | Dumbbell Lying Pronation on Floor | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D52 · formato corto |
+| D472 | Dumbbell Lying Supination on Floor | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D52 · formato corto |
+| D473 | Dumbbell One Arm Bent-over Row | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D52 · formato corto |
+| D474 | Dumbbell One Arm Concentration Curl (On Stability Ball) | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D52 · formato corto |
+| D475 | Dumbbell One Arm French Press on Exercise Ball | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D52 · formato corto |
+| D476 | Dumbbell One Arm Hammer Press on Exercise Ball | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D52 · formato corto |
+| D477 | Dumbbell One Arm Kickback | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D53 · formato corto · parecido a dumbbell-one-arm-overhead-lunge |
+| D478 | Dumbbell One Arm Lateral Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D53 · formato corto |
+| D479 | Dumbbell One Arm Lateral Raise with Support | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D53 · formato corto |
+| D480 | Dumbbell One Arm Press on Exercise Ball | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D53 · formato corto |
+| D481 | Dumbbell One Arm Prone Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D53 · formato corto |
+| D482 | Dumbbell One Arm Prone Hammer Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D53 · formato corto |
+| D483 | Dumbbell One Arm Reverse Grip Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D53 · formato corto |
+| D484 | Dumbbell One Arm Reverse Spider Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D53 · formato corto |
+| D485 | Dumbbell One Arm Reverse Wrist Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D53 · formato corto |
+| D486 | Dumbbell One Arm Shoulder Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D53 · formato corto |
+| D487 | Dumbbell One Arm Shoulder Press v. 2 | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D54 · formato corto |
+| D488 | Dumbbell One Arm Snatch | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D54 · formato corto · parecido a dumbbell-one-arm-overhead-lunge |
+| D489 | Dumbbell One Arm Standing Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D54 · formato corto |
+| D490 | Dumbbell One Arm Standing Hammer Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D54 · formato corto |
+| D491 | Dumbbell One Arm Upright Row | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D54 · formato corto |
+| D492 | Dumbbell One Arm Wrist Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D54 · formato corto |
+| D493 | Dumbbell Palm Rotational Bent Over Row | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D54 · formato corto |
+| D494 | Dumbbell Peacher Hammer Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D54 · formato corto |
+| D495 | Dumbbell Plyo Squat | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D54 · formato corto |
+| D496 | Dumbbell Press on Exercise Ball | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D54 · formato corto |
+| D497 | Dumbbell Pronate-grip Triceps Extension | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D55 · formato corto |
+| D498 | Dumbbell Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D55 · formato corto · parecido a dumbbell-front-raise |
+| D499 | Dumbbell Rear Delt Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D55 · formato corto |
+| D500 | Dumbbell Rear Delt Row_shoulder | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D55 · formato corto |
+| D501 | Dumbbell Rear Lateral Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D55 · formato corto · parecido a bent-over-dumbbell-lateral-raise |
+| D502 | Dumbbell Rear Lateral Raise (Support Head) | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D55 · formato corto |
+| D503 | Dumbbell Rear Lunge | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D55 · formato corto · parecido a dumbbell-reverse-lunge |
+| D504 | Dumbbell Revers Grip Biceps Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D55 · formato corto · parecido a dumbbell-bicep-curl |
+| D505 | Dumbbell Reverse Grip Row | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D55 · formato corto · parecido a dumbbell-row |
+| D506 | Dumbbell Reverse Spider Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D55 · formato corto |
+| D507 | Dumbbell Reverse Wrist Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D56 · formato corto |
+| D508 | Dumbbell Scott Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D56 · formato corto · parecido a dumbbell-push-press |
+| D509 | Dumbbell Shrug | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D56 · formato corto |
+| D510 | Dumbbell Side Bend | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D56 · formato corto |
+| D511 | Dumbbell Single Arm Overhead Carry | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D56 · formato corto |
+| D512 | Dumbbell Single Leg Calf Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D56 · formato corto · parecido a single-leg-calf-raise |
+| D513 | Dumbbell Single Leg Deadlift | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D56 · formato corto · parecido a single-leg-dumbbell-romanian-deadlift |
+| D514 | Dumbbell Single Leg Deadlift with Stepbox Support | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D56 · formato corto · parecido a single-leg-dumbbell-romanian-deadlift |
+| D515 | Dumbbell Single Leg Split Squat | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D56 · formato corto |
+| D516 | Dumbbell Single Leg Squat | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D56 · formato corto · parecido a single-leg-dumbbell-romanian-deadlift |
+| D517 | Dumbbell Squat | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D57 · formato corto |
+| D518 | Dumbbell Standing Alternate Hammer Curl and Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D57 · formato corto |
+| D519 | Dumbbell Standing Alternate Overhead Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D57 · formato corto |
+| D520 | Dumbbell Standing Alternate Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D57 · formato corto · parecido a dumbbell-standing-calf-raise |
+| D521 | Dumbbell Standing Alternating Tricep Kickback | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D57 · formato corto |
+| D522 | Dumbbell Standing Around World | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D57 · formato corto · parecido a dumbbell-around-the-world |
+| D523 | Dumbbell Standing Bent Over One Arm Triceps Extension | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D57 · formato corto |
+| D524 | Dumbbell Standing Bent Over Two Arm Triceps Extension | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D57 · formato corto |
+| D525 | Dumbbell Standing Biceps Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D57 · formato corto · parecido a dumbbell-bicep-curl |
+| D526 | Dumbbell Standing Calf Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D57 · formato corto · parecido a dumbbell-standing-calf-raise |
+| D527 | Dumbbell Standing Concentration Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D58 · formato corto |
+| D528 | Dumbbell Standing Front Raise Above Head | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D58 · formato corto · parecido a dumbbell-front-raise |
+| D529 | Dumbbell Standing Inner Biceps Curl v. 2 | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D58 · formato corto · parecido a dumbbell-bicep-curl |
+| D530 | Dumbbell Standing Kickback | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D58 · formato corto |
+| D531 | Dumbbell Standing One Arm Concentration Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D58 · formato corto |
+| D532 | Dumbbell Standing One Arm Extension | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D58 · formato corto |
+| D533 | Dumbbell Standing One Arm Palm in Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D58 · formato corto |
+| D534 | Dumbbell Standing One Arm Reverse Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D58 · formato corto |
+| D535 | Dumbbell Standing Overhead Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D58 · formato corto |
+| D536 | Dumbbell Standing Palms in Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D58 · formato corto |
+| D537 | Dumbbell Standing Reverse Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D59 · formato corto |
+| D538 | Dumbbell Standing Triceps Extension | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D59 · formato corto |
+| D539 | Dumbbell Step Up Single Leg Balance with Bicep Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D59 · formato corto |
+| D540 | Dumbbell Step-up | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D59 · formato corto · parecido a box-step-up |
+| D541 | Dumbbell Step-up Lunge | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D59 · formato corto |
+| D542 | Dumbbell Step-up Split Squat | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D59 · formato corto |
+| D543 | Dumbbell Stiff Leg Deadlift | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D59 · formato corto · parecido a barbell-stiff-leg-deadlift |
+| D544 | Dumbbell Straight Leg Deadlift | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D59 · formato corto · parecido a single-leg-dumbbell-romanian-deadlift |
+| D545 | Dumbbell Sumo Pull Through | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D59 · formato corto |
+| D546 | Dumbbell Supported Squat | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D59 · formato corto |
+| D547 | Dumbbell Tate Press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D60 · formato corto · parecido a dumbbell-push-press |
+| D548 | Dumbbell Tricep Kickback with Stork Stance | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D60 · formato corto |
+| D549 | Dumbbell Upright Row | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D60 · formato corto · parecido a dumbbell-row |
+| D550 | Dumbbell Upright Shoulder External Rotation | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D60 · formato corto · parecido a wall-shoulder-external-rotation |
+| D551 | Dumbbell W-press | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D60 · formato corto · parecido a dumbbell-push-press |
+| D552 | Dumbbell Waiter Biceps Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D60 · formato corto · parecido a dumbbell-bicep-curl |
+| D553 | Dumbbell Zottman Curl | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D60 · formato corto · parecido a dumbbell-bicep-curl |
+| D554 | Exercise Ball on the Wall Calf Raise | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D60 · formato corto |
+| D555 | Exercise Ball on the Wall Calf Raise (Tennis Ball Between Ankles) | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D60 · formato corto |
+| D556 | Exercise Ball on the Wall Calf Raise (Tennis Ball Between Knees) | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D60 · formato corto |
+| D557 | Exercise Ball Supine Triceps Extension | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D61 · formato corto |
+| D558 | Push-up Close-grip Off Dumbbell | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D61 · formato corto |
+| D559 | Single Leg Calf Raise (On a Dumbbell) | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D61 · formato corto · parecido a single-leg-calf-raise |
+| D560 | Spell Caster | Mancuernas · `dumbbell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D61 · formato corto |
+| D561 | Dumbbell Alternate Hammer Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D61 · formato corto |
+| D562 | Dumbbell Alternate Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D61 · formato corto |
+| D563 | Dumbbell Alternate Seated Hammer Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D61 · formato corto |
+| D564 | Dumbbell Alternating Seated Bicep Curl on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D61 · formato corto |
+| D565 | Dumbbell Around Pullover | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D61 · formato corto · parecido a dumbbell-around-the-world |
+| D566 | Dumbbell Bench Seated Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D61 · formato corto · parecido a dumbbell-bench-press |
+| D567 | Dumbbell Bench Squat | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D62 · formato corto · parecido a dumbbell-bench-press |
+| D568 | Dumbbell Decline Bench Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D62 · formato corto · parecido a dumbbell-bench-press |
+| D569 | Dumbbell Decline Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D62 · formato corto |
+| D570 | Dumbbell Decline Hammer Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D62 · formato corto |
+| D571 | Dumbbell Decline One Arm Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D62 · formato corto |
+| D572 | Dumbbell Decline One Arm Hammer Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D62 · formato corto |
+| D573 | Dumbbell Decline Shrug | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D62 · formato corto |
+| D574 | Dumbbell Decline Shrug v. 2 | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D62 · formato corto |
+| D575 | Dumbbell Decline Triceps Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D62 · formato corto |
+| D576 | Dumbbell Decline Twist Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D62 · formato corto |
+| D577 | Dumbbell Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D63 · formato corto |
+| D578 | Dumbbell Fly on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D63 · formato corto |
+| D579 | Dumbbell Incline Alternate Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D63 · formato corto |
+| D580 | Dumbbell Incline Bench Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D63 · formato corto · parecido a dumbbell-bench-press |
+| D581 | Dumbbell Incline Biceps Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D63 · formato corto · parecido a dumbbell-bicep-curl |
+| D582 | Dumbbell Incline Breeding | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D63 · formato corto |
+| D583 | Dumbbell Incline Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D63 · formato corto · parecido a dumbbell-bicep-curl |
+| D584 | Dumbbell Incline Curl v. 2 | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D63 · formato corto |
+| D585 | Dumbbell Incline Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D63 · formato corto |
+| D586 | Dumbbell Incline Fly on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D63 · formato corto |
+| D587 | Dumbbell Incline Hammer Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D64 · formato corto |
+| D588 | Dumbbell Incline Hammer Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D64 · formato corto |
+| D589 | Dumbbell Incline Hammer Press on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D64 · formato corto |
+| D590 | Dumbbell Incline Inner Biceps Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D64 · formato corto · parecido a dumbbell-bicep-curl |
+| D591 | Dumbbell Incline One Arm Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D64 · formato corto |
+| D592 | Dumbbell Incline One Arm Fly on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D64 · formato corto |
+| D593 | Dumbbell Incline One Arm Hammer Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D64 · formato corto |
+| D594 | Dumbbell Incline One Arm Hammer Press on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D64 · formato corto |
+| D595 | Dumbbell Incline One Arm Lateral Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D64 · formato corto |
+| D596 | Dumbbell Incline One Arm Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D64 · formato corto |
+| D597 | Dumbbell Incline One Arm Press on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D65 · formato corto |
+| D598 | Dumbbell Incline Palm-in Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D65 · formato corto |
+| D599 | Dumbbell Incline Press on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D65 · formato corto |
+| D600 | Dumbbell Incline Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D65 · formato corto · parecido a dumbbell-front-raise |
+| D601 | Dumbbell Incline Rear Lateral Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D65 · formato corto |
+| D602 | Dumbbell Incline Row | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D65 · formato corto · parecido a dumbbell-row |
+| D603 | Dumbbell Incline Shoulder Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D65 · formato corto |
+| D604 | Dumbbell Incline Shrug | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D65 · formato corto |
+| D605 | Dumbbell Incline T-raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D65 · formato corto |
+| D606 | Dumbbell Incline Triceps Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D65 · formato corto |
+| D607 | Dumbbell Incline Twisted Flyes | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D66 · formato corto |
+| D608 | Dumbbell Incline Two Arm Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D66 · formato corto |
+| D609 | Dumbbell Incline Y-raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D66 · formato corto · parecido a y-raises |
+| D610 | Dumbbell Lying Alternate Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D66 · formato corto |
+| D611 | Dumbbell Lying Elbow Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D66 · formato corto |
+| D612 | Dumbbell Lying Extension (Across Face) | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D66 · formato corto |
+| D613 | Dumbbell Lying External Shoulder Rotation | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D66 · formato corto · parecido a wall-shoulder-external-rotation |
+| D614 | Dumbbell Lying Femoral | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D66 · formato corto |
+| D615 | Dumbbell Lying Hammer Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D66 · formato corto |
+| D616 | Dumbbell Lying One Arm Deltoid Rear | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D66 · formato corto |
+| D617 | Dumbbell Lying One Arm Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D67 · formato corto |
+| D618 | Dumbbell Lying One Arm Press v. 2 | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D67 · formato corto |
+| D619 | Dumbbell Lying One Arm Pronated Triceps Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D67 · formato corto |
+| D620 | Dumbbell Lying One Arm Rear Lateral Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D67 · formato corto |
+| D621 | Dumbbell Lying One Arm Supinated Triceps Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D67 · formato corto |
+| D622 | Dumbbell Lying Pronation | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D67 · formato corto |
+| D623 | Dumbbell Lying Pullover on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D67 · formato corto |
+| D624 | Dumbbell Lying Rear Delt Row | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D67 · formato corto |
+| D625 | Dumbbell Lying Rear Lateral Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D67 · formato corto |
+| D626 | Dumbbell Lying Single Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D67 · formato corto |
+| D627 | Dumbbell Lying Supination | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D68 · formato corto |
+| D628 | Dumbbell Lying Supine Biceps Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D68 · formato corto · parecido a dumbbell-bicep-curl |
+| D629 | Dumbbell Lying Supine Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D68 · formato corto |
+| D630 | Dumbbell Lying Triceps Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D68 · formato corto |
+| D631 | Dumbbell Lying Wide Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D68 · formato corto |
+| D632 | Dumbbell Neutral Grip Bench Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D68 · formato corto · parecido a dumbbell-bench-press |
+| D633 | Dumbbell One Arm Bench Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D68 · formato corto |
+| D634 | Dumbbell One Arm Chest Fly on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D68 · formato corto |
+| D635 | Dumbbell One Arm Decline Chest Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D68 · formato corto |
+| D636 | Dumbbell One Arm Fly on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D68 · formato corto |
+| D637 | Dumbbell One Arm Hammer Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D69 · formato corto |
+| D638 | Dumbbell One Arm Incline Chest Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D69 · formato corto |
+| D639 | Dumbbell One Arm Pullover on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D69 · formato corto |
+| D640 | Dumbbell One Arm Reverse Fly (With Support) | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D69 · formato corto |
+| D641 | Dumbbell One Arm Reverse Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D69 · formato corto |
+| D642 | Dumbbell One Arm Seated Bicep Curl on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D69 · formato corto |
+| D643 | Dumbbell One Arm Seated Hammer Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D69 · formato corto |
+| D644 | Dumbbell One Arm Seated Neutral Wrist Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D69 · formato corto |
+| D645 | Dumbbell One Arm Triceps Extension (On Bench) | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D69 · formato corto |
+| D646 | Dumbbell One Arm Zottman Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D69 · formato corto |
+| D647 | Dumbbell One Leg Fly on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D70 · formato corto |
+| D648 | Dumbbell Over Bench Neutral Wrist Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D70 · formato corto |
+| D649 | Dumbbell Over Bench One Arm Neutral Wrist Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D70 · formato corto |
+| D650 | Dumbbell Over Bench One Arm Reverse Wrist Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D70 · formato corto |
+| D651 | Dumbbell Over Bench One Arm Wrist Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D70 · formato corto |
+| D652 | Dumbbell Over Bench Revers Wrist Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D70 · formato corto |
+| D653 | Dumbbell Over Bench Wrist Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D70 · formato corto |
+| D654 | Dumbbell Palms in Incline Bench Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D70 · formato corto · parecido a dumbbell-bench-press |
+| D655 | Dumbbell Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D70 · formato corto · parecido a dumbbell-bicep-curl |
+| D656 | Dumbbell Preacher Curl Over Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D70 · formato corto |
+| D657 | Dumbbell Prone Incline Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D71 · formato corto |
+| D658 | Dumbbell Prone Incline Hammer Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D71 · formato corto |
+| D659 | Dumbbell Pullover | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D71 · formato corto |
+| D660 | Dumbbell Pullover Hip Extension on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D71 · formato corto |
+| D661 | Dumbbell Pullover on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D71 · formato corto |
+| D662 | Dumbbell Rear Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D71 · formato corto |
+| D663 | Dumbbell Reverse Bench Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D71 · formato corto · parecido a dumbbell-bench-press |
+| D664 | Dumbbell Reverse Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D71 · formato corto · parecido a dumbbell-reverse-lunge |
+| D665 | Dumbbell Reverse Grip Incline Bench One Arm Row | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D71 · formato corto |
+| D666 | Dumbbell Reverse Grip Incline Bench Two Arm Row | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D71 · formato corto |
+| D667 | Dumbbell Reverse Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D72 · formato corto |
+| D668 | Dumbbell Rotation Reverse Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D72 · formato corto |
+| D669 | Dumbbell Seated Alternate Front Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D72 · formato corto · parecido a dumbbell-front-raise |
+| D670 | Dumbbell Seated Alternate Hammer Curl on Exercise Ball | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D72 · formato corto |
+| D671 | Dumbbell Seated Alternate Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D72 · formato corto |
+| D672 | Dumbbell Seated Alternate Shoulder | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D72 · formato corto |
+| D673 | Dumbbell Seated Bench Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D72 · formato corto |
+| D674 | Dumbbell Seated Bent Arm Lateral Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D72 · formato corto · parecido a bent-over-dumbbell-lateral-raise |
+| D675 | Dumbbell Seated Bent Over Alternate Kickback | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D72 · formato corto |
+| D676 | Dumbbell Seated Bent Over Triceps Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D72 · formato corto |
+| D677 | Dumbbell Seated Bicep Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D73 · formato corto · parecido a dumbbell-bicep-curl |
+| D678 | Dumbbell Seated Biceps Curl (On Stability Ball) | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D73 · formato corto · parecido a dumbbell-bicep-curl |
+| D679 | Dumbbell Seated Biceps Curl to Shoulder Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D73 · formato corto · parecido a dumbbell-bicep-curl |
+| D680 | Dumbbell Seated Calf Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D73 · formato corto · parecido a dumbbell-standing-calf-raise |
+| D681 | Dumbbell Seated Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D73 · formato corto · parecido a dumbbell-bicep-curl |
+| D682 | Dumbbell Seated Front Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D73 · formato corto · parecido a dumbbell-front-raise |
+| D683 | Dumbbell Seated Hammer Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D73 · formato corto |
+| D684 | Dumbbell Seated Inner Biceps Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D73 · formato corto · parecido a dumbbell-bicep-curl |
+| D685 | Dumbbell Seated Kickback | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D73 · formato corto |
+| D686 | Dumbbell Seated Lateral Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D73 · formato corto · parecido a bent-over-dumbbell-lateral-raise |
+| D687 | Dumbbell Seated Lateral Raise v. 2 | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D74 · formato corto |
+| D688 | Dumbbell Seated Neutral Wrist Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D74 · formato corto |
+| D689 | Dumbbell Seated One Arm Bicep Curl on Exercise Ball with Leg Raised | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D74 · formato corto |
+| D690 | Dumbbell Seated One Arm Kickback | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D74 · formato corto |
+| D691 | Dumbbell Seated One Arm Rotate | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D74 · formato corto |
+| D692 | Dumbbell Seated One Leg Calf Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D74 · formato corto |
+| D693 | Dumbbell Seated One Leg Calf Raise - Hammer Grip | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D74 · formato corto |
+| D694 | Dumbbell Seated One Leg Calf Raise - Palm Up | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D74 · formato corto |
+| D695 | Dumbbell Seated Palms Up Wrist Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D74 · formato corto |
+| D696 | Dumbbell Seated Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D74 · formato corto |
+| D697 | Dumbbell Seated Revers Grip Concentration Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D75 · formato corto |
+| D698 | Dumbbell Seated Reverse Grip One Arm Overhead Tricep Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D75 · formato corto |
+| D699 | Dumbbell Seated Shoulder Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D75 · formato corto · parecido a shoulder-press |
+| D700 | Dumbbell Seated Shoulder Press (Parallel Grip) | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D75 · formato corto |
+| D701 | Dumbbell Seated Triceps Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D75 · formato corto |
+| D702 | Dumbbell Side Lying One Hand Raise | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D75 · formato corto |
+| D703 | Dumbbell Side Plank with Rear Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D75 · formato corto |
+| D704 | Dumbbell Standing One Arm Curl (Over Incline Bench) | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D75 · formato corto |
+| D705 | Dumbbell Standing One Arm Curl Over Incline Bench | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D75 · formato corto |
+| D706 | Dumbbell Standing Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D75 · formato corto |
+| D707 | Dumbbell Standing Zottman Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D76 · formato corto |
+| D708 | Dumbbell Straight Arm Pullover | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D76 · formato corto |
+| D709 | Dumbbell Twisting Bench Press | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D76 · formato corto · parecido a dumbbell-bench-press |
+| D710 | Dumbbell Zottman Preacher Curl | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D76 · formato corto |
+| D711 | Dumbbells Seated Triceps Extension | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D76 · formato corto |
+| D712 | Hyght Dumbbell Fly | Mancuernas · `dumbbell + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D76 · formato corto |
+| D713 | Kettlebell Advanced Windmill | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D77 · formato corto · parecido a kettlebell-windmill |
+| D714 | Kettlebell Alternating Hang Clean | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D77 · formato corto · parecido a alternating-kettlebell-clean-and-press |
+| D715 | Kettlebell Alternating Press | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D77 · formato corto · parecido a alternating-kettlebell-clean-and-press |
+| D716 | Kettlebell Alternating Press on Floor | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D77 · formato corto · parecido a alternating-kettlebell-clean-and-press |
+| D717 | Kettlebell Alternating Renegade Row | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D77 · formato corto · parecido a alternating-kettlebell-row |
+| D718 | Kettlebell Arnold Press | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D77 · formato corto |
+| D719 | Kettlebell Bent Press | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D77 · formato corto |
+| D720 | Kettlebell Bottoms Up Clean From the Hang Position | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D77 · formato corto |
+| D721 | Kettlebell Double Alternating Hang Clean | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D77 · formato corto · parecido a alternating-kettlebell-clean-and-press |
+| D722 | Kettlebell Double Jerk | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D77 · formato corto · parecido a kettlebell-clean-and-jerk |
+| D723 | Kettlebell Double Push Press | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D78 · formato corto |
+| D724 | Kettlebell Double Snatch | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D78 · formato corto · parecido a kettlebell-snatch |
+| D725 | Kettlebell Double Windmill | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D78 · formato corto · parecido a kettlebell-windmill |
+| D726 | Kettlebell Extended Range One Arm Press on Floor | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D78 · formato corto |
+| D727 | Kettlebell Figure 8 | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D78 · formato corto |
+| D728 | Kettlebell Hang Clean | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D78 · formato corto · parecido a barbell-hang-clean |
+| D729 | Kettlebell Lunge Pass Through | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D78 · formato corto |
+| D730 | Kettlebell One Arm Clean and Jerk | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D78 · formato corto · parecido a kettlebell-clean-and-jerk |
+| D731 | Kettlebell One Arm Floor Press | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D78 · formato corto |
+| D732 | Kettlebell One Arm Jerk | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D78 · formato corto |
+| D733 | Kettlebell One Arm Military Press to the Side | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D79 · formato corto |
+| D734 | Kettlebell One Arm Push Press | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D79 · formato corto |
+| D735 | Kettlebell One Arm Row | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D79 · formato corto |
+| D736 | Kettlebell Pirate Supper Legs | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D79 · formato corto |
+| D737 | Kettlebell Pistol Squat | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D79 · formato corto · parecido a kettlebell-front-squat |
+| D738 | Kettlebell Plyo Push-up | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D79 · formato corto · parecido a kettlebell-push-up |
+| D739 | Kettlebell Seated Press | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D79 · formato corto |
+| D740 | Kettlebell Seated Two Arm Military Press | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D79 · formato corto |
+| D741 | Kettlebell Seesaw Press | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D79 · formato corto |
+| D742 | Kettlebell Sumo High Pull | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D79 · formato corto · parecido a kettlebell-sumo-deadlift-high-pull |
+| D743 | Kettlebell Thruster | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D80 · formato corto |
+| D744 | Kettlebell Turkish Get Up (Squat Style) | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D80 · formato corto |
+| D745 | Kettlebell Two Arm Clean | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D80 · formato corto |
+| D746 | Kettlebell Two Arm Military Press | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D80 · formato corto |
+| D747 | Kettlebell Two Arm Row | Kettlebell · `kettlebell` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D80 · formato corto |
+| D748 | Band Alternating Biceps Curl | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D81 · formato corto |
+| D749 | Band Alternating V-up | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D81 · formato corto |
+| D750 | Band Assisted Pull-up | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D81 · formato corto · parecido a assisted-pull-up-machine |
+| D751 | Band Assisted Wheel Rollerout | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D81 · formato corto |
+| D752 | Band Bench Press | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D81 · formato corto · parecido a dumbbell-bench-press |
+| D753 | Band Bent-over Hip Extension | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D81 · formato corto |
+| D754 | Band Bicycle Crunch | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D81 · formato corto · parecido a bicycle-crunch |
+| D755 | Band Close-grip Pulldown | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D81 · formato corto |
+| D756 | Band Close-grip Push-up | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D81 · formato corto |
+| D757 | Band Concentration Curl | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D81 · formato corto |
+| D758 | Band Fixed Back Close Grip Pulldown | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D82 · formato corto |
+| D759 | Band Fixed Back Underhand Pulldown | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D82 · formato corto |
+| D760 | Band Front Lateral Raise | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D82 · formato corto · parecido a band-squat-to-front-raise |
+| D761 | Band Front Raise | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D82 · formato corto · parecido a band-squat-to-front-raise |
+| D762 | Band Hip Lift | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D82 · formato corto |
+| D763 | Band Horizontal Pallof Press | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D82 · formato corto |
+| D764 | Band Jack Knife Sit-up | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D82 · formato corto |
+| D765 | Band Kneeling One Arm Pulldown | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D82 · formato corto |
+| D766 | Band Kneeling Twisting Crunch | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D82 · formato corto |
+| D767 | Band Lying Hip Internal Rotation | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D82 · formato corto |
+| D768 | Band Lying Straight Leg Raise | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D83 · formato corto · parecido a lying-leg-raise |
+| D769 | Band One Arm Overhead Biceps Curl | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D83 · formato corto |
+| D770 | Band One Arm Single Leg Split Squat | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D83 · formato corto |
+| D771 | Band One Arm Standing Low Row | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D83 · formato corto |
+| D772 | Band One Arm Twisting Chest Press | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D83 · formato corto |
+| D773 | Band One Arm Twisting Seated Row | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D83 · formato corto |
+| D774 | Band Pull Through | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D83 · formato corto · parecido a band-pull-apart |
+| D775 | Band Push Sit-up | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D83 · formato corto |
+| D776 | Band Reverse Fly | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D83 · formato corto |
+| D777 | Band Reverse Wrist Curl | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D83 · formato corto |
+| D778 | Band Seated Hip Internal Rotation | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D84 · formato corto |
+| D779 | Band Seated Twist | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D84 · formato corto |
+| D780 | Band Shoulder Press | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D84 · formato corto · parecido a shoulder-press |
+| D781 | Band Shrug | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D84 · formato corto |
+| D782 | Band Side Triceps Extension | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D84 · formato corto |
+| D783 | Band Single Leg Calf Raise | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D84 · formato corto · parecido a single-leg-calf-raise |
+| D784 | Band Single Leg Reverse Calf Raise | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D84 · formato corto · parecido a single-leg-calf-raise |
+| D785 | Band Single Leg Split Squat | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D84 · formato corto |
+| D786 | Band Squat | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D84 · formato corto · parecido a band-squat-to-front-raise |
+| D787 | Band Squat Row | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D84 · formato corto · parecido a band-row |
+| D788 | Band Standing Crunch | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D85 · formato corto · parecido a standing-cross-crunch |
+| D789 | Band Standing Rear Delt Row | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D85 · formato corto |
+| D790 | Band Standing Twisting Crunch | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D85 · formato corto |
+| D791 | Band Step-up | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D85 · formato corto · parecido a box-step-up |
+| D792 | Band Stiff Leg Deadlift | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D85 · formato corto · parecido a barbell-stiff-leg-deadlift |
+| D793 | Band Straight Back Stiff Leg Deadlift | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D85 · formato corto |
+| D794 | Band Straight Leg Deadlift | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D85 · formato corto |
+| D795 | Band Twisting Overhead Press | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D85 · formato corto |
+| D796 | Band Two Legs Calf Raise - (Band Under Both Legs) v. 2 | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D85 · formato corto |
+| D797 | Band Underhand Pulldown | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D85 · formato corto |
+| D798 | Band V-up | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D86 · formato corto · parecido a v-up |
+| D799 | Band Vertical Pallof Press | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D86 · formato corto |
+| D800 | Band Wrist Curl | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D86 · formato corto |
+| D801 | Band Y-raise | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D86 · formato corto · parecido a y-raises |
+| D802 | Resistance Band Hip Thrusts on Knees | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D86 · formato corto |
+| D803 | Resistance Band Leg Extension | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D86 · formato corto · parecido a leg-extension |
+| D804 | Resistance Band Seated Biceps Curl | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D86 · formato corto |
+| D805 | Resistance Band Seated Chest Press | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D86 · formato corto |
+| D806 | Resistance Band Seated Hip Abduction | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D86 · formato corto |
+| D807 | Resistance Band Seated Shoulder Press | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D86 · formato corto |
+| D808 | Resistance Band Seated Straight Back Row | Banda elástica · `band` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D87 · formato corto |
+| D809 | Otis Up | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D88 · formato corto · parecido a v-up |
+| D810 | Weighted Cossack Squats | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D88 · formato corto · parecido a cossack-squat |
+| D811 | Weighted Crunch | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D88 · formato corto |
+| D812 | Weighted Donkey Calf Raise | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D88 · formato corto · parecido a calf-raise |
+| D813 | Weighted Drop Push Up | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D88 · formato corto |
+| D814 | Weighted Front Raise | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D88 · formato corto · parecido a dumbbell-front-raise |
+| D815 | Weighted Hyperextension (On Stability Ball) | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D88 · formato corto |
+| D816 | Weighted Kneeling Step with Swing | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D88 · formato corto |
+| D817 | Weighted Lunge with Swing | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D88 · formato corto · parecido a weighted-lunge |
+| D818 | Weighted One Hand Pull Up | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D88 · formato corto |
+| D819 | Weighted Overhead Crunch (On Stability Ball) | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D89 · formato corto · parecido a stability-ball-plate-crunch |
+| D820 | Weighted Round Arm | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D89 · formato corto |
+| D821 | Weighted Russian Twist (Legs Up) | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D89 · formato corto |
+| D822 | Weighted Russian Twist v. 2 | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D89 · formato corto · parecido a russian-twist |
+| D823 | Weighted Side Bend (On Stability Ball) | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D89 · formato corto |
+| D824 | Weighted Sissy Squat | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D89 · formato corto |
+| D825 | Weighted Squat | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D89 · formato corto |
+| D826 | Weighted Standing Curl | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D89 · formato corto |
+| D827 | Weighted Standing Hand Squeeze | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D89 · formato corto |
+| D828 | Weighted Stretch Lunge | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D89 · formato corto · parecido a weighted-lunge |
+| D829 | Weighted Svend Press | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D90 · formato corto |
+| D830 | Wrist Rollerer | Disco / lastre · `plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D90 · formato corto |
+| D831 | Weighted Decline Sit-up | Disco / lastre · `plate + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D90 · formato corto · parecido a weighted-sit-up |
+| D832 | Weighted Seated Twist (On Stability Ball) | Disco / lastre · `plate + bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D90 · formato corto |
+| D833 | Weighted Close Grip Chin-up on Dip Cage | Disco / lastre · `pullupbar + plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D90 · formato corto |
+| D834 | Weighted Hanging Leg-hip Raise | Disco / lastre · `pullupbar + plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D90 · formato corto |
+| D835 | Weighted Muscle Up | Disco / lastre · `pullupbar + plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D90 · formato corto · parecido a weighted-sit-up |
+| D836 | Weighted Muscle Up (On Bar) | Disco / lastre · `pullupbar + plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D90 · formato corto · parecido a bar-muscle-up |
+| D837 | Weighted Pull-up | Disco / lastre · `pullupbar + plate` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D90 · formato corto · parecido a bar-pull-up |
+| D838 | Weighted Bench Dip | Disco / lastre · `dipbars + plate` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D90 · formato corto |
+| D839 | Weighted Straight Bar Dip | Disco / lastre · `dipbars + plate` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D91 · formato corto |
+| D840 | Weighted Three Bench Dips | Disco / lastre · `dipbars + plate` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D91 · formato corto |
+| D841 | Weighted Tricep Dips | Disco / lastre · `dipbars + plate` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D91 · formato corto |
+| D842 | Weighted Triceps Dip on High Parallel Bars | Disco / lastre · `dipbars + plate` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D91 · formato corto |
+| D843 | Back Extension on Exercise Ball | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D92 · formato corto |
+| D844 | Chest Stretch with Exercise Ball | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D92 · formato corto |
+| D845 | Crunch (On Stability Ball, Arms Straight) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D92 · formato corto · parecido a stability-ball-plate-crunch |
+| D846 | Crunch (On Stability Ball) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D92 · formato corto · parecido a stability-ball-plate-crunch |
+| D847 | Exercise Ball Alternating Arm Ups | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D92 · formato corto |
+| D848 | Exercise Ball Back Extension with Arms Extended | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D92 · formato corto |
+| D849 | Exercise Ball Back Extension with Hands Behind Head | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D92 · formato corto |
+| D850 | Exercise Ball Back Extension with Knees Off Ground | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D92 · formato corto |
+| D851 | Exercise Ball Back Extension with Rotation | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D92 · formato corto |
+| D852 | Exercise Ball Dip | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D92 · formato corto |
+| D853 | Exercise Ball Hip Flexor Stretch | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D93 · formato corto |
+| D854 | Exercise Ball Hug | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D93 · formato corto |
+| D855 | Exercise Ball Lat Stretch | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D93 · formato corto |
+| D856 | Exercise Ball Lower Back Stretch (Pyramid) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D93 · formato corto |
+| D857 | Exercise Ball Lying Side Lat Stretch | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D93 · formato corto |
+| D858 | Exercise Ball One Leg Prone Lower Body Rotation | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D93 · formato corto |
+| D859 | Exercise Ball One Legged Diagonal Kick Hamstring Curl | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D93 · formato corto |
+| D860 | Exercise Ball Pike Push Up | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D93 · formato corto |
+| D861 | Exercise Ball Prone Leg Raise | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D93 · formato corto |
+| D862 | Exercise Ball Seated Hamstring Stretch | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D93 · formato corto |
+| D863 | Exercise Ball Seated Triceps Stretch | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
+| D864 | Narrow Push-up on Exercise Ball | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
+| D865 | Prone Twist on Stability Ball | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
+| D866 | Pull-in (On Stability Ball) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
+| D867 | Push-up (On Stability Ball) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
+| D868 | Reverse Hyper Extension (On Stability Ball) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
+| D869 | Stability Ball Crunch (Full Range Hands Behind Head) | Fitball · `stabilityball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
+| D870 | Assisted Motion Russian Twist | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto · parecido a russian-twist |
+| D871 | Medicine Ball Catch and Overhead Throw | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
+| D872 | Medicine Ball Chest Pass | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D94 · formato corto |
+| D873 | Medicine Ball Chest Push From 3 Point Stance | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
+| D874 | Medicine Ball Chest Push Multiple Response | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
+| D875 | Medicine Ball Chest Push Single Response | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
+| D876 | Medicine Ball Chest Push with Run Release | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
+| D877 | Medicine Ball Close Grip Push Up | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
+| D878 | Medicine Ball Overhead Slam | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
+| D879 | Medicine Ball Supine Chest Throw | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
+| D880 | One Arm Slam (With Medicine Ball) | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
+| D881 | Push-up Medicine Ball | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
+| D882 | Weighted Seated Bicep Curl (On Stability Ball) | Balón medicinal · `wallball` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D95 · formato corto |
+| D883 | Push Up on Bosu Ball | Bosu · `bosu` (falta dibujar bosu) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
+| D884 | Push-up (Bosu Ball) | Bosu · `bosu` (falta dibujar bosu) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
+| D885 | Squat on Bosu Ball | Bosu · `bosu` (falta dibujar bosu) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D96 · formato corto |
+| D886 | Standing Wheel Rollerout | Rueda abdominal · `abwheel` (falta dibujar abwheel) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
+| D887 | Battling Ropes | Soga · `battlerope` (falta dibujar battlerope) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
+| D888 | Roller Back Stretch | Rodillo de espuma · `foamroller` (falta dibujar foamroller) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
+| D889 | Roller Body Saw | Rodillo de espuma · `foamroller` (falta dibujar foamroller) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
+| D890 | Roller Hip Lat Stretch | Rodillo de espuma · `foamroller` (falta dibujar foamroller) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
+| D891 | Roller Hip Stretch | Rodillo de espuma · `foamroller` (falta dibujar foamroller) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
+| D892 | Roller Reverse Crunch | Rodillo de espuma · `foamroller` (falta dibujar foamroller) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
+| D893 | Roller Seated Shoulder Flexor Depresor Retractor | Rodillo de espuma · `foamroller` (falta dibujar foamroller) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
+| D894 | Roller Seated Single Leg Shoulder Flexor Depresor Retractor | Rodillo de espuma · `foamroller` (falta dibujar foamroller) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
+| D895 | Roller Side Lat Stretch | Rodillo de espuma · `foamroller` (falta dibujar foamroller) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D97 · formato corto |
+| D896 | Sledge Hammer | Maza · `sledgehammer + tire` (falta dibujar sledgehammer, tire) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto |
+| D897 | Calf Stretch with Rope | Soga · `strap` (falta dibujar strap) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto |
+| D898 | Intermediate Hip Flexor and Quad Stretch | Soga · `strap` (falta dibujar strap) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto |
+| D899 | London Bridge | Soga · `strap` (falta dibujar strap) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto |
+| D900 | Peroneals Stretch | Soga · `strap` (falta dibujar strap) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto |
+| D901 | Posterior Tibialis Stretch | Soga · `strap` (falta dibujar strap) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto |
+| D902 | Reclining Big Toe Pose with Rope | Soga · `strap` (falta dibujar strap) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto |
+| D903 | Standing Hamstring and Calf Stretch with Strap | Soga · `strap` (falta dibujar strap) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto · parecido a standing-hamstring-stretch |
+| D904 | Tire Flip | Cubierta de tractor · `tire` (falta dibujar tire) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D98 · formato corto |
+| D905 | Assisted Lying Calves Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D99 · formato corto |
+| D906 | Assisted Lying Glutes Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D99 · formato corto |
+| D907 | Assisted Lying Gluteus and Piriformis Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D99 · formato corto |
+| D908 | Assisted Lying Leg Raise with Lateral Throw Down | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D99 · formato corto |
+| D909 | Assisted Lying Leg Raise with Throw Down | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D99 · formato corto · parecido a lying-leg-raise |
+| D910 | Assisted Prone Hamstring | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D99 · formato corto |
+| D911 | Assisted Prone Lying Quads Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D99 · formato corto |
+| D912 | Assisted Prone Rectus Femoris Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D99 · formato corto |
+| D913 | Assisted Seated Pectoralis Major Stretch with Stability Ball | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D99 · formato corto |
+| D914 | Assisted Side Lying Adductor Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D99 · formato corto |
+| D915 | Assisted Sit-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D100 · formato corto · parecido a weighted-sit-up |
+| D916 | Assisted Standing Triceps Extension (With Towel) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D100 · formato corto |
+| D917 | Behind Head Chest Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D100 · formato corto |
+| D918 | Assisted Hanging Knee Raise | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D100 · formato corto |
+| D919 | Assisted Hanging Knee Raise with Throw Down | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D100 · formato corto |
+| D920 | 3/4 Sit-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D101 · formato corto |
+| D921 | 45° Side Bend | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D101 · formato corto |
+| D922 | All Fours Squad Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D101 · formato corto |
+| D923 | Alternate Heel Touchers | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D101 · formato corto |
+| D924 | Ankle Circles | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D101 · formato corto |
+| D925 | Archer Pull Up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D101 · formato corto · parecido a bar-pull-up |
+| D926 | Archer Push Up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D101 · formato corto · parecido a yoga-push-up |
+| D927 | Arms Apart Circular Toe Touch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D101 · formato corto |
+| D928 | Arms Overhead Full Sit-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D101 · formato corto |
+| D929 | Astride Jumps | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D101 · formato corto |
+| D930 | Back and Forth Step | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D102 · formato corto |
+| D931 | Back Lever | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D102 · formato corto |
+| D932 | Back Pec Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D102 · formato corto |
+| D933 | Backward Jump | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D102 · formato corto |
+| D934 | Balance Board | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D102 · formato corto |
+| D935 | Basic Toe Touch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D102 · formato corto · parecido a toe-touch-crunch |
+| D936 | Bear Crawl | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D102 · formato corto · parecido a bear-crawl-hold |
+| D937 | Bent Knee Lying Twist | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D102 · formato corto |
+| D938 | Biceps Leg Concentration Curl | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D102 · formato corto |
+| D939 | Body-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D102 · formato corto · parecido a v-up |
+| D940 | Bodyweight Drop Jump Squat | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D103 · formato corto · parecido a jump-squat |
+| D941 | Bodyweight Incline Side Plank | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D103 · formato corto · parecido a side-plank |
+| D942 | Bodyweight Kneeling Triceps Extension | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D103 · formato corto |
+| D943 | Bodyweight Side Lying Biceps Curl | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D103 · formato corto |
+| D944 | Bodyweight Squatting Row | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D103 · formato corto |
+| D945 | Bodyweight Squatting Row (With Towel) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D103 · formato corto |
+| D946 | Bodyweight Standing Close-grip One Arm Row | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D103 · formato corto |
+| D947 | Bodyweight Standing Close-grip Row | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D103 · formato corto |
+| D948 | Bodyweight Standing One Arm Row | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D103 · formato corto |
+| D949 | Bodyweight Standing One Arm Row (With Towel) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D103 · formato corto |
+| D950 | Bodyweight Standing Row | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D104 · formato corto |
+| D951 | Bodyweight Standing Row (With Towel) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D104 · formato corto |
+| D952 | Bottoms-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D104 · formato corto · parecido a v-up |
+| D953 | Bridge - Mountain Climber (Cross Body) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D104 · formato corto · parecido a cross-body-mountain-climbers |
+| D954 | Butt-ups | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D104 · formato corto |
+| D955 | Butterfly Yoga Pose | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D104 · formato corto |
+| D956 | Captains Chair Straight Leg Raise | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D104 · formato corto |
+| D957 | Chair Leg Extended Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D104 · formato corto |
+| D958 | Chest and Front of Shoulder Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D104 · formato corto |
+| D959 | Chest Tap Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D104 · formato corto |
+| D960 | Circles Knee Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D105 · formato corto |
+| D961 | Clap Push Up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D105 · formato corto · parecido a yoga-push-up |
+| D962 | Clock Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D105 · formato corto · parecido a yoga-push-up |
+| D963 | Close-grip Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D105 · formato corto |
+| D964 | Close-grip Push-up (On Knees) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D105 · formato corto |
+| D965 | Cocoons | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D105 · formato corto |
+| D966 | Crab Twist Toe Touch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D105 · formato corto |
+| D967 | Cross Body Crunch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D105 · formato corto · parecido a standing-cross-crunch |
+| D968 | Crunch (Hands Overhead) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D105 · formato corto |
+| D969 | Crunch Floor | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D105 · formato corto |
+| D970 | Curl-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D106 · formato corto · parecido a v-up |
+| D971 | Curtsey Squat | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D106 · formato corto |
+| D972 | Decline Crunch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D106 · formato corto |
+| D973 | Decline Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D106 · formato corto · parecido a yoga-push-up |
+| D974 | Decline Sit-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D106 · formato corto · parecido a weighted-sit-up |
+| D975 | Diamond Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D106 · formato corto · parecido a yoga-push-up |
+| D976 | Donkey Calf Raise | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D106 · formato corto · parecido a calf-raise |
+| D977 | Drop Push Up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D106 · formato corto · parecido a yoga-push-up |
+| D978 | Dynamic Chest Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D106 · formato corto · parecido a doorway-chest-stretch |
+| D979 | Elbow Dips | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D106 · formato corto |
+| D980 | Elbow Lift - Reverse Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D107 · formato corto |
+| D981 | Elbow-to-knee | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D107 · formato corto |
+| D982 | Elevator | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D107 · formato corto |
+| D983 | Flag | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D107 · formato corto |
+| D984 | Flexion Leg Sit Up (Bent Knee) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D107 · formato corto |
+| D985 | Flexion Leg Sit Up (Straight Arm) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D107 · formato corto |
+| D986 | Flutter Kicks | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D107 · formato corto · parecido a hanging-flutter-kicks |
+| D987 | Forward Jump | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D107 · formato corto |
+| D988 | Forward Lunge | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D107 · formato corto |
+| D989 | Frog Crunch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D107 · formato corto |
+| D990 | Frog Planche | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D108 · formato corto |
+| D991 | Front Lever | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D108 · formato corto |
+| D992 | Front Lever Reps | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D108 · formato corto |
+| D993 | Front Plank with Twist | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D108 · formato corto |
+| D994 | Full Maltese | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D108 · formato corto |
+| D995 | Full Planche | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D108 · formato corto |
+| D996 | Full Planche Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D108 · formato corto |
+| D997 | Gironda Sternum Chin | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D108 · formato corto |
+| D998 | Glute Bridge March | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D108 · formato corto · parecido a bodyweight-glute-bridge |
+| D999 | Glute-ham Raise | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D108 · formato corto |
+| D1000 | Gorilla Chin | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D109 · formato corto |
+| D1001 | Groin Crunch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D109 · formato corto |
+| D1002 | Half Knee Bends | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D109 · formato corto |
+| D1003 | Half Sit-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D109 · formato corto · parecido a weighted-sit-up |
+| D1004 | Hamstring Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D109 · formato corto · parecido a standing-hamstring-stretch |
+| D1005 | Hands Clasped Circular Toe Touch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D109 · formato corto |
+| D1006 | Hands Reversed Clasped Circular Toe Touch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D109 · formato corto |
+| D1007 | Handstand | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D109 · formato corto |
+| D1008 | Handstand Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D109 · formato corto · parecido a bodyweight-handstand-push-up |
+| D1009 | Hip Raise (Bent Knee) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D109 · formato corto |
+| D1010 | Hug Keens to Chest | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D110 · formato corto |
+| D1011 | Inchworm v. 2 | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D110 · formato corto · parecido a inchworm |
+| D1012 | Incline Close-grip Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D110 · formato corto |
+| D1013 | Incline Leg Hip Raise (Leg Straight) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D110 · formato corto |
+| D1014 | Incline Push Up Depth Jump | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D110 · formato corto |
+| D1015 | Incline Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D110 · formato corto · parecido a yoga-push-up |
+| D1016 | Incline Reverse Grip Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D110 · formato corto |
+| D1017 | Incline Scapula Push Up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D110 · formato corto |
+| D1018 | Incline Twisting Sit-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D110 · formato corto |
+| D1019 | Inverted Row Bent Knees | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D110 · formato corto |
+| D1020 | Inverted Row v. 2 | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D111 · formato corto · parecido a barbell-inverted-row |
+| D1021 | Inverted Row with Straps | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D111 · formato corto · parecido a barbell-inverted-row |
+| D1022 | Iron Cross Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D111 · formato corto |
+| D1023 | Isometric Chest Squeeze | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D111 · formato corto |
+| D1024 | Isometric Wipers | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D111 · formato corto |
+| D1025 | Jack Burpee | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D111 · formato corto |
+| D1026 | Jack Jump | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D111 · formato corto |
+| D1027 | Jackknife Sit-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D111 · formato corto · parecido a weighted-sit-up |
+| D1028 | Janda Sit-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D111 · formato corto · parecido a weighted-sit-up |
+| D1029 | Jump Squat v. 2 | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D111 · formato corto · parecido a jump-squat |
+| D1030 | Kick Out Sit | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D112 · formato corto |
+| D1031 | Knee Touch Crunch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D112 · formato corto · parecido a toe-touch-crunch |
+| D1032 | Kneeling Lat Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D112 · formato corto · parecido a wall-lat-stretch |
+| D1033 | Kneeling Plank Tap Shoulder | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D112 · formato corto |
+| D1034 | Kneeling Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D112 · formato corto · parecido a yoga-push-up |
+| D1035 | L-sit on Floor | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D112 · formato corto · parecido a l-sit-hold |
+| D1036 | Lean Planche | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D112 · formato corto |
+| D1037 | Leg Up Hamstring Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D112 · formato corto |
+| D1038 | Low Glute Bridge on Floor | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D112 · formato corto |
+| D1039 | Lower Back Curl | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D112 · formato corto |
+| D1040 | Lunge with Jump | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D113 · formato corto |
+| D1041 | Lunge with Twist | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D113 · formato corto |
+| D1042 | Lying (Side) Quads Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D113 · formato corto |
+| D1043 | Lying Elbow to Knee | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D113 · formato corto |
+| D1044 | Lying Leg-hip Raise | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D113 · formato corto · parecido a lying-leg-raise |
+| D1045 | Modified Hindu Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D113 · formato corto |
+| D1046 | Modified Push Up to Lower Arms | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D113 · formato corto |
+| D1047 | Monster Walk | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D113 · formato corto |
+| D1048 | Neck Side Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D113 · formato corto |
+| D1049 | Negative Crunch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D113 · formato corto |
+| D1050 | Oblique Crunch v. 2 | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D114 · formato corto · parecido a oblique-crunch |
+| D1051 | Oblique Crunches Floor | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D114 · formato corto |
+| D1052 | One Arm Dip | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D114 · formato corto |
+| D1053 | One Arm Towel Row | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D114 · formato corto |
+| D1054 | One Leg Donkey Calf Raise | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D114 · formato corto · parecido a single-leg-calf-raise |
+| D1055 | One Leg Floor Calf Raise | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D114 · formato corto · parecido a single-leg-calf-raise |
+| D1056 | One Leg Squat | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D114 · formato corto |
+| D1057 | Outside Leg Kick Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D114 · formato corto |
+| D1058 | Pelvic Tilt | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D114 · formato corto |
+| D1059 | Pelvic Tilt Into Bridge | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D114 · formato corto |
+| D1060 | Pike-to-cobra Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D115 · formato corto |
+| D1061 | Plyo Push Up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D115 · formato corto · parecido a yoga-push-up |
+| D1062 | Posterior Step to Overhead Reach | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D115 · formato corto |
+| D1063 | Potty Squat | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D115 · formato corto |
+| D1064 | Potty Squat with Support | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D115 · formato corto |
+| D1065 | Power Point Plank | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D115 · formato corto |
+| D1066 | Prisoner Half Sit-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D115 · formato corto |
+| D1067 | Pull Up (Neutral Grip) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D115 · formato corto |
+| D1068 | Push and Pull Bodyweight | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D115 · formato corto · parecido a sled-push-pull |
+| D1069 | Push to Run | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D115 · formato corto |
+| D1070 | Push-up Inside Leg Kick | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D116 · formato corto |
+| D1071 | Push-up on Lower Arms | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D116 · formato corto |
+| D1072 | Push-up Plus | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D116 · formato corto · parecido a yoga-push-up |
+| D1073 | Push-up to Side Plank | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D116 · formato corto · parecido a side-plank |
+| D1074 | Quads | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D116 · formato corto |
+| D1075 | Quarter Sit-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D116 · formato corto · parecido a weighted-sit-up |
+| D1076 | Quick Feet v. 2 | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D116 · formato corto |
+| D1077 | Raise Single Arm Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D116 · formato corto |
+| D1078 | Rear Decline Bridge | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D116 · formato corto |
+| D1079 | Rear Deltoid Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D116 · formato corto |
+| D1080 | Reverse Crunch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D117 · formato corto |
+| D1081 | Reverse Dip | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D117 · formato corto |
+| D1082 | Reverse Plank with Leg Lift | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D117 · formato corto |
+| D1083 | Rocking Frog Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D117 · formato corto |
+| D1084 | Runners Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D117 · formato corto |
+| D1085 | Scapula Dips | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D117 · formato corto |
+| D1086 | Scapula Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D117 · formato corto · parecido a yoga-push-up |
+| D1087 | Scissor Jumps | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D117 · formato corto |
+| D1088 | Seated Calf Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D117 · formato corto · parecido a seated-quad-stretch |
+| D1089 | Seated Glute Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D117 · formato corto · parecido a seated-quad-stretch |
+| D1090 | Seated Leg Raise | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D118 · formato corto · parecido a seated-leg-tucks |
+| D1091 | Seated Lower Back Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D118 · formato corto |
+| D1092 | Seated Piriformis Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D118 · formato corto · parecido a seated-quad-stretch |
+| D1093 | Seated Wide Angle Pose Sequence | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D118 · formato corto |
+| D1094 | Self Assisted Inverse Leg Curl | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D118 · formato corto |
+| D1095 | Self Assisted Inverse Leg Curl (On Floor) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D118 · formato corto |
+| D1096 | Semi Squat Jump | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D118 · formato corto · parecido a jump-squat |
+| D1097 | Short Stride Run | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D118 · formato corto |
+| D1098 | Shoulder Tap | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D118 · formato corto |
+| D1099 | Shoulder Tap Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D118 · formato corto |
+| D1100 | Side Bridge Hip Abduction | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D119 · formato corto |
+| D1101 | Side Bridge v. 2 | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D119 · formato corto |
+| D1102 | Side Hip Abduction | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D119 · formato corto · parecido a hip-abduction-machine |
+| D1103 | Side Lying Floor Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D119 · formato corto |
+| D1104 | Side Lying Hip Adduction | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D119 · formato corto |
+| D1105 | Side Plank Hip Adduction | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D119 · formato corto · parecido a side-plank |
+| D1106 | Side Push Neck Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D119 · formato corto |
+| D1107 | Side Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D119 · formato corto · parecido a yoga-push-up |
+| D1108 | Side Wrist Pull Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D119 · formato corto |
+| D1109 | Side-to-side Chin | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D119 · formato corto |
+| D1110 | Side-to-side Toe Touch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D120 · formato corto · parecido a toe-touch-crunch |
+| D1111 | Single Arm Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D120 · formato corto · parecido a single-arm-dumbbell-push-press |
+| D1112 | Single Leg Bridge with Outstretched Leg | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D120 · formato corto |
+| D1113 | Single Leg Platform Slide | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D120 · formato corto |
+| D1114 | Single Leg Squat (Pistol) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D120 · formato corto |
+| D1115 | Sissy Squat | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D120 · formato corto |
+| D1116 | Sit-up v. 2 | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D120 · formato corto · parecido a weighted-sit-up |
+| D1117 | Sit-up with Arms on Chest | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D120 · formato corto |
+| D1118 | Skater Hops | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D120 · formato corto |
+| D1119 | Ski Step | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D120 · formato corto |
+| D1120 | Sphinx | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D121 · formato corto |
+| D1121 | Spider Crawl Push Up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D121 · formato corto |
+| D1122 | Spine Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D121 · formato corto |
+| D1123 | Spine Twist | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D121 · formato corto |
+| D1124 | Split Squats | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D121 · formato corto · parecido a bulgarian-split-squat |
+| D1125 | Squat to Overhead Reach | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D121 · formato corto · parecido a overhead-squat |
+| D1126 | Squat to Overhead Reach with Twist | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D121 · formato corto · parecido a overhead-squat |
+| D1127 | Stalder Press | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D121 · formato corto |
+| D1128 | Standing Archer | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D121 · formato corto |
+| D1129 | Standing Calf Raise (On a Staircase) | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D121 · formato corto · parecido a dumbbell-standing-calf-raise |
+| D1130 | Standing Calves | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D122 · formato corto |
+| D1131 | Standing Calves Calf Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D122 · formato corto |
+| D1132 | Standing Lateral Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D122 · formato corto · parecido a standing-biceps-stretch |
+| D1133 | Standing Pelvic Tilt | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D122 · formato corto |
+| D1134 | Standing Single Leg Curl | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D122 · formato corto |
+| D1135 | Star Jump | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D122 · formato corto |
+| D1136 | Straddle Maltese | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D122 · formato corto |
+| D1137 | Straddle Planche | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D122 · formato corto |
+| D1138 | Straight Leg Outer Hip Abductor | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D122 · formato corto |
+| D1139 | Superman Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D122 · formato corto · parecido a yoga-push-up |
+| D1140 | Suspended Abdominal Fallout | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D123 · formato corto |
+| D1141 | Suspended Push-up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D123 · formato corto · parecido a yoga-push-up |
+| D1142 | Suspended Reverse Crunch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D123 · formato corto |
+| D1143 | Suspended Row | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D123 · formato corto |
+| D1144 | Suspended Split Squat | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D123 · formato corto · parecido a bulgarian-split-squat |
+| D1145 | Swimmer Kicks v. 2 | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D123 · formato corto |
+| D1146 | Swing 360 | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D123 · formato corto |
+| D1147 | Triceps Dip | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D123 · formato corto |
+| D1148 | Triceps Dips Floor | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D123 · formato corto |
+| D1149 | Triceps Press | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D123 · formato corto |
+| D1150 | Tuck Crunch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D124 · formato corto |
+| D1151 | Twist Hip Lift | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D124 · formato corto |
+| D1152 | Twisted Leg Raise | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D124 · formato corto · parecido a lying-leg-raise |
+| D1153 | Two Toe Touch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D124 · formato corto · parecido a toe-touch-crunch |
+| D1154 | Upper Back Stretch | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D124 · formato corto |
+| D1155 | Upward Facing Dog | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D124 · formato corto · parecido a upward-to-downward-dog |
+| D1156 | V-sit on Floor | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D124 · formato corto |
+| D1157 | Walking High Knees Lunge | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D124 · formato corto · parecido a walking-lunge |
+| D1158 | Wheel Run | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D124 · formato corto |
+| D1159 | Wide Hand Push Up | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D124 · formato corto · parecido a wide-negative-push-up |
+| D1160 | Wind Sprints | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D125 · formato corto |
+| D1161 | Wrist Circles | Ninguno | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D125 · formato corto |
+| D1162 | Bench Dip (Knees Bent) | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D125 · formato corto |
+| D1163 | Bench Dip on Floor | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D125 · formato corto |
+| D1164 | Bench Hip Extension | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D125 · formato corto |
+| D1165 | Glute Bridge Two Legs on Bench | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D125 · formato corto |
+| D1166 | Hyperextension (On Bench) | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D125 · formato corto |
+| D1167 | Inverse Leg Curl (Bench Support) | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D125 · formato corto |
+| D1168 | Inverted Row on Bench | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D125 · formato corto · parecido a barbell-inverted-row |
+| D1169 | Leg Pull in Flat Bench | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D125 · formato corto |
+| D1170 | Lying Leg Raise Flat Bench | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D126 · formato corto · parecido a lying-leg-raise |
+| D1171 | Reverse Hyper on Flat Bench | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D126 · formato corto |
+| D1172 | Three Bench Dip | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D126 · formato corto |
+| D1173 | Triceps Dip (Bench Leg) | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D126 · formato corto |
+| D1174 | Triceps Dip (Between Benches) | Ninguno · `bench` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D126 · formato corto |
+| D1175 | Box Jump Down with One Leg Stabilization | Ninguno · `box` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D126 · formato corto |
+| D1176 | Incline Push-up (On Box) | Ninguno · `box` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D126 · formato corto |
+| D1177 | Left Hook. Boxing | Ninguno · `box` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D126 · formato corto |
+| D1178 | Arm Slingers Hanging Bent Knee Legs | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D126 · formato corto |
+| D1179 | Arm Slingers Hanging Straight Legs | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D126 · formato corto |
+| D1180 | Bench Pull-ups | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D127 · formato corto |
+| D1181 | Biceps Narrow Pull-ups | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D127 · formato corto |
+| D1182 | Biceps Pull-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D127 · formato corto · parecido a bar-pull-up |
+| D1183 | Chest Dip (On Dip-pull-up Cage) | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D127 · formato corto · parecido a chest-to-bar-pull-up |
+| D1184 | Chin-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D127 · formato corto · parecido a v-up |
+| D1185 | Chin-ups (Narrow Parallel Grip) | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D127 · formato corto |
+| D1186 | Close Grip Chin-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D127 · formato corto |
+| D1187 | Hanging Leg Hip Raise | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D127 · formato corto |
+| D1188 | Hanging Leg Raise | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D127 · formato corto · parecido a hanging-leg-raise-with-rotation-over-box |
+| D1189 | Hanging Oblique Knee Raise | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D127 · formato corto |
+| D1190 | Hanging Pike | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D128 · formato corto |
+| D1191 | Hanging Straight Leg Hip Raise | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D128 · formato corto |
+| D1192 | Hanging Straight Leg Raise | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D128 · formato corto |
+| D1193 | Hanging Straight Twisting Leg Hip Raise | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D128 · formato corto |
+| D1194 | Inverse Leg Curl (On Pull-up Cable Machine) | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D128 · formato corto |
+| D1195 | Kipping Muscle Up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D128 · formato corto · parecido a bar-muscle-up |
+| D1196 | L-pull-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D128 · formato corto · parecido a bar-pull-up |
+| D1197 | Mixed Grip Chin-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D128 · formato corto |
+| D1198 | Muscle-up (On Vertical Bar) | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D128 · formato corto · parecido a bar-muscle-up |
+| D1199 | One Arm Chin-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D128 · formato corto |
+| D1200 | Rear Pull-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D129 · formato corto · parecido a bar-pull-up |
+| D1201 | Reverse Grip Pull-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D129 · formato corto |
+| D1202 | Rocky Pull-up Pulldown | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D129 · formato corto |
+| D1203 | Scapular Pull-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D129 · formato corto · parecido a scapular-push-up |
+| D1204 | Shoulder Grip Pull-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D129 · formato corto |
+| D1205 | Skin the Cat | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D129 · formato corto |
+| D1206 | Wide Grip Pull-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D129 · formato corto |
+| D1207 | Wide Grip Rear Pull-up | Ninguno · `pullupbar` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D129 · formato corto |
+| D1208 | Calf Push Stretch with Hands Against Wall | Ninguno · `wall` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D129 · formato corto |
+| D1209 | Calf Stretch with Hands Against Wall | Ninguno · `wall` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D129 · formato corto |
+| D1210 | High Knee Against Wall | Ninguno · `wall` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D130 · formato corto |
+| D1211 | March Sit (Wall) | Ninguno · `wall` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D130 · formato corto · parecido a wall-sit |
+| D1212 | One Arm Against Wall | Ninguno · `wall` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D130 · formato corto |
+| D1213 | Push-up (Wall) | Ninguno · `wall` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D130 · formato corto · parecido a yoga-push-up |
+| D1214 | Push-up (Wall) v. 2 | Ninguno · `wall` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D130 · formato corto |
+| D1215 | Seated Side Crunch (Wall) | Ninguno · `wall` | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D130 · formato corto |
+| D1216 | Chest Dip | Ninguno · `dipbars` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D130 · formato corto |
+| D1217 | Chest Dip on Straight Bar | Ninguno · `dipbars` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D130 · formato corto |
+| D1218 | Impossible Dips | Ninguno · `dipbars` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D130 · formato corto |
+| D1219 | Korean Dips | Ninguno · `dipbars` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D130 · formato corto |
+| D1220 | Side Hip (On Parallel Bars) | Ninguno · `dipbars` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D131 · formato corto |
+| D1221 | Vertical Leg Raise (On Parallel Bars) | Ninguno · `dipbars` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D131 · formato corto |
+| D1222 | Wide-grip Chest Dip on High Parallel Bars | Ninguno · `dipbars` (falta dibujar dipbars) | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | ⬜ | — | — | — | ⬜ | ⬜ | ⬜ | ⬜ | — | Lote D131 · formato corto |
