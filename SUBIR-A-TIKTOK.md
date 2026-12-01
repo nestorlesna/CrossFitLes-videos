@@ -69,6 +69,17 @@ Página: `https://www.tiktok.com/tiktokstudio/upload`. Antes de nada, **agrandar
 - `seated-quad-stretch` quedó programado el 15/11 a las 21:00 (el borrador roto del intento manual se descartó). Al abrir la página de subida puede salir «Descartar/Continuar» de un borrador viejo: al pulsar Descartar aparece un diálogo de confirmación que bloquea el teclado hasta pulsar su «Descartar» rojo (si la descripción no se escribe, es eso). Los videos pueden estar en `salida/` (no solo en `EnYoutube/`): usar el `dir` del plan. Notas: la herramienta `file_upload` admite 10 MB por llamada, pero TikTok Studio acepta hasta 30 GB; el viewport de esta ventana es 1150×722, así que las coordenadas de la receta cambian (el toggle de IA queda en ~(339,380) tras abrir «Mostrar más»; usar clic por coordenadas, no `.Switch__content` genérico, que activa «Avisar sobre el contenido»).
 - **Pendiente sin subir:** el plan sigue en `salida/subidos/plan-tiktok-2026-11-14.json` (`done:false`). Las filas «Plan 4/día (sin subir)» de la tabla son las pendientes; las de «Programado» están hechas.
 - **Receta rápida por JS** (probada): hora → clic en el input de hora y luego en `.tiktok-timepicker-option-text.tiktok-timepicker-left` (hh) y `…-right` (mm); fecha → clic con coordenadas en el input de fecha y luego JS sobre `span.day.valid` con el número del día; IA → `.Switch__content` junto a «Contenido generado por IA»; «Programar» solo si hay 2 «No se han detectado…» y fecha/hora correctas.
+### Receta 30/11/2026 (Browser 1, viewport 1568×726): programar borradores y subir nuevos casi todo por JS
+
+- **Programar un borrador**: `content?tab=draft` → esperar a que cargue la lista → por JS buscar la fila cuyo texto incluye «Así se hace <Nombre>» y hacer clic en su primer `button` (editar). La página tarda ~25 s en cargar. Al abrirlo, la hora puede venir en 00:00 o en «Ahora»: fijar siempre hora/fecha. Si la lista está vieja sale «Este borrador no existe»: recargar.
+- **Fecha/hora sin coordenadas**: `input[value=schedule].click()`; clic (mousedown/mouseup/click) en el input `HH:MM` y luego en `.tiktok-timepicker-option-text.tiktok-timepicker-left` (hh) / `-right` (mm); clic en el input de fecha, flecha `.month-header-wrapper .arrow` (la última = mes siguiente; diciembre = 1 clic desde noviembre) y `span.day.valid` con el número. Verificar con `[...document.querySelectorAll('input')].map(i=>i.value)` (debe verse `HH:MM|YYYY-MM-DD`).
+- **IA**: abrir «Mostrar más», `scrollIntoView` del texto «Contenido generado por IA» (centrado) y clic en el toggle en (439,391). Comprobar con `input[type=checkbox].checked`.
+- **Programar**: solo si hay 2 «No se han detectado» y no aparece «Comprobación en curso»; `button` «Programar» por JS (a veces no responde: `scrollIntoView` + clic, o clic real). Si la revisión muestra «Algo salió mal» → pulsar «Reintentar» (la revisión suele terminar en 1-10 min; algunas tardan 25 min).
+- **Subir nuevo desde local** (≈5 llamadas): navegar a `/upload`, descartar el aviso de borrador anterior (dos «Descartar»), `find` input file → `file_upload` mp4 → batch (clic (700,290), ctrl+a, Delete, `type` del `.tiktok.txt`, comprobar longitud/cirílico por JS, clic «Editar portada» (324,596), `find` «Upload cover image») → `file_upload` portada → batch (Guardar por JS, programación por JS, IA, Sonidos (1396,82) → + del primer sonido (318,207) → arrastrar volumen (1382,156)→(1250,156) (queda -∞ dB) → Guardar (1515,28)). Los `ref` del input de video (`ref_90`) y de portada (`ref_275`/`ref_277`) suelen repetirse pero hay que correr `find` antes.
+- **Si la revisión no termina**: «Guardar borrador» por JS y seguir con el siguiente video; el borrador se programa después (al reabrirlo la revisión puede rearrancar).
+- La extensión a veces responde «Couldn't determine which page»: llamar `tabs_context_mcp` y reintentar; si los screenshots dan timeout, el JS sigue funcionando. Un JS no puede durar más de ~40 s.
+- No se vio ningún aviso de «no se puede programar más»: ya había >40 programados a futuro; el tope de ~29 días sigue vigente (hasta ~29/12).
+
 - Si `file_upload` falla (extensión desconectada): cerrar/reabrir Chrome, esperar a que `list_connected_browsers` muestre el navegador. Si TikTok restaura un borrador roto («Algo salió mal»), navegar con `force` para descartarlo.
 
 ## Cómo se arma la descripción
@@ -251,44 +262,44 @@ Completar a las 48 h con los números (vistas, % visto completo, guardados, comp
 | 2026-12-02 08:00 | weighted-sit-up | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
 | 2026-12-02 13:30 | standing-hamstring-stretch | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
 | 2026-12-02 18:30 | weighted-side-plank | primer sonido, -∞ dB | | | | | | ↻ RE-SUBIR (2026-11-23): estaba «Programado» con la versión sin nombre en inglés; hay que reemplazarla en TikTok por `<slug>.mp4` (nueva). Plan 4/día (sin subir) |
-| 2026-12-02 21:00 | dumbbell-bench-press | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-03 08:00 | standing-quad-stretch | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-03 13:30 | ankle-mobility-rock | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-03 18:30 | calf-raise-hold | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
+| 2026-12-02 21:00 | dumbbell-bench-press | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-03 08:00 | standing-quad-stretch | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-03 13:30 | ankle-mobility-rock | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-03 18:30 | calf-raise-hold | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
 | 2026-12-03 21:00 | clamshell-hold | primer sonido, -∞ dB | | | | | | ↻ RE-SUBIR (2026-11-23): el BORRADOR de TikTok es la versión vieja; borrarlo y subir `<slug>.mp4` (nueva con nombre en inglés). Plan 4/día (sin subir) |
 | 2026-12-04 08:00 | core-overhead-hold-with-side-bend | primer sonido, -∞ dB | | | | | | ↻ RE-SUBIR (2026-11-23): el BORRADOR de TikTok es la versión vieja; borrarlo y subir `<slug>.mp4` (nueva con nombre en inglés). Plan 4/día (sin subir) |
-| 2026-12-04 13:30 | half-kneeling-hip-flexor-hamstring-dynamic-stretch | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
+| 2026-12-04 13:30 | half-kneeling-hip-flexor-hamstring-dynamic-stretch | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
 | 2026-12-04 18:30 | half-kneeling-ankle-dorsiflexion-stretch | primer sonido, -∞ dB | | | | | | ↻ RE-SUBIR (2026-11-23): el BORRADOR de TikTok es la versión vieja; borrarlo y subir `<slug>.mp4` (nueva con nombre en inglés). Plan 4/día (sin subir) |
 | 2026-12-04 21:00 | half-kneeling-windmill-rotation-and-side-bend | primer sonido, -∞ dB | | | | | | ↻ RE-SUBIR (2026-11-23): el BORRADOR de TikTok es la versión vieja; borrarlo y subir `<slug>.mp4` (nueva con nombre en inglés). Plan 4/día (sin subir) |
 | 2026-12-05 08:00 | overhead-squat | primer sonido, -∞ dB | | | | | | ↻ RE-SUBIR (2026-11-23): el BORRADOR de TikTok es la versión vieja; borrarlo y subir `<slug>.mp4` (nueva con nombre en inglés). Plan 4/día (sin subir) |
-| 2026-12-05 13:30 | pigeon-rotation | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-05 18:30 | quadruped-thoracic-rotation | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-05 21:00 | single-leg-wall-sit | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-06 08:00 | towel-isometric-curl | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-06 13:30 | world-s-greatest-stretch | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-06 18:30 | bodyweight-push-up | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-06 21:00 | plank-shoulder-taps | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-07 08:00 | side-plank | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-07 13:30 | hanging-knees-to-elbows | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-07 18:30 | bodyweight-glute-bridge | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-07 21:00 | mountain-climbers | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-08 08:00 | kettlebell-front-squat | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-08 13:30 | barbell-bent-over-row | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-08 18:30 | bodyweight-hollow-body-hold | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-08 21:00 | high-pull-external-rotation | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-09 08:00 | jumping-lunge | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-09 13:30 | pike-hold | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-09 18:30 | single-arm-dumbbell-push-press | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-09 21:00 | single-leg-dumbbell-romanian-deadlift | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-10 08:00 | toe-touch-crunch | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-10 13:30 | ab-wheel-kneeling-rollout | primer sonido, -∞ dB | | | | | | ✅ Plan 4/día (sin subir) |
-| 2026-12-10 18:30 | alternating-kettlebell-clean-and-press | primer sonido, -∞ dB | | | | | | ✅ Plan 4/día (sin subir) |
-| 2026-12-10 21:00 | alternating-kettlebell-row | primer sonido, -∞ dB | | | | | | ✅ Plan 4/día (sin subir) |
-| 2026-12-11 08:00 | american-kettlebell-swing | primer sonido, -∞ dB | | | | | | ✅ Plan 4/día (sin subir) |
-| 2026-12-11 13:30 | band-alternating-pass-through | primer sonido, -∞ dB | | | | | | ✅ Plan 4/día (sin subir) |
-| 2026-12-11 18:30 | band-row | primer sonido, -∞ dB | | | | | | ✅ Plan 4/día (sin subir) |
-| 2026-12-11 21:00 | band-scapular-retraction-row | primer sonido, -∞ dB | | | | | | ✅ Plan 4/día (sin subir) |
-| 2026-12-12 08:00 | banded-ankle-dorsiflexion-stretch | primer sonido, -∞ dB | | | | | | ✅ Plan 4/día (sin subir) |
+| 2026-12-05 13:30 | pigeon-rotation | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-05 18:30 | quadruped-thoracic-rotation | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-05 21:00 | single-leg-wall-sit | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-06 08:00 | towel-isometric-curl | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-06 13:30 | world-s-greatest-stretch | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-06 18:30 | bodyweight-push-up | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-06 21:00 | plank-shoulder-taps | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-07 08:00 | side-plank | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-07 13:30 | hanging-knees-to-elbows | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-07 18:30 | bodyweight-glute-bridge | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-07 21:00 | mountain-climbers | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-08 08:00 | kettlebell-front-squat | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-08 13:30 | barbell-bent-over-row | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-08 18:30 | bodyweight-hollow-body-hold | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-08 21:00 | high-pull-external-rotation | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-09 08:00 | jumping-lunge | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-09 13:30 | pike-hold | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-09 18:30 | single-arm-dumbbell-push-press | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-09 21:00 | single-leg-dumbbell-romanian-deadlift | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-10 08:00 | toe-touch-crunch | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-10 13:30 | ab-wheel-kneeling-rollout | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-10 18:30 | alternating-kettlebell-clean-and-press | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-10 21:00 | alternating-kettlebell-row | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-11 08:00 | american-kettlebell-swing | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-11 13:30 | band-alternating-pass-through | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-11 18:30 | band-row | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-11 21:00 | band-scapular-retraction-row | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-12 08:00 | banded-ankle-dorsiflexion-stretch | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
 | 2026-12-12 13:30 | banded-lat-pulldown | primer sonido, -∞ dB | | | | | | ✅ Plan 4/día (sin subir) |
 | 2026-12-12 18:30 | banded-prone-leg-curl | primer sonido, -∞ dB | | | | | | ✅ Plan 4/día (sin subir) |
 | 2026-12-12 21:00 | barbell-low-hang-power-clean | primer sonido, -∞ dB | | | | | | ✅ Plan 4/día (sin subir) |
