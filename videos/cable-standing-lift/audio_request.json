@@ -1,0 +1,77 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable Standing Lift",
+      "text": "Elevación diagonal de pie con cable, subiendo el mango de la cintura al hombro opuesto."
+    },
+    {
+      "id": "02",
+      "text": "La polea sube y baja por el riel y la pila de discos da la resistencia. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "Poné la polea bien alta, arriba de un hombro, y agarrá la manija con las dos manos."
+    },
+    {
+      "id": "04",
+      "text": "Peso liviano: los brazos quedan extendidos y el giro sale del torso."
+    },
+    {
+      "id": "05",
+      "text": "De pie y de costado a la máquina, con el mango a la altura de la cintura y los brazos extendidos."
+    },
+    {
+      "id": "06",
+      "text": "Paso uno. Subí el mango en diagonal hacia el hombro opuesto, con los brazos extendidos."
+    },
+    {
+      "id": "07",
+      "text": "Paso dos. Arriba, girá el torso y apretá el core un segundo."
+    },
+    {
+      "id": "08",
+      "text": "Paso tres. Bajá lento en diagonal hasta la cadera resistiendo el cable, sin doblar los codos."
+    },
+    {
+      "id": "09",
+      "text": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración todo el recorrido."
+    },
+    {
+      "id": "10",
+      "text": "Error: doblar los codos para tirar. Los brazos quedan extendidos."
+    },
+    {
+      "id": "11",
+      "text": "Error: mover solo los brazos sin girar el torso. El giro sale del core."
+    },
+    {
+      "id": "12",
+      "text": "Error: cortar el recorrido. El mango sube hasta el hombro opuesto."
+    },
+    {
+      "id": "13",
+      "text": "Tips: brazos extendidos, girá el torso, core firme y bajada lenta."
+    },
+    {
+      "id": "14",
+      "text": "Claves: polea alta, de pie, brazos extendidos y giro del torso."
+    },
+    {
+      "id": "15",
+      "text": "Tres series de diez a doce repeticiones por lado, con un minuto de pausa."
+    },
+    {
+      "id": "16",
+      "text": "Al terminar, dejá que el peso baje solo, soltá la manija y alejate de la polea sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

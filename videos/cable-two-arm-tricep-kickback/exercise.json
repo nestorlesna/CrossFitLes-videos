@@ -1,0 +1,809 @@
+{
+  "slug": "cable-two-arm-tricep-kickback",
+  "name": "Cable Two Arm Tricep Kickback",
+  "maquina": true,
+  "category": "GIMNASIO · BRAZOS",
+  "tags": [
+    "Tríceps",
+    "Hombros"
+  ],
+  "descripcion": "Patada de tríceps con cable: con el tronco inclinado y los codos altos, estirás los antebrazos hacia atrás hasta que los brazos quedan rectos. Volvés lento sin mover los codos.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 560,
+    "y": 1505.5,
+    "scale": 0.78
+  },
+  "shadow": false,
+  "initialPose": "DOBLADO",
+  "props": [
+    {
+      "type": "cable",
+      "x": 380,
+      "top": -820,
+      "pulley": [
+        430,
+        -560
+      ],
+      "track": 430,
+      "att": "handle",
+      "pin": 5
+    }
+  ],
+  "poses": {
+    "ESTIRADO": {
+      "hip": [
+        -10,
+        -440
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 20,
+      "hd": 16,
+      "g": 0,
+      "ua": -70,
+      "fa": 4,
+      "ua2": -70,
+      "fa2": 4
+    },
+    "MEDIO": {
+      "hip": [
+        -10,
+        -440
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 20,
+      "hd": 16,
+      "g": 0,
+      "ua": -70,
+      "fa": 55,
+      "ua2": -70,
+      "fa2": 55
+    },
+    "DOBLADO": {
+      "hip": [
+        -10,
+        -440
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 20,
+      "hd": 16,
+      "g": 0,
+      "ua": -70,
+      "fa": 110,
+      "ua2": -70,
+      "fa2": 110
+    },
+    "CODO_BAD": {
+      "hip": [
+        -10,
+        -440
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 20,
+      "hd": 16,
+      "g": 0,
+      "ua": -30,
+      "fa": 4,
+      "ua2": -30,
+      "fa2": 4
+    },
+    "TRONCO_BAD": {
+      "hip": [
+        -10,
+        -440
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": -6,
+      "hd": -2,
+      "g": 0,
+      "ua": -70,
+      "fa": 4,
+      "ua2": -70,
+      "fa2": 4
+    },
+    "RANGO_BAD": {
+      "hip": [
+        -10,
+        -440
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 20,
+      "hd": 16,
+      "g": 0,
+      "ua": -70,
+      "fa": 50,
+      "ua2": -70,
+      "fa2": 50
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.6,
+      "badge": "GIMNASIO · BRAZOS",
+      "head": [
+        "PATADA",
+        "DE TRÍCEPS"
+      ],
+      "sub": "Cable, codos altos",
+      "vo": "Patada de tríceps con cable: con el tronco inclinado y los codos altos, estirás los antebrazos hacia atrás.",
+      "moves": [
+        {
+          "cut": "ESTIRADO",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ESTIRADO",
+              1.2
+            ],
+            [
+              "DOBLADO",
+              1.4
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "LA MÁQUINA",
+      "head": [
+        "POLEA",
+        "Y PILA"
+      ],
+      "sub": "Polea y pila",
+      "vo": "La polea sube y baja por el riel y la pila de discos da la resistencia. La perilla elige el peso.",
+      "moves": [
+        {
+          "cut": "ESTIRADO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            895,
+            1069
+          ],
+          "r": 62,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEA",
+          "anchor": "start",
+          "at": 0.8
+        },
+        {
+          "type": "ring",
+          "pos": [
+            856,
+            1396
+          ],
+          "r": 70,
+          "at": 1.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            880
+          ],
+          "text": "PILA DE PESO",
+          "anchor": "start",
+          "at": 1.8
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 1 / 2",
+      "head": [
+        "POLEA",
+        "A LA CADERA"
+      ],
+      "sub": "Altura de la cadera",
+      "vo": "Poné la polea a la altura de la cadera y enganchá una manija en cada mano.",
+      "moves": [
+        {
+          "cut": "ESTIRADO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            919,
+            1069
+          ],
+          "r": 50,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEA A LA CADERA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 2 / 2",
+      "head": [
+        "PESO",
+        "LIVIANO"
+      ],
+      "sub": "Codos altos",
+      "vo": "Peso liviano: los codos quedan altos y pegados al torso durante todo el movimiento.",
+      "moves": [
+        {
+          "cut": "ESTIRADO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            856,
+            1396
+          ],
+          "r": 62,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "PESO LIVIANO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "INCLINADO",
+        "FIRME"
+      ],
+      "sub": "CODO A 90°",
+      "vo": "Con el tronco inclinado y las rodillas blandas, los codos a 90° y altos.",
+      "moves": [
+        {
+          "cut": "DOBLADO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            581,
+            1099
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "CODO A 90°",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.4,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "ESTIRÁ",
+        "ATRÁS"
+      ],
+      "sub": "Codos quietos",
+      "vo": "Paso uno. Estirá los antebrazos hacia atrás hasta que los brazos queden rectos.",
+      "moves": [
+        {
+          "cut": "DOBLADO",
+          "at": 0
+        },
+        {
+          "to": "ESTIRADO",
+          "at": 0.4,
+          "dur": 1.2
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            387,
+            1054
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "ESTIRÁ LOS BRAZOS",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "ATRÁS",
+        "APRETÁ"
+      ],
+      "sub": "Tríceps firme",
+      "vo": "Paso dos. Atrás, apretá el tríceps un segundo sin bajar los codos.",
+      "moves": [
+        {
+          "cut": "ESTIRADO",
+          "at": 0
+        },
+        {
+          "to": "ESTIRADO",
+          "at": 0.2,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            501,
+            1003
+          ],
+          "r": 52,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "APRETÁ EL TRÍCEPS",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "VOLVÉ",
+        "LENTO"
+      ],
+      "sub": "Contra el cable",
+      "vo": "Paso tres. Volvé lento hasta doblar los codos a 90°, resistiendo el cable.",
+      "moves": [
+        {
+          "cut": "ESTIRADO",
+          "at": 0
+        },
+        {
+          "to": "DOBLADO",
+          "at": 0.4,
+          "dur": 1.1
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            581,
+            1099
+          ],
+          "r": 56,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "VOLVÉ CONTROLADO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 6.0,
+      "badge": "RESPIRACIÓN",
+      "head": [
+        "RESPIRÁ"
+      ],
+      "sub": "Respirá parejo",
+      "vo": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración.",
+      "moves": [
+        {
+          "cut": "DOBLADO",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "DOBLADO",
+              1.2
+            ],
+            [
+              "ESTIRADO",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 1 / 3",
+      "head": [
+        "CODO",
+        "ABAJO"
+      ],
+      "sub": "Codos altos",
+      "vo": "Error: bajar los codos al estirar. Los codos quedan altos y fijos.",
+      "moves": [
+        {
+          "cut": "DOBLADO",
+          "at": 0
+        },
+        {
+          "to": "CODO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            560,
+            1073
+          ],
+          "r": 52,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 2 / 3",
+      "head": [
+        "TRONCO",
+        "ARRIBA"
+      ],
+      "sub": "Tronco inclinado",
+      "vo": "Error: enderezarte para empujar. El tronco queda inclinado.",
+      "moves": [
+        {
+          "cut": "DOBLADO",
+          "at": 0
+        },
+        {
+          "to": "TRONCO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            529,
+            945
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 3 / 3",
+      "head": [
+        "RANGO",
+        "CORTO"
+      ],
+      "sub": "Recorrido completo",
+      "vo": "Error: cortar la patada a mitad. Los brazos se estiran del todo.",
+      "moves": [
+        {
+          "cut": "DOBLADO",
+          "at": 0
+        },
+        {
+          "to": "RANGO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            458,
+            1120
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "TIPS DEL PROFE",
+      "head": [
+        "TIPS"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Codos altos",
+        "Tronco inclinado",
+        "Apretá el tríceps",
+        "Volvé lento"
+      ],
+      "vo": "Tips: codos altos, tronco inclinado, apretá el tríceps y vuelta lenta.",
+      "moves": [
+        {
+          "cut": "DOBLADO",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "DOBLADO",
+              1.2
+            ],
+            [
+              "ESTIRADO",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Polea a la cadera",
+        "Codos altos",
+        "Estirar atrás",
+        "Tríceps"
+      ],
+      "vo": "Claves: polea a la cadera, codos altos, estirar atrás y tríceps.",
+      "moves": [
+        {
+          "cut": "ESTIRADO",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 12–15"
+      ],
+      "sub": "Tríceps",
+      "vo": "Tres series de doce a quince repeticiones, con un minuto de pausa.",
+      "chips": [
+        {
+          "label": "1 · ESTIRÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · VOLVÉ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "ESTIRADO",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ESTIRADO",
+              1.2
+            ],
+            [
+              "DOBLADO",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 6.5,
+      "badge": "AL TERMINAR",
+      "head": [
+        "SOLTÁ",
+        "EL PESO"
+      ],
+      "sub": "Dejá bajar",
+      "vo": "Al terminar, dejá que el peso baje solo, soltá la manija y alejate de la polea sin apuro.",
+      "moves": [
+        {
+          "cut": "ESTIRADO",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.8,
+          "dur": 1.4
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "SIN APURO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "ESTIRADO",
+    "zoom": 1.0,
+    "dy": 40
+  },
+  "youtube": {
+    "titulo": "Patada de Tríceps con Cable 🔥 Two Arm Kickback | Brazos",
+    "tags": [
+      "cable two arm tricep kickback",
+      "patada triceps cable",
+      "kickback triceps polea",
+      "triceps",
+      "brazos",
+      "poleas"
+    ],
+    "descripcion": "🔥 CABLE TWO ARM TRICEP KICKBACK (patada de tríceps con cable) — brazos y tríceps\n\nCon el tronco inclinado y los codos altos, los antebrazos se estiran hacia atrás contra el cable. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Poné la polea a la altura de la cadera.\n2️⃣ Enganchá una manija en cada mano.\n3️⃣ Inclinate con la espalda recta y los codos altos.\n\n📋 PASO A PASO\n1️⃣ Inclinado, codos a 90°.\n2️⃣ Estirá los antebrazos hacia atrás.\n3️⃣ Llegá arriba con los brazos rectos.\n4️⃣ Apretá el tríceps.\n5️⃣ Volvé lento.\n\n❌ ERRORES COMUNES\n• Codos abajo → codos altos.\n• Tronco arriba → tronco inclinado.\n• Rango corto → recorrido completo.\n\n💡 TIPS DEL PROFE\n• Codos altos.\n• Apretá el tríceps.\n• Volvé lento.\n\n🎯 QUÉ TRABAJA\nBrazos → Tríceps → Hombros\n\n⏱️ CUÁNTO\n3 series de 12–15 repeticiones, con 1 minuto de pausa. Nivel: principiante.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Brazos #Triceps #PatadaTriceps #Poleas #Fuerza"
+  }
+}

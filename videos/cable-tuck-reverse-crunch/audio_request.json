@@ -1,0 +1,77 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable Tuck Reverse Crunch",
+      "text": "Acostado con la banda en los tobillos, llevás las rodillas al pecho y curvás la pelvis."
+    },
+    {
+      "id": "02",
+      "text": "La polea queda bien baja y la pila de discos da la resistencia. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "Poné la polea bien baja, a ras del piso, y acostate boca arriba."
+    },
+    {
+      "id": "04",
+      "text": "Atá la banda a los tobillos y comprobá que el peso sea liviano."
+    },
+    {
+      "id": "05",
+      "text": "Acostado boca arriba, con los pies hacia la polea y las manos al costado."
+    },
+    {
+      "id": "06",
+      "text": "Paso uno. Llevá las rodillas al pecho sin tomar impulso, con la lumbar apoyada."
+    },
+    {
+      "id": "07",
+      "text": "Paso dos. Arriba, curvás la pelvis y despegás apenas la cadera del piso."
+    },
+    {
+      "id": "08",
+      "text": "Paso tres. Bajá lento hasta estirar las piernas, sin soltar la banda ni arquear la lumbar."
+    },
+    {
+      "id": "09",
+      "text": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración."
+    },
+    {
+      "id": "10",
+      "text": "Error: subir solo la cadera sin curvar la pelvis. El abdomen hace el trabajo."
+    },
+    {
+      "id": "11",
+      "text": "Error: tirar con las piernas y no llevar las rodillas. El abdomen lleva el movimiento."
+    },
+    {
+      "id": "12",
+      "text": "Error: forzar el cuello hacia adelante. La cabeza queda relajada."
+    },
+    {
+      "id": "13",
+      "text": "Tips: sin impulso, rodillas al pecho, pelvis curvada y bajada lenta."
+    },
+    {
+      "id": "14",
+      "text": "Claves: polea baja, banda al tobillo, rodillas al pecho y lumbar apoyada."
+    },
+    {
+      "id": "15",
+      "text": "Tres series de doce a quince repeticiones, con un minuto de pausa."
+    },
+    {
+      "id": "16",
+      "text": "Al terminar, dejá que el peso baje solo, soltá la manija y alejate de la polea sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

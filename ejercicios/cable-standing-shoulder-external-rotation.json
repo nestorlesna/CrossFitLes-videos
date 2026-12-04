@@ -1,0 +1,823 @@
+{
+  "slug": "cable-standing-shoulder-external-rotation",
+  "name": "Cable Standing Shoulder External Rotation",
+  "maquina": true,
+  "category": "GIMNASIO · HOMBROS",
+  "tags": [
+    "Deltoides",
+    "Manguito rotador",
+    "Trapecios"
+  ],
+  "descripcion": "Rotación externa de hombro de pie: con el codo pegado al cuerpo a la altura de la cadera y el antebrazo a 90°, girás el brazo hacia afuera alejando la mano del centro. El codo no se mueve.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 560,
+    "y": 1505.5,
+    "scale": 0.78
+  },
+  "shadow": false,
+  "initialPose": "ADENTRO",
+  "props": [
+    {
+      "type": "cable",
+      "x": 500,
+      "top": -900,
+      "pulley": [
+        430,
+        -560
+      ],
+      "track": 430,
+      "att": "handle",
+      "pin": 5
+    }
+  ],
+  "poses": {
+    "ADENTRO": {
+      "hip": [
+        -10,
+        -450
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 4,
+      "hd": 2,
+      "g": 0,
+      "ua": 8,
+      "fa": 88,
+      "fl": 0.24,
+      "ua2": 20,
+      "fa2": 40
+    },
+    "AFUERA": {
+      "hip": [
+        -10,
+        -450
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 4,
+      "hd": 2,
+      "g": 0,
+      "ua": 8,
+      "fa": 88,
+      "fl": 1,
+      "ua2": 20,
+      "fa2": 40
+    },
+    "CODO_BAD": {
+      "hip": [
+        -10,
+        -450
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 4,
+      "hd": 2,
+      "g": 0,
+      "ua": 34,
+      "fa": 78,
+      "fl": 0.5,
+      "ua2": 20,
+      "fa2": 40
+    },
+    "TRONCO_BAD": {
+      "hip": [
+        -10,
+        -450
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": -12,
+      "hd": -8,
+      "g": 0,
+      "ua": 8,
+      "fa": 88,
+      "fl": 1,
+      "ua2": 20,
+      "fa2": 40
+    },
+    "HOMBRO_BAD": {
+      "hip": [
+        -10,
+        -450
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 4,
+      "hd": 2,
+      "g": 0,
+      "ua": 8,
+      "fa": 88,
+      "fl": 1,
+      "ua2": 20,
+      "fa2": 40,
+      "sh": 26
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.6,
+      "badge": "GIMNASIO · HOMBROS",
+      "head": [
+        "ROTACIÓN",
+        "EXTERNA"
+      ],
+      "sub": "Cable, codo fijo",
+      "vo": "Cable Standing Shoulder External Rotation: con el codo pegado, girás el antebrazo hacia afuera contra el cable.",
+      "moves": [
+        {
+          "cut": "AFUERA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "AFUERA",
+              1.2
+            ],
+            [
+              "ADENTRO",
+              1.4
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "LA MÁQUINA",
+      "head": [
+        "POLEA",
+        "Y PILA"
+      ],
+      "sub": "Polea y pila",
+      "vo": "La polea sube y baja por el riel y la pila de discos da la resistencia. La perilla elige el peso.",
+      "moves": [
+        {
+          "cut": "AFUERA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            895,
+            1069
+          ],
+          "r": 62,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEA",
+          "anchor": "start",
+          "at": 0.8
+        },
+        {
+          "type": "ring",
+          "pos": [
+            950,
+            1396
+          ],
+          "r": 70,
+          "at": 1.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            880
+          ],
+          "text": "PILA DE PESO",
+          "anchor": "start",
+          "at": 1.8
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 1 / 2",
+      "head": [
+        "POLEA",
+        "A LA CADERA"
+      ],
+      "sub": "Altura de la cadera",
+      "vo": "Poné la polea a la altura de la cadera y ponete de costado a la máquina.",
+      "moves": [
+        {
+          "cut": "AFUERA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            919,
+            1069
+          ],
+          "r": 50,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEA A LA CADERA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 2 / 2",
+      "head": [
+        "PESO",
+        "LIVIANO"
+      ],
+      "sub": "Codo pegado",
+      "vo": "Peso liviano: el codo queda pegado al cuerpo y no se mueve.",
+      "moves": [
+        {
+          "cut": "AFUERA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            950,
+            1396
+          ],
+          "r": 62,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "PESO LIVIANO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "DE COSTADO",
+        "FIRME"
+      ],
+      "sub": "ANTEBRAZO AL CENTRO",
+      "vo": "De costado a la polea, con el codo pegado al cuerpo y el antebrazo al centro.",
+      "moves": [
+        {
+          "cut": "ADENTRO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            616,
+            1066
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "ANTEBRAZO AL CENTRO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.4,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "GIRÁ",
+        "AFUERA"
+      ],
+      "sub": "Codo fijo",
+      "vo": "Paso uno. Girá el antebrazo hacia afuera alejando la mano del centro, con el codo fijo.",
+      "moves": [
+        {
+          "cut": "ADENTRO",
+          "at": 0
+        },
+        {
+          "to": "AFUERA",
+          "at": 0.4,
+          "dur": 1.2
+        }
+      ],
+      "topview": {
+        "mode": "er",
+        "cable": true,
+        "label": "GIRÁ AFUERA"
+      },
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            710,
+            1056
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "GIRÁ AFUERA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "AFUERA",
+        "APRETÁ"
+      ],
+      "sub": "Manguito firme",
+      "vo": "Paso dos. Afuera, apretá el manguito rotador un segundo sin mover el codo.",
+      "moves": [
+        {
+          "cut": "AFUERA",
+          "at": 0
+        },
+        {
+          "to": "AFUERA",
+          "at": 0.2,
+          "dur": 0.5
+        }
+      ],
+      "topview": {
+        "mode": "er",
+        "cable": true,
+        "label": "GIRÁ AFUERA"
+      },
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            586,
+            1069
+          ],
+          "r": 52,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "APRETÁ AFUERA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "VOLVÉ",
+        "LENTO"
+      ],
+      "sub": "Contra el cable",
+      "vo": "Paso tres. Volvé lento al centro resistiendo el cable, sin separar el codo.",
+      "moves": [
+        {
+          "cut": "AFUERA",
+          "at": 0
+        },
+        {
+          "to": "ADENTRO",
+          "at": 0.4,
+          "dur": 1.1
+        }
+      ],
+      "topview": {
+        "mode": "er",
+        "cable": true,
+        "label": "GIRÁ AFUERA"
+      },
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            616,
+            1066
+          ],
+          "r": 56,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "VOLVÉ AL CENTRO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 6.0,
+      "badge": "RESPIRACIÓN",
+      "head": [
+        "RESPIRÁ"
+      ],
+      "sub": "Respirá parejo",
+      "vo": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración.",
+      "moves": [
+        {
+          "cut": "ADENTRO",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ADENTRO",
+              1.2
+            ],
+            [
+              "AFUERA",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 1 / 3",
+      "head": [
+        "CODO",
+        "AFUERA"
+      ],
+      "sub": "Codo fijo",
+      "vo": "Error: separar el codo del cuerpo. El codo queda pegado durante todo el giro.",
+      "moves": [
+        {
+          "cut": "ADENTRO",
+          "at": 0
+        },
+        {
+          "to": "CODO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "topview": {
+        "mode": "er",
+        "cable": true,
+        "label": "GIRÁ AFUERA"
+      },
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            642,
+            1048
+          ],
+          "r": 52,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 2 / 3",
+      "head": [
+        "TRONCO",
+        "GIRA"
+      ],
+      "sub": "Tronco quieto",
+      "vo": "Error: girar todo el torso para ayudar. El torso queda quieto y solo gira el brazo.",
+      "moves": [
+        {
+          "cut": "ADENTRO",
+          "at": 0
+        },
+        {
+          "to": "TRONCO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "topview": {
+        "mode": "er",
+        "cable": true,
+        "label": "GIRÁ AFUERA"
+      },
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            507,
+            941
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 3 / 3",
+      "head": [
+        "HOMBRO",
+        "ARRIBA"
+      ],
+      "sub": "Hombro abajo",
+      "vo": "Error: encoger el hombro hacia la oreja. El hombro queda abajo y relajado.",
+      "moves": [
+        {
+          "cut": "ADENTRO",
+          "at": 0
+        },
+        {
+          "to": "HOMBRO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "topview": {
+        "mode": "er",
+        "cable": true,
+        "label": "GIRÁ AFUERA"
+      },
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            567,
+            916
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "TIPS DEL PROFE",
+      "head": [
+        "TIPS"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Codo pegado",
+        "Solo el antebrazo",
+        "Hombro abajo",
+        "Volvé lento"
+      ],
+      "vo": "Tips: codo pegado, solo el antebrazo, hombro abajo y vuelta lenta.",
+      "moves": [
+        {
+          "cut": "ADENTRO",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ADENTRO",
+              1.2
+            ],
+            [
+              "AFUERA",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Polea a la cadera",
+        "Codo fijo",
+        "Solo antebrazo",
+        "Giro externo"
+      ],
+      "vo": "Claves: polea a la cadera, codo fijo, solo antebrazo y giro externo.",
+      "moves": [
+        {
+          "cut": "AFUERA",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 12–15"
+      ],
+      "sub": "Manguito rotador",
+      "vo": "Tres series de doce a quince repeticiones por brazo, con un minuto de pausa.",
+      "chips": [
+        {
+          "label": "1 · GIRÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · VOLVÉ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "AFUERA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "AFUERA",
+              1.2
+            ],
+            [
+              "ADENTRO",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 6.5,
+      "badge": "AL TERMINAR",
+      "head": [
+        "SOLTÁ",
+        "EL PESO"
+      ],
+      "sub": "Dejá bajar",
+      "vo": "Al terminar, dejá que el peso baje solo, soltá la manija y alejate de la polea sin apuro.",
+      "moves": [
+        {
+          "cut": "AFUERA",
+          "at": 0
+        },
+        {
+          "to": "ADENTRO",
+          "at": 0.8,
+          "dur": 1.4
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "SIN APURO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "AFUERA",
+    "zoom": 1.0,
+    "dy": 40
+  },
+  "youtube": {
+    "titulo": "Cable Shoulder External Rotation 🔥 Rotación externa | Hombros",
+    "tags": [
+      "cable standing shoulder external rotation",
+      "rotacion externa hombro polea",
+      "manguito rotador",
+      "hombros",
+      "manguito rotador",
+      "poleas"
+    ],
+    "descripcion": "🔥 CABLE STANDING SHOULDER EXTERNAL ROTATION (rotación externa de hombro de pie) — hombros y manguito rotador\n\nCon el codo pegado al cuerpo, el antebrazo gira hacia afuera contra el cable. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Poné la polea a la altura de la cadera.\n2️⃣ Ponete de costado a la máquina.\n3️⃣ Agarrá la manija con el codo pegado.\n\n📋 PASO A PASO\n1️⃣ De costado, antebrazo al centro.\n2️⃣ Girá el antebrazo hacia afuera.\n3️⃣ Mantené el codo fijo.\n4️⃣ Apretá afuera.\n5️⃣ Volvé lento.\n\n❌ ERRORES COMUNES\n• Codo afuera → codo fijo.\n• Tronco gira → tronco quieto.\n• Hombro arriba → hombro abajo.\n\n💡 TIPS DEL PROFE\n• Codo fijo.\n• Solo antebrazo.\n• Volvé lento.\n\n🎯 QUÉ TRABAJA\nHombros → Manguito rotador → Trapecios\n\n⏱️ CUÁNTO\n3 series de 12–15 repeticiones por brazo, con 1 minuto de pausa. Nivel: principiante.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Hombros #ManguitoRotador #RotacionExterna #Poleas #Fuerza"
+  }
+}

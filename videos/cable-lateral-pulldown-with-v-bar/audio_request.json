@@ -1,0 +1,81 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable Lateral Pulldown with V-Bar",
+      "text": "Jalón lateral con barra en V: sentado en el banco, tirás la barra en V al pecho con los codos cerca."
+    },
+    {
+      "id": "02",
+      "text": "La polea alta y la pila de discos dan la resistencia. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "El banco plano te sostiene sentado mientras tirás de la barra al pecho."
+    },
+    {
+      "id": "04",
+      "text": "Poné la polea bien arriba y enganchá la barra en V."
+    },
+    {
+      "id": "05",
+      "text": "Peso moderado: el torso queda firme y el trabajo lo hacen los dorsales."
+    },
+    {
+      "id": "06",
+      "text": "Sentado en el banco, con los brazos extendidos hacia la polea y la barra en V."
+    },
+    {
+      "id": "07",
+      "text": "Paso uno. Tirá la barra en V al pecho con los codos cerca del cuerpo."
+    },
+    {
+      "id": "08",
+      "text": "Paso dos. Juntá los omóplatos un segundo con el pecho arriba."
+    },
+    {
+      "id": "09",
+      "text": "Paso tres. Volvé lento hasta estirar los brazos, resistiendo el cable."
+    },
+    {
+      "id": "10",
+      "text": "Soltá el aire al tirar y tomá aire al volver. No aguantes la respiración."
+    },
+    {
+      "id": "11",
+      "text": "Error: abrir los codos hacia afuera. Los codos bajan pegados al cuerpo."
+    },
+    {
+      "id": "12",
+      "text": "Error: recostarte de más para tirar. El torso queda firme y quieto."
+    },
+    {
+      "id": "13",
+      "text": "Error: cortar el tiro a mitad. La barra llega al pecho."
+    },
+    {
+      "id": "14",
+      "text": "Tips: pecho arriba, codos cerca, omóplatos juntos y vuelta lenta."
+    },
+    {
+      "id": "15",
+      "text": "Claves: polea alta, barra en V, codos cerca y omóplatos juntos."
+    },
+    {
+      "id": "16",
+      "text": "Tres series de diez a doce repeticiones, con un minuto de pausa."
+    },
+    {
+      "id": "17",
+      "text": "Al terminar, dejá que la barra suba sola, soltala y alejate de la polea sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

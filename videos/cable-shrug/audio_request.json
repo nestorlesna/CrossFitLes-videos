@@ -1,0 +1,77 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable Shrug",
+      "text": "Encogimiento de hombros con cable, de pie y con los brazos rectos."
+    },
+    {
+      "id": "02",
+      "text": "Las dos poleas suben y bajan por los rieles y las pilas de discos dan la resistencia. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "Dejá las poleas bajas, a la altura de la cadera, y agarrá una manija con cada mano."
+    },
+    {
+      "id": "04",
+      "text": "Peso moderado: los brazos quedan rectos y no se doblan en ningún momento."
+    },
+    {
+      "id": "05",
+      "text": "De pie frente a la máquina, con los brazos rectos y las manijas al costado del cuerpo."
+    },
+    {
+      "id": "06",
+      "text": "Paso uno. Encogé los hombros hacia las orejas sin doblar los codos ni mover el cuerpo."
+    },
+    {
+      "id": "07",
+      "text": "Paso dos. Arriba, apretá los trapecios un segundo con los brazos rectos."
+    },
+    {
+      "id": "08",
+      "text": "Paso tres. Bajá los hombros lento hasta estirar los trapecios, sin soltar las manijas."
+    },
+    {
+      "id": "09",
+      "text": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración todo el recorrido."
+    },
+    {
+      "id": "10",
+      "text": "Error: doblar los codos para tirar. Los codos quedan rectos todo el movimiento."
+    },
+    {
+      "id": "11",
+      "text": "Error: hamacarse con el cuerpo para subir. El cuerpo queda quieto y los hombros suben."
+    },
+    {
+      "id": "12",
+      "text": "Error: cortar el recorrido arriba. Los hombros suben hasta las orejas."
+    },
+    {
+      "id": "13",
+      "text": "Tips: brazos rectos, hombros arriba, sin balanceo y bajada lenta."
+    },
+    {
+      "id": "14",
+      "text": "Claves: poleas bajas, de pie, brazos rectos y hombros a las orejas."
+    },
+    {
+      "id": "15",
+      "text": "Tres series de doce a quince repeticiones, con un minuto de pausa."
+    },
+    {
+      "id": "16",
+      "text": "Al terminar, dejá que el peso baje solo, soltá la manija y alejate de la polea sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

@@ -1,0 +1,77 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable Rope Elevated Seated Row",
+      "text": "Remo sentado en asiento elevado con soga: rodillas blandas y espalda recta, tirás la soga al cuerpo."
+    },
+    {
+      "id": "02",
+      "text": "El remo tiene asiento, apoyo de pies y una pila de discos que da la resistencia. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "Poné la polea a la altura del pecho y enganchá la soga."
+    },
+    {
+      "id": "04",
+      "text": "Peso moderado: la espalda queda recta y las rodillas blandas."
+    },
+    {
+      "id": "05",
+      "text": "Sentado en el asiento elevado, con los brazos extendidos hacia la polea."
+    },
+    {
+      "id": "06",
+      "text": "Paso uno. Tirá la soga hacia el cuerpo llevando los codos atrás."
+    },
+    {
+      "id": "07",
+      "text": "Paso dos. Juntá los omóplatos un segundo con el pecho arriba."
+    },
+    {
+      "id": "08",
+      "text": "Paso tres. Volvé lento hasta estirar los brazos, resistiendo el cable."
+    },
+    {
+      "id": "09",
+      "text": "Soltá el aire al tirar y tomá aire al volver. No aguantes la respiración."
+    },
+    {
+      "id": "10",
+      "text": "Error: abrir los codos hacia afuera. Los codos tiran hacia atrás."
+    },
+    {
+      "id": "11",
+      "text": "Error: recostarte de más para tirar. La espalda queda recta."
+    },
+    {
+      "id": "12",
+      "text": "Error: cortar el tiro a mitad. La soga llega al cuerpo."
+    },
+    {
+      "id": "13",
+      "text": "Tips: espalda recta, codos atrás, omóplatos juntos y vuelta lenta."
+    },
+    {
+      "id": "14",
+      "text": "Claves: asiento alto, soga, rodillas blandas y omóplatos juntos."
+    },
+    {
+      "id": "15",
+      "text": "Tres series de diez a doce repeticiones, con un minuto de pausa."
+    },
+    {
+      "id": "16",
+      "text": "Al terminar, dejá que el peso vuelva solo, soltá la manija y salí del banco sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

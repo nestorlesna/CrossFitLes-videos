@@ -1,0 +1,81 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable One Arm Incline Fly on Exercise Ball",
+      "text": "Apertura inclinada a una mano sobre fitball: sentado en la pelota con la espalda en el banco, el brazo se abre al costado."
+    },
+    {
+      "id": "02",
+      "text": "La polea sube y baja por el riel y la pila de discos da la resistencia. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "El fitball y el banco inclinado te dejan la espalda apoyada para aislar un brazo."
+    },
+    {
+      "id": "04",
+      "text": "Poné la polea alta y enganchá una manija."
+    },
+    {
+      "id": "05",
+      "text": "Peso liviano: el codo queda apenas flexionado y el pecho hace el trabajo."
+    },
+    {
+      "id": "06",
+      "text": "Sentado en el fitball con la espalda en el banco y el brazo abierto al costado."
+    },
+    {
+      "id": "07",
+      "text": "Paso uno. Juntá el brazo al frente con una leve flexión de codo."
+    },
+    {
+      "id": "08",
+      "text": "Paso dos. Al frente, apretá el pecho un segundo sin despegar la espalda."
+    },
+    {
+      "id": "09",
+      "text": "Paso tres. Abrí el brazo lento hasta el costado, resistiendo el cable."
+    },
+    {
+      "id": "10",
+      "text": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración."
+    },
+    {
+      "id": "11",
+      "text": "Error: doblar mucho el codo. La leve flexión se mantiene fija."
+    },
+    {
+      "id": "12",
+      "text": "Error: despegar la espalda del banco. La espalda queda apoyada."
+    },
+    {
+      "id": "13",
+      "text": "Error: cortar el cierre a mitad. El brazo llega al frente."
+    },
+    {
+      "id": "14",
+      "text": "Tips: un brazo por vez, codo suave, espalda apoyada y abrí lento."
+    },
+    {
+      "id": "15",
+      "text": "Claves: polea alta, fitball, banco inclinado y pecho firme."
+    },
+    {
+      "id": "16",
+      "text": "Tres series de doce a quince repeticiones por brazo, con un minuto de pausa."
+    },
+    {
+      "id": "17",
+      "text": "Al terminar, dejá que el peso baje solo, soltá la manija y alejate de la polea sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

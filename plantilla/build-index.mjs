@@ -352,11 +352,13 @@ export function buildIndex(projectDir, { thumb = false, corto = false } = {}) {
       extras.push(`<div id="fx-${f.id}" class="clip" data-start="${f.start}" data-duration="${f.dur}" data-track-index="4">
         <div id="topcard-${f.id}" class="feetcard topcard"><div class="lbl">VISTA DE ARRIBA</div>
           <svg viewBox="0 0 252 300">
-            <rect x="200" y="26" width="28" height="28" rx="6" fill="#2E323B"/>
+            ${f.topview.cable
+              ? `<rect x="206" y="40" width="16" height="244" fill="#C9C2B5"/><circle cx="214" cy="40" r="14" fill="#7C7F86" stroke="#5E6168" stroke-width="3"/><circle cx="214" cy="40" r="5" fill="#2E323B"/>`
+              : `<rect x="200" y="26" width="28" height="28" rx="6" fill="#2E323B"/>`}
             <rect x="52" y="64" width="64" height="150" rx="30" fill="#2FB3A6"/>
             <circle cx="84" cy="139" r="28" fill="#6B3B1F"/>
             <path d="M104 124 L120 139 L104 154 Z" fill="#E8B383"/>
-            <line id="erb-${f.id}" stroke="#3FA34D" stroke-width="7" stroke-linecap="round"/>
+            <line id="erb-${f.id}" stroke="${f.topview.cable ? "#1A1A1A" : "#3FA34D"}" stroke-width="${f.topview.cable ? 5 : 7}" stroke-linecap="round"/>
             <circle cx="112" cy="186" r="12" fill="#E8B383"/>
             <line id="erf-${f.id}" stroke="#E8B383" stroke-width="14" stroke-linecap="round"/>
             <circle id="erh-${f.id}" r="10" fill="#E8B383"/>

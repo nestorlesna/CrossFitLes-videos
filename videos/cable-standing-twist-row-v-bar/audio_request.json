@@ -1,0 +1,77 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable Standing Twist Row (V-Bar)",
+      "text": "Cable Standing Twist Row con barra V: remás al abdomen sumando un giro del torso, como remando de costado."
+    },
+    {
+      "id": "02",
+      "text": "La polea sube y baja por el riel y la pila de discos da la resistencia. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "Poné la polea a la altura del abdomen y enganchá la barra V."
+    },
+    {
+      "id": "04",
+      "text": "Peso moderado: el giro sale del core y los codos van atrás."
+    },
+    {
+      "id": "05",
+      "text": "De pie frente a la máquina, con la barra a dos manos y los brazos extendidos."
+    },
+    {
+      "id": "06",
+      "text": "Paso uno. Tirá la barra al abdomen llevando los codos atrás, con la espalda recta."
+    },
+    {
+      "id": "07",
+      "text": "Paso dos. Sumá un giro del torso mientras la barra llega al abdomen, sin mover la cadera."
+    },
+    {
+      "id": "08",
+      "text": "Paso tres. Volvé lento al centro estirando los brazos y resistiendo el cable."
+    },
+    {
+      "id": "09",
+      "text": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración."
+    },
+    {
+      "id": "10",
+      "text": "Error: abrir los codos. Los codos tiran pegados al cuerpo."
+    },
+    {
+      "id": "11",
+      "text": "Error: tirar solo con los brazos sin girar. El giro sale del core."
+    },
+    {
+      "id": "12",
+      "text": "Error: arquear la espalda para tirar. La espalda queda recta."
+    },
+    {
+      "id": "13",
+      "text": "Tips: espalda recta, codos atrás, girá el torso y vuelta lenta."
+    },
+    {
+      "id": "14",
+      "text": "Claves: polea al abdomen, barra V, codos atrás y giro del torso."
+    },
+    {
+      "id": "15",
+      "text": "Tres series de doce a quince repeticiones, con un minuto de pausa."
+    },
+    {
+      "id": "16",
+      "text": "Al terminar, dejá que el peso baje solo, soltá la manija y alejate de la polea sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

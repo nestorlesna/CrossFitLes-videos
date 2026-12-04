@@ -1,0 +1,851 @@
+{
+  "slug": "cable-standing-twist-row-v-bar",
+  "name": "Cable Standing Twist Row (V-Bar)",
+  "maquina": true,
+  "category": "GIMNASIO · ESPALDA",
+  "tags": [
+    "Dorsales",
+    "Oblicuos",
+    "Romboides"
+  ],
+  "descripcion": "Remo de pie con barra V y giro: tirás la barra al abdomen sumando un giro del torso, como remando de costado. El giro sale del core y los codos van atrás.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 560,
+    "y": 1505.5,
+    "scale": 0.78
+  },
+  "shadow": false,
+  "initialPose": "LEJOS",
+  "props": [
+    {
+      "type": "cable",
+      "x": 500,
+      "top": -960,
+      "pulley": [
+        430,
+        -760
+      ],
+      "track": 430,
+      "att": "bar",
+      "pin": 5
+    }
+  ],
+  "poses": {
+    "LEJOS": {
+      "hip": [
+        -10,
+        -440
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 12,
+      "hd": 8,
+      "g": 0,
+      "ua": 96,
+      "fa": 6,
+      "ua2": 96,
+      "fa2": 6,
+      "cv": 0
+    },
+    "MEDIO": {
+      "hip": [
+        -10,
+        -440
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 12,
+      "hd": 8,
+      "g": 0,
+      "ua": 80,
+      "fa": 62,
+      "ua2": 80,
+      "fa2": 62,
+      "cv": 10
+    },
+    "CERCA": {
+      "hip": [
+        -10,
+        -440
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 16,
+      "hd": 12,
+      "g": 0,
+      "ua": 64,
+      "fa": 118,
+      "ua2": 64,
+      "fa2": 118,
+      "cv": 20
+    },
+    "CODO_BAD": {
+      "hip": [
+        -10,
+        -440
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 16,
+      "hd": 8,
+      "g": 0,
+      "ua": 44,
+      "fa": 132,
+      "ua2": 44,
+      "fa2": 132,
+      "cv": 20
+    },
+    "SIN_GIRO_BAD": {
+      "hip": [
+        -10,
+        -440
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 12,
+      "hd": 8,
+      "g": 0,
+      "ua": 64,
+      "fa": 118,
+      "ua2": 64,
+      "fa2": 118
+    },
+    "ESPALDA_BAD": {
+      "hip": [
+        -10,
+        -440
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 38,
+      "hd": 30,
+      "g": 0,
+      "ua": 64,
+      "fa": 118,
+      "ua2": 64,
+      "fa2": 118,
+      "cv": 20
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.6,
+      "badge": "GIMNASIO · ESPALDA",
+      "head": [
+        "REMO",
+        "CON GIRO"
+      ],
+      "sub": "Barra V, polea baja",
+      "vo": "Cable Standing Twist Row con barra V: remás al abdomen sumando un giro del torso, como remando de costado.",
+      "moves": [
+        {
+          "cut": "CERCA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "CERCA",
+              1.2
+            ],
+            [
+              "LEJOS",
+              1.4
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "LA MÁQUINA",
+      "head": [
+        "POLEA",
+        "Y PILA"
+      ],
+      "sub": "Polea y pila",
+      "vo": "La polea sube y baja por el riel y la pila de discos da la resistencia. La perilla elige el peso.",
+      "moves": [
+        {
+          "cut": "CERCA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            895,
+            913
+          ],
+          "r": 62,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEA",
+          "anchor": "start",
+          "at": 0.8
+        },
+        {
+          "type": "ring",
+          "pos": [
+            950,
+            1396
+          ],
+          "r": 70,
+          "at": 1.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            880
+          ],
+          "text": "PILA DE PESO",
+          "anchor": "start",
+          "at": 1.8
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 1 / 2",
+      "head": [
+        "POLEA",
+        "AL ABDOMEN"
+      ],
+      "sub": "Altura del abdomen",
+      "vo": "Poné la polea a la altura del abdomen y enganchá la barra V.",
+      "moves": [
+        {
+          "cut": "CERCA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            919,
+            913
+          ],
+          "r": 50,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEA AL ABDOMEN",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 2 / 2",
+      "head": [
+        "PESO",
+        "MODERADO"
+      ],
+      "sub": "Giro del core",
+      "vo": "Peso moderado: el giro sale del core y los codos van atrás.",
+      "moves": [
+        {
+          "cut": "CERCA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            950,
+            1396
+          ],
+          "r": 62,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "PESO MODERADO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "DE PIE",
+        "FIRME"
+      ],
+      "sub": "BRAZOS EXTENDIDOS",
+      "vo": "De pie frente a la máquina, con la barra a dos manos y los brazos extendidos.",
+      "moves": [
+        {
+          "cut": "LEJOS",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            853,
+            909
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "BRAZOS EXTENDIDOS",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.4,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "TIRÁ",
+        "AL ABDOMEN"
+      ],
+      "sub": "Codos atrás",
+      "vo": "Paso uno. Tirá la barra al abdomen llevando los codos atrás, con la espalda recta.",
+      "moves": [
+        {
+          "cut": "LEJOS",
+          "at": 0
+        },
+        {
+          "to": "CERCA",
+          "at": 0.4,
+          "dur": 1.2
+        }
+      ],
+      "topview": {
+        "mode": "twist",
+        "angle": 30,
+        "dur": 0.9,
+        "at": 1
+      },
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            729,
+            886
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "TIRÁ AL ABDOMEN",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "GIRÁ",
+        "EL TORSO"
+      ],
+      "sub": "Giro del core",
+      "vo": "Paso dos. Sumá un giro del torso mientras la barra llega al abdomen, sin mover la cadera.",
+      "moves": [
+        {
+          "cut": "CERCA",
+          "at": 0
+        },
+        {
+          "to": "CERCA",
+          "at": 0.2,
+          "dur": 0.5
+        }
+      ],
+      "topview": {
+        "mode": "twist",
+        "angle": 30,
+        "dur": 0.9,
+        "at": 1
+      },
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            733,
+            1011
+          ],
+          "r": 52,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "GIRÁ EL TORSO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "VOLVÉ",
+        "LENTO"
+      ],
+      "sub": "Contra el cable",
+      "vo": "Paso tres. Volvé lento al centro estirando los brazos y resistiendo el cable.",
+      "moves": [
+        {
+          "cut": "CERCA",
+          "at": 0
+        },
+        {
+          "to": "LEJOS",
+          "at": 0.4,
+          "dur": 1.1
+        }
+      ],
+      "topview": {
+        "mode": "twist",
+        "angle": 30,
+        "dur": 0.9,
+        "at": 1
+      },
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            853,
+            909
+          ],
+          "r": 56,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "VOLVÉ AL CENTRO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 6.0,
+      "badge": "RESPIRACIÓN",
+      "head": [
+        "RESPIRÁ"
+      ],
+      "sub": "Respirá parejo",
+      "vo": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración.",
+      "moves": [
+        {
+          "cut": "LEJOS",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "LEJOS",
+              1.2
+            ],
+            [
+              "CERCA",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 1 / 3",
+      "head": [
+        "CODO",
+        "AFUERA"
+      ],
+      "sub": "Codos al cuerpo",
+      "vo": "Error: abrir los codos. Los codos tiran pegados al cuerpo.",
+      "moves": [
+        {
+          "cut": "LEJOS",
+          "at": 0
+        },
+        {
+          "to": "CODO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "topview": {
+        "mode": "twist",
+        "angle": 30,
+        "dur": 0.9,
+        "at": 1
+      },
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            706,
+            1049
+          ],
+          "r": 52,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 2 / 3",
+      "head": [
+        "SIN",
+        "GIRO"
+      ],
+      "sub": "Girá el torso",
+      "vo": "Error: tirar solo con los brazos sin girar. El giro sale del core.",
+      "moves": [
+        {
+          "cut": "LEJOS",
+          "at": 0
+        },
+        {
+          "to": "SIN_GIRO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "topview": {
+        "mode": "twist",
+        "angle": 30,
+        "dur": 0.9,
+        "at": 1
+      },
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            598,
+            949
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 3 / 3",
+      "head": [
+        "ESPALDA",
+        "ARQUEADA"
+      ],
+      "sub": "Espalda recta",
+      "vo": "Error: arquear la espalda para tirar. La espalda queda recta.",
+      "moves": [
+        {
+          "cut": "LEJOS",
+          "at": 0
+        },
+        {
+          "to": "ESPALDA_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "topview": {
+        "mode": "twist",
+        "angle": 30,
+        "dur": 0.9,
+        "at": 1
+      },
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            687,
+            990
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "TIPS DEL PROFE",
+      "head": [
+        "TIPS"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Espalda recta",
+        "Codos atrás",
+        "Girá el torso",
+        "Volvé lento"
+      ],
+      "vo": "Tips: espalda recta, codos atrás, girá el torso y vuelta lenta.",
+      "moves": [
+        {
+          "cut": "LEJOS",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "LEJOS",
+              1.2
+            ],
+            [
+              "CERCA",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Polea al abdomen",
+        "Barra V",
+        "Codos atrás",
+        "Giro del torso"
+      ],
+      "vo": "Claves: polea al abdomen, barra V, codos atrás y giro del torso.",
+      "moves": [
+        {
+          "cut": "CERCA",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 12–15"
+      ],
+      "sub": "Espalda y oblicuos",
+      "vo": "Tres series de doce a quince repeticiones, con un minuto de pausa.",
+      "chips": [
+        {
+          "label": "1 · TIRÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · GIRÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · VOLVÉ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "CERCA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "CERCA",
+              1.2
+            ],
+            [
+              "LEJOS",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 6.5,
+      "badge": "AL TERMINAR",
+      "head": [
+        "SOLTÁ",
+        "EL PESO"
+      ],
+      "sub": "Dejá bajar",
+      "vo": "Al terminar, dejá que el peso baje solo, soltá la manija y alejate de la polea sin apuro.",
+      "moves": [
+        {
+          "cut": "CERCA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.8,
+          "dur": 1.4
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "SIN APURO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "CERCA",
+    "zoom": 1.05,
+    "dy": 40
+  },
+  "youtube": {
+    "titulo": "Cable Twist Row con Barra V 🔥 Remo con giro | Espalda",
+    "tags": [
+      "cable standing twist row v-bar",
+      "remo de pie giro barra v",
+      "remo con giro polea",
+      "espalda",
+      "oblicuos",
+      "poleas"
+    ],
+    "descripcion": "🔥 CABLE STANDING TWIST ROW (V-BAR) (remo de pie con giro y barra V) — espalda y oblicuos\n\nRemás la barra al abdomen sumando un giro del torso, con los codos yendo hacia atrás. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Poné la polea a la altura del abdomen.\n2️⃣ Enganchá la barra V.\n3️⃣ Ponete de pie frente a la máquina.\n\n📋 PASO A PASO\n1️⃣ De pie, brazos extendidos.\n2️⃣ Tirá la barra al abdomen.\n3️⃣ Sumá el giro del torso.\n4️⃣ Apretá los omóplatos.\n5️⃣ Volvé lento.\n\n❌ ERRORES COMUNES\n• Codos afuera → codos al cuerpo.\n• Sin giro → girá el torso.\n• Espalda arqueada → espalda recta.\n\n💡 TIPS DEL PROFE\n• Codos atrás.\n• Girá el torso.\n• Volvé lento.\n\n🎯 QUÉ TRABAJA\nEspalda → Dorsales → Oblicuos → Romboides\n\n⏱️ CUÁNTO\n3 series de 12–15 repeticiones, con 1 minuto de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Espalda #Oblicuos #RemoGiro #Poleas #Fuerza"
+  }
+}

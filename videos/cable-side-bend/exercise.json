@@ -1,0 +1,848 @@
+{
+  "slug": "cable-side-bend",
+  "name": "Cable Side Bend",
+  "maquina": true,
+  "category": "GIMNASIO · CORE",
+  "tags": [
+    "Abdominales",
+    "Oblicuos"
+  ],
+  "descripcion": "Flexión lateral con cable: de pie y con una mano en el cable, la otra en la cadera, flexionás la cintura hacia el lado del cable. Volvés lento sin rotar el torso.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 540,
+    "y": 1504.8,
+    "scale": 0.8
+  },
+  "shadow": false,
+  "initialPose": "ARRIBA",
+  "props": [
+    {
+      "type": "cable",
+      "x": 460,
+      "top": -700,
+      "pulley": [
+        430,
+        -200
+      ],
+      "track": 430,
+      "att": "handle",
+      "pin": 5
+    }
+  ],
+  "poses": {
+    "ARRIBA": {
+      "hip": [
+        -10,
+        -450
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 4,
+      "hd": 2,
+      "g": 0,
+      "ua": 6,
+      "fa": 8,
+      "g2": 1,
+      "hx2": 0,
+      "hy2": -450,
+      "ed2": 1
+    },
+    "ABAJO": {
+      "hip": [
+        -10,
+        -450
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": -3,
+      "hd": -5,
+      "g": 0,
+      "ua": 6,
+      "fa": 8,
+      "g2": 1,
+      "hx2": 0,
+      "hy2": -450,
+      "ed2": 1,
+      "rx": 26
+    },
+    "SIN_FLEXION": {
+      "hip": [
+        -10,
+        -450
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 4,
+      "hd": 2,
+      "g": 0,
+      "ua": 6,
+      "fa": 8,
+      "g2": 1,
+      "hx2": 0,
+      "hy2": -450,
+      "ed2": 1,
+      "rx": 0
+    },
+    "BRAZO_BAD": {
+      "hip": [
+        -10,
+        -450
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": -3,
+      "hd": -5,
+      "g": 0,
+      "ua": 40,
+      "fa": 40,
+      "g2": 1,
+      "hx2": 0,
+      "hy2": -450,
+      "ed2": 1,
+      "rx": 26
+    },
+    "CADERA_BAD": {
+      "hip": [
+        -10,
+        -450
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": -14,
+      "hd": -10,
+      "g": 0,
+      "ua": 6,
+      "fa": 8,
+      "g2": 1,
+      "hx2": 0,
+      "hy2": -450,
+      "ed2": 1,
+      "rx": 40
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.6,
+      "badge": "GIMNASIO · CORE",
+      "head": [
+        "FLEXIÓN",
+        "LATERAL"
+      ],
+      "sub": "Cable, una mano",
+      "vo": "Cable Side Bend: flexión lateral con cable, con una mano en el cable y la otra en la cadera.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ABAJO",
+              1.2
+            ],
+            [
+              "ARRIBA",
+              1.4
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "LA MÁQUINA",
+      "head": [
+        "POLEA",
+        "Y PILA"
+      ],
+      "sub": "Polea y pila",
+      "vo": "La polea sube y baja por el riel y la pila de discos da la resistencia. La perilla elige el peso.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            884,
+            1345
+          ],
+          "r": 62,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEA",
+          "anchor": "start",
+          "at": 0.8
+        },
+        {
+          "type": "ring",
+          "pos": [
+            908,
+            1393
+          ],
+          "r": 70,
+          "at": 1.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            880
+          ],
+          "text": "PILA DE PESO",
+          "anchor": "start",
+          "at": 1.8
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 1 / 2",
+      "head": [
+        "POLEA",
+        "A LA CADERA"
+      ],
+      "sub": "Altura de la cadera",
+      "vo": "Poné la polea a la altura de la cadera y ponete de costado a la máquina.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            908,
+            1345
+          ],
+          "r": 50,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEA A LA CADERA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 2 / 2",
+      "head": [
+        "PESO",
+        "LIVIANO"
+      ],
+      "sub": "Sin rotar",
+      "vo": "Peso liviano: la cintura se flexiona de costado, el torso no rota.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            908,
+            1393
+          ],
+          "r": 62,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "PESO LIVIANO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "DE PIE",
+        "FIRME"
+      ],
+      "sub": "UNA MANO AL CABLE",
+      "vo": "De pie y de costado a la máquina, con una mano en el cable y la otra apoyada en la cadera.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            593,
+            1182
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "UNA MANO AL CABLE",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.4,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "FLEXIONÁ",
+        "LA CINTURA"
+      ],
+      "sub": "Sin rotar",
+      "vo": "Paso uno. Flexioná la cintura hacia el lado del cable, dejando que la cadera se vaya.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "ABAJO",
+          "at": 0.4,
+          "dur": 1.2
+        }
+      ],
+      "topview": {
+        "mode": "lean",
+        "angle": -18,
+        "dur": 1.6,
+        "at": 0.6,
+        "back": 3.2,
+        "label": "LLEVÁ LA CADERA"
+      },
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            566,
+            1182
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "LLEVÁ LA CADERA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "ABAJO",
+        "APRETÁ"
+      ],
+      "sub": "Costado firme",
+      "vo": "Paso dos. Abajo, apretá el costado un segundo sin rotar el torso ni mover los pies.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        },
+        {
+          "to": "ABAJO",
+          "at": 0.2,
+          "dur": 0.5
+        }
+      ],
+      "topview": {
+        "mode": "lean",
+        "angle": -18,
+        "dur": 1.6,
+        "at": 0.6,
+        "back": 3.2,
+        "label": "LLEVÁ LA CADERA"
+      },
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            535,
+            1058
+          ],
+          "r": 52,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "APRETÁ EL COSTADO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "VOLVÉ",
+        "LENTO"
+      ],
+      "sub": "Contra el cable",
+      "vo": "Paso tres. Volvé lento a la posición derecha resistiendo el cable, sin ayudar con el brazo.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        },
+        {
+          "to": "ARRIBA",
+          "at": 0.4,
+          "dur": 1.1
+        }
+      ],
+      "topview": {
+        "mode": "lean",
+        "angle": -18,
+        "dur": 1.6,
+        "at": 0.6,
+        "back": 3.2,
+        "label": "LLEVÁ LA CADERA"
+      },
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            593,
+            1182
+          ],
+          "r": 56,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "VOLVÉ DERECHO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 6.0,
+      "badge": "RESPIRACIÓN",
+      "head": [
+        "RESPIRÁ"
+      ],
+      "sub": "Respirá parejo",
+      "vo": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración todo el recorrido.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ARRIBA",
+              1.2
+            ],
+            [
+              "ABAJO",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 1 / 3",
+      "head": [
+        "BRAZO",
+        "DOBLADO"
+      ],
+      "sub": "Brazo relajado",
+      "vo": "Error: tirar con el brazo doblado. El brazo queda relajado y el movimiento sale de la cintura.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "BRAZO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "topview": {
+        "mode": "lean",
+        "angle": -18,
+        "dur": 1.6,
+        "at": 0.6,
+        "back": 3.2,
+        "label": "LLEVÁ LA CADERA"
+      },
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            609,
+            1027
+          ],
+          "r": 52,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 2 / 3",
+      "head": [
+        "TORSO",
+        "ROTA"
+      ],
+      "sub": "Sin rotar",
+      "vo": "Error: rotar el torso para bajar. El torso queda de frente y solo se flexiona la cintura.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "CADERA_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "topview": {
+        "mode": "lean",
+        "angle": -18,
+        "dur": 1.6,
+        "at": 0.6,
+        "back": 3.2,
+        "label": "LLEVÁ LA CADERA"
+      },
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            478,
+            927
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 3 / 3",
+      "head": [
+        "SIN",
+        "FLEXIÓN"
+      ],
+      "sub": "Flexioná",
+      "vo": "Error: quedarse derecho sin flexionar. La cadera se va hacia el costado del cable.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "SIN_FLEXION",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "topview": {
+        "mode": "lean",
+        "angle": -18,
+        "dur": 1.6,
+        "at": 0.6,
+        "back": 3.2,
+        "label": "LLEVÁ LA CADERA"
+      },
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            548,
+            921
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "TIPS DEL PROFE",
+      "head": [
+        "TIPS"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Cadera quieta",
+        "Sin rotar",
+        "Brazo relajado",
+        "Volvé lento"
+      ],
+      "vo": "Tips: cadera quieta, sin rotar, brazo relajado y vuelta lenta.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ARRIBA",
+              1.2
+            ],
+            [
+              "ABAJO",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Polea a la cadera",
+        "Una mano",
+        "Sin rotar",
+        "Flexión corta"
+      ],
+      "vo": "Claves: polea a la cadera, una mano, sin rotar y flexión corta.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 12–15"
+      ],
+      "sub": "Oblicuos y core",
+      "vo": "Tres series de doce a quince repeticiones por lado, con un minuto de pausa.",
+      "chips": [
+        {
+          "label": "1 · FLEXIONÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · VOLVÉ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ABAJO",
+              1.2
+            ],
+            [
+              "ARRIBA",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 6.5,
+      "badge": "AL TERMINAR",
+      "head": [
+        "SOLTÁ",
+        "EL PESO"
+      ],
+      "sub": "Dejá bajar",
+      "vo": "Al terminar, dejá que el peso baje solo, soltá la manija y alejate de la polea sin apuro.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        },
+        {
+          "to": "ABAJO",
+          "at": 0.8,
+          "dur": 1.4
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "SIN APURO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "ABAJO",
+    "zoom": 1.05,
+    "dy": 40
+  },
+  "youtube": {
+    "titulo": "Cable Side Bend 🔥 Flexión lateral con cable | Oblicuos",
+    "tags": [
+      "cable side bend",
+      "flexion lateral cable",
+      "side bend polea",
+      "oblicuos",
+      "core",
+      "poleas"
+    ],
+    "descripcion": "🔥 CABLE SIDE BEND (flexión lateral con cable) — core y oblicuos\n\nDe pie y con una mano en el cable, la cintura se flexiona hacia el costado sin rotar. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Poné la polea a la altura de la cadera.\n2️⃣ Ponete de costado a la máquina.\n3️⃣ Agarrá la manija con una mano.\n\n📋 PASO A PASO\n1️⃣ De pie, una mano en el cable.\n2️⃣ Flexioná la cintura hacia el cable.\n3️⃣ Llevá la cadera al costado.\n4️⃣ Apretá el costado.\n5️⃣ Volvé lento.\n\n❌ ERRORES COMUNES\n• Brazo doblado → brazo relajado.\n• Rotar el torso → sin rotar.\n• Sin flexión → llevá la cadera.\n\n💡 TIPS DEL PROFE\n• Cadera al costado.\n• Sin rotar.\n• Volvé lento.\n\n🎯 QUÉ TRABAJA\nCore → Oblicuos → Lumbares\n\n⏱️ CUÁNTO\n3 series de 12–15 repeticiones por lado, con 1 minuto de pausa. Nivel: principiante.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Core #Oblicuos #FlexionLateral #Poleas #Fuerza"
+  }
+}

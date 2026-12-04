@@ -1,0 +1,81 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable Side Bend Crunch (Bosu Ball)",
+      "text": "Cable Side Bend Crunch on Bosu Ball: flexión lateral con crunch recostado en la media esfera."
+    },
+    {
+      "id": "02",
+      "text": "La polea sube y baja por el riel y la pila de discos da la resistencia. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "Apoyá la espalda y la cadera sobre la media esfera, con los pies firmes en el piso."
+    },
+    {
+      "id": "04",
+      "text": "Poné la polea bien baja, al frente del bosu, y enganchá la manija."
+    },
+    {
+      "id": "05",
+      "text": "Peso liviano: la cadera queda apoyada en la esfera y el torso hace el crunch."
+    },
+    {
+      "id": "06",
+      "text": "Recostado de costado sobre la media esfera, con la manija al pecho y las rodillas dobladas."
+    },
+    {
+      "id": "07",
+      "text": "Paso uno. Encogé el torso hacia el costado llevando las costillas hacia la cadera, sin mover la cadera."
+    },
+    {
+      "id": "08",
+      "text": "Paso dos. Arriba, apretá el costado un segundo con el cuello relajado y la manija al pecho."
+    },
+    {
+      "id": "09",
+      "text": "Paso tres. Volvé lento a la posición inicial resistiendo el cable, sin tirar con el brazo."
+    },
+    {
+      "id": "10",
+      "text": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración todo el recorrido."
+    },
+    {
+      "id": "11",
+      "text": "Error: doblar el cuello hacia el hombro. El cuello sigue la línea del torso."
+    },
+    {
+      "id": "12",
+      "text": "Error: levantar la cadera de la esfera. La cadera queda apoyada todo el tiempo."
+    },
+    {
+      "id": "13",
+      "text": "Error: mover solo el brazo sin encoger el torso. El costado se acorta."
+    },
+    {
+      "id": "14",
+      "text": "Tips: cadera apoyada, cuello relajado, costillas al cable y vuelta lenta."
+    },
+    {
+      "id": "15",
+      "text": "Claves: media esfera, polea baja, cadera apoyada y crunch corto."
+    },
+    {
+      "id": "16",
+      "text": "Tres series de doce a quince repeticiones por lado, con un minuto de pausa."
+    },
+    {
+      "id": "17",
+      "text": "Al terminar, dejá que el peso baje solo, soltá la manija y alejate de la polea sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

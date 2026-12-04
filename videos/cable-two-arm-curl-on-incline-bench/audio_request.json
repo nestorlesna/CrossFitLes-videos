@@ -1,0 +1,81 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable Two Arm Curl on Incline Bench",
+      "text": "Curl de bíceps en banco inclinado: sentado y con la espalda apoyada, los antebrazos suben hacia los hombros contra el cable."
+    },
+    {
+      "id": "02",
+      "text": "La polea sube y baja por el riel y la pila de discos da la resistencia. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "El banco inclinado deja la espalda apoyada y los brazos colgando hacia la polea."
+    },
+    {
+      "id": "04",
+      "text": "Poné la polea bien baja y enganchá la manija."
+    },
+    {
+      "id": "05",
+      "text": "Peso liviano: los codos quedan quietos al costado y el bíceps hace el trabajo."
+    },
+    {
+      "id": "06",
+      "text": "Sentado, con los brazos extendidos hacia la polea y los codos quietos."
+    },
+    {
+      "id": "07",
+      "text": "Paso uno. Subí los antebrazos hacia los hombros sin mover los codos."
+    },
+    {
+      "id": "08",
+      "text": "Paso dos. Arriba, apretá el bíceps un segundo con los codos pegados."
+    },
+    {
+      "id": "09",
+      "text": "Paso tres. Bajá lento hasta estirar los brazos, resistiendo el cable."
+    },
+    {
+      "id": "10",
+      "text": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración."
+    },
+    {
+      "id": "11",
+      "text": "Error: llevar los codos adelante. Los codos quedan quietos al costado."
+    },
+    {
+      "id": "12",
+      "text": "Error: despegar la espalda del banco. La espalda queda apoyada."
+    },
+    {
+      "id": "13",
+      "text": "Error: cortar el curl a mitad de camino. Los antebrazos suben hasta los hombros."
+    },
+    {
+      "id": "14",
+      "text": "Tips: codos fijos, espalda apoyada, apretá el bíceps y bajada lenta."
+    },
+    {
+      "id": "15",
+      "text": "Claves: polea baja, banco inclinado, codos fijos y bíceps."
+    },
+    {
+      "id": "16",
+      "text": "Tres series de diez a doce repeticiones, con un minuto de pausa."
+    },
+    {
+      "id": "17",
+      "text": "Al terminar, dejá que el peso baje solo, soltá la manija y alejate de la polea sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

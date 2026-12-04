@@ -1,0 +1,77 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable Seated High Row (V-Bar)",
+      "text": "Remo alto sentado con barra en V: espalda recta y ligera inclinación, tirás la barra al torso."
+    },
+    {
+      "id": "02",
+      "text": "El remo tiene asiento, apoyo de pies y una pila de discos que da la resistencia. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "Poné la polea alta y enganchá la barra en V."
+    },
+    {
+      "id": "04",
+      "text": "Peso moderado: la espalda queda recta y el pecho arriba."
+    },
+    {
+      "id": "05",
+      "text": "Sentado frente a la polea, con los brazos extendidos hacia arriba."
+    },
+    {
+      "id": "06",
+      "text": "Paso uno. Tirá la barra en V hacia el torso llevando los codos atrás."
+    },
+    {
+      "id": "07",
+      "text": "Paso dos. Juntá los omóplatos un segundo con el pecho arriba."
+    },
+    {
+      "id": "08",
+      "text": "Paso tres. Volvé lento hasta estirar los brazos, resistiendo el cable."
+    },
+    {
+      "id": "09",
+      "text": "Soltá el aire al tirar y tomá aire al volver. No aguantes la respiración."
+    },
+    {
+      "id": "10",
+      "text": "Error: abrir los codos hacia afuera. Los codos tiran hacia atrás."
+    },
+    {
+      "id": "11",
+      "text": "Error: recostarte de más para tirar. La espalda queda recta."
+    },
+    {
+      "id": "12",
+      "text": "Error: cortar el tiro a mitad. La barra llega al torso."
+    },
+    {
+      "id": "13",
+      "text": "Tips: espalda recta, codos atrás, omóplatos juntos y vuelta lenta."
+    },
+    {
+      "id": "14",
+      "text": "Claves: polea alta, barra en V, tirón al torso y omóplatos juntos."
+    },
+    {
+      "id": "15",
+      "text": "Tres series de diez a doce repeticiones, con un minuto de pausa."
+    },
+    {
+      "id": "16",
+      "text": "Al terminar, dejá que el peso vuelva solo, soltá la manija y salí del banco sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

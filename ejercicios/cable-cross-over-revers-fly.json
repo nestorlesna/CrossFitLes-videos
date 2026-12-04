@@ -1,0 +1,814 @@
+{
+  "slug": "cable-cross-over-revers-fly",
+  "name": "Cable Cross-over Revers Fly",
+  "maquina": true,
+  "category": "GIMNASIO · HOMBROS",
+  "tags": [
+    "Deltoides",
+    "Romboides",
+    "Trapecios"
+  ],
+  "descripcion": "Apertura inversa con poleas bajas: inclinado y con los brazos extendidos, abrís los brazos hacia atrás y arriba juntando los omóplatos. Volvés lento al centro.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 560,
+    "y": 1506.8,
+    "scale": 0.74
+  },
+  "shadow": false,
+  "initialPose": "ADENTRO",
+  "props": [
+    {
+      "type": "cablecrossover",
+      "x": 380,
+      "top": -900,
+      "pulley": [
+        470,
+        -470
+      ],
+      "pin": 4
+    }
+  ],
+  "poses": {
+    "AFUERA": {
+      "hip": [
+        -10,
+        -440
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 32,
+      "hd": 22,
+      "g": 0,
+      "ua": 102,
+      "fa": 14,
+      "ua2": 102,
+      "fa2": 14,
+      "al": 0.45
+    },
+    "MEDIO": {
+      "hip": [
+        -10,
+        -440
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 32,
+      "hd": 22,
+      "g": 0,
+      "ua": 82,
+      "fa": 12,
+      "ua2": 82,
+      "fa2": 12,
+      "al": 0.7
+    },
+    "ADENTRO": {
+      "hip": [
+        -10,
+        -440
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 32,
+      "hd": 22,
+      "g": 0,
+      "ua": 60,
+      "fa": 8,
+      "ua2": 60,
+      "fa2": 8,
+      "al": 0.95
+    },
+    "CODO_BAD": {
+      "hip": [
+        -10,
+        -440
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 32,
+      "hd": 22,
+      "g": 0,
+      "ua": 40,
+      "fa": 90,
+      "ua2": 40,
+      "fa2": 90,
+      "al": 0.9
+    },
+    "ESPALDA_BAD": {
+      "hip": [
+        -10,
+        -440
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 52,
+      "hd": 38,
+      "g": 0,
+      "ua": 102,
+      "fa": 14,
+      "ua2": 102,
+      "fa2": 14,
+      "al": 0.45
+    },
+    "IMPULSO_BAD": {
+      "hip": [
+        -10,
+        -440
+      ],
+      "ankle": [
+        70,
+        0
+      ],
+      "ankle2": [
+        -60,
+        0
+      ],
+      "ft": 0,
+      "ft2": 12,
+      "b": 10,
+      "hd": 4,
+      "g": 0,
+      "ua": 102,
+      "fa": 14,
+      "ua2": 102,
+      "fa2": 14,
+      "al": 0.45
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.6,
+      "badge": "GIMNASIO · HOMBROS",
+      "head": [
+        "APERTURA",
+        "INVERSA"
+      ],
+      "sub": "Dos poleas bajas",
+      "vo": "Apertura inversa con poleas bajas: inclinado y con los brazos extendidos, abrís los brazos hacia atrás y arriba.",
+      "moves": [
+        {
+          "cut": "AFUERA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "AFUERA",
+              1.2
+            ],
+            [
+              "ADENTRO",
+              1.4
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "LA MÁQUINA",
+      "head": [
+        "POLEA",
+        "Y PILA"
+      ],
+      "sub": "Dos poleas",
+      "vo": "Las dos columnas cruzan los cables: una manija por mano. La pila de discos da la resistencia y la perilla elige el peso.",
+      "moves": [
+        {
+          "cut": "AFUERA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            908,
+            1159
+          ],
+          "r": 62,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEA",
+          "anchor": "start",
+          "at": 0.8
+        },
+        {
+          "type": "ring",
+          "pos": [
+            841,
+            1403
+          ],
+          "r": 70,
+          "at": 1.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            880
+          ],
+          "text": "PILA DE PESO",
+          "anchor": "start",
+          "at": 1.8
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 1 / 2",
+      "head": [
+        "POLEAS",
+        "BIEN BAJAS"
+      ],
+      "sub": "A la altura del piso",
+      "vo": "Poné las dos poleas bien bajas y enganchá una manija en cada mano.",
+      "moves": [
+        {
+          "cut": "AFUERA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            915,
+            1159
+          ],
+          "r": 50,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEAS BIEN BAJAS",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 2 / 2",
+      "head": [
+        "PESO",
+        "LIVIANO"
+      ],
+      "sub": "Codos apenas doblados",
+      "vo": "Peso liviano: los codos quedan apenas doblados y los brazos largos.",
+      "moves": [
+        {
+          "cut": "AFUERA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            841,
+            1403
+          ],
+          "r": 62,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "PESO LIVIANO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "INCLINADO",
+        "FIRME"
+      ],
+      "sub": "BRAZOS AL FRENTE",
+      "vo": "De pie en el centro, inclinado con la espalda recta y los brazos al frente.",
+      "moves": [
+        {
+          "cut": "ADENTRO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            871,
+            1108
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "BRAZOS AL FRENTE",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.4,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "ABRÍ",
+        "LOS BRAZOS"
+      ],
+      "sub": "Codos largos",
+      "vo": "Paso uno. Abrí los brazos hacia atrás y arriba con los codos apenas doblados.",
+      "moves": [
+        {
+          "cut": "ADENTRO",
+          "at": 0
+        },
+        {
+          "to": "AFUERA",
+          "at": 0.4,
+          "dur": 1.2
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            766,
+            970
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "ABRÍ LOS BRAZOS",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "ATRÁS",
+        "APRETÁ"
+      ],
+      "sub": "Omóplatos juntos",
+      "vo": "Paso dos. Atrás, juntá los omóplatos un segundo sin subir los hombros.",
+      "moves": [
+        {
+          "cut": "AFUERA",
+          "at": 0
+        },
+        {
+          "to": "AFUERA",
+          "at": 0.2,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            718,
+            994
+          ],
+          "r": 52,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "JUNTÁ LOS OMÓPLATOS",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "VOLVÉ",
+        "LENTO"
+      ],
+      "sub": "Contra el cable",
+      "vo": "Paso tres. Volvé lento al centro resistiendo los cables, sin perder la espalda recta.",
+      "moves": [
+        {
+          "cut": "AFUERA",
+          "at": 0
+        },
+        {
+          "to": "ADENTRO",
+          "at": 0.4,
+          "dur": 1.1
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            871,
+            1108
+          ],
+          "r": 56,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "VOLVÉ AL CENTRO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 6.0,
+      "badge": "RESPIRACIÓN",
+      "head": [
+        "RESPIRÁ"
+      ],
+      "sub": "Respirá parejo",
+      "vo": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración.",
+      "moves": [
+        {
+          "cut": "ADENTRO",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ADENTRO",
+              1.2
+            ],
+            [
+              "AFUERA",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 1 / 3",
+      "head": [
+        "CODO",
+        "DOBLADO"
+      ],
+      "sub": "Codos largos",
+      "vo": "Error: doblar los codos para tirar. Los brazos quedan largos.",
+      "moves": [
+        {
+          "cut": "ADENTRO",
+          "at": 0
+        },
+        {
+          "to": "CODO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            736,
+            1093
+          ],
+          "r": 52,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 2 / 3",
+      "head": [
+        "ESPALDA",
+        "CURVA"
+      ],
+      "sub": "Espalda recta",
+      "vo": "Error: redondear la espalda al inclinarte. La espalda queda recta.",
+      "moves": [
+        {
+          "cut": "ADENTRO",
+          "at": 0
+        },
+        {
+          "to": "ESPALDA_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            716,
+            1054
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 3 / 3",
+      "head": [
+        "IMPULSO",
+        "DE MÁS"
+      ],
+      "sub": "Sin impulso",
+      "vo": "Error: enderezarte de golpe para abrir. El movimiento sale de los hombros.",
+      "moves": [
+        {
+          "cut": "ADENTRO",
+          "at": 0
+        },
+        {
+          "to": "IMPULSO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            589,
+            977
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "TIPS DEL PROFE",
+      "head": [
+        "TIPS"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Codos largos",
+        "Espalda recta",
+        "Omóplatos juntos",
+        "Volvé lento"
+      ],
+      "vo": "Tips: codos largos, espalda recta, omóplatos juntos y vuelta lenta.",
+      "moves": [
+        {
+          "cut": "ADENTRO",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ADENTRO",
+              1.2
+            ],
+            [
+              "AFUERA",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Dos poleas bajas",
+        "Inclinado",
+        "Apertura inversa",
+        "Omóplatos juntos"
+      ],
+      "vo": "Claves: dos poleas bajas, inclinado, apertura inversa y omóplatos juntos.",
+      "moves": [
+        {
+          "cut": "AFUERA",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 12–15"
+      ],
+      "sub": "Deltoides posteriores",
+      "vo": "Tres series de doce a quince repeticiones, con un minuto de pausa.",
+      "chips": [
+        {
+          "label": "1 · ABRÍ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · VOLVÉ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "AFUERA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "AFUERA",
+              1.2
+            ],
+            [
+              "ADENTRO",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 6.5,
+      "badge": "AL TERMINAR",
+      "head": [
+        "SOLTÁ",
+        "LOS CABLES"
+      ],
+      "sub": "Dejá volver",
+      "vo": "Al terminar, dejá que las poleas vuelvan solas, soltá las manijas y alejate sin apuro.",
+      "moves": [
+        {
+          "cut": "AFUERA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.8,
+          "dur": 1.4
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "SIN APURO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "AFUERA",
+    "zoom": 1.0,
+    "dy": 40
+  },
+  "youtube": {
+    "titulo": "Apertura Inversa con Poleas 🔥 Reverse Fly | Hombros",
+    "tags": [
+      "cable cross-over revers fly",
+      "apertura inversa poleas",
+      "reverse fly cable",
+      "hombros",
+      "deltoides posterior",
+      "poleas"
+    ],
+    "descripcion": "🔥 CABLE CROSS-OVER REVERS FLY (apertura inversa con poleas) — hombros y deltoides posteriores\n\nCon las poleas bajas y el tronco inclinado, abrís los brazos hacia atrás y arriba juntando los omóplatos. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Poné las dos poleas bien bajas.\n2️⃣ Ponete en el centro y agarrá una manija por mano.\n3️⃣ Inclinate con la espalda recta y los brazos largos.\n\n📋 PASO A PASO\n1️⃣ Inclinado, brazos al frente.\n2️⃣ Abrí los brazos hacia atrás.\n3️⃣ Juntá los omóplatos.\n4️⃣ Apretá atrás.\n5️⃣ Volvé lento.\n\n❌ ERRORES COMUNES\n• Codo doblado → codos largos.\n• Espalda curva → espalda recta.\n• Impulso → sin balanceo.\n\n💡 TIPS DEL PROFE\n• Codos largos.\n• Omóplatos juntos.\n• Volvé lento.\n\n🎯 QUÉ TRABAJA\nHombros → Deltoides posterior → Romboides → Trapecios\n\n⏱️ CUÁNTO\n3 series de 12–15 repeticiones, con 1 minuto de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Hombros #DeltoidesPosterior #AperturaInversa #Poleas #Fuerza"
+  }
+}

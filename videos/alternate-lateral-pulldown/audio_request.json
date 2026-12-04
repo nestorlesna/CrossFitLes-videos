@@ -1,0 +1,81 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Alternate Lateral Pulldown",
+      "text": "Jalón lateral alternado: sentado en el banco, tirás una manija desde arriba hasta el pecho, un brazo por vez."
+    },
+    {
+      "id": "02",
+      "text": "La polea alta y la pila de discos dan la resistencia. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "El banco plano te sostiene sentado mientras tirás de la manija."
+    },
+    {
+      "id": "04",
+      "text": "Poné la polea bien arriba y elegí el accesorio."
+    },
+    {
+      "id": "05",
+      "text": "Peso moderado: el torso queda firme y el trabajo lo hacen los dorsales."
+    },
+    {
+      "id": "06",
+      "text": "Sentado en el banco, con un brazo extendido hacia la polea."
+    },
+    {
+      "id": "07",
+      "text": "Paso uno. Tirá la manija hacia el costado manteniendo el codo cerca del cuerpo."
+    },
+    {
+      "id": "08",
+      "text": "Paso dos. Juntá el omóplato un segundo con el pecho arriba."
+    },
+    {
+      "id": "09",
+      "text": "Paso tres. Volvé lento hasta estirar el brazo y cambiá de lado."
+    },
+    {
+      "id": "10",
+      "text": "Soltá el aire al tirar y tomá aire al volver. No aguantes la respiración."
+    },
+    {
+      "id": "11",
+      "text": "Error: abrir el codo hacia afuera. El codo queda cerca del costado."
+    },
+    {
+      "id": "12",
+      "text": "Error: recostarte de más para tirar. El torso queda firme."
+    },
+    {
+      "id": "13",
+      "text": "Error: cortar el tiro a mitad. La manija llega al pecho."
+    },
+    {
+      "id": "14",
+      "text": "Tips: un brazo por vez, codo cerca, omóplato junto y vuelta lenta."
+    },
+    {
+      "id": "15",
+      "text": "Claves: una manija, un brazo, codo cerca y omóplato junto."
+    },
+    {
+      "id": "16",
+      "text": "Tres series de diez a doce repeticiones por brazo, con un minuto de pausa."
+    },
+    {
+      "id": "17",
+      "text": "Al terminar, dejá que la barra suba sola, soltala y alejate de la polea sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

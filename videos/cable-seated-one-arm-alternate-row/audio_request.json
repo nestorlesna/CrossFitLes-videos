@@ -1,0 +1,77 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable Seated One Arm Alternate Row",
+      "text": "Remo sentado a una mano alternado: con un brazo extendido al frente, tirás la manija al costado."
+    },
+    {
+      "id": "02",
+      "text": "El remo tiene asiento, apoyo de pies y una pila de discos que da la resistencia. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "Poné la polea a la altura del pecho y enganchá una manija."
+    },
+    {
+      "id": "04",
+      "text": "Peso liviano: trabajás un brazo por vez con el codo cerca del costado."
+    },
+    {
+      "id": "05",
+      "text": "Sentado frente a la polea, con un brazo extendido al frente."
+    },
+    {
+      "id": "06",
+      "text": "Paso uno. Tirá la manija al costado manteniendo el codo cerca del cuerpo."
+    },
+    {
+      "id": "07",
+      "text": "Paso dos. Juntá el omóplato un segundo con el pecho arriba."
+    },
+    {
+      "id": "08",
+      "text": "Paso tres. Volvé lento hasta estirar el brazo y cambiá de lado."
+    },
+    {
+      "id": "09",
+      "text": "Soltá el aire al tirar y tomá aire al volver. No aguantes la respiración."
+    },
+    {
+      "id": "10",
+      "text": "Error: abrir el codo hacia afuera. El codo queda cerca del costado."
+    },
+    {
+      "id": "11",
+      "text": "Error: recostarte de más para tirar. La espalda queda recta."
+    },
+    {
+      "id": "12",
+      "text": "Error: cortar el tiro a mitad. La manija llega al costado."
+    },
+    {
+      "id": "13",
+      "text": "Tips: un brazo por vez, codo al cuerpo, omóplato junto y vuelta lenta."
+    },
+    {
+      "id": "14",
+      "text": "Claves: un brazo, alternado, codo cerca y omóplato junto."
+    },
+    {
+      "id": "15",
+      "text": "Tres series de diez a doce repeticiones por brazo, con un minuto de pausa."
+    },
+    {
+      "id": "16",
+      "text": "Al terminar, dejá que el peso vuelva solo, soltá la manija y salí del banco sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

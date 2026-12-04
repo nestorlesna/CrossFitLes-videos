@@ -1,0 +1,81 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable One Arm Decline Chest Fly",
+      "text": "Apertura declinada a una mano: acostado con la cabeza hacia la polea, el brazo extendido sobre el pecho baja al costado."
+    },
+    {
+      "id": "02",
+      "text": "La polea sube y baja por el riel y la pila de discos da la resistencia. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "El banco declinado deja la cabeza baja y el pecho alto para abrir con un solo brazo."
+    },
+    {
+      "id": "04",
+      "text": "Poné la polea bien baja y enganchá una manija."
+    },
+    {
+      "id": "05",
+      "text": "Peso liviano: trabajás un brazo por vez con el codo apenas flexionado."
+    },
+    {
+      "id": "06",
+      "text": "Acostado con la cabeza hacia la polea, el brazo extendido sobre el pecho."
+    },
+    {
+      "id": "07",
+      "text": "Paso uno. Subí el brazo extendido hasta quedar sobre el pecho."
+    },
+    {
+      "id": "08",
+      "text": "Paso dos. Arriba, apretá el pecho un segundo sin despegar la espalda."
+    },
+    {
+      "id": "09",
+      "text": "Paso tres. Bajá el brazo al costado en arco, resistiendo el cable."
+    },
+    {
+      "id": "10",
+      "text": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración."
+    },
+    {
+      "id": "11",
+      "text": "Error: doblar mucho el codo. La leve flexión se mantiene fija."
+    },
+    {
+      "id": "12",
+      "text": "Error: levantar la cadera del banco. Queda apoyada todo el movimiento."
+    },
+    {
+      "id": "13",
+      "text": "Error: cortar el arco a mitad. El brazo baja hasta el costado."
+    },
+    {
+      "id": "14",
+      "text": "Tips: un brazo por vez, codo suave, cadera apoyada y abrí lento."
+    },
+    {
+      "id": "15",
+      "text": "Claves: polea baja, banco declinado, un brazo y pecho firme."
+    },
+    {
+      "id": "16",
+      "text": "Tres series de diez a doce repeticiones por brazo, con un minuto de pausa."
+    },
+    {
+      "id": "17",
+      "text": "Al terminar, dejá que el peso baje solo, soltá la manija y alejate de la polea sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

@@ -1,0 +1,77 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable Standing Shoulder External Rotation",
+      "text": "Con el codo pegado, girás el antebrazo hacia afuera contra el cable."
+    },
+    {
+      "id": "02",
+      "text": "La polea sube y baja por el riel y la pila de discos da la resistencia. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "Poné la polea a la altura de la cadera y ponete de costado a la máquina."
+    },
+    {
+      "id": "04",
+      "text": "Peso liviano: el codo queda pegado al cuerpo y no se mueve."
+    },
+    {
+      "id": "05",
+      "text": "De costado a la polea, con el codo pegado al cuerpo y el antebrazo al centro."
+    },
+    {
+      "id": "06",
+      "text": "Paso uno. Girá el antebrazo hacia afuera alejando la mano del centro, con el codo fijo."
+    },
+    {
+      "id": "07",
+      "text": "Paso dos. Afuera, apretá el manguito rotador un segundo sin mover el codo."
+    },
+    {
+      "id": "08",
+      "text": "Paso tres. Volvé lento al centro resistiendo el cable, sin separar el codo."
+    },
+    {
+      "id": "09",
+      "text": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración."
+    },
+    {
+      "id": "10",
+      "text": "Error: separar el codo del cuerpo. El codo queda pegado durante todo el giro."
+    },
+    {
+      "id": "11",
+      "text": "Error: girar todo el torso para ayudar. El torso queda quieto y solo gira el brazo."
+    },
+    {
+      "id": "12",
+      "text": "Error: encoger el hombro hacia la oreja. El hombro queda abajo y relajado."
+    },
+    {
+      "id": "13",
+      "text": "Tips: codo pegado, solo el antebrazo, hombro abajo y vuelta lenta."
+    },
+    {
+      "id": "14",
+      "text": "Claves: polea a la cadera, codo fijo, solo antebrazo y giro externo."
+    },
+    {
+      "id": "15",
+      "text": "Tres series de doce a quince repeticiones por brazo, con un minuto de pausa."
+    },
+    {
+      "id": "16",
+      "text": "Al terminar, dejá que el peso baje solo, soltá la manija y alejate de la polea sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

@@ -1577,6 +1577,17 @@
       el("ellipse", { cx: f2(cx), cy: f2(cy + ry * 0.06), rx: f2(r * 0.98), ry: f2(ry * 0.3), fill: "none", stroke: "#2E5F7D", "stroke-width": 6, opacity: 0.5 }, g); // costura
       el("ellipse", { cx: f2(cx - r * 0.28), cy: f2(cy - ry * 0.34), rx: f2(r * 0.3), ry: f2(ry * 0.26), fill: "#7FB2CE", opacity: 0.55 }, g); // brillo
     }
+    if (pr.type === "bosu") {
+      // Bosu (media esfera): base plana apoyada en el piso (y = 34) y cúpula hacia arriba. `x` = centro, `r` = radio,
+      // `h` = alto de la cúpula. Escenario fijo (no se espeja ni desaparece): el atleta se sienta o se recuesta encima.
+      const r = pr.r ?? 150, cx = pr.x ?? 0, h = pr.h ?? 82;
+      const g = el("g", {}, propStatic);
+      el("ellipse", { cx: f2(cx), cy: 32, rx: f2(r * 1.02), ry: 14, fill: "#000", opacity: 0.15 }, g);
+      el("rect", { x: f2(cx - r * 0.92), y: 18, width: f2(r * 1.84), height: 16, rx: 8, fill: "#1F2126" }, g);
+      el("path", { d: `M ${f2(cx - r)} 30 A ${f2(r)} ${f2(h)} 0 0 1 ${f2(cx + r)} 30 Z`, fill: "#2E323B" }, g);
+      el("path", { d: `M ${f2(cx - r * 0.9)} 28 A ${f2(r * 0.9)} ${f2(h * 0.9)} 0 0 1 ${f2(cx + r * 0.9)} 28`, fill: "none", stroke: "#4A505C", "stroke-width": 6, opacity: 0.9 }, g);
+      el("ellipse", { cx: f2(cx - r * 0.3), cy: f2(30 - h * 0.62), rx: f2(r * 0.28), ry: f2(h * 0.16), fill: "#5B6372", opacity: 0.45 }, g);
+    }
     if (pr.type === "preacher") {
       // Banco Scott de costado (escenario fijo): asiento + almohadilla inclinada para el brazo sobre un bastidor.
       // seat [x0, x1, y] = borde trasero, delantero y alto del asiento; pad [x, y, len, ang, w] = extremo del pecho,

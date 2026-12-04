@@ -1,0 +1,790 @@
+{
+  "slug": "cable-seated-one-arm-alternate-row",
+  "name": "Cable Seated One Arm Alternate Row",
+  "maquina": true,
+  "category": "GIMNASIO · ESPALDA",
+  "tags": [
+    "Dorsales",
+    "Romboides",
+    "Bíceps"
+  ],
+  "descripcion": "Remo sentado a una mano alternado: con un brazo extendido al frente, tirás la manija al costado retrayendo el omóplato y después cambiás de brazo.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 560,
+    "y": 1507.5,
+    "scale": 0.72
+  },
+  "shadow": false,
+  "initialPose": "ESTIRA",
+  "props": [
+    {
+      "type": "cablerow",
+      "x": 470,
+      "top": -900,
+      "pulley": [
+        306,
+        -250
+      ],
+      "track": 276,
+      "att": "handle",
+      "pin": 6,
+      "seat": [
+        -500,
+        -150,
+        -170
+      ],
+      "foot": [
+        112,
+        -116
+      ],
+      "ang": -24
+    }
+  ],
+  "poses": {
+    "ESTIRA": {
+      "hip": [
+        -300,
+        -216
+      ],
+      "ankle": [
+        110,
+        -130
+      ],
+      "ft": -62,
+      "b": 10,
+      "hd": 6,
+      "g": 0,
+      "ua2": 6,
+      "fa2": 10,
+      "ua": 76,
+      "fa": 6
+    },
+    "MEDIO": {
+      "hip": [
+        -300,
+        -216
+      ],
+      "ankle": [
+        110,
+        -130
+      ],
+      "ft": -62,
+      "b": 10,
+      "hd": 6,
+      "g": 0,
+      "ua2": 6,
+      "fa2": 10,
+      "ua": 66,
+      "fa": 70
+    },
+    "CERCA": {
+      "hip": [
+        -300,
+        -216
+      ],
+      "ankle": [
+        110,
+        -130
+      ],
+      "ft": -62,
+      "b": 10,
+      "hd": 6,
+      "g": 0,
+      "ua2": 6,
+      "fa2": 10,
+      "ua": 56,
+      "fa": 118
+    },
+    "CODO_BAD": {
+      "hip": [
+        -300,
+        -216
+      ],
+      "ankle": [
+        110,
+        -130
+      ],
+      "ft": -62,
+      "b": 10,
+      "hd": 6,
+      "g": 0,
+      "ua2": 6,
+      "fa2": 10,
+      "ua": 30,
+      "fa": 92
+    },
+    "TRONCO_BAD": {
+      "hip": [
+        -300,
+        -216
+      ],
+      "ankle": [
+        110,
+        -130
+      ],
+      "ft": -62,
+      "b": -30,
+      "hd": -24,
+      "g": 0,
+      "ua2": 6,
+      "fa2": 10,
+      "ua": 56,
+      "fa": 118
+    },
+    "RANGO_BAD": {
+      "hip": [
+        -300,
+        -216
+      ],
+      "ankle": [
+        110,
+        -130
+      ],
+      "ft": -62,
+      "b": 10,
+      "hd": 6,
+      "g": 0,
+      "ua2": 6,
+      "fa2": 10,
+      "ua": 66,
+      "fa": 70
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.6,
+      "badge": "GIMNASIO · ESPALDA",
+      "head": [
+        "REMO",
+        "UN BRAZO"
+      ],
+      "sub": "Alternado",
+      "vo": "Remo sentado a una mano alternado: con un brazo extendido al frente, tirás la manija al costado.",
+      "moves": [
+        {
+          "cut": "CERCA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "CERCA",
+              1.2
+            ],
+            [
+              "ESTIRA",
+              1.4
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "LA MÁQUINA",
+      "head": [
+        "POLEA",
+        "Y PILA"
+      ],
+      "sub": "Banco y placa",
+      "vo": "El remo tiene asiento, apoyo de pies y una pila de discos que da la resistencia. La perilla elige el peso.",
+      "moves": [
+        {
+          "cut": "CERCA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            780,
+            1328
+          ],
+          "r": 62,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEA",
+          "anchor": "start",
+          "at": 0.8
+        },
+        {
+          "type": "ring",
+          "pos": [
+            898,
+            1407
+          ],
+          "r": 70,
+          "at": 1.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            880
+          ],
+          "text": "PILA DE PESO",
+          "anchor": "start",
+          "at": 1.8
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 1 / 2",
+      "head": [
+        "POLEA",
+        "AL PECHO"
+      ],
+      "sub": "Altura del pecho",
+      "vo": "Poné la polea a la altura del pecho y enganchá una manija.",
+      "moves": [
+        {
+          "cut": "CERCA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            780,
+            1328
+          ],
+          "r": 50,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEA AL PECHO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 2 / 2",
+      "head": [
+        "PESO",
+        "LIVIANO"
+      ],
+      "sub": "Un brazo por vez",
+      "vo": "Peso liviano: trabajás un brazo por vez con el codo cerca del costado.",
+      "moves": [
+        {
+          "cut": "CERCA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            898,
+            1407
+          ],
+          "r": 62,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "PESO LIVIANO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "SENTADO",
+        "FIRME"
+      ],
+      "sub": "BRAZO EXTENDIDO",
+      "vo": "Sentado frente a la polea, con un brazo extendido al frente.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            613,
+            1199
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "BRAZO EXTENDIDO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.4,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "TIRÁ",
+        "AL COSTADO"
+      ],
+      "sub": "Codo cerca",
+      "vo": "Paso uno. Tirá la manija al costado manteniendo el codo cerca del cuerpo.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "to": "CERCA",
+          "at": 0.4,
+          "dur": 1.2
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            494,
+            1108
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "TIRÁ AL COSTADO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "JUNTÁ",
+        "OMÓPLATO"
+      ],
+      "sub": "Pecho arriba",
+      "vo": "Paso dos. Juntá el omóplato un segundo con el pecho arriba.",
+      "moves": [
+        {
+          "cut": "CERCA",
+          "at": 0
+        },
+        {
+          "to": "CERCA",
+          "at": 0.2,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            482,
+            1223
+          ],
+          "r": 52,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "JUNTÁ EL OMÓPLATO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "VOLVÉ",
+        "LENTO"
+      ],
+      "sub": "Contra el cable",
+      "vo": "Paso tres. Volvé lento hasta estirar el brazo y cambiá de lado.",
+      "moves": [
+        {
+          "cut": "CERCA",
+          "at": 0
+        },
+        {
+          "to": "ESTIRA",
+          "at": 0.4,
+          "dur": 1.1
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            613,
+            1199
+          ],
+          "r": 56,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "ESTIRÁ EL BRAZO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 6.0,
+      "badge": "RESPIRACIÓN",
+      "head": [
+        "RESPIRÁ"
+      ],
+      "sub": "Respirá parejo",
+      "vo": "Soltá el aire al tirar y tomá aire al volver. No aguantes la respiración.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ESTIRA",
+              1.2
+            ],
+            [
+              "CERCA",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 1 / 3",
+      "head": [
+        "CODO",
+        "AFUERA"
+      ],
+      "sub": "Codo al cuerpo",
+      "vo": "Error: abrir el codo hacia afuera. El codo queda cerca del costado.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "to": "CODO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            441,
+            1261
+          ],
+          "r": 52,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 2 / 3",
+      "head": [
+        "TRONCO",
+        "ATRÁS"
+      ],
+      "sub": "Espalda recta",
+      "vo": "Error: recostarte de más para tirar. La espalda queda recta.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "to": "TRONCO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            243,
+            1177
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 3 / 3",
+      "head": [
+        "RANGO",
+        "CORTO"
+      ],
+      "sub": "Recorrido completo",
+      "vo": "Error: cortar el tiro a mitad. La manija llega al costado.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "to": "RANGO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            572,
+            1121
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "TIPS DEL PROFE",
+      "head": [
+        "TIPS"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Un brazo por vez",
+        "Codo al cuerpo",
+        "Omóplato junto",
+        "Volvé lento"
+      ],
+      "vo": "Tips: un brazo por vez, codo al cuerpo, omóplato junto y vuelta lenta.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ESTIRA",
+              1.2
+            ],
+            [
+              "CERCA",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Un brazo",
+        "Alternado",
+        "Codo cerca",
+        "Omóplato junto"
+      ],
+      "vo": "Claves: un brazo, alternado, codo cerca y omóplato junto.",
+      "moves": [
+        {
+          "cut": "CERCA",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 10–12"
+      ],
+      "sub": "Espalda alta",
+      "vo": "Tres series de diez a doce repeticiones por brazo, con un minuto de pausa.",
+      "chips": [
+        {
+          "label": "1 · TIRÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · VOLVÉ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "CERCA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "CERCA",
+              1.2
+            ],
+            [
+              "ESTIRA",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 6.5,
+      "badge": "AL TERMINAR",
+      "head": [
+        "SOLTÁ",
+        "EL PESO"
+      ],
+      "sub": "Dejá volver",
+      "vo": "Al terminar, dejá que el peso vuelva solo, soltá la manija y salí del banco sin apuro.",
+      "moves": [
+        {
+          "cut": "CERCA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.8,
+          "dur": 1.4
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "SIN APURO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "CERCA",
+    "zoom": 1.05,
+    "dy": 40
+  },
+  "youtube": {
+    "titulo": "Remo Sentado a Una Mano Alternado 🔥 | Espalda",
+    "tags": [
+      "cable seated one arm alternate row",
+      "remo una mano alternado",
+      "one arm seated row cable",
+      "espalda",
+      "dorsales",
+      "poleas"
+    ],
+    "descripcion": "🔥 CABLE SEATED ONE ARM ALTERNATE ROW (remo sentado a una mano alternado) — espalda alta y bíceps\n\nCon un brazo extendido al frente, la manija se tira al costado con el codo cerca y después se cambia de brazo. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Poné la polea a la altura del pecho.\n2️⃣ Sentate frente a la máquina con los pies planos.\n3️⃣ Agarrá la manija con una mano.\n\n📋 PASO A PASO\n1️⃣ Sentado, un brazo extendido.\n2️⃣ Tirá la manija al costado.\n3️⃣ Codo cerca del cuerpo.\n4️⃣ Juntá el omóplato.\n5️⃣ Volvé y cambiá.\n\n❌ ERRORES COMUNES\n• Codo afuera → codo al cuerpo.\n• Tronco atrás → espalda recta.\n• Rango corto → recorrido completo.\n\n💡 TIPS DEL PROFE\n• Un brazo por vez.\n• Codo al cuerpo.\n• Volvé lento.\n\n🎯 QUÉ TRABAJA\nEspalda → Dorsales → Romboides → Bíceps\n\n⏱️ CUÁNTO\n3 series de 10–12 repeticiones por brazo, con 1 minuto de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Espalda #Dorsales #RemoUnBrazo #Alternado #Poleas"
+  }
+}

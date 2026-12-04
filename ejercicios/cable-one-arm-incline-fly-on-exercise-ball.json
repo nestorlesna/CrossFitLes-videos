@@ -1,0 +1,869 @@
+{
+  "slug": "cable-one-arm-incline-fly-on-exercise-ball",
+  "name": "Cable One Arm Incline Fly on Exercise Ball",
+  "maquina": true,
+  "category": "GIMNASIO · PECHO",
+  "tags": [
+    "Pectorales",
+    "Deltoides",
+    "Tríceps"
+  ],
+  "descripcion": "Apertura inclinada a una mano sobre fitball: sentado en la pelota con la espalda en el banco, el brazo se abre al costado y vuelve al frente.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 700,
+    "y": 1509.6,
+    "scale": 0.66
+  },
+  "shadow": false,
+  "initialPose": "ABIERTO",
+  "props": [
+    {
+      "type": "stabilityball",
+      "x": -85,
+      "r": 150
+    },
+    {
+      "type": "bench",
+      "x0": -310,
+      "x1": -170,
+      "h": 350,
+      "tilt": 40,
+      "pivot": [
+        -170,
+        -316
+      ]
+    },
+    {
+      "type": "cable",
+      "x": 380,
+      "top": -1150,
+      "pulley": [
+        430,
+        -900
+      ],
+      "track": 430,
+      "att": "handle",
+      "pin": 5
+    }
+  ],
+  "poses": {
+    "JUNTO": {
+      "hip": [
+        -55,
+        -255
+      ],
+      "ankle": [
+        140,
+        0
+      ],
+      "ankle2": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": -18,
+      "hd": -16,
+      "g": 0,
+      "ua2": 6,
+      "fa2": 10,
+      "ua": 96,
+      "fa": 16,
+      "al": 1
+    },
+    "MEDIO": {
+      "hip": [
+        -55,
+        -255
+      ],
+      "ankle": [
+        140,
+        0
+      ],
+      "ankle2": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": -18,
+      "hd": -16,
+      "g": 0,
+      "ua2": 6,
+      "fa2": 10,
+      "ua": 96,
+      "fa": 10,
+      "al": 0.72
+    },
+    "ABIERTO": {
+      "hip": [
+        -55,
+        -255
+      ],
+      "ankle": [
+        140,
+        0
+      ],
+      "ankle2": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": -18,
+      "hd": -16,
+      "g": 0,
+      "ua2": 6,
+      "fa2": 10,
+      "ua": 96,
+      "fa": 6,
+      "al": 0.42
+    },
+    "CODO_BAD": {
+      "hip": [
+        -55,
+        -255
+      ],
+      "ankle": [
+        140,
+        0
+      ],
+      "ankle2": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": -18,
+      "hd": -16,
+      "g": 0,
+      "ua2": 6,
+      "fa2": 10,
+      "ua": 96,
+      "fa": 80,
+      "al": 0.8
+    },
+    "ESPALDA_BAD": {
+      "hip": [
+        -55,
+        -255
+      ],
+      "ankle": [
+        140,
+        0
+      ],
+      "ankle2": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": -40,
+      "hd": -18,
+      "g": 0,
+      "ua2": 6,
+      "fa2": 10,
+      "ua": 96,
+      "fa": 16,
+      "al": 1
+    },
+    "RANGO_BAD": {
+      "hip": [
+        -55,
+        -255
+      ],
+      "ankle": [
+        140,
+        0
+      ],
+      "ankle2": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": -18,
+      "hd": -16,
+      "g": 0,
+      "ua2": 6,
+      "fa2": 10,
+      "ua": 96,
+      "fa": 10,
+      "al": 0.7
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.6,
+      "badge": "GIMNASIO · PECHO",
+      "head": [
+        "APERTURA",
+        "EN FITBALL"
+      ],
+      "sub": "Un brazo, banco inclinado",
+      "vo": "Apertura inclinada a una mano sobre fitball: sentado en la pelota con la espalda en el banco, el brazo se abre al costado.",
+      "moves": [
+        {
+          "cut": "JUNTO",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "JUNTO",
+              1.2
+            ],
+            [
+              "ABIERTO",
+              1.4
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "LA MÁQUINA",
+      "head": [
+        "POLEA",
+        "Y PILA"
+      ],
+      "sub": "Polea y pila",
+      "vo": "La polea sube y baja por el riel y la pila de discos da la resistencia. La perilla elige el peso.",
+      "moves": [
+        {
+          "cut": "JUNTO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            984,
+            916
+          ],
+          "r": 62,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEA",
+          "anchor": "start",
+          "at": 0.8
+        },
+        {
+          "type": "ring",
+          "pos": [
+            951,
+            1417
+          ],
+          "r": 70,
+          "at": 1.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            880
+          ],
+          "text": "PILA DE PESO",
+          "anchor": "start",
+          "at": 1.8
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "EL EQUIPO",
+      "head": [
+        "FITBALL",
+        "APOYO"
+      ],
+      "sub": "Espalda en el banco",
+      "vo": "El fitball y el banco inclinado te dejan la espalda apoyada para aislar un brazo.",
+      "moves": [
+        {
+          "cut": "ABIERTO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            644,
+            1433
+          ],
+          "r": 92,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "FITBALL",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 1 / 2",
+      "head": [
+        "POLEA",
+        "ALTA"
+      ],
+      "sub": "Arriba del hombro",
+      "vo": "Poné la polea alta y enganchá una manija.",
+      "moves": [
+        {
+          "cut": "JUNTO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            1004,
+            916
+          ],
+          "r": 50,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "POLEA ALTA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "AJUSTE 2 / 2",
+      "head": [
+        "PESO",
+        "LIVIANO"
+      ],
+      "sub": "Un brazo por vez",
+      "vo": "Peso liviano: el codo queda apenas flexionado y el pecho hace el trabajo.",
+      "moves": [
+        {
+          "cut": "JUNTO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            951,
+            1417
+          ],
+          "r": 62,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "PESO LIVIANO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "SENTADO",
+        "FIRME"
+      ],
+      "sub": "BRAZO ABIERTO",
+      "vo": "Sentado en el fitball con la espalda en el banco y el brazo abierto al costado.",
+      "moves": [
+        {
+          "cut": "ABIERTO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            697,
+            1151
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "BRAZO ABIERTO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.4,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "CERRÁ",
+        "AL FRENTE"
+      ],
+      "sub": "Codo suave",
+      "vo": "Paso uno. Juntá el brazo al frente con una leve flexión de codo.",
+      "moves": [
+        {
+          "cut": "ABIERTO",
+          "at": 0
+        },
+        {
+          "to": "JUNTO",
+          "at": 0.4,
+          "dur": 1.2
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            817,
+            1114
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "CERRÁ AL FRENTE",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "FRENTE",
+        "APRETÁ"
+      ],
+      "sub": "Pecho firme",
+      "vo": "Paso dos. Al frente, apretá el pecho un segundo sin despegar la espalda.",
+      "moves": [
+        {
+          "cut": "JUNTO",
+          "at": 0
+        },
+        {
+          "to": "JUNTO",
+          "at": 0.2,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            719,
+            1154
+          ],
+          "r": 52,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "APRETÁ EL PECHO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "ABRÍ",
+        "LENTO"
+      ],
+      "sub": "Contra el cable",
+      "vo": "Paso tres. Abrí el brazo lento hasta el costado, resistiendo el cable.",
+      "moves": [
+        {
+          "cut": "JUNTO",
+          "at": 0
+        },
+        {
+          "to": "ABIERTO",
+          "at": 0.4,
+          "dur": 1.1
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            697,
+            1151
+          ],
+          "r": 56,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "ABRÍ LENTO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 6.0,
+      "badge": "RESPIRACIÓN",
+      "head": [
+        "RESPIRÁ"
+      ],
+      "sub": "Respirá parejo",
+      "vo": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración.",
+      "moves": [
+        {
+          "cut": "ABIERTO",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ABIERTO",
+              1.2
+            ],
+            [
+              "JUNTO",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 1 / 3",
+      "head": [
+        "CODO",
+        "DOBLADO"
+      ],
+      "sub": "Codo suave",
+      "vo": "Error: doblar mucho el codo. La leve flexión se mantiene fija.",
+      "moves": [
+        {
+          "cut": "ABIERTO",
+          "at": 0
+        },
+        {
+          "to": "CODO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            697,
+            1156
+          ],
+          "r": 52,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 2 / 3",
+      "head": [
+        "ESPALDA",
+        "SUELTA"
+      ],
+      "sub": "Espalda apoyada",
+      "vo": "Error: despegar la espalda del banco. La espalda queda apoyada.",
+      "moves": [
+        {
+          "cut": "ABIERTO",
+          "at": 0
+        },
+        {
+          "to": "ESPALDA_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            545,
+            1200
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 3 / 3",
+      "head": [
+        "RANGO",
+        "CORTO"
+      ],
+      "sub": "Recorrido completo",
+      "vo": "Error: cortar el cierre a mitad. El brazo llega al frente.",
+      "moves": [
+        {
+          "cut": "ABIERTO",
+          "at": 0
+        },
+        {
+          "to": "RANGO_BAD",
+          "at": 0.5,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            240,
+            1240
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            757,
+            1137
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "TIPS DEL PROFE",
+      "head": [
+        "TIPS"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Un brazo por vez",
+        "Codo suave",
+        "Espalda apoyada",
+        "Abrí lento"
+      ],
+      "vo": "Tips: un brazo por vez, codo suave, espalda apoyada y abrí lento.",
+      "moves": [
+        {
+          "cut": "ABIERTO",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "ABIERTO",
+              1.2
+            ],
+            [
+              "JUNTO",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Polea alta",
+        "Fitball",
+        "Banco inclinado",
+        "Pecho firme"
+      ],
+      "vo": "Claves: polea alta, fitball, banco inclinado y pecho firme.",
+      "moves": [
+        {
+          "cut": "JUNTO",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 12–15"
+      ],
+      "sub": "Pectorales",
+      "vo": "Tres series de doce a quince repeticiones por brazo, con un minuto de pausa.",
+      "chips": [
+        {
+          "label": "1 · CERRÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · ABRÍ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "JUNTO",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "JUNTO",
+              1.2
+            ],
+            [
+              "ABIERTO",
+              1.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 6.5,
+      "badge": "AL TERMINAR",
+      "head": [
+        "SOLTÁ",
+        "EL PESO"
+      ],
+      "sub": "Dejá bajar",
+      "vo": "Al terminar, dejá que el peso baje solo, soltá la manija y alejate de la polea sin apuro.",
+      "moves": [
+        {
+          "cut": "JUNTO",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.8,
+          "dur": 1.4
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            800
+          ],
+          "text": "SIN APURO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "JUNTO",
+    "zoom": 1.05,
+    "dy": 40
+  },
+  "youtube": {
+    "titulo": "Apertura Inclinada a Una Mano en Fitball 🔥 | Pecho",
+    "tags": [
+      "cable one arm incline fly exercise ball",
+      "apertura inclinada una mano fitball",
+      "incline fly cable",
+      "pecho",
+      "pectorales",
+      "poleas"
+    ],
+    "descripcion": "🔥 CABLE ONE ARM INCLINE FLY ON EXERCISE BALL (apertura inclinada a una mano sobre fitball) — pecho y pectorales\n\nSentado en el fitball con la espalda en el banco inclinado, un brazo se abre al costado y vuelve al frente. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Poné la polea alta.\n2️⃣ Sentate en el fitball con la espalda en el banco inclinado.\n3️⃣ Agarrá la manija con un brazo.\n\n📋 PASO A PASO\n1️⃣ Sentado, brazo abierto.\n2️⃣ Juntá el brazo al frente.\n3️⃣ Apretá el pecho.\n4️⃣ Abrí el brazo al costado.\n5️⃣ Volvé lento.\n\n❌ ERRORES COMUNES\n• Codo doblado → codo suave.\n• Espalda suelta → espalda apoyada.\n• Rango corto → recorrido completo.\n\n💡 TIPS DEL PROFE\n• Un brazo por vez.\n• Espalda apoyada.\n• Abrí lento.\n\n🎯 QUÉ TRABAJA\nPecho → Pectorales → Deltoides → Tríceps\n\n⏱️ CUÁNTO\n3 series de 12–15 repeticiones por brazo, con 1 minuto de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Pecho #Pectorales #AperturaFitball #Poleas #Fuerza"
+  }
+}

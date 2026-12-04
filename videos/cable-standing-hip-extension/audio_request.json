@@ -1,0 +1,77 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable Standing Hip Extension",
+      "text": "Extensión de cadera de pie con cable y tobillera en el tobillo."
+    },
+    {
+      "id": "02",
+      "text": "La polea sube y baja por el riel y la pila de discos da la resistencia. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "Poné la polea bien baja y enganchá la tobillera en el tobillo."
+    },
+    {
+      "id": "04",
+      "text": "Peso liviano: la espalda queda recta y el movimiento sale del glúteo."
+    },
+    {
+      "id": "05",
+      "text": "De pie y de espaldas a la polea, con la tobillera en el tobillo y la pierna de apoyo firme."
+    },
+    {
+      "id": "06",
+      "text": "Paso uno. Llevá la pierna hacia atrás con la rodilla casi estirada, sin inclinar el torso."
+    },
+    {
+      "id": "07",
+      "text": "Paso dos. Atrás, apretá el glúteo un segundo con la espalda recta."
+    },
+    {
+      "id": "08",
+      "text": "Paso tres. Volvé lento a la posición inicial resistiendo el cable, sin dejar caer la pierna."
+    },
+    {
+      "id": "09",
+      "text": "Soltá el aire en el esfuerzo y tomá aire al volver. No aguantes la respiración todo el recorrido."
+    },
+    {
+      "id": "10",
+      "text": "Error: arquear la espalda para subir la pierna. La espalda queda recta."
+    },
+    {
+      "id": "11",
+      "text": "Error: patear con impulso y de más. La pierna sube controlada."
+    },
+    {
+      "id": "12",
+      "text": "Error: cortar el recorrido. La pierna va bien atrás."
+    },
+    {
+      "id": "13",
+      "text": "Tips: espalda recta, rodilla casi recta, apretá el glúteo y vuelta lenta."
+    },
+    {
+      "id": "14",
+      "text": "Claves: polea baja, tobillera, de espaldas y rodilla casi recta."
+    },
+    {
+      "id": "15",
+      "text": "Tres series de doce a quince repeticiones por pierna, con un minuto de pausa."
+    },
+    {
+      "id": "16",
+      "text": "Al terminar, dejá que el peso baje solo, soltá la manija y alejate de la polea sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

@@ -1,0 +1,81 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable Seated Wide-grip Row",
+      "text": "Remo sentado con agarre ancho: sentado en el banco, tirás la barra ancha al pecho bajo juntando los omóplatos."
+    },
+    {
+      "id": "02",
+      "text": "El remo tiene asiento, apoyo de pies y una pila de discos que da la resistencia. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "El banco te sostiene sentado y el apoyo de pies te fija mientras tirás."
+    },
+    {
+      "id": "04",
+      "text": "Poné la polea a la altura del pecho bajo y enganchá la barra ancha."
+    },
+    {
+      "id": "05",
+      "text": "Peso moderado: la espalda queda recta y el core activado."
+    },
+    {
+      "id": "06",
+      "text": "Sentado en el banco, con los brazos extendidos hacia la polea."
+    },
+    {
+      "id": "07",
+      "text": "Paso uno. Tirá la barra hacia el pecho bajo llevando los codos atrás."
+    },
+    {
+      "id": "08",
+      "text": "Paso dos. Juntá los omóplatos un segundo con el pecho arriba."
+    },
+    {
+      "id": "09",
+      "text": "Paso tres. Volvé lento hasta estirar los brazos, resistiendo el cable."
+    },
+    {
+      "id": "10",
+      "text": "Soltá el aire al tirar y tomá aire al volver. No aguantes la respiración."
+    },
+    {
+      "id": "11",
+      "text": "Error: abrir los codos hacia afuera. Los codos tiran hacia atrás."
+    },
+    {
+      "id": "12",
+      "text": "Error: recostarte de más para tirar. La espalda queda recta."
+    },
+    {
+      "id": "13",
+      "text": "Error: cortar el tiro a mitad. La barra llega al pecho bajo."
+    },
+    {
+      "id": "14",
+      "text": "Tips: espalda recta, codos atrás, omóplatos juntos y vuelta lenta."
+    },
+    {
+      "id": "15",
+      "text": "Claves: banco y apoyo, agarre ancho, tirón al pecho y omóplatos juntos."
+    },
+    {
+      "id": "16",
+      "text": "Tres series de diez a doce repeticiones, con un minuto de pausa."
+    },
+    {
+      "id": "17",
+      "text": "Al terminar, dejá que el peso vuelva solo, soltá la barra y salí del banco sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

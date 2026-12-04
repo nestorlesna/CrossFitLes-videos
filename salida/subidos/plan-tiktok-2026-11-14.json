@@ -1024,8 +1024,7 @@
   "hora": "13:30",
   "dir": "salida/",
   "mb": 6.4,
-  "done": false,
-  "borrador": true
+  "done": true
  },
  {
   "n": "181",
@@ -1034,8 +1033,7 @@
   "hora": "18:30",
   "dir": "salida/",
   "mb": 7.8,
-  "done": false,
-  "borrador": true
+  "done": true
  },
  {
   "n": "182",
@@ -1044,8 +1042,7 @@
   "hora": "21:00",
   "dir": "salida/",
   "mb": 7,
-  "done": false,
-  "borrador": true
+  "done": true
  },
  {
   "n": "183",
@@ -1054,8 +1051,7 @@
   "hora": "08:00",
   "dir": "salida/",
   "mb": 6.7,
-  "done": false,
-  "borrador": true
+  "done": true
  },
  {
   "n": "184",
@@ -1064,8 +1060,7 @@
   "hora": "13:30",
   "dir": "salida/",
   "mb": 7.8,
-  "done": false,
-  "borrador": true
+  "done": true
  },
  {
   "n": "185",
@@ -1074,8 +1069,7 @@
   "hora": "18:30",
   "dir": "salida/",
   "mb": 6.4,
-  "done": false,
-  "borrador": true
+  "done": true
  },
  {
   "n": "186",
@@ -1084,8 +1078,7 @@
   "hora": "21:00",
   "dir": "salida/",
   "mb": 6.5,
-  "done": false,
-  "borrador": true
+  "done": true
  },
  {
   "n": "187",
@@ -1094,8 +1087,7 @@
   "hora": "08:00",
   "dir": "salida/",
   "mb": 7.9,
-  "done": false,
-  "borrador": true
+  "done": true
  },
  {
   "n": "188",
@@ -1104,8 +1096,7 @@
   "hora": "13:30",
   "dir": "salida/",
   "mb": 7.5,
-  "done": false,
-  "borrador": true
+  "done": true
  },
  {
   "n": "189",
@@ -1114,8 +1105,7 @@
   "hora": "18:30",
   "dir": "salida/",
   "mb": 8,
-  "done": false,
-  "borrador": true
+  "done": true
  },
  {
   "n": "190",
@@ -1124,8 +1114,7 @@
   "hora": "21:00",
   "dir": "salida/",
   "mb": 6,
-  "done": false,
-  "borrador": true
+  "done": true
  },
  {
   "n": "191",
@@ -1134,8 +1123,7 @@
   "hora": "08:00",
   "dir": "salida/",
   "mb": 7.5,
-  "done": false,
-  "borrador": true
+  "done": true
  },
  {
   "n": "192",
@@ -1144,8 +1132,7 @@
   "hora": "13:30",
   "dir": "salida/",
   "mb": 6.8,
-  "done": false,
-  "borrador": true
+  "done": true
  },
  {
   "n": "193",
@@ -1154,8 +1141,7 @@
   "hora": "18:30",
   "dir": "salida/",
   "mb": 6.5,
-  "done": false,
-  "borrador": true
+  "done": true
  },
  {
   "n": "194",
@@ -1164,8 +1150,7 @@
   "hora": "21:00",
   "dir": "salida/",
   "mb": 7.8,
-  "done": false,
-  "borrador": true
+  "done": true
  },
  {
   "n": "195",
@@ -1174,8 +1159,7 @@
   "hora": "08:00",
   "dir": "salida/",
   "mb": 6.4,
-  "done": false,
-  "borrador": true
+  "done": true
  },
  {
   "n": "196",
@@ -1184,8 +1168,7 @@
   "hora": "13:30",
   "dir": "salida/",
   "mb": 6.5,
-  "done": false,
-  "borrador": true
+  "done": true
  },
  {
   "n": "197",
@@ -1194,8 +1177,7 @@
   "hora": "18:30",
   "dir": "salida/",
   "mb": 7.5,
-  "done": false,
-  "borrador": true
+  "done": true
  },
  {
   "n": "198",
@@ -1204,7 +1186,7 @@
   "hora": "21:00",
   "dir": "salida/",
   "mb": 7.7,
-  "done": false
+  "done": true
  },
  {
   "n": "199",
@@ -1213,7 +1195,7 @@
   "hora": "08:00",
   "dir": "salida/",
   "mb": 6.4,
-  "done": false
+  "done": true
  },
  {
   "n": "200",
@@ -1222,7 +1204,7 @@
   "hora": "13:30",
   "dir": "salida/",
   "mb": 6,
-  "done": false
+  "done": true
  },
  {
   "n": "201",
@@ -1231,7 +1213,8 @@
   "hora": "18:30",
   "dir": "salida/",
   "mb": 6.9,
-  "done": false
+  "done": false,
+  "borrador": true
  },
  {
   "n": "202",
@@ -1240,7 +1223,8 @@
   "hora": "21:00",
   "dir": "salida/",
   "mb": 7.4,
-  "done": false
+  "done": false,
+  "borrador": true
  },
  {
   "n": "203",
@@ -1249,7 +1233,8 @@
   "hora": "08:00",
   "dir": "salida/",
   "mb": 7.4,
-  "done": false
+  "done": false,
+  "borrador": true
  },
  {
   "n": "204",
@@ -1258,7 +1243,8 @@
   "hora": "13:30",
   "dir": "salida/",
   "mb": 6.4,
-  "done": false
+  "done": false,
+  "borrador": true
  },
  {
   "n": "205",
@@ -1267,7 +1253,7 @@
   "hora": "18:30",
   "dir": "salida/",
   "mb": 6.2,
-  "done": false
+  "done": true
  },
  {
   "n": "206",
@@ -1276,7 +1262,8 @@
   "hora": "21:00",
   "dir": "salida/",
   "mb": 7.5,
-  "done": false
+  "done": false,
+  "borrador": true
  },
  {
   "n": "207",
@@ -1285,7 +1272,8 @@
   "hora": "08:00",
   "dir": "salida/",
   "mb": 7.2,
-  "done": false
+  "done": false,
+  "borrador": true
  },
  {
   "n": "208",
@@ -1294,7 +1282,8 @@
   "hora": "13:30",
   "dir": "salida/",
   "mb": 7.7,
-  "done": false
+  "done": false,
+  "borrador": true
  },
  {
   "n": "209",
@@ -1303,7 +1292,8 @@
   "hora": "18:30",
   "dir": "salida/",
   "mb": 6.7,
-  "done": false
+  "done": false,
+  "borrador": true
  },
  {
   "n": "210",
@@ -1312,7 +1302,8 @@
   "hora": "21:00",
   "dir": "salida/",
   "mb": 6.8,
-  "done": false
+  "done": false,
+  "borrador": true
  },
  {
   "n": "211",
@@ -1321,7 +1312,8 @@
   "hora": "08:00",
   "dir": "salida/",
   "mb": 6,
-  "done": false
+  "done": false,
+  "borrador": true
  },
  {
   "n": "212",
@@ -1330,7 +1322,8 @@
   "hora": "13:30",
   "dir": "salida/",
   "mb": 7.9,
-  "done": false
+  "done": false,
+  "borrador": true
  },
  {
   "n": "213",
@@ -1339,7 +1332,8 @@
   "hora": "18:30",
   "dir": "salida/",
   "mb": 6.3,
-  "done": false
+  "done": false,
+  "borrador": true
  },
  {
   "n": "214",
@@ -1348,7 +1342,8 @@
   "hora": "21:00",
   "dir": "salida/",
   "mb": 6.4,
-  "done": false
+  "done": false,
+  "borrador": true
  },
  {
   "n": "215",
@@ -1357,7 +1352,8 @@
   "hora": "08:00",
   "dir": "salida/",
   "mb": 6.8,
-  "done": false
+  "done": false,
+  "borrador": true
  },
  {
   "n": "216",
@@ -1366,7 +1362,8 @@
   "hora": "13:30",
   "dir": "salida/",
   "mb": 6.7,
-  "done": false
+  "done": false,
+  "borrador": true
  },
  {
   "n": "217",
@@ -1375,7 +1372,8 @@
   "hora": "18:30",
   "dir": "salida/",
   "mb": 6.7,
-  "done": false
+  "done": false,
+  "borrador": true
  },
  {
   "n": "218",
@@ -1384,7 +1382,8 @@
   "hora": "21:00",
   "dir": "salida/",
   "mb": 6.2,
-  "done": false
+  "done": false,
+  "borrador": true
  },
  {
   "n": "219",
@@ -1393,7 +1392,8 @@
   "hora": "08:00",
   "dir": "salida/",
   "mb": 7.9,
-  "done": false
+  "done": false,
+  "borrador": true
  },
  {
   "n": "220",
