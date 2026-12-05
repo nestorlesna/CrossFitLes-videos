@@ -127,7 +127,7 @@ VidesoEjercicios/
 | `programacion-largos-subidos.csv`, `plan-programacion-largos.json` | Largos subidos y programados (fecha, hora, ID). | Claude Code al programar. |
 | `CALENDARIO-YOUTUBE.md` | Calendario de publicación (fecha, hora, tema, video, ID, estado). | A mano/Claude al programar. |
 | `PLAN-REVISION-YOUTUBE.md` | Pendientes de revisión en YouTube con su estado. | A mano/Claude. |
-| `videos-youtube-para-app.csv` | Para cada ejercicio, URL del corto y del largo para cargar en la app FitLesUY. | Script que cruza `ejercicios.csv` + `cortos-subidos.csv` + `vinculos.csv` (regenerar con `python plantilla/generar-videos-youtube-para-app.py`). |
+| `videos-youtube-para-app.csv` | Para cada ejercicio, URL del corto y del largo para cargar en la app FitLesUY (sin máquinas ni dataset; largos no publicados, vacíos). | `python plantilla/generar-videos-youtube-para-app.py` (ver «Regenerar la planilla para la app»). |
 | `SUBIR-A-TIKTOK.md` → «Registro de subidas» + `salida/subidos/plan-tiktok-*.json` | Qué se subió a TikTok, cuándo, y el plan por día. | Claude Code al subir. |
 | `videos-largos/LISTA.md` | Estado de los videos 16:9. | `node plantilla/largo/make-largo.mjs --lista` |
 | `ejercicios/completados.csv` | Datos que se completaron en la lista maestra (para que el dueño los importe en la app). | A mano/agente. |
@@ -148,6 +148,27 @@ VidesoEjercicios/
 - Al terminar una tanda, dejá una nota de **qué quedó pendiente y por dónde seguir** (en `SUBIR-A-*.md`, en el
   registro correspondiente o en la memoria de tu herramienta) y de **cualquier límite o trampa nueva**.
 - Lo que no está registrado, no pasó: un compañero (otra herramienta) va a repetirlo o a pisarlo.
+
+### Regenerar la planilla para la app (`videos-youtube-para-app.csv`)
+
+Desde la raíz del proyecto:
+
+```powershell
+python plantilla/generar-videos-youtube-para-app.py
+```
+
+**Cuándo:** después de subir o publicar videos, y cada tanto mientras haya largos programados: aparecen recién al correr el script pasada su fecha y hora (usa el reloj de la PC).
+
+**Qué incluye** (`serial;clave;nombre;video_corto;video_largo`):
+- Solo ejercicios (`ejercicios/ejercicios.csv`). La app **todavía no tiene máquinas ni dataset**.
+- Los largos **no publicados se dejan vacíos**. Una fila sin corto y sin largo publicado no se lista.
+- Los cortos salen de `cortos-subidos.csv`; los largos de `vinculos.csv`, `programacion-largos-subidos.csv` y `largos-miniatura-pendiente.csv` (solo IDs válidos de 11 caracteres). El script **no mira la columna de visibilidad ni consulta YouTube**.
+
+**Revisar después:**
+1. La línea final del script (filas, con corto, con largo) y `git diff videos-youtube-para-app.csv`: los largos deberían solo sumarse.
+2. Que los links se vean sin iniciar sesión: `https://www.youtube.com/oembed?format=json&url=https://www.youtube.com/watch?v=<ID>` tiene que responder 200 (sirve también para cortos). Un 401/403 suele ser un video privado o con la inserción desactivada: revisarlo en Studio. El 2026-12-04 apareció así un corto registrado como público que estaba privado (`kneeling-weighted-shoulder-car`).
+
+Si cambia la fecha de un largo programado en Studio, actualizarla también en `programacion-largos-subidos.csv` y `largos-miniatura-pendiente.csv`.
 
 ---
 
@@ -201,6 +222,7 @@ Es lo esperado. Para no pisarse:
 | Generar solo los cortos | `GENERAR_VIDEOS_CORTOS.md` | `node plantilla/make-exercise.mjs <slug> --corto` |
 | Subir a YouTube | `SUBIR-A-YOUTUBE.md` | «subí `<slug>` a YouTube» (primero `--dry-run`) |
 | Poner miniaturas a cortos ya subidos | `SUBIR-A-YOUTUBE.md` §6 septies | `grep ";no$" cortos-subidos.csv` para ver los pendientes |
+| Regenerar la planilla de videos para la app | Este README, «Regenerar la planilla para la app» | `python plantilla/generar-videos-youtube-para-app.py` |
 | Vincular corto ↔ largo | `SUBIR-A-YOUTUBE.md` §6 quinquies, `BITACORA-VINCULOS.md` | `node plantilla/vincular.mjs <slug> --buscar` |
 | Subir a TikTok | `SUBIR-A-TIKTOK.md` | solo largos ya publicados en YouTube |
 | Ver el estado general | `CHECKLIST.md`, `videos-largos/LISTA.md` | — |
@@ -232,6 +254,7 @@ node plantilla/largo/make-largo.mjs --lista           # regenerar videos-largos/
 - **Dataset:** 207/1222 renderizados (actualizado 2026-12-01; próximo `D208`).
 - **Duplicados (resueltos 2026-11-23):** de los 12 dobles renders se quedó el `OC_2_` (voz con el nombre en inglés) **renombrado sin prefijo** (`<slug>.mp4`, y el `archivo` de su `.pipeline.json`); las copias viejas (`OC_`, `EnTikTok/viejos/`, antes en `salida/repetidos/REPETIDO_*`) se eliminaron el 2026-11-29 (los 40 tenían su original). 10 quedaron **desmarcados para subir otra vez** (volvieron a `salida/`; marcados «↻ RE-SUBIR» en `SUBIR-A-TIKTOK.md`): `general-stretching`, `rowing`, `air-squat`, `kettlebell-windmill`, `weighted-side-plank`, `clamshell-hold`, `core-overhead-hold-with-side-bend`, `half-kneeling-ankle-dorsiflexion-stretch`, `half-kneeling-windmill-rotation-and-side-bend`, `overhead-squat`. Sus versiones anteriores siguen publicadas en YouTube/TikTok (hay que reemplazarlas o borrarlas a mano). `barbell-bicep-curl` era una copia idéntica (la sobrante pasó a `repetidos/`). `barbell-hang-power-snatch` sigue con dos versiones: pendiente de decidir.
 - **Dónde está cada largo:** `salida/` (raíz) = generado, aún no movido; **los largos programados en YouTube siguen en la raíz hasta publicarse** (por eso «Subido» del CHECKLIST no equivale a «está en YouTube»); `subidos/EnYoutube/` = ya en YouTube (solo largos de máquinas/viejos y todos los cortos: 354); `subidos/EnTikTok/` = ya en YouTube **y** TikTok (129 largos). Los 30 borradores de TikTok del plan 12-2026 y 87 videos «Plan 4/día (sin subir)» **no se movieron** de la raíz.
+- **Miniaturas de largos (verificado en Studio el 2026-12-04):** 191 con miniatura y **165 pendientes** (`largos-miniatura-pendiente.csv`, `miniatura=no`). Se retoman al renovarse el tope diario; método en `SUBIR-A-YOUTUBE.md` §6 octies.
 - **Cortos en YouTube:** 354 en `cortos-subidos.csv` = 354 archivos en `subidos/EnYoutube/`. ~221 sin miniatura (se cargan por tandas).
 - **Largos en YouTube (verificado en Studio el 2026-11-23):** los 192 IDs de largo registrados existen: 106 públicos y 85 programados (hasta el 10-12-2026, 5/día; hoy salieron 08:00, 11:00 y 14:00, faltan 17:00 y 20:00). `CALENDARIO-YOUTUBE.md` quedó con 95 «publicado» y 85 «programado». Las 36 máquinas tienen ID de largo; 33 son públicas (archivos en `subidos/EnYoutube/`) y 3 están programadas (`rowing-machine` 28-11, `stair-climber` 2-12, `smith-machine-bench-press` 6-12; archivos en la raíz). Un largo programado en YouTube cuya versión ya subió a TikTok está en `subidos/EnTikTok/` (45 casos).
 - **Vinculación:** 354 filas en `vinculos.csv` (una por corto subido); 115 con corto→largo y 147 con largo→corto. Con el largo ya público no queda ningún enlace pendiente; 82 tienen el largo programado (solo largo→corto) y 157 todavía no tienen largo conocido.

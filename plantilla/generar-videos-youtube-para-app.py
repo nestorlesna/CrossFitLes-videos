@@ -3,35 +3,47 @@
 Cruza ejercicios/ejercicios.csv (orden y nombre) + cortos-subidos.csv (URL corto) +
 vinculos.csv / programacion-largos-subidos.csv / largos-miniatura-pendiente.csv (ID largo).
 Si un ejercicio ya tenía URL en el CSV anterior y las fuentes nuevas no la traen, se conserva.
+Solo entran IDs válidos (11 caracteres). Los largos programados a futuro quedan vacíos hasta su
+fecha y hora (hay que volver a correr el script para que aparezcan).
+Solo ejercicios: la app todavía no tiene máquinas ni dataset.
 Uso: python plantilla/generar-videos-youtube-para-app.py"""
-import csv, re, io, os
+import csv, re, os
+from datetime import datetime
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 def rd(p):
     with open(os.path.join(R, p), encoding='utf-8-sig', newline='') as f:
         return list(csv.DictReader(f, delimiter=';'))
-def vid(u): 
+def vid(u):
     m = re.search(r'(?:youtu\.be/|shorts/|v=)([\w-]{11})', u or ''); return m.group(1) if m else ''
 corto, largo, old = {}, {}, {}
 for r in rd('videos-youtube-para-app.csv'):
     old[r['clave']] = r
 for r in rd('cortos-subidos.csv'):
     if vid(r['url']): corto[r['slug']] = vid(r['url'])
-for r in rd('vinculos.csv'):
-    if r['id_largo']: largo[r['slug']] = r['id_largo']
-for r in rd('programacion-largos-subidos.csv'):
-    if r['id']: largo[r['slug']] = r['id']
-for r in rd('largos-miniatura-pendiente.csv'):
-    if r['id_largo']: largo[r['slug']] = r['id_largo']
+ahora = datetime.now().strftime('%Y-%m-%d %H:%M')
+futuros = set()  # IDs de largos programados que todavía no se publicaron
+for archivo, col_id, col_fecha in (('vinculos.csv', 'id_largo', None),
+                                   ('programacion-largos-subidos.csv', 'id', 'fecha'),
+                                   ('largos-miniatura-pendiente.csv', 'id_largo', 'fecha_programada')):
+    for r in rd(archivo):
+        i = r[col_id] or ''
+        if not re.fullmatch(r'[\w-]{11}', i): continue  # p. ej. "ELIMINADO-duplicado(...)"
+        largo[r['slug']] = i
+        if col_fecha and f"{r[col_fecha]} {r['hora']}" > ahora: futuros.add(i)
+def url_largo(k, o):
+    i = largo.get(k) or vid(o.get('video_largo', '') if re.search(r'v=[\w-]{11}$', o.get('video_largo', '')) else '')
+    return f"https://www.youtube.com/watch?v={i}" if i and i not in futuros else ''
 out = []
 for i, e in enumerate(rd('ejercicios/ejercicios.csv'), 1):
     k = e['clave']; o = old.get(k, {})
     c = f"https://www.youtube.com/shorts/{corto[k]}" if k in corto else o.get('video_corto', '')
-    l = f"https://www.youtube.com/watch?v={largo[k]}" if k in largo else o.get('video_largo', '')
+    l = url_largo(k, o)
     if c or l: out.append((i, k, e['nombre'], c, l))
-hechos = {r[1] for r in out}
+claves = {e['clave'] for e in rd('ejercicios/ejercicios.csv')}
 for k, o in old.items():  # filas del CSV anterior cuya clave ya no está en ejercicios.csv: se conservan
-    if k not in hechos and (o['video_corto'] or o['video_largo']):
-        out.append((o['serial'], k, o['nombre'], o['video_corto'], o['video_largo']))
+    l = url_largo(k, o)
+    if k not in claves and (o['video_corto'] or l):
+        out.append((o['serial'], k, o['nombre'], o['video_corto'], l))
 with open(os.path.join(R, 'videos-youtube-para-app.csv'), 'w', encoding='utf-8', newline='\n') as f:
     f.write('serial;clave;nombre;video_corto;video_largo\n')
     for r in out: f.write(';'.join(map(str, r)) + '\n')

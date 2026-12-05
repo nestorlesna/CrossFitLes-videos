@@ -323,3 +323,22 @@ Pendientes: `awk -F';' '$6=="no"{print $1}' cortos-subidos.csv` (la miniatura pu
 **Notas:** `screenshot` en Studio a veces se cuelga tras interactuar (cerrar la pestaña y abrir otra con `tabs_context_mcp`). Hoy se cargaron 18+ miniaturas seguidas sin tocar el tope diario. El campo «Uso de IA» no se verificó en estas ediciones.
 
 **Vincular solo con JavaScript (probado 2026-11-23, 12 pares):** el selector de *Vídeo relacionado* se abre desde JS: `document.querySelector('#linked-video-editor-link')` → clic en su `ytcp-dropdown-trigger`, esperar ~3 s, en `[aria-label="Elegir un vídeo específico"]` hacer `input.click()` dos veces (con 400 ms entre ellos), `focus()`, `execCommand('insertText', false, <nombre>)` y Enter sintético (`KeyboardEvent` keyCode 13), esperar ~3,5 s y hacer clic en la hoja de texto del resultado que **empieza con el título buscado** (largo: sin 🎬; corto: con 🎬). Después insertar la línea del link al inicio de `#description-textarea #textbox` (si no está el ID) y guardar con `#save` (esperar a que se habilite y vuelva a deshabilitarse). Una página por llamada; si dice «no card» sin resultados, repetir con esperas más largas.
+
+---
+
+## 6 octies. Miniaturas masivas de largos + estado real en Studio (2026-12-04)
+
+**Registro:** `largos-miniatura-pendiente.csv` (`slug;id_largo;fecha_programada;hora;miniatura`). Pendientes: `grep ";no$" largos-miniatura-pendiente.csv`.
+
+**Tanda del 2026-12-04:** se cargaron las miniaturas hasta el aviso «Límite de miniaturas» (95 confirmadas por el script + las que dieron `timeout` pero sí guardaron). Verificado todo el canal después: **191 con miniatura (`si`) y 165 pendientes (`no`)** de 356 filas. Los 9 largos más viejos (running, rowing, assault-bike…), que no salen en la lista, se comprobaron uno por uno y la tienen. Se agregaron al CSV `cat-cow`, `child-s-pose` y `seated-forward-fold`, que no figuraban y no tienen miniatura. `barbell-hang-muscle-clean-and-press` y `hollow-hold-pass` figuraban `si` pero no la tenían: vueltos a `no`.
+
+**Método de carga (Chrome, sin `file_upload`)**
+1. Servidor local con CORS en la raíz del proyecto, puerto 8767 (sirve `salida/<slug>.miniatura.png`).
+2. En una página de `studio.youtube.com`, pegar con `javascript_tool` el script (no hay `eval`): por cada video abre un iframe oculto `/video/<ID>/edit`, asigna el PNG a `input#file-loader` con `DataTransfer`, pulsa `#save` y busca «Límite de miniaturas». 2 en paralelo; resultados en `localStorage.THR`.
+3. **Pestaña nueva cada ~35 videos** (la pestaña se cuelga). No navegar y cerrar la anterior en el mismo `browser_batch`: se pierde el grupo de pestañas.
+4. Con `limit`, parar y retomar a las ~24 h. El tope de este día fue ~100.
+
+**Cómo saber qué videos tienen miniatura propia (solo lectura, no gasta cupo)**
+- Lista *Contenido → Shorts* (`/channel/UCn5-2weRP2H5zfqb1OlYkHg/videos/short`), recorriendo las páginas con `#navigate-after`: la imagen de la fila termina en **`mqdefault.jpg` = miniatura propia** y en **`mq2.jpg` = fotograma automático**. Los 16:9 están en *Contenido → Vídeos*.
+- En la página de edición: `ytcp-video-thumbnail-editor .ytcpThumbnailUploaderHostSelected` existe solo si hay miniatura propia.
+- Usar esto para confirmar la carga: un `timeout` del script no significa que haya fallado, y un `ok` conviene verificarlo así.
