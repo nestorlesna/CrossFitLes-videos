@@ -434,3 +434,7 @@ Problemas encontrados al generar videos, cómo se resolvieron y qué conviene ha
 - Otro hilo regeneró 33 cortos (`salida/<slug>.corto.mp4`, 29-nov 19:15–19:37), entre ellos los 5 largos nuevos (supinated-band-pull-apart, alternating-heel-touches, 90-90-hip-internal-rotation-lift-off, wall-shoulder-external-rotation, alternating-spiderman-stretch) y 3 `cable-*` nuevos (one-arm-straight-back-high-row, overhead-triceps-extension, pull-through). Los 3 `cable-*` y 11 cortos del 24-nov siguen **sin subir** (no están en `cortos-subidos.csv`).
 - CHECKLIST.md e informacion.html regenerados (cortos locales: 328 ejercicios + 36 máquinas).
 - 98 largos programados en YouTube (12 feb–9 mar 2027, 4/día), IA=Sí, sin miniatura (pendiente en `largos-miniatura-pendiente.csv`); `vinculos.csv` con `id_largo`, vínculo largo↔corto pendiente hasta que se publiquen.
+
+## 2026-12-06 — Miniaturas de 26 largos cargadas en YouTube
+- Cargadas por iframe+DataTransfer (`SUBIR-A-YOUTUBE.md` §6 octies): las 26 que `informacion.html` marcaba sin miniatura. `largos-miniatura-pendiente.csv` pasa a 217 `si` / 139 `no`; `informacion.html` regenerado.
+- Incidentes: el Chrome estaba en el canal Criptoles (cambiar a FitLesUY con `channel_switcher`) y 12 cargas dieron `timeout` sin guardar al ir 2 en paralelo; se repitieron de a una y todas quedaron.

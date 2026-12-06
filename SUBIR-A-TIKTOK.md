@@ -333,10 +333,10 @@ Completar a las 48 h con los números (vistas, % visto completo, guardados, comp
 | 2026-12-16 21:00 | dumbbell-romanian-deadlift | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
 | 2026-12-17 08:00 | dumbbell-row | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
 | 2026-12-17 13:30 | dumbbell-wall-sit | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
-| 2026-12-17 18:30 | goblet-squat | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-17 21:00 | half-kneel-banded-lat-stretch | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-18 08:00 | half-kneeling-thoracic-rotation | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
-| 2026-12-18 13:30 | hanging-flutter-kicks | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
+| 2026-12-17 18:30 | goblet-squat | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-17 21:00 | half-kneel-banded-lat-stretch | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-18 08:00 | half-kneeling-thoracic-rotation | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
+| 2026-12-18 13:30 | hanging-flutter-kicks | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
 | 2026-12-18 18:30 | hanging-leg-raise-with-rotation-over-box | primer sonido, -∞ dB | | | | | | Programado (plan 4/día) |
 | 2026-12-18 21:00 | heel-elevated-goblet-squat | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
 | 2026-12-19 08:00 | hip-rotations-in-squat | primer sonido, -∞ dB | | | | | | BORRADOR en TikTok (subido, sin publicar ni programar) |
@@ -515,3 +515,9 @@ El usuario los sube a mano. Cada uno lleva su `<slug>.tiktok.txt` y `<slug>.mini
 - **Cómo terminarlos** (igual que arriba): Borradores → lápiz → fecha y hora del plan → esperar la revisión → «Programar» → `python mover-tt.py <slug>`. Al programar uno, libera un cupo de borrador.
 - **Aviso al reabrir un borrador**: si el editor de sonido no terminó de cargar, el «+» no añade pista. `bodyweight-hollow-body-hold` quedó sin sonido y se corrigió reabriéndolo (sonido añadido, -∞ dB). Antes de guardar, comprobar que aparece la pista de audio en el editor.
 - Quedan **167** videos del plan sin subir (siguiente: `ab-wheel-kneeling-rollout`). `salida/_tiktok-tmp/` conserva una copia temporal de `ab-wheel-kneeling-rollout.mp4` (borrable).
+
+### Sesión 2026-12-06 (programar borradores)
+
+- Programados 4 borradores sin retocar nada (venían con fecha del plan, revisión OK, IA activa; solo abrir, «Mostrar más» → Programación y «Programar»): goblet-squat (17/12 18:30), half-kneel-banded-lat-stretch (17/12 21:00), half-kneeling-thoracic-rotation (18/12 08:00), hanging-flutter-kicks (18/12 13:30). Con un borrador cada paso es ~3 llamadas (browser_batch: Programar + navegar a `content?tab=draft` + abrir por nombre y verificar).
+- Al 5.º (heel-elevated-goblet-squat, 18/12 21:00) salió «Solo puedes programar hasta 30 publicaciones.»: el tope de 30 programados a la vez es real; hay que esperar a que se publiquen (4/día). Verificar siempre que la URL pase a `/content` (un toast breve avisa del tope).
+- Quedan 22 borradores nuevos + los viejos RE-SUBIR; siguiente: heel-elevated-goblet-squat (18/12 21:00), luego hip-rotations-in-squat (su fecha quedó en «hoy 10:25»: fijar 19/12 08:00).
