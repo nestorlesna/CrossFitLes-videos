@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Clean and Press",
+      "text": "Cargada y press: del piso a los hombros y de ahí arriba de la cabeza, con la barra pegada al cuerpo."
+    },
+    {
+      "id": "02",
+      "text": "Con la barra en el piso y el agarre un poco más ancho que los hombros, la espalda firme y los hombros delante."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Empujá con los talones y subí la barra pegada. Extendé de golpe y recibila en el pecho."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Desde el pecho, empujá la barra arriba de la cabeza hasta bloquear los codos y bajá controlando."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si tirás con los brazos antes de estirar las piernas, la barra se adelanta y la espalda carga."
+    },
+    {
+      "id": "06",
+      "text": "Claves: barra pegada, extensión completa, la barra al pecho y bloqueo firme."
+    },
+    {
+      "id": "07",
+      "text": "Cinco repeticiones con un peso que puedas repetir. Técnica primero: si se desarma, bajá el peso."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

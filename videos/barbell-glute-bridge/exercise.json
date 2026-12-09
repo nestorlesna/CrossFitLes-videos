@@ -1,0 +1,420 @@
+{
+  "slug": "barbell-glute-bridge",
+  "name": "Barbell Glute Bridge",
+  "maquina": true,
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Glúteos",
+    "Isquiotibiales",
+    "Core"
+  ],
+  "descripcion": "Acostate con la barra sobre la cadera y las manos sosteniéndola. Con los pies planos, empujá con los talones y subí la cadera hasta alinear rodillas, cadera y hombros. Apretá el glúteo arriba, bajá controlando y repetí sin arquear la espalda.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 540,
+    "y": 1502.1,
+    "scale": 0.88
+  },
+  "shadow": false,
+  "initialPose": "DOWN",
+  "props": [
+    {
+      "type": "barbell",
+      "r": 74,
+      "off": [
+        0,
+        -10
+      ]
+    }
+  ],
+  "poses": {
+    "DOWN": {
+      "g": 1,
+      "ed": 1,
+      "ft": -8,
+      "ft2": -8,
+      "hip": [
+        0,
+        -20
+      ],
+      "ankle": [
+        370,
+        0
+      ],
+      "b": -90,
+      "hd": -92,
+      "hx": 16,
+      "hy": -26
+    },
+    "UP": {
+      "g": 1,
+      "ed": 1,
+      "ft": -8,
+      "ft2": -8,
+      "hip": [
+        0,
+        -170
+      ],
+      "ankle": [
+        370,
+        -8
+      ],
+      "b": -122.5,
+      "hd": -92,
+      "hx": 16,
+      "hy": -176
+    },
+    "ARCH_BAD": {
+      "g": 1,
+      "ed": 1,
+      "ft": -8,
+      "ft2": -8,
+      "hip": [
+        0,
+        -196
+      ],
+      "ankle": [
+        370,
+        -6
+      ],
+      "b": -140,
+      "hd": -70,
+      "cv": -16,
+      "hx": 16,
+      "hy": -200
+    },
+    "HEELS_BAD": {
+      "g": 1,
+      "ed": 1,
+      "ft": 26,
+      "ft2": 26,
+      "hip": [
+        0,
+        -150
+      ],
+      "ankle": [
+        360,
+        -44
+      ],
+      "b": -120,
+      "hd": -92,
+      "hx": 16,
+      "hy": -156
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.2,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "PUENTE DE",
+        "GLÚTEO"
+      ],
+      "sub": "Barra sobre la cadera",
+      "vo": "Puente de glúteo con barra: subí la cadera empujando con los talones y apretá el glúteo arriba.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "UP",
+          "at": 0.9,
+          "dur": 0.7
+        },
+        {
+          "to": "DOWN",
+          "at": 2.0,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.0,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA SOBRE",
+        "LA CADERA"
+      ],
+      "sub": "Pies planos",
+      "vo": "Acostate con la barra sobre la cadera y las manos sosteniéndola. Los pies quedan planos y las rodillas dobladas.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            540,
+            1485
+          ],
+          "r": 44,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "BARRA EN LA CADERA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "SUBÍ LA",
+        "CADERA"
+      ],
+      "sub": "Empujá con los talones",
+      "vo": "Paso uno. Empujá con los talones y subí la cadera hasta alinear rodillas, cadera y hombros. Apretá el glúteo arriba.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "UP",
+          "at": 0.6,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            540,
+            1485
+          ],
+          "to": [
+            540,
+            1353
+          ],
+          "at": 0.8,
+          "dur": 0.9,
+          "bend": [
+            40,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "APRETÁ ARRIBA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "BAJÁ",
+        "CONTROLANDO"
+      ],
+      "sub": "Sin soltar la barra",
+      "vo": "Paso dos. Bajá la cadera controlando la barra y volvé a subir sin apoyar del todo. Mantené la tensión.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "to": "DOWN",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            540,
+            1353
+          ],
+          "to": [
+            540,
+            1485
+          ],
+          "at": 0.8,
+          "dur": 0.9,
+          "bend": [
+            -40,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "BAJÁ LENTO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "ASÍ NO",
+      "head": [
+        "ARQUEAR",
+        "LA ESPALDA"
+      ],
+      "sub": "Glúteo, no lumbar",
+      "vo": "Así no. Si subís arqueando la espalda, el trabajo se va a la lumbar. Subí hasta la línea recta y nada más.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "ARCH_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            780
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            540,
+            1330
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Pies planos y firmes",
+        "Empujá con los talones",
+        "Subí hasta la línea recta",
+        "Apretá el glúteo arriba"
+      ],
+      "vo": "Claves: pies planos, empujá con los talones, subí hasta la línea y apretá el glúteo.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              0.9
+            ],
+            [
+              "DOWN",
+              1.0
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.0,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 10–12"
+      ],
+      "sub": "Glúteo e isquios",
+      "vo": "Tres series de diez a doce, con un minuto de pausa. Si la barra molesta en la cadera, usá una toalla.",
+      "chips": [
+        {
+          "label": "1 · SUBÍ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              0.9
+            ],
+            [
+              "DOWN",
+              1.0
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "UP",
+    "grip": 0,
+    "zoom": 1.08,
+    "dy": 30
+  },
+  "youtube": {
+    "titulo": "Puente de Glúteo con Barra | Gimnasio",
+    "tags": [
+      "barbell glute bridge",
+      "puente de glúteo",
+      "glute bridge",
+      "glúteos",
+      "isquiotibiales",
+      "cadera",
+      "barra",
+      "gimnasio",
+      "piernas",
+      "glúteo y core"
+    ],
+    "descripcion": "🔥 BARBELL GLUTE BRIDGE (puente de glúteo con barra) — cadera arriba, glúteo apretado y espalda sin arquear\n\n¿Sentís que el puente de glúteo te trabaja la lumbar? Subí solo hasta la línea recta y apretá el glúteo, no la espalda. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Acostate con la barra sobre la cadera y una toalla si molesta.\n2️⃣ Pies planos, al ancho de la cadera, rodillas dobladas.\n3️⃣ Empezá con un peso que puedas sostener con las manos sin que la barra se mueva.\n\n📋 PASO A PASO\n1️⃣ Acostate con la barra sobre la cadera y las manos sosteniéndola.\n2️⃣ Empujá con los talones y subí la cadera hasta alinear rodillas, cadera y hombros.\n3️⃣ Apretá el glúteo arriba un segundo.\n4️⃣ Bajá controlando y volvé a subir sin apoyar del todo.\n\n❌ ERRORES COMUNES\n• Arquear la espalda → subí hasta la línea recta.\n• Empujar con la punta de los pies → empujá con los talones.\n• Soltar la bajada → bajada lenta y controlada.\n\n💡 TIPS DEL PROFE\n• Pies planos y firmes.\n• Empujá con los talones.\n• Subí hasta la línea recta.\n• Apretá el glúteo arriba.\n\n🎯 QUÉ TRABAJA\nGlúteos · Isquiotibiales · Core\n\n⏱️ CUÁNTO\n3 series de 10–12 repeticiones, con 1 minuto de pausa. Nivel: principiante–intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Gluteos #PuenteDeGluteo #GluteBridge #Cadera #Piernas #Entrenamiento"
+  }
+}

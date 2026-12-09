@@ -1,0 +1,427 @@
+{
+  "slug": "barbell-low-bar-squat",
+  "name": "Barbell Low Bar Squat",
+  "maquina": true,
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Cuádriceps",
+    "Glúteos",
+    "Espalda alta"
+  ],
+  "descripcion": "Con la barra más abajo, sobre los deltoides posteriores, incliná un poco el tronco y bajá la sentadilla llevando la cadera hacia atrás hasta pasar la paralela. Subí empujando el piso con los pies enteros y el pecho arriba.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1507.5,
+    "scale": 0.72
+  },
+  "shadow": false,
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "barbell",
+      "torso": [
+        -50,
+        32
+      ],
+      "r": 78
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "hd": 2,
+      "g": 0,
+      "s": 0,
+      "t": 0,
+      "b": 10,
+      "ua": -14,
+      "fa": 176,
+      "ua2": -10,
+      "fa2": 172
+    },
+    "HALF": {
+      "hd": 10,
+      "g": 0,
+      "s": 20,
+      "t": -52,
+      "b": 30,
+      "ua": -32,
+      "fa": 176,
+      "ua2": -28,
+      "fa2": 172
+    },
+    "BOTTOM": {
+      "hd": 18,
+      "g": 0,
+      "s": 36,
+      "t": -104,
+      "b": 44,
+      "ua": -46,
+      "fa": 174,
+      "ua2": -42,
+      "fa2": 170
+    },
+    "LEAN_BAD": {
+      "hd": 50,
+      "g": 0,
+      "s": 34,
+      "t": -98,
+      "b": 76,
+      "ua": -26,
+      "fa": 166,
+      "ua2": -22,
+      "fa2": 162
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.2,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "SENTADILLA",
+        "BARRA BAJA"
+      ],
+      "sub": "Cadera atrás",
+      "vo": "Sentadilla con barra baja: la barra sobre los deltoides posteriores y la cadera hacia atrás. Glúteos y espalda alta.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 1.0,
+          "dur": 0.7
+        },
+        {
+          "to": "BOTTOM",
+          "at": 1.6,
+          "dur": 0.9
+        },
+        {
+          "to": "HALF",
+          "at": 2.9,
+          "dur": 0.6
+        },
+        {
+          "to": "STAND",
+          "at": 3.5,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.0,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA BAJA",
+        "EN LA ESPALDA"
+      ],
+      "sub": "Escápulas firmes",
+      "vo": "Apoyá la barra más abajo, sobre los deltoides posteriores, con las escápulas firmes y los pies al ancho.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            430,
+            990
+          ],
+          "r": 44,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "BARRA BAJA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "numeral": "1",
+      "badge": "PASO 1 / 2",
+      "head": [
+        "CADERA",
+        "ATRÁS"
+      ],
+      "sub": "Pecho arriba",
+      "vo": "Paso uno. Llevá la cadera hacia atrás y bajá en sentadilla hasta pasar la paralela, con el pecho arriba.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 0.5,
+          "dur": 0.6
+        },
+        {
+          "to": "BOTTOM",
+          "at": 1.1,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            430,
+            1180
+          ],
+          "to": [
+            300,
+            1330
+          ],
+          "at": 0.8,
+          "dur": 1.2,
+          "bend": [
+            -20,
+            20
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "CADERA ATRÁS",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 2",
+      "head": [
+        "SUBÍ",
+        "CON EL PISO"
+      ],
+      "sub": "Pies enteros",
+      "vo": "Paso dos. Subí empujando el piso con los pies enteros, llevando la cadera adelante y el pecho arriba.",
+      "moves": [
+        {
+          "cut": "BOTTOM",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 0.5,
+          "dur": 0.6
+        },
+        {
+          "to": "STAND",
+          "at": 1.2,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            300,
+            1330
+          ],
+          "to": [
+            430,
+            1180
+          ],
+          "at": 0.8,
+          "dur": 1.0,
+          "bend": [
+            20,
+            -20
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "EMPUJÁ EL PISO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "badge": "ASÍ NO",
+      "head": [
+        "PECHO AL",
+        "PISO"
+      ],
+      "sub": "Tronco derecho",
+      "vo": "Así no. Si el pecho se va al piso y la cadera sube antes que los hombros, la espalda baja carga de más.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "LEAN_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            780
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            560,
+            1277
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Barra baja y firme",
+        "Cadera hacia atrás",
+        "Pecho arriba",
+        "Subida pareja"
+      ],
+      "vo": "Claves: barra baja, cadera atrás, pecho arriba y subida pareja.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "HALF",
+              0.7
+            ],
+            [
+              "BOTTOM",
+              0.9
+            ],
+            [
+              "HALF",
+              0.6
+            ],
+            [
+              "STAND",
+              0.8
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.0,
+      "badge": "A ENTRENAR",
+      "head": [
+        "4 X 8–10"
+      ],
+      "sub": "Peso técnico",
+      "vo": "Cuatro series de ocho a diez con un peso que puedas controlar. Primero la técnica, después los kilos.",
+      "chips": [
+        {
+          "label": "1 · CADERA",
+          "at": 0.6
+        },
+        {
+          "label": "2 · BAJÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · SUBÍ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "HALF",
+              0.7
+            ],
+            [
+              "BOTTOM",
+              0.9
+            ],
+            [
+              "HALF",
+              0.6
+            ],
+            [
+              "STAND",
+              0.8
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "BOTTOM",
+    "grip": 0,
+    "zoom": 1.18,
+    "dy": 120
+  },
+  "youtube": {
+    "titulo": "Sentadilla con Barra Baja | Gimnasio",
+    "tags": [
+      "barbell low bar squat",
+      "sentadilla barra baja",
+      "low bar squat",
+      "sentadilla",
+      "glúteos",
+      "cuádriceps",
+      "piernas",
+      "barra",
+      "gimnasio",
+      "fuerza"
+    ],
+    "descripcion": "🔥 BARBELL LOW BAR SQUAT (sentadilla con barra baja) — cadera atrás y glúteos\n\n¿Querés mover más peso y trabajar más glúteo y espalda alta? La barra baja te deja inclinar el tronco y usar la cadena posterior. 💪\n\n🛠️ CÓMO ARMARLO\n1️⃣ Barra sobre los deltoides posteriores.\n2️⃣ Pies al ancho de los hombros.\n3️⃣ Elegí un peso que puedas bajar con la cadera atrás.\n\n📋 PASO A PASO\n1️⃣ Apoyá la barra baja y las escápulas firmes.\n2️⃣ Llevá la cadera atrás y bajá.\n3️⃣ Pasá la paralela con el pecho arriba.\n4️⃣ Subí empujando el piso con los pies enteros.\n\n❌ ERRORES COMUNES\n• Pecho al piso → tronco derecho.\n• Talones arriba → pies enteros.\n• Cadera sube primero → subida pareja.\n\n💡 TIPS DEL PROFE\n• Barra baja y firme.\n• Cadera hacia atrás.\n• Pecho arriba.\n• Subida pareja.\n\n🎯 QUÉ TRABAJA\nCuádriceps · Glúteos · Espalda alta\n\n⏱️ CUÁNTO\n4 series de 8–10 repeticiones con 2 minutos de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Sentadilla #LowBarSquat #Gluteos #Piernas #Barra #Entrenamiento"
+  }
+}

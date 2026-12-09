@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Alternate Biceps Curl",
+      "text": "Curl alternado con barra: subí un brazo por vez, con el codo quieto al costado. El otro brazo queda extendido."
+    },
+    {
+      "id": "02",
+      "text": "De pie, con la barra en agarre supino y los brazos extendidos. El codo queda pegado al costado, sin moverse."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Subí un brazo flexionando el codo, sin mover el hombro ni el tronco. La muñeca queda firme."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Apretá arriba, bajá lento hasta estirar el brazo y subí con el otro lado."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si tirás el cuerpo atrás para subir la barra, el impulso hace el trabajo y el bíceps no."
+    },
+    {
+      "id": "06",
+      "text": "Claves: codo quieto, subida sin balanceo, apretá arriba y bajada controlada."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce por brazo, con un minuto de pausa. Si la última sube fácil, subí peso."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

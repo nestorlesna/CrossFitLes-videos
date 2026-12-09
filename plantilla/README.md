@@ -237,6 +237,7 @@ Se dibujan en `runtime.js` (bloque PROPS) en coordenadas del rig; las partes mó
 | `treadmill` 🏋️ | `deck [x0,x1,y]`, `console`, `rail`, `clip` | cinta: con `floorScroll`/`scroll` las rayas se mueven **sobre la cinta**; poses de `running` subidas 74 px; `clip: true` = cuerda roja del clip de seguridad a la cadera. Ver `treadmill` |
 | `levershrug` 🏋️ | `column`, `top`, `stack`, `padX`, `gripX`, `gripOff`, `padOff`, `pin`, `k` | encogimiento sin agarre con yugo: bastidor adelante con pila, viga con dos poleas y almohadilla colgante sobre los trapecios; manijas verticales fijas delante del pecho. La almohadilla sube con el hombro; usar la clave de pose **`sh`** (px) para el encogimiento y la pila sube `k × sh`. Ver `lever-gripless-shrug` |
 | `stationarybike` 🏋️ | `crank`, `seat`, `bar`, `fly` | bici fija: pedales en la biela (radio 72, poses `bike(θ)` del generador), manos fijas en el manubrio. Ver `stationary-bike` |
+| `handbike` | `crank [x,y]`, `seat [x,y]` | ergómetro de brazos: base, rueda trasera, asiento bajo con respaldo y volante adelante (r 122) con consola; las manivelas y grips siguen cada mano (`g`/`g2`) y las placas de pies quedan bajo los tobillos. Ver `hands-bike` |
 | `elliptical` 🏋️ | `fly`, `pivot`, `x0` | elíptico: pedales siguen a cada tobillo (elipse en las poses), manijas largas del `pivot` a cada mano (`g2 1`). Ver `elliptical-trainer` |
 | `stairclimber` 🏋️ | `base`, `x`, `rail`, `rise`, `run`, `steps` | escaladora: escalera de fondo fija + un escalón bajo cada pie que sigue al tobillo. Ver `stair-climber` |
 
@@ -248,7 +249,8 @@ Helper de máquinas en `runtime.js`: **`weightStack(parent, x, y, {n, ph, w, pin
 con guías, varilla y pasador (ACCENT) y devuelve `{ top, lift(px) }`: `lift` sube las placas de arriba del pasador y
 devuelve cuánto subió. Usarlo en toda máquina con pila (ver `GENERAR_VIDEOS_MAQUINAS.md` §4.2).
 | `kettlebell` | `off [dx,dy]` | manija en la mano cercana (+off), la pesa cuelga; se dibuja debajo del brazo cercano |
-| `barbell` | `r` (radio del disco), `off` o `torso [fx, dy]` | disco de costado en la mano (+off) o, con `torso`, fijo al tronco (fx adelante, dy hacia abajo desde el hombro: barra en la espalda `[-34, 18]`); disco cercano encima del cuerpo |
+| `barbell` | `r` (radio del disco), `off` o `torso [fx, dy]`, `far: true` | disco de costado en la mano (+off) o, con `torso`, fijo al tronco (fx adelante, dy hacia abajo desde el hombro: barra en la espalda `[-34, 18]`); disco cercano encima del cuerpo. Con `far: true` la placa lejana sigue a la mano lejana (`f.W`) en vez de quedar pegada a la cercana: curl alternado (ver `barbell-alternate-biceps-curl`) |
+| `armblaster` | `torso [fx, dy]` (default `[55, 148]`), `w` (150) | apoyabrazos de curl (vista de perfil): tabla corta y correa al cuello, en `propMid` sobre el torso, gira con `b` y el codo cercano apoya arriba. Ver `barbell-biceps-curl-with-arm-blaster` |
 | `wallball` | `off`, `r`, `wallX`, `target` | balón en las manos (+off); con `bf: 1` en la pose queda libre en `bx, by` (lanzado). Pared en `x = wallX` y marca en `y = target` (px del rig) |
 | `airbike` | `crank`, `fan`, `fanR`, `pivot`, `seat` | cuadro y ventilador fijos; bielas del centro `crank` a cada tobillo (pedal bajo la zapatilla), manijas de `pivot` a cada mano; el ventilador gira con la biela cercana. Poses con `hip` + `ankle` + `ankle2` y `g2` (ver `assault-bike`) |
 | `pullupbar` | `bar [x,y]`, `postX` | barra vista de punta en `bar` (encima de las manos) + viga y parante atrás. Colgado: manos `g 1` en la barra, cadera calculada para que el hombro quede a ≤ 330 px (ver `hanging-toes-to-bar`) |
@@ -357,6 +359,9 @@ Desde 2026-10-12 la voz en off es **Piper** (local, gratis) con **Daniela, es_AR
 - Nombres en inglés que Daniela lee mal: `"pronuncia": { "Burpee Broad Jump": "Burpii, brod champ", "burpee": "burpii" }`
   en la ficha. Reemplaza solo en el texto que se sintetiza; el subtítulo sigue mostrando el nombre real. Probar variantes
   antes con `python plantilla/piper-tts.py` en `videos/_pruebas-voz/<slug>/` (carpeta ignorada por git). Kokoro sigue disponible con `"voiceProvider": "kokoro"`.
+  Palabras que Daniela rompe aunque sean castellano: `apoyabrazos` sale "aposa brazos" (usar "soporte de brazos" en el
+  `vo`) y `press vertical` se mezcla en "presa tical" (decir "bloqueo firme"). Ojo: `torso`→"toso" o `jalón`→"calón"
+  son errores de whisper, no del TTS; para distinguir, sintetizar la frase aislada y transcribirla.
 - **Nombre en inglés (desde 2026-10-21):** en el `hook`, el nombre lo dice **Kokoro `af_heart`** (inglés, Apache 2.0) y
   sigue Daniela. `make-exercise` manda la línea como `{ en, text }` + `enVoice` y `piper-tts.py` la arma (pausa de
   0,35 s, fundido y volumen igualado). Regla: el `vo` del hook empieza con `name` exacto → Daniela sigue después de

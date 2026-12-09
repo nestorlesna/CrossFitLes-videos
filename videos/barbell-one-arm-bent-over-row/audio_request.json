@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell One Arm Bent Over Row",
+      "text": "Remo inclinado a un brazo con barra. Espalda que construye."
+    },
+    {
+      "id": "02",
+      "text": "Hacé bisagra de cadera con las rodillas blandas, la espalda recta y una mano en la barra."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Tirá la barra hacia el abdomen llevando el codo atrás, sin mover el tronco."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Bajá la barra controlado hasta estirar el brazo, manteniendo la espalda recta."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Terminá las repeticiones y cambiá de brazo, con el mismo control y la espalda recta."
+    },
+    {
+      "id": "06",
+      "text": "Claves: espalda recta, codo atrás, tronco quieto y cambiá de brazo."
+    },
+    {
+      "id": "07",
+      "text": "Ocho repeticiones por brazo, cuatro series. Si el tronco se levanta, bajá el peso."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

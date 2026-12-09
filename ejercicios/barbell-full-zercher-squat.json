@@ -1,0 +1,429 @@
+{
+  "slug": "barbell-full-zercher-squat",
+  "name": "Barbell Full Zercher Squat",
+  "maquina": true,
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Cuádriceps",
+    "Glúteos",
+    "Core"
+  ],
+  "descripcion": "Con la barra en el pliegue de los codos y los brazos cruzados, el pecho sale adelante y la espalda queda firme. Bajá en sentadilla manteniendo la barra pegada al cuerpo y subí empujando el piso con los pies. Los codos altos sostienen la barra: si bajan, la espalda se vence.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1507.5,
+    "scale": 0.72
+  },
+  "shadow": false,
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "barbell",
+      "torso": [
+        84,
+        138
+      ],
+      "r": 70
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 30,
+      "fa": 145,
+      "ua2": 34,
+      "fa2": 141
+    },
+    "HALF": {
+      "s": 20,
+      "t": -52,
+      "b": 10,
+      "hd": 2,
+      "g": 0,
+      "ua": 21,
+      "fa": 147,
+      "ua2": 25,
+      "fa2": 143
+    },
+    "BOTTOM": {
+      "s": 40,
+      "t": -112,
+      "b": 16,
+      "hd": 6,
+      "g": 0,
+      "ua": 15,
+      "fa": 149,
+      "ua2": 19,
+      "fa2": 145
+    },
+    "HEELS_BAD": {
+      "s": 4,
+      "t": -8,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 30,
+      "fa": 145,
+      "ua2": 34,
+      "fa2": 141,
+      "ft": -26,
+      "ft2": -26
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.2,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "SENTADILLA",
+        "ZERCHER"
+      ],
+      "sub": "Barra en los codos",
+      "vo": "Sentadilla Zercher: la barra en el pliegue de los codos, los brazos cruzados y el pecho bien arriba.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 1.0,
+          "dur": 0.7
+        },
+        {
+          "to": "BOTTOM",
+          "at": 1.6,
+          "dur": 0.9
+        },
+        {
+          "to": "HALF",
+          "at": 2.9,
+          "dur": 0.6
+        },
+        {
+          "to": "STAND",
+          "at": 3.5,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.0,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA EN",
+        "LOS CODOS"
+      ],
+      "sub": "Brazos cruzados",
+      "vo": "Apoyá la barra en el pliegue de los codos y cruzá los brazos. El pecho sale adelante y la espalda queda firme.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            532,
+            1075
+          ],
+          "r": 46,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "BRAZOS CRUZADOS",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "BAJÁ CON",
+        "EL PECHO ARRIBA"
+      ],
+      "sub": "Barra pegada",
+      "vo": "Paso uno. Bajá en sentadilla manteniendo la barra pegada al cuerpo y el pecho arriba hasta pasar la paralela.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 0.5,
+          "dur": 0.6
+        },
+        {
+          "to": "BOTTOM",
+          "at": 1.1,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            470,
+            1169
+          ],
+          "to": [
+            416,
+            1445
+          ],
+          "at": 0.8,
+          "dur": 1.2,
+          "bend": [
+            -30,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "PECHO ARRIBA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "SUBÍ",
+        "EMPUJANDO"
+      ],
+      "sub": "Codos altos",
+      "vo": "Paso dos. Empujá el piso con los pies y subí manteniendo los codos altos y la barra contra el cuerpo.",
+      "moves": [
+        {
+          "cut": "BOTTOM",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 0.5,
+          "dur": 0.6
+        },
+        {
+          "to": "STAND",
+          "at": 1.2,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            416,
+            1445
+          ],
+          "to": [
+            470,
+            1169
+          ],
+          "at": 0.8,
+          "dur": 1.0,
+          "bend": [
+            30,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "EMPUJÁ EL PISO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "ASÍ NO",
+      "head": [
+        "LEVANTAR",
+        "LOS TALONES"
+      ],
+      "sub": "Pies enteros",
+      "vo": "Así no. Si se te levantan los talones, el peso se va a las puntas y las rodillas sufren. Pies enteros.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HEELS_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            780
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            470,
+            1508
+          ],
+          "r": 50,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Barra pegada al cuerpo",
+        "Codos altos",
+        "Pies enteros",
+        "Subida pareja"
+      ],
+      "vo": "Claves: barra pegada, codos altos, pies enteros y subida pareja.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "HALF",
+              0.7
+            ],
+            [
+              "BOTTOM",
+              0.9
+            ],
+            [
+              "HALF",
+              0.6
+            ],
+            [
+              "STAND",
+              0.8
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.0,
+      "badge": "A ENTRENAR",
+      "head": [
+        "4 X 8–10"
+      ],
+      "sub": "Peso controlado",
+      "vo": "Cuatro series de ocho a diez con un peso que puedas controlar. Empezá liviano: la barra castiga el tronco.",
+      "chips": [
+        {
+          "label": "1 · BAJÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · SUBÍ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "HALF",
+              0.7
+            ],
+            [
+              "BOTTOM",
+              0.9
+            ],
+            [
+              "HALF",
+              0.6
+            ],
+            [
+              "STAND",
+              0.8
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "BOTTOM",
+    "grip": 0,
+    "zoom": 1.15,
+    "dy": 130
+  },
+  "youtube": {
+    "titulo": "Sentadilla Zercher con Barra | Gimnasio",
+    "tags": [
+      "barbell full zercher squat",
+      "sentadilla zercher",
+      "zercher squat",
+      "sentadilla",
+      "cuádriceps",
+      "glúteos",
+      "core",
+      "barra olímpica",
+      "gimnasio",
+      "piernas"
+    ],
+    "descripcion": "🔥 BARBELL FULL ZERCHER SQUAT (sentadilla Zercher con barra) — barra en los codos, pecho arriba y pies enteros\n\n¿Querés una sentadilla que también te exija el core? La Zercher pone la barra adelante y todo el tronco tiene que sostenerla. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Pies al ancho de los hombros, puntas apenas hacia afuera.\n2️⃣ Barra en el pliegue de los codos, brazos cruzados.\n3️⃣ Empezá con poco peso: la posición de la barra cambia el equilibrio.\n\n📋 PASO A PASO\n1️⃣ Apoyá la barra en el pliegue de los codos y cruzá los brazos.\n2️⃣ Pecho adelante, espalda firme y codos altos para sostener la barra.\n3️⃣ Bajá en sentadilla con la barra pegada al cuerpo hasta pasar la paralela.\n4️⃣ Subí empujando el piso con los pies enteros.\n\n❌ ERRORES COMUNES\n• Levantar los talones → pies enteros y peso repartido.\n• Bajar los codos → codos altos y barra pegada.\n• Vencer el pecho → pecho arriba y abdomen firme.\n\n💡 TIPS DEL PROFE\n• Barra pegada al cuerpo.\n• Codos altos.\n• Pies enteros.\n• Subida pareja.\n\n🎯 QUÉ TRABAJA\nCuádriceps · Glúteos · Core\n\n⏱️ CUÁNTO\n4 series de 8–10 repeticiones con 2 minutos de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #ZercherSquat #Sentadilla #Cuadriceps #Piernas #Core #Entrenamiento"
+  }
+}

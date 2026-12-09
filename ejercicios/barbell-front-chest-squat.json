@@ -1,0 +1,427 @@
+{
+  "slug": "barbell-front-chest-squat",
+  "name": "Barbell Front Chest Squat",
+  "maquina": true,
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Cuádriceps",
+    "Glúteos",
+    "Core"
+  ],
+  "descripcion": "Sostené la barra delante del pecho con las manos al ancho de los hombros y los codos adelante. Bajá en sentadilla con el pecho arriba, sin que la barra se separe del cuerpo, y subí empujando el piso. Si los codos bajan, la barra se va de largo y la espalda se vence.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1507.5,
+    "scale": 0.72
+  },
+  "shadow": false,
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "barbell",
+      "torso": [
+        66,
+        48
+      ],
+      "r": 74
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "hd": 0,
+      "g": 0,
+      "b": 0,
+      "ua": 76,
+      "fa": 168,
+      "ua2": 80,
+      "fa2": 164
+    },
+    "HALF": {
+      "s": 20,
+      "t": -52,
+      "hd": 4,
+      "g": 0,
+      "b": 10,
+      "ua": 68,
+      "fa": 172,
+      "ua2": 72,
+      "fa2": 168
+    },
+    "BOTTOM": {
+      "s": 40,
+      "t": -112,
+      "hd": 8,
+      "g": 0,
+      "b": 16,
+      "ua": 62,
+      "fa": 174,
+      "ua2": 66,
+      "fa2": 170
+    },
+    "ELBOWS_BAD": {
+      "s": 34,
+      "t": -100,
+      "hd": 36,
+      "g": 0,
+      "b": 46,
+      "ua": 16,
+      "fa": 125,
+      "ua2": 20,
+      "fa2": 121
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.2,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "SENTADILLA",
+        "AL PECHO"
+      ],
+      "sub": "Manos al ancho de hombros",
+      "vo": "Sentadilla frontal con la barra al pecho: manos al ancho de los hombros, codos adelante y pecho arriba.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 1.0,
+          "dur": 0.7
+        },
+        {
+          "to": "BOTTOM",
+          "at": 1.6,
+          "dur": 0.9
+        },
+        {
+          "to": "HALF",
+          "at": 2.9,
+          "dur": 0.6
+        },
+        {
+          "to": "STAND",
+          "at": 3.5,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.0,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA AL",
+        "PECHO"
+      ],
+      "sub": "Codos adelante",
+      "vo": "Sostené la barra delante del pecho con las manos al ancho de los hombros y los codos adelante.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            590,
+            997
+          ],
+          "r": 46,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "PECHO ARRIBA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "BAJÁ CON",
+        "EL PECHO ARRIBA"
+      ],
+      "sub": "Barra pegada",
+      "vo": "Paso uno. Bajá en sentadilla con el pecho arriba y la barra pegada al cuerpo, hasta pasar la paralela.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 0.5,
+          "dur": 0.6
+        },
+        {
+          "to": "BOTTOM",
+          "at": 1.1,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            470,
+            1169
+          ],
+          "to": [
+            416,
+            1445
+          ],
+          "at": 0.8,
+          "dur": 1.2,
+          "bend": [
+            -30,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "PECHO ARRIBA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "SUBÍ",
+        "EMPUJANDO"
+      ],
+      "sub": "Codos adelante",
+      "vo": "Paso dos. Subí empujando el piso y mantené la barra contra el pecho y los codos adelante hasta el final.",
+      "moves": [
+        {
+          "cut": "BOTTOM",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 0.5,
+          "dur": 0.6
+        },
+        {
+          "to": "STAND",
+          "at": 1.2,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            416,
+            1445
+          ],
+          "to": [
+            470,
+            1169
+          ],
+          "at": 0.8,
+          "dur": 1.0,
+          "bend": [
+            30,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "SUBÍ PAREJO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "ASÍ NO",
+      "head": [
+        "CODOS",
+        "ABAJO"
+      ],
+      "sub": "La barra se va",
+      "vo": "Así no. Si los codos bajan, la barra se separa del pecho y la espalda se vence hacia adelante.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "ELBOWS_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            780
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            572,
+            1379
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Barra pegada al pecho",
+        "Codos adelante",
+        "Pecho arriba",
+        "Subir empujando el piso"
+      ],
+      "vo": "Claves: barra al pecho, codos adelante, pecho arriba y subida pareja.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "HALF",
+              0.7
+            ],
+            [
+              "BOTTOM",
+              0.9
+            ],
+            [
+              "HALF",
+              0.6
+            ],
+            [
+              "STAND",
+              0.8
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.0,
+      "badge": "A ENTRENAR",
+      "head": [
+        "4 X 8–10"
+      ],
+      "sub": "Peso controlado",
+      "vo": "Cuatro series de ocho a diez con un peso que puedas controlar. Si la barra se separa, bajá el peso.",
+      "chips": [
+        {
+          "label": "1 · BAJÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · SUBÍ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "HALF",
+              0.7
+            ],
+            [
+              "BOTTOM",
+              0.9
+            ],
+            [
+              "HALF",
+              0.6
+            ],
+            [
+              "STAND",
+              0.8
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "BOTTOM",
+    "grip": 0,
+    "zoom": 1.18,
+    "dy": 120
+  },
+  "youtube": {
+    "titulo": "Sentadilla Frontal con Barra al Pecho | Gimnasio",
+    "tags": [
+      "barbell front chest squat",
+      "sentadilla frontal",
+      "front squat",
+      "barra al pecho",
+      "cuádriceps",
+      "piernas",
+      "barra olímpica",
+      "sentadilla",
+      "gimnasio",
+      "fuerza"
+    ],
+    "descripcion": "🔥 BARBELL FRONT CHEST SQUAT (sentadilla frontal con barra al pecho) — barra pegada, codos adelante y pecho arriba\n\n¿La barra se te escapa del pecho en la sentadilla frontal? Codos adelante y barra pegada: eso la sostiene. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Pies al ancho de los hombros, puntas apenas hacia afuera.\n2️⃣ Barra delante del pecho, manos al ancho de los hombros.\n3️⃣ Elegí un peso que puedas bajar hasta pasar la paralela sin que la barra se separe.\n\n📋 PASO A PASO\n1️⃣ Sostené la barra delante del pecho con los codos adelante.\n2️⃣ Bajá en sentadilla con el pecho arriba, sin separar la barra del cuerpo.\n3️⃣ Pasá la paralela y subí empujando el piso con los pies enteros.\n4️⃣ Mantené los codos adelante todo el recorrido.\n\n❌ ERRORES COMUNES\n• Codos abajo → codos adelante y barra pegada.\n• Barra separada del pecho → barra contra el cuerpo.\n• Vencer el pecho → pecho arriba y abdomen firme.\n\n💡 TIPS DEL PROFE\n• Barra pegada al pecho.\n• Codos adelante.\n• Pecho arriba.\n• Subir empujando el piso.\n\n🎯 QUÉ TRABAJA\nCuádriceps · Glúteos · Core\n\n⏱️ CUÁNTO\n4 series de 8–10 repeticiones con 2 minutos de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #SentadillaFrontal #FrontSquat #Cuadriceps #Piernas #BarraOlimpica #Entrenamiento"
+  }
+}

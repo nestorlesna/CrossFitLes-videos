@@ -1,0 +1,45 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Lateral lunge",
+      "text": "Zancada lateral con barra a la espalda. Aductores, glúteos y control de rodilla."
+    },
+    {
+      "id": "02",
+      "text": "Parate con los pies bien abiertos y la barra sobre la espalda alta, las manos firmes."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Da un paso lateral amplio y llevá el peso hacia ese lado."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Sentate hacia atrás sobre la pierna que flexiona, con el pecho arriba y el talón apoyado."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. La otra pierna queda estirada, con el pie apoyado y la rodilla alineada."
+    },
+    {
+      "id": "06",
+      "text": "Paso cuatro. Empujá con el talón y volvé al centro. Después bajá al otro lado."
+    },
+    {
+      "id": "07",
+      "text": "Claves: paso amplio, sentate sobre la pierna, pecho arriba y talón apoyado con rodilla alineada."
+    },
+    {
+      "id": "08",
+      "text": "Treinta segundos alternando lados con la barra. Movilidad y fuerza de cadera."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

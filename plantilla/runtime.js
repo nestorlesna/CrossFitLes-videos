@@ -109,6 +109,7 @@
   // kettlebell: { type: "kettlebell", off: [dx, dy] }  handle at the near hand (+off), bell hangs below; drawn under the near arm.
   // barbell: { type: "barbell", off: [dx, dy], r, torso: [fx, dy] }  plate (side view) on the near hand (+off), or with torso
   //          fixed to the trunk (fx forward, dy down the torso from the shoulder: bar on the back / front rack); near plate over the body.
+  // armblaster: { type: "armblaster", torso: [fx, dy] }  padded board over the chest strapped to the neck (fx forward, dy down from the shoulder).
   // wallball: { type: "wallball", off, wallX, target, r }  ball at the hands (+off) or free at (bx, by) when the pose has bf: 1;
   //           wall at x = wallX with the target band at y = target (rig px).
   // airbike: { type: "airbike", crank: [x, y], fan: [x, y], fanR, pivot: [x, y], seat: [x, y] }  frame + fan behind the athlete;
@@ -1200,6 +1201,43 @@
         spin.setAttribute("transform", `translate(${fl.x},${fl.y}) rotate(${f2(a * 2)})`);
       });
     }
+    if (pr.type === "handbike") {
+      // Handbike (ergómetro de brazos): base larga, asiento bajo con respaldo y volante adelante con consola.
+      // Las manivelas giran con las manos alrededor de crank [x, y]; las placas de pies quedan bajo cada tobillo.
+      const cr = P2(pr.crank || [215, -545]), sp = P2(pr.seat || [-150, -296]);
+      const g = el("g", {}, propBack);
+      el("rect", { x: -600, y: 14, width: 990, height: 26, rx: 12, fill: METAL_D }, g);
+      el("circle", { cx: -430, cy: -200, r: 168, fill: METAL }, g); // rueda trasera
+      el("circle", { cx: -430, cy: -200, r: 128, fill: METAL_D }, g);
+      el("circle", { cx: -430, cy: -200, r: 20, fill: ACCENT }, g);
+      tubeL(g, { x: -430, y: -200 }, { x: sp.x - 10, y: sp.y + 70 }, 28, METAL); // vaina al asiento
+      tubeL(g, { x: -430, y: -200 }, { x: cr.x - 30, y: cr.y + 90 }, 26, METAL); // tubo al eje
+      tubeL(g, { x: sp.x + 14, y: sp.y + 190 }, { x: sp.x + 14, y: sp.y + 14 }, 32, METAL_D); // caño del asiento
+      el("rect", { x: sp.x - 96, y: sp.y + 2, width: 186, height: 36, rx: 14, fill: PAD }, g); // asiento
+      el("rect", { x: sp.x - 108, y: sp.y - 214, width: 58, height: 232, rx: 22, fill: PAD, transform: `rotate(-12 ${sp.x - 70} ${sp.y + 14})` }, g); // respaldo
+      tubeL(g, { x: sp.x - 44, y: sp.y - 190 }, { x: sp.x - 8, y: sp.y - 6 }, 16, METAL_D); // varilla del respaldo
+      el("circle", { cx: sp.x + 46, cy: sp.y + 132, r: 13, fill: ACCENT }, g); // perilla del asiento
+      el("circle", { cx: cr.x, cy: cr.y, r: 122, fill: METAL }, g); // volante
+      el("circle", { cx: cr.x, cy: cr.y, r: 86, fill: METAL_D }, g);
+      tubeL(g, { x: cr.x, y: cr.y - 110 }, { x: cr.x - 10, y: cr.y - 330 }, 22, METAL_D); // parante de la consola
+      el("rect", { x: cr.x - 96, y: cr.y - 430, width: 170, height: 96, rx: 12, fill: METAL_D }, g);
+      el("rect", { x: cr.x - 84, y: cr.y - 418, width: 146, height: 58, rx: 8, fill: "#9FD8D2" }, g);
+      el("circle", { cx: cr.x + 96, cy: cr.y + 66, r: 13, fill: ACCENT }, g); // perilla de resistencia
+      const farC = tubeL(propBack, cr, cr, 12, METAL_D), nearC = tubeL(propMid, cr, cr, 14, METAL);
+      el("circle", { cx: cr.x, cy: cr.y, r: 24, fill: METAL_D }, propMid); // eje
+      const farGrip = el("rect", { x: -10, y: -30, width: 20, height: 60, rx: 9, fill: PAD }, propBack);
+      const nearGrip = el("rect", { x: -11, y: -32, width: 22, height: 64, rx: 10, fill: PAD }, propFront);
+      const plate = (parent) => el("rect", { x: -70, y: -8, width: 150, height: 18, rx: 8, fill: "#1A1A1A" }, parent);
+      const fP = plate(propBack), nP = plate(propBack);
+      propUpdates.push((n, f) => {
+        setL(nearC, cr, n.W); setL(farC, { x: cr.x + FAR.dx, y: cr.y + FAR.dy }, f.W);
+        const aN = (Math.atan2(n.W.y - cr.y, n.W.x - cr.x) * 180) / Math.PI + 90;
+        nearGrip.setAttribute("transform", `translate(${f2(n.W.x)},${f2(n.W.y)}) rotate(${f2(aN)})`);
+        farGrip.setAttribute("transform", `translate(${f2(f.W.x)},${f2(f.W.y)}) rotate(${f2(aN)})`);
+        nP.setAttribute("transform", `translate(${f2(n.A.x + 30)},${f2(n.A.y + 44)})`);
+        fP.setAttribute("transform", `translate(${f2(f.A.x + 30)},${f2(f.A.y + 44)})`);
+      });
+    }
     if (pr.type === "gripper") {
       // Máquina de agarre: pila atrás, columna y viga hasta el eje a la altura de la mano, con palanca corta y mango.
       // El mango gira con la muñeca (wr) y la pila sube con el apretón.
@@ -1332,8 +1370,25 @@
           const t = { x: n.S.x + Math.cos(b) * fx - Math.sin(b) * dy, y: n.S.y + Math.sin(b) * fx + Math.cos(b) * dy };
           c = pr.blend ? lerp(c, t, st.bf || 0) : t; // blend: bf 1 = en el rack (tronco), bf 0 = en las manos (thruster)
         }
-        farP.setAttribute("transform", `translate(${f2(c.x + FAR.dx * 1.6)},${f2(c.y + FAR.dy * 1.6)})`);
+        const cf = pr.far && f ? f.W : c; // far: each plate follows its own hand (curl alternado)
+        farP.setAttribute("transform", `translate(${f2(cf.x + FAR.dx * 1.6)},${f2(cf.y + FAR.dy * 1.6)})`);
         nearP.setAttribute("transform", `translate(${f2(c.x)},${f2(c.y)})`);
+      });
+    }
+    if (pr.type === "armblaster") {
+      // Apoyabrazos (vista de perfil): tabla corta que sale del pecho con el codo apoyado arriba; correa al cuello.
+      const [fx, dy] = pr.torso || [55, 148], W = pr.w || 150;
+      const strap = el("line", { stroke: "#2A2A2E", "stroke-width": 18, "stroke-linecap": "round" }, propMid);
+      const board = el("g", {}, propMid);
+      el("rect", { x: -W / 2, y: -20, width: W, height: 40, rx: 14, fill: "#2A2A2E" }, board);
+      el("rect", { x: -W / 2 + 10, y: -14, width: W - 20, height: 12, rx: 6, fill: "#4A4A4A" }, board);
+      el("rect", { x: -W / 2 + 10, y: 0, width: W - 20, height: 12, rx: 6, fill: "#3A3A3A" }, board);
+      propUpdates.push((n, f, st) => {
+        const b = rad(st.b), cx = Math.cos(b), sy = Math.sin(b);
+        const c = { x: n.S.x + cx * fx - sy * dy, y: n.S.y + sy * fx + cx * dy };
+        board.setAttribute("transform", `translate(${f2(c.x)},${f2(c.y)}) rotate(${f2(st.b)})`);
+        strap.setAttribute("x1", f2(c.x)); strap.setAttribute("y1", f2(c.y));
+        strap.setAttribute("x2", f2(n.N.x)); strap.setAttribute("y2", f2(n.N.y));
       });
     }
     if (pr.type === "airbike") {

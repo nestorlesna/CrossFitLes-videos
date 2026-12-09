@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Hack Squat",
+      "text": "Sentadilla con barra detrás del cuerpo: la barra detrás de las piernas y las manos detrás de la cadera. Tronco derecho."
+    },
+    {
+      "id": "02",
+      "text": "Agachate, agarrá la barra detrás de las piernas con las manos detrás de la cadera y subí con la barra pegada."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Bajá en sentadilla con el tronco lo más derecho posible, sin que la barra se separe de las piernas."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Empujá el piso y subí con la barra pegada a las piernas. No adelantes el pecho ni la barra."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si adelantás el pecho y la barra se separa de las piernas, la espalda carga con todo el peso."
+    },
+    {
+      "id": "06",
+      "text": "Claves: barra pegada a las piernas, tronco derecho, pies enteros y subida pareja."
+    },
+    {
+      "id": "07",
+      "text": "Cuatro series de ocho a diez con un peso controlado. Si el tronco se vence, bajá el peso."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

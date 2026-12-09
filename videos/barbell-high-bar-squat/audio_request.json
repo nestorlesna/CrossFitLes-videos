@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell High Bar Squat",
+      "text": "Sentadilla con barra alta: la barra en los trapecios y el tronco bien derecho. Más cuádriceps y menos espalda."
+    },
+    {
+      "id": "02",
+      "text": "Apoyá la barra arriba, sobre los trapecios, con las manos firmes y los codos abajo. El pecho queda arriba."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Bajá en sentadilla con el tronco lo más derecho posible hasta que los muslos pasen la paralela."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Subí empujando el piso, con las rodillas hacia afuera y el pecho arriba. Extendé del todo."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si el pecho se vence y la barra se va adelante, la espalda baja carga de más. Tronco derecho."
+    },
+    {
+      "id": "06",
+      "text": "Claves: barra alta, tronco derecho, rodillas afuera y subida pareja."
+    },
+    {
+      "id": "07",
+      "text": "Cuatro series de ocho a diez con un peso que puedas controlar hasta la paralela. Técnica primero."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

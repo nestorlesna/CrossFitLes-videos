@@ -1,0 +1,427 @@
+{
+  "slug": "barbell-biceps-curl-with-arm-blaster",
+  "name": "Barbell Biceps Curl (With Arm Blaster)",
+  "maquina": true,
+  "category": "GIMNASIO · BRAZOS",
+  "tags": [
+    "Bíceps",
+    "Antebrazos"
+  ],
+  "descripcion": "De pie, con el apoyabrazos colgado del cuello y la barra en agarre supino, apoyá los codos en la tabla. Con los brazos superiores fijos, subí la barra hasta los hombros contrayendo el bíceps, apretá arriba y bajá lento. El soporte saca el balanceo y deja trabajar solo al bíceps.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1507.5,
+    "scale": 0.72
+  },
+  "shadow": false,
+  "initialPose": "DOWN",
+  "props": [
+    {
+      "type": "armblaster",
+      "torso": [
+        55,
+        148
+      ]
+    },
+    {
+      "type": "barbell",
+      "r": 84
+    }
+  ],
+  "poses": {
+    "DOWN": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 22,
+      "fa": -22,
+      "ua2": 24,
+      "fa2": -22
+    },
+    "MID": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 22,
+      "fa": 62,
+      "ua2": 24,
+      "fa2": 60
+    },
+    "CURL": {
+      "s": 0,
+      "t": 0,
+      "b": 1,
+      "hd": 1,
+      "g": 0,
+      "ua": 22,
+      "fa": 156,
+      "ua2": 24,
+      "fa2": 154
+    },
+    "ELBOW_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 0,
+      "fa": 168,
+      "ua2": 4,
+      "fa2": 164
+    },
+    "SWING_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": -18,
+      "hd": -12,
+      "g": 0,
+      "ua": 22,
+      "fa": 120,
+      "ua2": 24,
+      "fa2": 118
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.6,
+      "badge": "GIMNASIO · BRAZOS",
+      "head": [
+        "CURL CON",
+        "APOYABRAZOS"
+      ],
+      "sub": "Codos fijos en la tabla",
+      "vo": "Curl con soporte de brazos: los codos quedan fijos sobre la tabla y el bíceps hace todo el trabajo.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MID",
+              0.9
+            ],
+            [
+              "CURL",
+              1.2
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 5.0,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "CODO EN",
+        "LA TABLA"
+      ],
+      "sub": "Brazos estirados",
+      "vo": "Colgá el soporte de brazos del cuello y apoyá los codos en la tabla. La barra queda abajo, con los brazos estirados.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            516,
+            1082
+          ],
+          "r": 46,
+          "at": 0.8
+        },
+        {
+          "type": "ring",
+          "pos": [
+            516,
+            1198
+          ],
+          "r": 40,
+          "at": 2.0
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1150
+          ],
+          "text": "CODO EN LA TABLA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "SUBÍ",
+        "LA BARRA"
+      ],
+      "sub": "Sin despegar el codo",
+      "vo": "Paso uno. Subí la barra curvando los codos, sin despegarlos de la tabla. El tronco queda quieto.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.5,
+          "dur": 0.6
+        },
+        {
+          "to": "CURL",
+          "at": 1.1,
+          "dur": 0.7
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            520,
+            1169
+          ],
+          "to": [
+            535,
+            989
+          ],
+          "at": 0.8,
+          "dur": 1.0,
+          "bend": [
+            40,
+            -20
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1180
+          ],
+          "text": "CODO FIJO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "BAJÁ",
+        "LENTO"
+      ],
+      "sub": "Apretá arriba",
+      "vo": "Paso dos. Apretá arriba un segundo y bajá lento hasta estirar el brazo. El codo no se mueve.",
+      "moves": [
+        {
+          "cut": "CURL",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.5,
+          "dur": 0.8
+        },
+        {
+          "to": "DOWN",
+          "at": 1.4,
+          "dur": 0.9
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            538,
+            978
+          ],
+          "to": [
+            520,
+            1169
+          ],
+          "at": 0.8,
+          "dur": 1.1,
+          "bend": [
+            -40,
+            20
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1180
+          ],
+          "text": "BAJADA LENTA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "ASÍ NO",
+      "head": [
+        "CODOS",
+        "SUELTOS"
+      ],
+      "sub": "Pegados a la tabla",
+      "vo": "Así no. Si separás los codos de la tabla y bajás los hombros, entra el impulso y el bíceps pierde tensión.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "ELBOW_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            780
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            470,
+            1091
+          ],
+          "r": 46,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Codos pegados a la tabla",
+        "Hombros abajo y quietos",
+        "Subida sin impulso",
+        "Bajada lenta y completa"
+      ],
+      "vo": "Claves: codos pegados a la tabla, hombros abajo, subida controlada y bajada lenta.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MID",
+              0.9
+            ],
+            [
+              "CURL",
+              1.2
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.0,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 10–12"
+      ],
+      "sub": "Contracción máxima",
+      "vo": "Tres series de diez a doce, con un minuto de pausa. El soporte deja el bíceps solo.",
+      "chips": [
+        {
+          "label": "1 · SUBÍ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MID",
+              0.9
+            ],
+            [
+              "CURL",
+              1.2
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "CURL",
+    "grip": 0,
+    "zoom": 1.12,
+    "dy": 150
+  },
+  "youtube": {
+    "titulo": "Curl de Bíceps con Apoyabrazos | Gimnasio",
+    "tags": [
+      "barbell biceps curl with arm blaster",
+      "curl con apoyabrazos",
+      "arm blaster",
+      "curl de bíceps",
+      "bíceps",
+      "brazos",
+      "barra olímpica",
+      "gimnasio",
+      "musculación",
+      "aislamiento de bíceps"
+    ],
+    "descripcion": "🔥 BARBELL BICEPS CURL (WITH ARM BLASTER) (curl de bíceps con apoyabrazos) — codos fijos en la tabla y cero balanceo\n\n¿El curl te mueve todo el cuerpo? El apoyabrazos deja los codos fijos y aísla el bíceps de verdad. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Colgá el apoyabrazos del cuello y ajustalo a la altura del pecho.\n2️⃣ Barra en agarre supino, manos al ancho de los hombros.\n3️⃣ Apoyá los codos en la tabla con la barra abajo, brazos estirados.\n\n📋 PASO A PASO\n1️⃣ De pie, con los codos apoyados en la tabla y la barra abajo.\n2️⃣ Subí la barra curvando los codos, sin despegarlos de la tabla.\n3️⃣ Apretá arriba un segundo y bajá lento hasta estirar el brazo.\n4️⃣ El tronco y los hombros quedan quietos todo el movimiento.\n\n❌ ERRORES COMUNES\n• Separar los codos de la tabla → codos pegados al soporte.\n• Bajar los hombros y encogerse → hombros abajo y quietos.\n• Impulsar con la espalda → subida controlada, sin balanceo.\n\n💡 TIPS DEL PROFE\n• Codos pegados a la tabla.\n• Hombros abajo y quietos.\n• Apretá arriba un segundo.\n• Bajá lento y completo.\n\n🎯 QUÉ TRABAJA\nBíceps · Antebrazos\n\n⏱️ CUÁNTO\n3 series de 10–12 repeticiones, con 1 minuto de pausa. Nivel: principiante–intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Biceps #CurlConBarra #Brazos #Apoyabrazos #Musculacion #Gym"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Full Zercher Squat",
+      "text": "Sentadilla Zercher: la barra en el pliegue de los codos, los brazos cruzados y el pecho bien arriba."
+    },
+    {
+      "id": "02",
+      "text": "Apoyá la barra en el pliegue de los codos y cruzá los brazos. El pecho sale adelante y la espalda queda firme."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Bajá en sentadilla manteniendo la barra pegada al cuerpo y el pecho arriba hasta pasar la paralela."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Empujá el piso con los pies y subí manteniendo los codos altos y la barra contra el cuerpo."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si se te levantan los talones, el peso se va a las puntas y las rodillas sufren. Pies enteros."
+    },
+    {
+      "id": "06",
+      "text": "Claves: barra pegada, codos altos, pies enteros y subida pareja."
+    },
+    {
+      "id": "07",
+      "text": "Cuatro series de ocho a diez con un peso que puedas controlar. Empezá liviano: la barra castiga el tronco."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

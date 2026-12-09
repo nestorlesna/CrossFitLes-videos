@@ -1,0 +1,420 @@
+{
+  "slug": "barbell-curl",
+  "name": "Barbell Curl",
+  "maquina": true,
+  "category": "GIMNASIO · BRAZOS",
+  "tags": [
+    "Bíceps",
+    "Antebrazos"
+  ],
+  "descripcion": "De pie, con la barra en agarre supino y los pies al ancho de la cadera, subí la barra doblando los codos. El codo queda quieto al costado, el torso firme y la barra sube hasta la altura del hombro. Apretá arriba, bajá lento y controlá todo el recorrido.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1507.5,
+    "scale": 0.72
+  },
+  "shadow": false,
+  "initialPose": "DOWN",
+  "props": [
+    {
+      "type": "barbell",
+      "r": 84
+    }
+  ],
+  "poses": {
+    "DOWN": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 2,
+      "fa": 0,
+      "ua2": 2,
+      "fa2": 0
+    },
+    "MID": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 2,
+      "fa": 70,
+      "ua2": 2,
+      "fa2": 68
+    },
+    "CURL": {
+      "s": 0,
+      "t": 0,
+      "b": 1,
+      "hd": 1,
+      "g": 0,
+      "ua": 2,
+      "fa": 172,
+      "ua2": 2,
+      "fa2": 170
+    },
+    "SWING_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": -20,
+      "hd": -14,
+      "g": 0,
+      "ua": 2,
+      "fa": 58,
+      "ua2": 2,
+      "fa2": 56
+    },
+    "ELBOW_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 44,
+      "fa": 118,
+      "ua2": 46,
+      "fa2": 116
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.2,
+      "badge": "GIMNASIO · BRAZOS",
+      "head": [
+        "CURL CON",
+        "BARRA"
+      ],
+      "sub": "Los dos brazos juntos",
+      "vo": "Curl de bíceps con barra: subí los dos brazos juntos, con el codo quieto al costado y el tronco firme.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MID",
+              1.0
+            ],
+            [
+              "CURL",
+              1.3
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 5.0,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "ABAJO"
+      ],
+      "sub": "Codo pegado",
+      "vo": "De pie, con la barra en agarre supino y los brazos extendidos. El codo queda pegado al costado, sin moverse.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            474,
+            1091
+          ],
+          "r": 44,
+          "at": 0.8
+        },
+        {
+          "type": "ring",
+          "pos": [
+            478,
+            1206
+          ],
+          "r": 40,
+          "at": 2.0
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "CODO QUIETO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "SUBÍ LA",
+        "BARRA"
+      ],
+      "sub": "Sin mover el codo",
+      "vo": "Paso uno. Subí la barra doblando los codos, sin mover los hombros ni el tronco. La muñeca queda firme.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.5,
+          "dur": 0.6
+        },
+        {
+          "to": "CURL",
+          "at": 1.1,
+          "dur": 0.7
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            478,
+            1206
+          ],
+          "to": [
+            584,
+            1127
+          ],
+          "at": 0.8,
+          "dur": 1.0,
+          "bend": [
+            40,
+            -20
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "SUBÍ PAREJO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "BAJÁ",
+        "LENTO"
+      ],
+      "sub": "Apretá arriba",
+      "vo": "Paso dos. Apretá arriba un segundo y bajá lento hasta estirar los brazos. El codo no se mueve.",
+      "moves": [
+        {
+          "cut": "CURL",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.5,
+          "dur": 0.7
+        },
+        {
+          "to": "DOWN",
+          "at": 1.3,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            584,
+            1127
+          ],
+          "to": [
+            478,
+            1206
+          ],
+          "at": 0.8,
+          "dur": 1.0,
+          "bend": [
+            -40,
+            20
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "BAJÁ LENTO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "ASÍ NO",
+      "head": [
+        "BALANCEAR",
+        "EL TRONCO"
+      ],
+      "sub": "El impulso hace el trabajo",
+      "vo": "Así no. Si te tirás atrás para subir la barra, el impulso hace el trabajo y el bíceps casi no participa.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "SWING_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            780
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            401,
+            980
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Codo quieto al costado",
+        "Subida sin balanceo",
+        "Apretá arriba un segundo",
+        "Bajada lenta y completa"
+      ],
+      "vo": "Claves: codo quieto, subida sin balanceo, apretá arriba y bajada lenta.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MID",
+              1.0
+            ],
+            [
+              "CURL",
+              1.3
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.0,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 8–12"
+      ],
+      "sub": "Rango completo",
+      "vo": "Tres series de ocho a doce, con un minuto de pausa. El último par de reps tiene que costar.",
+      "chips": [
+        {
+          "label": "1 · SUBÍ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MID",
+              1.0
+            ],
+            [
+              "CURL",
+              1.3
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "CURL",
+    "grip": 0,
+    "zoom": 1.12,
+    "dy": 160
+  },
+  "youtube": {
+    "titulo": "Curl de Bíceps con Barra | Gimnasio",
+    "tags": [
+      "barbell curl",
+      "curl con barra",
+      "curl de bíceps",
+      "bíceps",
+      "brazos",
+      "barra recta",
+      "curl de pie",
+      "gimnasio",
+      "musculación",
+      "bíceps y antebrazos"
+    ],
+    "descripcion": "🔥 BARBELL CURL (curl de bíceps con barra) — codos fijos, rango completo y bajada controlada\n\n¿Subís la barra y el cuerpo se balancea? El codo quieto y la bajada lenta son la mitad del resultado. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Pies al ancho de la cadera y rodillas apenas flexionadas.\n2️⃣ Barra en agarre supino, manos al ancho de los hombros.\n3️⃣ Elegí un peso que puedas subir 8–12 veces sin balancear el tronco.\n\n📋 PASO A PASO\n1️⃣ De pie, con la barra abajo y los brazos extendidos.\n2️⃣ Subí la barra doblando los codos, sin mover los hombros ni el tronco.\n3️⃣ Apretá arriba un segundo y bajá lento hasta estirar los brazos.\n4️⃣ Repetí sin soltar la tensión en la bajada.\n\n❌ ERRORES COMUNES\n• Balancear el tronco → codo quieto y subida sin impulso.\n• Abrir los codos hacia adelante → codos al costado.\n• Soltar la bajada → bajá lento y controlá la barra.\n\n💡 TIPS DEL PROFE\n• Codo quieto al costado.\n• Subida sin balanceo.\n• Apretá arriba un segundo.\n• Bajada lenta y completa.\n\n🎯 QUÉ TRABAJA\nBíceps · Antebrazos\n\n⏱️ CUÁNTO\n3 series de 8–12 repeticiones, con 1 minuto de pausa. Nivel: principiante–intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Biceps #CurlConBarra #Brazos #Musculacion #Entrenamiento #Gym"
+  }
+}

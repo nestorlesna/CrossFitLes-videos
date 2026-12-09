@@ -1,0 +1,400 @@
+{
+  "slug": "barbell-drag-curl",
+  "name": "Barbell Drag Curl",
+  "maquina": true,
+  "category": "GIMNASIO · BRAZOS",
+  "tags": [
+    "Bíceps",
+    "Antebrazos"
+  ],
+  "descripcion": "Con la barra abajo y los brazos extendidos, arrastrá la barra pegada al cuerpo mientras los codos suben y van atrás. La barra no se separa del torso: sube rozando el abdomen hasta el pecho. Apretá arriba y bajá lento por el mismo camino.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1507.5,
+    "scale": 0.72
+  },
+  "shadow": false,
+  "initialPose": "DOWN",
+  "props": [
+    {
+      "type": "barbell",
+      "r": 84
+    }
+  ],
+  "poses": {
+    "DOWN": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 4,
+      "fa": 0,
+      "ua2": 4,
+      "fa2": 0
+    },
+    "MID": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": -16,
+      "fa": 66,
+      "ua2": -14,
+      "fa2": 64
+    },
+    "TOP": {
+      "s": 0,
+      "t": 0,
+      "b": 1,
+      "hd": 1,
+      "g": 0,
+      "ua": -34,
+      "fa": 150,
+      "ua2": -32,
+      "fa2": 148
+    },
+    "ELBOW_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 34,
+      "fa": 128,
+      "ua2": 36,
+      "fa2": 126
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.2,
+      "badge": "GIMNASIO · BRAZOS",
+      "head": [
+        "DRAG",
+        "CURL"
+      ],
+      "sub": "La barra pegada al cuerpo",
+      "vo": "Curl de arrastre: la barra sube pegada al tronco y los codos van atrás. El peso no se separa del cuerpo.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MID",
+              1.0
+            ],
+            [
+              "TOP",
+              1.3
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 5.0,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "ABAJO"
+      ],
+      "sub": "Brazos estirados",
+      "vo": "De pie, con la barra a la altura de los muslos y los brazos extendidos. El peso queda cerca del cuerpo.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            479,
+            1091
+          ],
+          "r": 44,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "PEGADA AL CUERPO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "SUBÍ",
+        "ARRASTRANDO"
+      ],
+      "sub": "Codos van atrás",
+      "vo": "Paso uno. Arrastrá la barra pegada al cuerpo mientras los codos suben y van hacia atrás. No separes el peso del tronco.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.5,
+          "dur": 0.7
+        },
+        {
+          "to": "TOP",
+          "at": 1.2,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            487,
+            1206
+          ],
+          "to": [
+            508,
+            1020
+          ],
+          "at": 0.8,
+          "dur": 1.2,
+          "bend": [
+            40,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "CODO ATRÁS",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "BAJÁ POR",
+        "EL MISMO CAMINO"
+      ],
+      "sub": "Apretá arriba",
+      "vo": "Paso dos. Apretá arriba un segundo y bajá la barra rozando el cuerpo hasta estirar los brazos.",
+      "moves": [
+        {
+          "cut": "TOP",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.5,
+          "dur": 0.7
+        },
+        {
+          "to": "DOWN",
+          "at": 1.3,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            508,
+            1020
+          ],
+          "to": [
+            487,
+            1206
+          ],
+          "at": 0.8,
+          "dur": 1.1,
+          "bend": [
+            -40,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "ROZANDO EL TRONCO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "ASÍ NO",
+      "head": [
+        "CODO",
+        "ADELANTE"
+      ],
+      "sub": "La barra se aleja",
+      "vo": "Así no. Si el codo va adelante y la barra se separa del cuerpo, el movimiento se convierte en un curl común.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "ELBOW_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            780
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            539,
+            1070
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Barra pegada al tronco",
+        "Codos viajan hacia atrás",
+        "Sin balanceo del tronco",
+        "Bajada lenta y controlada"
+      ],
+      "vo": "Claves: barra pegada, codos atrás, tronco quieto y bajada lenta.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MID",
+              1.0
+            ],
+            [
+              "TOP",
+              1.3
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.0,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 10–12"
+      ],
+      "sub": "Tensión constante",
+      "vo": "Tres series de diez a doce, con un minuto de pausa. Bajá el peso si la barra se separa del cuerpo.",
+      "chips": [
+        {
+          "label": "1 · ARRASTRÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MID",
+              1.0
+            ],
+            [
+              "TOP",
+              1.3
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "TOP",
+    "grip": 0,
+    "zoom": 1.12,
+    "dy": 170
+  },
+  "youtube": {
+    "titulo": "Drag Curl con Barra | Gimnasio",
+    "tags": [
+      "barbell drag curl",
+      "drag curl",
+      "curl con barra",
+      "curl de bíceps",
+      "bíceps",
+      "brazos",
+      "barra recta",
+      "gimnasio",
+      "musculación",
+      "aislamiento de bíceps"
+    ],
+    "descripcion": "🔥 BARBELL DRAG CURL (drag curl con barra) — barra pegada al cuerpo y codos hacia atrás\n\n¿El curl de siempre ya no te da nada? El drag curl cambia el ángulo: la barra sube rozando el tronco y los codos van atrás. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Pies al ancho de la cadera y rodillas apenas flexionadas.\n2️⃣ Barra en agarre supino, manos al ancho de los hombros.\n3️⃣ Usá menos peso que en el curl común: acá manda la tensión, no la carga.\n\n📋 PASO A PASO\n1️⃣ De pie, con la barra a la altura de los muslos y los brazos extendidos.\n2️⃣ Arrastrá la barra pegada al cuerpo mientras los codos suben y van hacia atrás.\n3️⃣ Apretá arriba y bajá la barra rozando el tronco hasta estirar los brazos.\n4️⃣ Mantené la barra siempre en contacto con el cuerpo.\n\n❌ ERRORES COMUNES\n• Codo adelante → el codo viaja hacia atrás.\n• Separar la barra del tronco → barra pegada de principio a fin.\n• Balancear el tronco → tronco quieto y sin impulso.\n\n💡 TIPS DEL PROFE\n• Barra pegada al tronco.\n• Codos viajan hacia atrás.\n• Sin balanceo del tronco.\n• Bajada lenta y controlada.\n\n🎯 QUÉ TRABAJA\nBíceps · Antebrazos\n\n⏱️ CUÁNTO\n3 series de 10–12 repeticiones, con 1 minuto de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #DragCurl #Biceps #CurlConBarra #Brazos #Musculacion #Entrenamiento"
+  }
+}

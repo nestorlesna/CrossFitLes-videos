@@ -1,0 +1,73 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Hands Bike",
+      "text": "El ergómetro de brazos. Cardio de tren superior sin impacto, sentado y pedaleando con las manos."
+    },
+    {
+      "id": "02",
+      "text": "También le dicen bici de brazos. Trabaja pecho, hombros y tríceps, y suma el sistema cardiovascular."
+    },
+    {
+      "id": "03",
+      "text": "Ajustá el asiento a una altura cómoda: sentado, las asas quedan a la altura del pecho."
+    },
+    {
+      "id": "04",
+      "text": "Con las asas al frente, los codos quedan a unos noventa grados y los pies apoyados en los pedales."
+    },
+    {
+      "id": "05",
+      "text": "Espalda recta y apoyada en el respaldo, mirada al frente y las manos firmes en las asas."
+    },
+    {
+      "id": "06",
+      "text": "Paso uno. Pedaleá con las manos en círculo: empujá y tirá de las asas sin soltarlas."
+    },
+    {
+      "id": "07",
+      "text": "Paso dos. Buscá un ritmo parejo que puedas sostener varios minutos, sin apurarte."
+    },
+    {
+      "id": "08",
+      "text": "Paso tres. Controlá la vuelta: el movimiento es redondo y controlado, no a los tirones."
+    },
+    {
+      "id": "09",
+      "text": "Respirá parejo. A ritmo moderado tenés que poder decir una frase corta sin ahogarte."
+    },
+    {
+      "id": "10",
+      "text": "Error: encorvarte sobre las asas. La espalda va recta y apoyada en el respaldo."
+    },
+    {
+      "id": "11",
+      "text": "Error: pedalear con los pies en el aire, sin apoyarlos. Los pies quedan apoyados en los pedales."
+    },
+    {
+      "id": "12",
+      "text": "Error: mover las asas apenas un centímetro. El círculo es completo, con recorrido amplio."
+    },
+    {
+      "id": "13",
+      "text": "Tips de profe: espalda recta y apoyada, codos a noventa grados, empujá y tirá, y un ritmo que puedas sostener."
+    },
+    {
+      "id": "14",
+      "text": "Claves: asiento cómodo, pies apoyados en los pedales, círculo completo y mirada al frente."
+    },
+    {
+      "id": "15",
+      "text": "De diez a veinte minutos. Por ejemplo: tres minutos suave, nueve a ritmo y tres suave."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

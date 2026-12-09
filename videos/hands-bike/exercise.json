@@ -1,0 +1,1061 @@
+{
+  "slug": "hands-bike",
+  "name": "Hands Bike",
+  "maquina": true,
+  "category": "GIMNASIO · CARDIO",
+  "tags": [
+    "Cardio",
+    "Pecho",
+    "Brazos"
+  ],
+  "descripcion": "Ergómetro de brazos: sentado con la espalda recta, las manos en las asas y los pies apoyados, pedaleás con los brazos empujando y tirando en círculo, con un ritmo controlado.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 560,
+    "y": 1504.8,
+    "scale": 0.8
+  },
+  "shadow": false,
+  "initialPose": "P0",
+  "props": [
+    {
+      "type": "handbike",
+      "crank": [
+        215,
+        -545
+      ],
+      "seat": [
+        -150,
+        -296
+      ]
+    }
+  ],
+  "poses": {
+    "P0": {
+      "hip": [
+        -150,
+        -330
+      ],
+      "ankle": [
+        212,
+        -70
+      ],
+      "ankle2": [
+        182,
+        -86
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 26,
+      "hd": 2,
+      "g": 1,
+      "g2": 1,
+      "ed": 1,
+      "ed2": 1,
+      "hx": 293.0,
+      "hy": -545.0,
+      "hx2": 137.0,
+      "hy2": -545.0
+    },
+    "P1": {
+      "hip": [
+        -150,
+        -330
+      ],
+      "ankle": [
+        212,
+        -70
+      ],
+      "ankle2": [
+        182,
+        -86
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 26,
+      "hd": 2,
+      "g": 1,
+      "g2": 1,
+      "ed": 1,
+      "ed2": 1,
+      "hx": 254.0,
+      "hy": -477.5,
+      "hx2": 176.0,
+      "hy2": -612.5
+    },
+    "P2": {
+      "hip": [
+        -150,
+        -330
+      ],
+      "ankle": [
+        212,
+        -70
+      ],
+      "ankle2": [
+        182,
+        -86
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 26,
+      "hd": 2,
+      "g": 1,
+      "g2": 1,
+      "ed": 1,
+      "ed2": 1,
+      "hx": 176.0,
+      "hy": -477.5,
+      "hx2": 254.0,
+      "hy2": -612.5
+    },
+    "P3": {
+      "hip": [
+        -150,
+        -330
+      ],
+      "ankle": [
+        212,
+        -70
+      ],
+      "ankle2": [
+        182,
+        -86
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 26,
+      "hd": 2,
+      "g": 1,
+      "g2": 1,
+      "ed": 1,
+      "ed2": 1,
+      "hx": 137.0,
+      "hy": -545.0,
+      "hx2": 293.0,
+      "hy2": -545.0
+    },
+    "P4": {
+      "hip": [
+        -150,
+        -330
+      ],
+      "ankle": [
+        212,
+        -70
+      ],
+      "ankle2": [
+        182,
+        -86
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 26,
+      "hd": 2,
+      "g": 1,
+      "g2": 1,
+      "ed": 1,
+      "ed2": 1,
+      "hx": 176.0,
+      "hy": -612.5,
+      "hx2": 254.0,
+      "hy2": -477.5
+    },
+    "P5": {
+      "hip": [
+        -150,
+        -330
+      ],
+      "ankle": [
+        212,
+        -70
+      ],
+      "ankle2": [
+        182,
+        -86
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 26,
+      "hd": 2,
+      "g": 1,
+      "g2": 1,
+      "ed": 1,
+      "ed2": 1,
+      "hx": 254.0,
+      "hy": -612.5,
+      "hx2": 176.0,
+      "hy2": -477.5
+    },
+    "HUNCH_BAD": {
+      "hip": [
+        -150,
+        -330
+      ],
+      "ankle": [
+        212,
+        -70
+      ],
+      "ankle2": [
+        182,
+        -86
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 48,
+      "hd": 26,
+      "g": 1,
+      "g2": 1,
+      "ed": 1,
+      "ed2": 1,
+      "hx": 293.0,
+      "hy": -545.0,
+      "hx2": 137.0,
+      "hy2": -545.0,
+      "cv": 30
+    },
+    "FEET_BAD": {
+      "hip": [
+        -150,
+        -330
+      ],
+      "ankle": [
+        235,
+        -215
+      ],
+      "ankle2": [
+        205,
+        -200
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 26,
+      "hd": 2,
+      "g": 1,
+      "g2": 1,
+      "ed": 1,
+      "ed2": 1,
+      "hx": 293.0,
+      "hy": -545.0,
+      "hx2": 137.0,
+      "hy2": -545.0
+    },
+    "RANGE_BAD": {
+      "hip": [
+        -150,
+        -330
+      ],
+      "ankle": [
+        212,
+        -70
+      ],
+      "ankle2": [
+        182,
+        -86
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 26,
+      "hd": 2,
+      "g": 1,
+      "g2": 1,
+      "ed": 1,
+      "ed2": 1,
+      "hx": 231,
+      "hy": -545,
+      "hx2": 199,
+      "hy2": -545
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.6,
+      "badge": "GIMNASIO · CARDIO",
+      "head": [
+        "HANDS",
+        "BIKE"
+      ],
+      "sub": "Ergómetro de brazos",
+      "vo": "Hands Bike: el ergómetro de brazos. Cardio de tren superior sin impacto, sentado y pedaleando con las manos.",
+      "moves": [
+        {
+          "cut": "P0",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "P0",
+              0.2
+            ],
+            [
+              "P1",
+              0.2
+            ],
+            [
+              "P2",
+              0.2
+            ],
+            [
+              "P3",
+              0.2
+            ],
+            [
+              "P4",
+              0.2
+            ],
+            [
+              "P5",
+              0.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end",
+          "ease": "none"
+        }
+      ]
+    },
+    {
+      "min": 7.0,
+      "badge": "LA MÁQUINA",
+      "head": [
+        "EL",
+        "ERGÓMETRO"
+      ],
+      "sub": "También: bici de brazos",
+      "vo": "También le dicen bici de brazos. Trabaja pecho, hombros y tríceps, y suma el sistema cardiovascular.",
+      "moves": [
+        {
+          "cut": "P0",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            732,
+            1069
+          ],
+          "r": 110,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            130,
+            860
+          ],
+          "text": "VOLANTE",
+          "anchor": "start",
+          "at": 0.8
+        },
+        {
+          "type": "ring",
+          "pos": [
+            724,
+            765
+          ],
+          "r": 70,
+          "at": 1.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            1000,
+            860
+          ],
+          "text": "CONSOLA",
+          "anchor": "end",
+          "at": 1.8
+        },
+        {
+          "type": "ring",
+          "pos": [
+            472,
+            1284
+          ],
+          "r": 44,
+          "at": 2.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            130,
+            1140
+          ],
+          "text": "ASIENTO",
+          "anchor": "start",
+          "at": 2.8
+        }
+      ]
+    },
+    {
+      "min": 7.0,
+      "badge": "AJUSTE 1",
+      "head": [
+        "EL",
+        "ASIENTO"
+      ],
+      "sub": "A una altura cómoda",
+      "vo": "Ajustá el asiento a una altura cómoda: sentado, las asas quedan a la altura del pecho.",
+      "moves": [
+        {
+          "cut": "P0",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            472,
+            1284
+          ],
+          "r": 44,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            130,
+            860
+          ],
+          "text": "ALTURA CÓMODA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 7.0,
+      "badge": "AJUSTE 2",
+      "head": [
+        "LAS",
+        "ASAS"
+      ],
+      "sub": "Codos a 90 grados",
+      "vo": "Con las asas al frente, los codos quedan a unos noventa grados y los pies apoyados en los pedales.",
+      "moves": [
+        {
+          "cut": "P0",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            794,
+            1069
+          ],
+          "r": 44,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            1000,
+            860
+          ],
+          "text": "CODOS A 90°",
+          "anchor": "end",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 6.5,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "ESPALDA",
+        "RECTA"
+      ],
+      "sub": "Apoyada en el respaldo",
+      "vo": "Espalda recta y apoyada en el respaldo, mirada al frente y las manos firmes en las asas.",
+      "moves": [
+        {
+          "cut": "P0",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            538,
+            1039
+          ],
+          "r": 56,
+          "at": 1.0
+        },
+        {
+          "type": "label",
+          "pos": [
+            130,
+            860
+          ],
+          "text": "ESPALDA APOYADA",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 6.5,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "EMPUJÁ",
+        "Y TIRÁ"
+      ],
+      "sub": "Círculo completo",
+      "vo": "Paso uno. Pedaleá con las manos en círculo: empujá y tirá de las asas sin soltarlas.",
+      "moves": [
+        {
+          "cut": "P0",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "P0",
+              0.2
+            ],
+            [
+              "P1",
+              0.2
+            ],
+            [
+              "P2",
+              0.2
+            ],
+            [
+              "P3",
+              0.2
+            ],
+            [
+              "P4",
+              0.2
+            ],
+            [
+              "P5",
+              0.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end",
+          "ease": "none"
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            1000,
+            860
+          ],
+          "text": "CÍRCULO COMPLETO",
+          "anchor": "end",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 6.5,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "RITMO",
+        "PAREJO"
+      ],
+      "sub": "Que puedas sostenerlo",
+      "vo": "Paso dos. Buscá un ritmo parejo que puedas sostener varios minutos, sin apurarte.",
+      "moves": [
+        {
+          "cut": "P0",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "P0",
+              0.2
+            ],
+            [
+              "P1",
+              0.2
+            ],
+            [
+              "P2",
+              0.2
+            ],
+            [
+              "P3",
+              0.2
+            ],
+            [
+              "P4",
+              0.2
+            ],
+            [
+              "P5",
+              0.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end",
+          "ease": "none"
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            130,
+            860
+          ],
+          "text": "RITMO PAREJO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 6.5,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "CONTROLÁ",
+        "LA VUELTA"
+      ],
+      "sub": "Sin tirones",
+      "vo": "Paso tres. Controlá la vuelta: el movimiento es redondo y controlado, no a los tirones.",
+      "moves": [
+        {
+          "cut": "P0",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "P0",
+              0.2
+            ],
+            [
+              "P1",
+              0.2
+            ],
+            [
+              "P2",
+              0.2
+            ],
+            [
+              "P3",
+              0.2
+            ],
+            [
+              "P4",
+              0.2
+            ],
+            [
+              "P5",
+              0.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end",
+          "ease": "none"
+        }
+      ],
+      "numeral": "3",
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            732,
+            1069
+          ],
+          "r": 110,
+          "at": 1.0
+        },
+        {
+          "type": "label",
+          "pos": [
+            1000,
+            860
+          ],
+          "text": "SIN TIRONES",
+          "anchor": "end",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 6.0,
+      "badge": "RESPIRACIÓN",
+      "head": [
+        "RESPIRÁ"
+      ],
+      "sub": "Parejo, sin ahogarte",
+      "vo": "Respirá parejo. A ritmo moderado tenés que poder decir una frase corta sin ahogarte.",
+      "moves": [
+        {
+          "cut": "P0",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "P0",
+              0.2
+            ],
+            [
+              "P1",
+              0.2
+            ],
+            [
+              "P2",
+              0.2
+            ],
+            [
+              "P3",
+              0.2
+            ],
+            [
+              "P4",
+              0.2
+            ],
+            [
+              "P5",
+              0.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end",
+          "ease": "none"
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 1 / 3",
+      "head": [
+        "ENCOVARSE",
+        "SOBRE LAS ASAS"
+      ],
+      "sub": "Espalda apoyada",
+      "vo": "Error: encorvarte sobre las asas. La espalda va recta y apoyada en el respaldo.",
+      "moves": [
+        {
+          "cut": "P0",
+          "at": 0
+        },
+        {
+          "to": "HUNCH_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            780
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            606,
+            1091
+          ],
+          "r": 56,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 2 / 3",
+      "head": [
+        "PIES EN",
+        "EL AIRE"
+      ],
+      "sub": "Apoyados en los pedales",
+      "vo": "Error: pedalear con los pies en el aire, sin apoyarlos. Los pies quedan apoyados en los pedales.",
+      "moves": [
+        {
+          "cut": "P0",
+          "at": 0
+        },
+        {
+          "to": "FEET_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            780
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            748,
+            1333
+          ],
+          "r": 46,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 7.2,
+      "badge": "ASÍ NO · 3 / 3",
+      "head": [
+        "MOVIMIENTO",
+        "CORTO"
+      ],
+      "sub": "Círculo completo",
+      "vo": "Error: mover las asas apenas un centímetro. El círculo es completo, con recorrido amplio.",
+      "moves": [
+        {
+          "cut": "P0",
+          "at": 0
+        },
+        {
+          "to": "RANGE_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            780
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            745,
+            1069
+          ],
+          "r": 44,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "TIPS DEL PROFE",
+      "head": [
+        "TIPS"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Espalda apoyada",
+        "Codos a 90 grados",
+        "Empujá y tirá",
+        "Ritmo sostenible"
+      ],
+      "vo": "Tips de profe: espalda recta y apoyada, codos a noventa grados, empujá y tirá, y un ritmo que puedas sostener.",
+      "moves": [
+        {
+          "cut": "P0",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "P0",
+              0.2
+            ],
+            [
+              "P1",
+              0.2
+            ],
+            [
+              "P2",
+              0.2
+            ],
+            [
+              "P3",
+              0.2
+            ],
+            [
+              "P4",
+              0.2
+            ],
+            [
+              "P5",
+              0.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end",
+          "ease": "none"
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.6,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Asiento cómodo",
+        "Pies en los pedales",
+        "Círculo completo",
+        "Mirada al frente"
+      ],
+      "vo": "Claves: asiento cómodo, pies apoyados en los pedales, círculo completo y mirada al frente.",
+      "moves": [
+        {
+          "cut": "P0",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "P0",
+              0.2
+            ],
+            [
+              "P1",
+              0.2
+            ],
+            [
+              "P2",
+              0.2
+            ],
+            [
+              "P3",
+              0.2
+            ],
+            [
+              "P4",
+              0.2
+            ],
+            [
+              "P5",
+              0.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end",
+          "ease": "none"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "15 MIN"
+      ],
+      "sub": "3 suave · 9 a ritmo · 3 suave",
+      "vo": "De diez a veinte minutos. Por ejemplo: tres minutos suave, nueve a ritmo y tres suave.",
+      "chips": [
+        {
+          "label": "3 MIN SUAVE",
+          "at": 0.6
+        },
+        {
+          "label": "9 MIN RITMO",
+          "at": 1.1
+        },
+        {
+          "label": "3 MIN SUAVE",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "P0",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "P0",
+              0.2
+            ],
+            [
+              "P1",
+              0.2
+            ],
+            [
+              "P2",
+              0.2
+            ],
+            [
+              "P3",
+              0.2
+            ],
+            [
+              "P4",
+              0.2
+            ],
+            [
+              "P5",
+              0.2
+            ]
+          ],
+          "at": 0.3,
+          "until": "end",
+          "ease": "none"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "P2",
+    "grip": 1,
+    "zoom": 1.05,
+    "dy": 100
+  },
+  "youtube": {
+    "titulo": "Hands Bike 🔥 Cómo usar el ergómetro de brazos bien | Gimnasio",
+    "tags": [
+      "hands bike",
+      "handbike",
+      "ergómetro de brazos",
+      "bici de brazos",
+      "cómo usar el ergómetro de brazos",
+      "cardio tren superior",
+      "brazos",
+      "pecho",
+      "cardio",
+      "máquinas de gimnasio",
+      "gimnasio",
+      "principiantes"
+    ],
+    "descripcion": "🔥 HANDS BIKE (ergómetro de brazos) — cardio de tren superior sin impacto\n\n¿Vas al ergómetro de brazos y a los dos minutos te duele la espalda? Casi siempre es la postura. Este video es para vos. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Ajustá el asiento a una altura cómoda: las asas quedan a la altura del pecho.\n2️⃣ Pies apoyados en los pedales y manos firmes en las asas.\n\n📋 PASO A PASO\n1️⃣ Espalda recta y apoyada en el respaldo.\n2️⃣ Con las asas al frente, los codos a unos 90 grados.\n3️⃣ Pedaleá con las manos en círculo: empujá y tirá.\n4️⃣ Ritmo parejo que puedas sostener.\n5️⃣ Controlá la vuelta, sin tirones.\n\n❌ ERRORES COMUNES\n• Encorvarte sobre las asas → espalda recta y apoyada.\n• Subir las rodillas al pecho → piernas quietas.\n• Mover las asas apenas un centímetro → círculo completo.\n• Empezar rapidísimo → ritmo sostenible.\n\n💡 TIPS DEL PROFE\n• Espalda recta y apoyada en el respaldo.\n• Asiento a una altura cómoda, asas a la altura del pecho.\n• Codos a unos 90 grados.\n• Empujá y tirá en círculo, sin tirones.\n• Elegí un ritmo que puedas sostener.\n\n🎯 QUÉ TRABAJA\nPectorales · Hombros · Tríceps · Sistema cardiovascular\n\n⏱️ CUÁNTO\n10–20 minutos. Por ejemplo: 3 minutos suave, 9 a ritmo y 3 suave. Nivel: principiante.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #HandsBike #Cardio #Brazos #Entrenamiento"
+  }
+}

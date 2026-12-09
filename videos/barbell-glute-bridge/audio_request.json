@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Glute Bridge",
+      "text": "Puente de glúteo con barra: subí la cadera empujando con los talones y apretá el glúteo arriba."
+    },
+    {
+      "id": "02",
+      "text": "Acostate con la barra sobre la cadera y las manos sosteniéndola. Los pies quedan planos y las rodillas dobladas."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Empujá con los talones y subí la cadera hasta alinear rodillas, cadera y hombros. Apretá el glúteo arriba."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Bajá la cadera controlando la barra y volvé a subir sin apoyar del todo. Mantené la tensión."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si subís arqueando la espalda, el trabajo se va a la lumbar. Subí hasta la línea recta y nada más."
+    },
+    {
+      "id": "06",
+      "text": "Claves: pies planos, empujá con los talones, subí hasta la línea y apretá el glúteo."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce, con un minuto de pausa. Si la barra molesta en la cadera, usá una toalla."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

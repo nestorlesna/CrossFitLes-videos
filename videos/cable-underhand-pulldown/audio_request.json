@@ -1,0 +1,81 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cable Underhand Pulldown",
+      "text": "Jalón supino: sentado en el banco y con las palmas hacia arriba, tirás la barra al pecho juntando los omóplatos."
+    },
+    {
+      "id": "02",
+      "text": "La polea alta da la resistencia y el banco plano te sostiene sentado. La perilla elige el peso."
+    },
+    {
+      "id": "03",
+      "text": "El banco plano te sostiene sentado mientras tirás de la barra al pecho."
+    },
+    {
+      "id": "04",
+      "text": "Poné la polea bien arriba y enganchá la barra recta."
+    },
+    {
+      "id": "05",
+      "text": "Elegí un peso moderado: el torso queda firme y el trabajo lo hacen los músculos."
+    },
+    {
+      "id": "06",
+      "text": "Sentado en el banco, agarrá la barra con las palmas hacia arriba."
+    },
+    {
+      "id": "07",
+      "text": "Paso uno. Tirá la barra al pecho llevando los codos abajo y atrás."
+    },
+    {
+      "id": "08",
+      "text": "Paso dos. Juntá los omóplatos un segundo con el pecho arriba."
+    },
+    {
+      "id": "09",
+      "text": "Paso tres. Volvé lento hasta estirar los brazos, resistiendo el cable."
+    },
+    {
+      "id": "10",
+      "text": "Soltá el aire al tirar y tomá aire al volver. No aguantes la respiración."
+    },
+    {
+      "id": "11",
+      "text": "Error: abrir los codos hacia afuera. Los codos bajan pegados al cuerpo."
+    },
+    {
+      "id": "12",
+      "text": "Error: recostarte de más para tirar. El torso queda firme y la espalda recta."
+    },
+    {
+      "id": "13",
+      "text": "Error: cortar el tiro a mitad. La barra llega al pecho."
+    },
+    {
+      "id": "14",
+      "text": "Tips: palmas arriba, codos abajo, omóplatos juntos y vuelta lenta."
+    },
+    {
+      "id": "15",
+      "text": "Claves: banco plano, agarre supino, tirón al pecho y omóplatos juntos."
+    },
+    {
+      "id": "16",
+      "text": "Tres series de diez a doce repeticiones, con un minuto de pausa."
+    },
+    {
+      "id": "17",
+      "text": "Al terminar, dejá que la barra suba sola, soltala y salí del banco sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

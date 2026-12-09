@@ -1,0 +1,582 @@
+{
+  "slug": "barbell-clean-and-press",
+  "name": "Barbell Clean and Press",
+  "maquina": true,
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Cuádriceps",
+    "Isquiotibiales",
+    "Glúteos"
+  ],
+  "descripcion": "Con la barra en el piso y el agarre un poco más ancho que los hombros, empujá con los talones y levantá pegada al cuerpo. Cuando pase la cadera, extendé de golpe, encogé los hombros y recibí la barra en el pecho. Desde el rack, empujá la barra por encima de la cabeza hasta bloquear y bajá controlando.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 450,
+    "y": 1509.6,
+    "scale": 0.66
+  },
+  "shadow": false,
+  "initialPose": "SETUP",
+  "props": [
+    {
+      "type": "barbell",
+      "torso": [
+        64,
+        36
+      ],
+      "r": 74,
+      "blend": true
+    }
+  ],
+  "poses": {
+    "SETUP": {
+      "g": 1,
+      "ed": 1,
+      "hip": [
+        -150,
+        -285
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 72,
+      "hd": 56,
+      "hx": 30,
+      "hy": -75
+    },
+    "KNEE": {
+      "g": 1,
+      "ed": 1,
+      "s": 5,
+      "t": -55,
+      "b": 52,
+      "hd": 40,
+      "hx": 30,
+      "hy": -215
+    },
+    "HIP": {
+      "s": 18,
+      "t": -38,
+      "b": 18,
+      "hd": 10,
+      "g": 0,
+      "ua": 2,
+      "fa": 0,
+      "ua2": 2,
+      "fa2": 0
+    },
+    "EXT": {
+      "s": -4,
+      "t": 4,
+      "b": -8,
+      "hd": -6,
+      "ft": -22,
+      "ft2": -22,
+      "g": 0,
+      "ua": 6,
+      "fa": 0,
+      "ua2": 6,
+      "fa2": 0
+    },
+    "PULL_C": {
+      "s": -2,
+      "t": 2,
+      "b": -4,
+      "hd": -4,
+      "ft": -16,
+      "ft2": -16,
+      "g": 0,
+      "ua": 70,
+      "fa": -110,
+      "ua2": 70,
+      "fa2": -110
+    },
+    "RACK_Q": {
+      "hip": [
+        -95,
+        -372
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "hd": 8,
+      "g": 0,
+      "ua": 74,
+      "fa": 176,
+      "ua2": 78,
+      "fa2": 172,
+      "bf": 1,
+      "b": 16
+    },
+    "RACK": {
+      "s": 0,
+      "t": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 90,
+      "fa": 176,
+      "ua2": 94,
+      "fa2": 172,
+      "bf": 1,
+      "b": 0
+    },
+    "PRESS_MID": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 4,
+      "g": 0,
+      "ua": 150,
+      "fa": 55,
+      "ua2": 152,
+      "fa2": 50,
+      "bf": 0
+    },
+    "OH_ST": {
+      "hip": [
+        0,
+        -470
+      ],
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 6,
+      "g": 0,
+      "ua": 182,
+      "fa": 0,
+      "ua2": 182,
+      "fa2": 0,
+      "bf": 0
+    },
+    "ARMS_BAD": {
+      "s": 16,
+      "t": -34,
+      "b": 20,
+      "hd": 10,
+      "g": 0,
+      "ua": 60,
+      "fa": -100,
+      "ua2": 60,
+      "fa2": -100
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.4,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "CLEAN",
+        "AND PRESS"
+      ],
+      "sub": "Del piso arriba de la cabeza",
+      "vo": "Cargada y press: del piso a los hombros y de ahí arriba de la cabeza, con la barra pegada al cuerpo.",
+      "moves": [
+        {
+          "cut": "SETUP",
+          "at": 0
+        },
+        {
+          "to": "SETUP",
+          "at": 0,
+          "dur": 0.1
+        },
+        {
+          "to": "KNEE",
+          "at": 0.5,
+          "dur": 0.6
+        },
+        {
+          "to": "HIP",
+          "at": 1.1,
+          "dur": 0.3
+        },
+        {
+          "to": "EXT",
+          "at": 1.4,
+          "dur": 0.18
+        },
+        {
+          "to": "PULL_C",
+          "at": 1.58,
+          "dur": 0.16
+        },
+        {
+          "to": "RACK_Q",
+          "at": 1.74,
+          "dur": 0.24
+        },
+        {
+          "to": "RACK",
+          "at": 2.4,
+          "dur": 0.6
+        },
+        {
+          "to": "PRESS_MID",
+          "at": 3.4,
+          "dur": 0.5
+        },
+        {
+          "to": "OH_ST",
+          "at": 4.0,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA EN",
+        "EL PISO"
+      ],
+      "sub": "Espalda firme",
+      "vo": "Con la barra en el piso y el agarre un poco más ancho que los hombros, la espalda firme y los hombros delante.",
+      "moves": [
+        {
+          "cut": "SETUP",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            439,
+            1293
+          ],
+          "r": 54,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1150
+          ],
+          "text": "ESPALDA FIRME",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "LA",
+        "CARGADA"
+      ],
+      "sub": "Barra pegada",
+      "vo": "Paso uno. Empujá con los talones y subí la barra pegada. Extendé de golpe y recibila en el pecho.",
+      "moves": [
+        {
+          "cut": "SETUP",
+          "at": 0
+        },
+        {
+          "to": "SETUP",
+          "at": 0,
+          "dur": 0.1
+        },
+        {
+          "to": "KNEE",
+          "at": 0.5,
+          "dur": 0.6
+        },
+        {
+          "to": "HIP",
+          "at": 1.1,
+          "dur": 0.3
+        },
+        {
+          "to": "EXT",
+          "at": 1.4,
+          "dur": 0.18
+        },
+        {
+          "to": "PULL_C",
+          "at": 1.58,
+          "dur": 0.16
+        },
+        {
+          "to": "RACK_Q",
+          "at": 1.74,
+          "dur": 0.24
+        },
+        {
+          "to": "RACK",
+          "at": 2.4,
+          "dur": 0.6
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            470,
+            1460
+          ],
+          "to": [
+            470,
+            1021
+          ],
+          "at": 0.8,
+          "dur": 1.8,
+          "bend": [
+            40,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1280
+          ],
+          "text": "BARRA PEGADA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "PRESS Y",
+        "BLOQUEO"
+      ],
+      "sub": "Sin arquear",
+      "vo": "Paso dos. Desde el pecho, empujá la barra arriba de la cabeza hasta bloquear los codos y bajá controlando.",
+      "moves": [
+        {
+          "cut": "RACK",
+          "at": 0
+        },
+        {
+          "to": "PRESS_MID",
+          "at": 0.6,
+          "dur": 0.55
+        },
+        {
+          "to": "OH_ST",
+          "at": 1.2,
+          "dur": 0.7
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            458,
+            1008
+          ],
+          "to": [
+            443,
+            797
+          ],
+          "at": 0.8,
+          "dur": 0.9,
+          "bend": [
+            40,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1280
+          ],
+          "text": "BLOQUEÁ ARRIBA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "ASÍ NO",
+      "head": [
+        "TIRAR CON",
+        "LOS BRAZOS"
+      ],
+      "sub": "Primero las piernas",
+      "vo": "Así no. Si tirás con los brazos antes de estirar las piernas, la barra se adelanta y la espalda carga.",
+      "moves": [
+        {
+          "cut": "HIP",
+          "at": 0
+        },
+        {
+          "to": "ARMS_BAD",
+          "at": 0.6,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            780
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            497,
+            1196
+          ],
+          "r": 48,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.4,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Barra pegada al cuerpo",
+        "Extensión completa de piernas",
+        "Recepción en el pecho",
+        "Press vertical y bloqueo"
+      ],
+      "vo": "Claves: barra pegada, extensión completa, la barra al pecho y bloqueo firme.",
+      "moves": [
+        {
+          "cut": "RACK",
+          "at": 0
+        },
+        {
+          "to": "OH_ST",
+          "at": 0.6,
+          "dur": 0.7
+        },
+        {
+          "to": "RACK",
+          "at": 2.0,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.2,
+      "badge": "A ENTRENAR",
+      "head": [
+        "5 REPS"
+      ],
+      "sub": "Peso técnico",
+      "vo": "Cinco repeticiones con un peso que puedas repetir. Técnica primero: si se desarma, bajá el peso.",
+      "chips": [
+        {
+          "label": "1 · CARGÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · PRENSÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "SETUP",
+          "at": 0
+        },
+        {
+          "to": "SETUP",
+          "at": 0,
+          "dur": 0.1
+        },
+        {
+          "to": "KNEE",
+          "at": 0.5,
+          "dur": 0.6
+        },
+        {
+          "to": "HIP",
+          "at": 1.1,
+          "dur": 0.3
+        },
+        {
+          "to": "EXT",
+          "at": 1.4,
+          "dur": 0.18
+        },
+        {
+          "to": "PULL_C",
+          "at": 1.58,
+          "dur": 0.16
+        },
+        {
+          "to": "RACK_Q",
+          "at": 1.74,
+          "dur": 0.24
+        },
+        {
+          "to": "RACK",
+          "at": 2.4,
+          "dur": 0.6
+        },
+        {
+          "to": "PRESS_MID",
+          "at": 0.6,
+          "dur": 0.55
+        },
+        {
+          "to": "OH_ST",
+          "at": 1.2,
+          "dur": 0.7
+        },
+        {
+          "to": "SETUP",
+          "at": 2.6,
+          "dur": 0.9
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "OH_ST",
+    "grip": 0,
+    "zoom": 1.05,
+    "dy": 170
+  },
+  "youtube": {
+    "titulo": "Cargada y Press con Barra | Gimnasio",
+    "tags": [
+      "barbell clean and press",
+      "cargada y press",
+      "clean and press",
+      "cargada",
+      "press militar",
+      "levantamiento olímpico",
+      "barra olímpica",
+      "piernas y hombros",
+      "gimnasio",
+      "fuerza"
+    ],
+    "descripcion": "🔥 BARBELL CLEAN AND PRESS (cargada y press con barra) — del piso a los hombros y de ahí arriba de la cabeza\n\n¿La barra se te va adelante en la cargada? El secreto es subirla pegada, extender las piernas y recibirla en el pecho antes de press. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Barra en el piso, agarre un poco más ancho que los hombros.\n2️⃣ Pies al ancho de la cadera, espalda firme y hombros delante de la barra.\n3️⃣ Empezá liviano: la técnica manda más que el peso.\n\n📋 PASO A PASO\n1️⃣ Con la barra en el piso, flexioná rodillas y caderas y agarrá la barra.\n2️⃣ Empujá con los talones y subí la barra pegada al cuerpo.\n3️⃣ Extendé las piernas de golpe y recibí la barra en el pecho, codos adelante.\n4️⃣ Desde el pecho, empujá la barra arriba hasta bloquear y bajá controlando.\n\n❌ ERRORES COMUNES\n• Tirar con los brazos antes de estirar las piernas → primero las piernas.\n• Separar la barra del cuerpo → barra pegada y cerca.\n• Arquear la espalda en el bloqueo → abdomen firme y costillas abajo.\n\n💡 TIPS DEL PROFE\n• Barra pegada al cuerpo.\n• Extensión completa de piernas.\n• Recepción en el pecho, codos adelante.\n• Press vertical y bloqueo firme.\n\n🎯 QUÉ TRABAJA\nPiernas · Glúteos · Hombros · Tríceps\n\n⏱️ CUÁNTO\n3–5 series de 5 repeticiones con un peso técnico, 2 minutos de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #CargadaYPress #CleanAndPress #Fuerza #BarraOlimpica #Hombros #Entrenamiento"
+  }
+}

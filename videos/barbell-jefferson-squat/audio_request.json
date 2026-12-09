@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Jefferson Squat",
+      "text": "Sentadilla con la barra adelante y los pies bien abiertos. Cuádriceps y glúteos."
+    },
+    {
+      "id": "02",
+      "text": "Sostené la barra adelante, a la altura de la cadera, con los pies bien abiertos y uno más adelante que el otro."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Bajá en sentadilla con la espalda recta y el pecho arriba, hasta pasar la paralela."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Subí empujando el piso con los talones, hasta extender completo, y alterná el pie delantero."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si se te levantan los talones, el peso se va a las puntas y perdés estabilidad. Pies enteros."
+    },
+    {
+      "id": "06",
+      "text": "Claves: barra firme adelante, pies abiertos, espalda derecha y empuje con los talones."
+    },
+    {
+      "id": "07",
+      "text": "Cuatro series de ocho a diez, alternando el pie delantero. Empezá liviano y cuidá la espalda."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

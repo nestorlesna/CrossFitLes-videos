@@ -1,0 +1,427 @@
+{
+  "slug": "barbell-high-bar-squat",
+  "name": "Barbell High Bar Squat",
+  "maquina": true,
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Cuádriceps",
+    "Glúteos",
+    "Core"
+  ],
+  "descripcion": "Apoyá la barra arriba, sobre los trapecios, con las manos firmes y los codos abajo. Bajá en sentadilla con el torso lo más erguido posible hasta que los muslos pasen la paralela y subí empujando el piso. La posición alta de la barra te deja el pecho arriba y más trabajo de cuádriceps.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1507.5,
+    "scale": 0.72
+  },
+  "shadow": false,
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "barbell",
+      "torso": [
+        -32,
+        8
+      ],
+      "r": 80
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "hd": 0,
+      "g": 0,
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "ua": -10,
+      "fa": 178,
+      "ua2": -6,
+      "fa2": 174
+    },
+    "HALF": {
+      "hd": 8,
+      "g": 0,
+      "s": 20,
+      "t": -52,
+      "b": 18,
+      "ua": -28,
+      "fa": 178,
+      "ua2": -24,
+      "fa2": 174
+    },
+    "BOTTOM": {
+      "hd": 16,
+      "g": 0,
+      "s": 36,
+      "t": -104,
+      "b": 30,
+      "ua": -42,
+      "fa": 176,
+      "ua2": -38,
+      "fa2": 172
+    },
+    "LEAN_BAD": {
+      "hd": 44,
+      "g": 0,
+      "s": 34,
+      "t": -98,
+      "b": 60,
+      "ua": -24,
+      "fa": 168,
+      "ua2": -20,
+      "fa2": 164
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.2,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "SENTADILLA",
+        "BARRA ALTA"
+      ],
+      "sub": "Barra en los trapecios",
+      "vo": "Sentadilla con barra alta: la barra en los trapecios y el tronco bien derecho. Más cuádriceps y menos espalda.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 1.0,
+          "dur": 0.7
+        },
+        {
+          "to": "BOTTOM",
+          "at": 1.6,
+          "dur": 0.9
+        },
+        {
+          "to": "HALF",
+          "at": 2.9,
+          "dur": 0.6
+        },
+        {
+          "to": "STAND",
+          "at": 3.5,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.0,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA EN",
+        "LOS TRAPECIOS"
+      ],
+      "sub": "Codos abajo",
+      "vo": "Apoyá la barra arriba, sobre los trapecios, con las manos firmes y los codos abajo. El pecho queda arriba.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            472,
+            977
+          ],
+          "r": 44,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "BARRA ARRIBA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "BAJÁ",
+        "DERECHA"
+      ],
+      "sub": "Pecho arriba",
+      "vo": "Paso uno. Bajá en sentadilla con el tronco lo más derecho posible hasta que los muslos pasen la paralela.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 0.5,
+          "dur": 0.6
+        },
+        {
+          "to": "BOTTOM",
+          "at": 1.1,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            470,
+            1169
+          ],
+          "to": [
+            400,
+            1415
+          ],
+          "at": 0.8,
+          "dur": 1.2,
+          "bend": [
+            -30,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "MUSLOS A LA PARALELA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "SUBÍ",
+        "EMPUJANDO"
+      ],
+      "sub": "Rodillas afuera",
+      "vo": "Paso dos. Subí empujando el piso, con las rodillas hacia afuera y el pecho arriba. Extendé del todo.",
+      "moves": [
+        {
+          "cut": "BOTTOM",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 0.5,
+          "dur": 0.6
+        },
+        {
+          "to": "STAND",
+          "at": 1.2,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            400,
+            1415
+          ],
+          "to": [
+            470,
+            1169
+          ],
+          "at": 0.8,
+          "dur": 1.0,
+          "bend": [
+            30,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "RODILLAS AFUERA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "ASÍ NO",
+      "head": [
+        "PECHO",
+        "VENCIDO"
+      ],
+      "sub": "Tronco derecho",
+      "vo": "Así no. Si el pecho se vence y la barra se va adelante, la espalda baja carga de más. Tronco derecho.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "LEAN_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            780
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            582,
+            1277
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Barra alta en los trapecios",
+        "Tronco derecho",
+        "Rodillas hacia afuera",
+        "Subida pareja"
+      ],
+      "vo": "Claves: barra alta, tronco derecho, rodillas afuera y subida pareja.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "HALF",
+              0.7
+            ],
+            [
+              "BOTTOM",
+              0.9
+            ],
+            [
+              "HALF",
+              0.6
+            ],
+            [
+              "STAND",
+              0.8
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.0,
+      "badge": "A ENTRENAR",
+      "head": [
+        "4 X 8–10"
+      ],
+      "sub": "Peso técnico",
+      "vo": "Cuatro series de ocho a diez con un peso que puedas controlar hasta la paralela. Técnica primero.",
+      "chips": [
+        {
+          "label": "1 · BAJÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · SUBÍ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "HALF",
+              0.7
+            ],
+            [
+              "BOTTOM",
+              0.9
+            ],
+            [
+              "HALF",
+              0.6
+            ],
+            [
+              "STAND",
+              0.8
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "BOTTOM",
+    "grip": 0,
+    "zoom": 1.18,
+    "dy": 120
+  },
+  "youtube": {
+    "titulo": "Sentadilla con Barra Alta | Gimnasio",
+    "tags": [
+      "barbell high bar squat",
+      "sentadilla barra alta",
+      "high bar squat",
+      "sentadilla",
+      "cuádriceps",
+      "piernas",
+      "barra olímpica",
+      "gimnasio",
+      "musculación",
+      "fuerza"
+    ],
+    "descripcion": "🔥 BARBELL HIGH BAR SQUAT (sentadilla con barra alta) — barra en los trapecios, tronco derecho y rodillas afuera\n\n¿Querés más cuádriceps en la sentadilla? Con la barra alta el tronco queda más derecho y las piernas hacen más trabajo. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Pies al ancho de los hombros, puntas apenas hacia afuera.\n2️⃣ Barra arriba, sobre los trapecios, manos firmes.\n3️⃣ Elegí un peso que puedas bajar hasta pasar la paralela sin vencer el pecho.\n\n📋 PASO A PASO\n1️⃣ Apoyá la barra sobre los trapecios con los codos abajo.\n2️⃣ Bajá en sentadilla con el tronco derecho y las rodillas hacia afuera.\n3️⃣ Pasá la paralela y subí empujando el piso con los pies enteros.\n4️⃣ Extendé las piernas del todo arriba sin adelantar el pecho.\n\n❌ ERRORES COMUNES\n• Pecho vencido → tronco derecho y abdomen firme.\n• Rodillas hacia adentro → rodillas hacia afuera.\n• Levantar los talones → pies enteros y peso repartido.\n\n💡 TIPS DEL PROFE\n• Barra alta en los trapecios.\n• Tronco derecho.\n• Rodillas hacia afuera.\n• Subida pareja.\n\n🎯 QUÉ TRABAJA\nCuádriceps · Glúteos · Core\n\n⏱️ CUÁNTO\n4 series de 8–10 repeticiones con 2 minutos de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Sentadilla #HighBarSquat #Cuadriceps #Piernas #BarraOlimpica #Entrenamiento"
+  }
+}

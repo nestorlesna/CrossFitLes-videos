@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Drag Curl",
+      "text": "Curl de arrastre: la barra sube pegada al tronco y los codos van atrás. El peso no se separa del cuerpo."
+    },
+    {
+      "id": "02",
+      "text": "De pie, con la barra a la altura de los muslos y los brazos extendidos. El peso queda cerca del cuerpo."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Arrastrá la barra pegada al cuerpo mientras los codos suben y van hacia atrás. No separes el peso del tronco."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Apretá arriba un segundo y bajá la barra rozando el cuerpo hasta estirar los brazos."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si el codo va adelante y la barra se separa del cuerpo, el movimiento se convierte en un curl común."
+    },
+    {
+      "id": "06",
+      "text": "Claves: barra pegada, codos atrás, tronco quieto y bajada lenta."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce, con un minuto de pausa. Bajá el peso si la barra se separa del cuerpo."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

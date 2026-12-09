@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Clean Grip Front Squat",
+      "text": "Sentadilla frontal con agarre de cargada: la barra en los hombros y los codos bien altos. Bajá firme y subí parejo."
+    },
+    {
+      "id": "02",
+      "text": "Apoyá la barra en los hombros y subí bien los codos. Las manos quedan debajo de la barra y el pecho arriba."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Bajá con el tronco vertical hasta pasar la paralela, sin que los codos caigan ni la barra se adelante."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Empujá con los pies y subí extendiendo las piernas. Mantené los codos altos y el pecho arriba hasta el final."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si bajás los codos, la barra se va adelante, el pecho se vence y la espalda carga de más."
+    },
+    {
+      "id": "06",
+      "text": "Claves: codos altos, tronco vertical, pasá la paralela y subí empujando el piso."
+    },
+    {
+      "id": "07",
+      "text": "Cuatro series de ocho a diez con un peso que puedas controlar. Si los codos caen, bajá el peso."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

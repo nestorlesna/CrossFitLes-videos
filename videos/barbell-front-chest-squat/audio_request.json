@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Front Chest Squat",
+      "text": "Sentadilla frontal con la barra al pecho: manos al ancho de los hombros, codos adelante y pecho arriba."
+    },
+    {
+      "id": "02",
+      "text": "Sostené la barra delante del pecho con las manos al ancho de los hombros y los codos adelante."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Bajá en sentadilla con el pecho arriba y la barra pegada al cuerpo, hasta pasar la paralela."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Subí empujando el piso y mantené la barra contra el pecho y los codos adelante hasta el final."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si los codos bajan, la barra se separa del pecho y la espalda se vence hacia adelante."
+    },
+    {
+      "id": "06",
+      "text": "Claves: barra al pecho, codos adelante, pecho arriba y subida pareja."
+    },
+    {
+      "id": "07",
+      "text": "Cuatro series de ocho a diez con un peso que puedas controlar. Si la barra se separa, bajá el peso."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

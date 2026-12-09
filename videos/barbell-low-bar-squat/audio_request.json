@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Low Bar Squat",
+      "text": "Sentadilla con barra baja: la barra sobre los deltoides posteriores y la cadera hacia atrás. Glúteos y espalda alta."
+    },
+    {
+      "id": "02",
+      "text": "Apoyá la barra más abajo, sobre los deltoides posteriores, con las escápulas firmes y los pies al ancho."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Llevá la cadera hacia atrás y bajá en sentadilla hasta pasar la paralela, con el pecho arriba."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Subí empujando el piso con los pies enteros, llevando la cadera adelante y el pecho arriba."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si el pecho se va al piso y la cadera sube antes que los hombros, la espalda baja carga de más."
+    },
+    {
+      "id": "06",
+      "text": "Claves: barra baja, cadera atrás, pecho arriba y subida pareja."
+    },
+    {
+      "id": "07",
+      "text": "Cuatro series de ocho a diez con un peso que puedas controlar. Primero la técnica, después los kilos."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Front Raise",
+      "text": "Elevación frontal con barra: subí la barra al frente con los brazos estirados hasta la altura de los hombros."
+    },
+    {
+      "id": "02",
+      "text": "De pie, con la barra a la altura de los muslos y los brazos estirados. El tronco queda firme y los pies al piso."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Subí la barra al frente con los brazos estirados, hasta la altura de los hombros. Sin balanceo."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Bajá la barra lento por el mismo camino, controlando el descenso hasta los muslos."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si te tirás atrás y usás el impulso, el deltoides deja de trabajar y la espalda carga."
+    },
+    {
+      "id": "06",
+      "text": "Claves: brazos estirados, subida hasta los hombros, tronco quieto y bajada lenta."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de doce a quince, con un minuto de pausa. Peso liviano: acá manda la técnica."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}
