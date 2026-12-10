@@ -111,88 +111,88 @@ Horario Uruguay: 08:00 · 11:00 · 14:00 · 17:00 · 20:00. Subidos por Studio c
 | 2026-11-23 | 08:00 | Plan 5/día (orden aleatorio) | dumbbell-overhead-hold | 4SzP3PEkNXA | publicado |
 | 2026-11-23 | 11:00 | Plan 5/día (orden aleatorio) | deficit-banded-deadlift | EAe2x19HOPY | publicado |
 | 2026-11-23 | 14:00 | Plan 5/día (orden aleatorio) | dumbbell-bench-press | IcLE6zdKuFY | publicado |
-| 2026-11-23 | 17:00 | Plan 5/día (orden aleatorio) | banded-triceps-extensions | 9ngNdtOdnLo | programado |
-| 2026-11-23 | 20:00 | Plan 5/día (orden aleatorio) | single-leg-calf-raise | o0OEAf7fCbI | programado |
-| 2026-11-24 | 08:00 | Plan 5/día (orden aleatorio) | supine-abdominal-stretch | Q1Y4gTliGvg | programado |
-| 2026-11-24 | 11:00 | Plan 5/día (orden aleatorio) | barbell-front-rack-reverse-lunge | Nf8zKTquPjo | programado |
-| 2026-11-24 | 14:00 | Plan 5/día (orden aleatorio) | standing-biceps-stretch | GxmlOiwUfN8 | programado |
-| 2026-11-24 | 17:00 | Plan 5/día (orden aleatorio) | step-jack | rqHuS8Y2OyA | programado |
-| 2026-11-24 | 20:00 | Plan 5/día (orden aleatorio) | wall-shoulder-car | woHBBtB45uc | programado |
-| 2026-11-25 | 08:00 | Plan 5/día (orden aleatorio) | jump-rope | rMSHizDgr6w | programado |
-| 2026-11-25 | 11:00 | Plan 5/día (orden aleatorio) | bodyweight-handstand-push-up | Uvkrhbm3qDY | programado |
-| 2026-11-25 | 14:00 | Plan 5/día (orden aleatorio) | l-sit-hold | oeiGgc8KWOs | programado |
-| 2026-11-25 | 17:00 | Plan 5/día (orden aleatorio) | oblique-crunch | mEZ9KoARYeE | programado |
-| 2026-11-25 | 20:00 | Plan 5/día (orden aleatorio) | push-press-behind-the-neck | qV_0AEbhkks | programado |
-| 2026-11-26 | 08:00 | Plan 5/día (orden aleatorio) | wall-lat-stretch | P9NXcWuJ8pw | programado |
-| 2026-11-26 | 11:00 | Plan 5/día (orden aleatorio) | dumbbell-back-rack-lunge | Gs7Lms7qfpA | programado |
-| 2026-11-26 | 14:00 | Plan 5/día (orden aleatorio) | wide-negative-push-up | sC4SP_E4hmM | programado |
-| 2026-11-26 | 17:00 | Plan 5/día (orden aleatorio) | rope-climb | BNZGSeFRmis | programado |
-| 2026-11-26 | 20:00 | Plan 5/día (orden aleatorio) | doorway-chest-stretch | 2mszEmo3pwc | programado |
-| 2026-11-27 | 08:00 | Plan 5/día (orden aleatorio) | wall-thoracic-extensions | t1orADsBLHQ | programado |
-| 2026-11-27 | 11:00 | Plan 5/día (orden aleatorio) | heel-elevated-goblet-squat | p51NiReDMMg | programado |
-| 2026-11-27 | 14:00 | Plan 5/día (orden aleatorio) | wrist-extensor-stretch | iumHB3XlWJc | programado |
-| 2026-11-27 | 17:00 | Plan 5/día (orden aleatorio) | barbell-deadlift-to-knee-height | BuPH4FaGZGw | programado |
-| 2026-11-27 | 20:00 | Plan 5/día (orden aleatorio) | squat-jump-to-plate | ZHZrUGQbp-c | programado |
+| 2026-11-23 | 17:00 | Plan 5/día (orden aleatorio) | banded-triceps-extensions | 9ngNdtOdnLo | publicado |
+| 2026-11-23 | 20:00 | Plan 5/día (orden aleatorio) | single-leg-calf-raise | o0OEAf7fCbI | publicado |
+| 2026-11-24 | 08:00 | Plan 5/día (orden aleatorio) | supine-abdominal-stretch | Q1Y4gTliGvg | publicado |
+| 2026-11-24 | 11:00 | Plan 5/día (orden aleatorio) | barbell-front-rack-reverse-lunge | Nf8zKTquPjo | publicado |
+| 2026-11-24 | 14:00 | Plan 5/día (orden aleatorio) | standing-biceps-stretch | GxmlOiwUfN8 | publicado |
+| 2026-11-24 | 17:00 | Plan 5/día (orden aleatorio) | step-jack | rqHuS8Y2OyA | publicado |
+| 2026-11-24 | 20:00 | Plan 5/día (orden aleatorio) | wall-shoulder-car | woHBBtB45uc | publicado |
+| 2026-11-25 | 08:00 | Plan 5/día (orden aleatorio) | jump-rope | rMSHizDgr6w | publicado |
+| 2026-11-25 | 11:00 | Plan 5/día (orden aleatorio) | bodyweight-handstand-push-up | Uvkrhbm3qDY | publicado |
+| 2026-11-25 | 14:00 | Plan 5/día (orden aleatorio) | l-sit-hold | oeiGgc8KWOs | publicado |
+| 2026-11-25 | 17:00 | Plan 5/día (orden aleatorio) | oblique-crunch | mEZ9KoARYeE | publicado |
+| 2026-11-25 | 20:00 | Plan 5/día (orden aleatorio) | push-press-behind-the-neck | qV_0AEbhkks | publicado |
+| 2026-11-26 | 08:00 | Plan 5/día (orden aleatorio) | wall-lat-stretch | P9NXcWuJ8pw | publicado |
+| 2026-11-26 | 11:00 | Plan 5/día (orden aleatorio) | dumbbell-back-rack-lunge | Gs7Lms7qfpA | publicado |
+| 2026-11-26 | 14:00 | Plan 5/día (orden aleatorio) | wide-negative-push-up | sC4SP_E4hmM | publicado |
+| 2026-11-26 | 17:00 | Plan 5/día (orden aleatorio) | rope-climb | BNZGSeFRmis | publicado |
+| 2026-11-26 | 20:00 | Plan 5/día (orden aleatorio) | doorway-chest-stretch | 2mszEmo3pwc | publicado |
+| 2026-11-27 | 08:00 | Plan 5/día (orden aleatorio) | wall-thoracic-extensions | t1orADsBLHQ | publicado |
+| 2026-11-27 | 11:00 | Plan 5/día (orden aleatorio) | heel-elevated-goblet-squat | p51NiReDMMg | publicado |
+| 2026-11-27 | 14:00 | Plan 5/día (orden aleatorio) | wrist-extensor-stretch | iumHB3XlWJc | publicado |
+| 2026-11-27 | 17:00 | Plan 5/día (orden aleatorio) | barbell-deadlift-to-knee-height | BuPH4FaGZGw | publicado |
+| 2026-11-27 | 20:00 | Plan 5/día (orden aleatorio) | squat-jump-to-plate | ZHZrUGQbp-c | publicado |
 | 2026-11-28 | 08:00 | Plan 5/día (orden aleatorio) | barbell-hang-power-snatch | aRTNIC7zuOM | eliminado (duplicado; vale el público o5guIJ0BltQ) — hueco libre |
-| 2026-11-28 | 11:00 | Plan 5/día (orden aleatorio) | calf-raise-hold | -RaXKFnUQi4 | programado |
-| 2026-11-28 | 14:00 | Plan 5/día (orden aleatorio) | skater-jump | i1hWBQUR_8w | programado |
-| 2026-11-28 | 17:00 | Plan 5/día (orden aleatorio) | scapular-push-up | 8aTVRhRq-q0 | programado |
-| 2026-11-28 | 20:00 | Plan 5/día (orden aleatorio) | rowing-machine | QJe4wwjcZbk | programado |
-| 2026-11-29 | 08:00 | Plan 5/día (orden aleatorio) | barbell-inverted-row | fsVh2FBEpzI | programado |
-| 2026-11-29 | 11:00 | Plan 5/día (orden aleatorio) | ring-strict-muscle-up | fp6FgIYpKKQ | programado |
-| 2026-11-29 | 14:00 | Plan 5/día (orden aleatorio) | ankle-mobility-rock | HGgGPnDOo8A | programado |
-| 2026-11-29 | 17:00 | Plan 5/día (orden aleatorio) | wall-walk | q7uyfZyqSFE | programado |
-| 2026-11-29 | 20:00 | Plan 5/día (orden aleatorio) | kettlebell-turkish-sit-up | wjjdAepJdmg | programado |
-| 2026-11-30 | 08:00 | Plan 5/día (orden aleatorio) | v-up | fJOjpza8GLg | programado |
-| 2026-11-30 | 11:00 | Plan 5/día (orden aleatorio) | hanging-leg-raise-with-rotation-over-box | 2TfDh44E5lc | programado |
-| 2026-11-30 | 14:00 | Plan 5/día (orden aleatorio) | kettlebell-good-morning-to-squat | ud1nn-hbH6o | programado |
-| 2026-11-30 | 17:00 | Plan 5/día (orden aleatorio) | bird-dog-crunch | 8Zvth3p8REw | programado |
-| 2026-11-30 | 20:00 | Plan 5/día (orden aleatorio) | ring-row | zVvcFDvObUo | programado |
-| 2026-12-01 | 08:00 | Plan 5/día (orden aleatorio) | jumping-jack | zZlMz1CfLCc | programado |
-| 2026-12-01 | 11:00 | Plan 5/día (orden aleatorio) | goblet-squat-hold-press | iv1Ujdy6Ms0 | programado |
-| 2026-12-01 | 14:00 | Plan 5/día (orden aleatorio) | descanso | ptE-3avSUsU | programado |
-| 2026-12-01 | 17:00 | Plan 5/día (orden aleatorio) | cossack-squat | 4F6gco8w5Rk | programado |
-| 2026-12-01 | 20:00 | Plan 5/día (orden aleatorio) | 4-6-breathing | 0W6cmqqlTUU | programado |
-| 2026-12-02 | 08:00 | Plan 5/día (orden aleatorio) | partner-wall-ball-sit-up | cPXQ015vnfQ | programado |
-| 2026-12-02 | 11:00 | Plan 5/día (orden aleatorio) | band-woodchopper | _mwW76HkmEU | programado |
-| 2026-12-02 | 14:00 | Plan 5/día (orden aleatorio) | wall-sit | uYJtEDEVyXw | programado |
-| 2026-12-02 | 17:00 | Plan 5/día (orden aleatorio) | upward-to-downward-dog | Jrth-OZmx4o | programado |
-| 2026-12-02 | 20:00 | Plan 5/día (orden aleatorio) | stair-climber | tRk7kI9gXHY | programado |
-| 2026-12-03 | 08:00 | Plan 5/día (orden aleatorio) | hollow-to-superman-roll | Gz9ufwM4gUk | programado |
-| 2026-12-03 | 11:00 | Plan 5/día (orden aleatorio) | lateral-raise-to-overhead | BaSF1awuv3Q | programado |
-| 2026-12-03 | 14:00 | Plan 5/día (orden aleatorio) | ring-handstand-push-up | iTe8X_kOawo | programado |
-| 2026-12-03 | 17:00 | Plan 5/día (orden aleatorio) | weighted-bird-dog | QWLyT0XcqtU | programado |
-| 2026-12-03 | 20:00 | Plan 5/día (orden aleatorio) | standing-knees-to-elbow | 9UGBuUIv4YA | programado |
-| 2026-12-04 | 08:00 | Plan 5/día (orden aleatorio) | plank-to-opposite-toe-touch | Ix1iKRYMg80 | programado |
-| 2026-12-04 | 11:00 | Plan 5/día (orden aleatorio) | ghd-back-extension | tnypXSH1zUg | programado |
-| 2026-12-04 | 14:00 | Plan 5/día (orden aleatorio) | tibialis-raise | fXWdHOrmzmE | programado |
-| 2026-12-04 | 17:00 | Plan 5/día (orden aleatorio) | superman-hold | U4tLt7kJEQE | programado |
-| 2026-12-04 | 20:00 | Plan 5/día (orden aleatorio) | lateral-shuffle | _Z9Yjf-G2kQ | programado |
-| 2026-12-05 | 08:00 | Plan 5/día (orden aleatorio) | squat-thoracic-rotation | 2tCeGqVlN5E | programado |
-| 2026-12-05 | 11:00 | Plan 5/día (orden aleatorio) | toe-touch-sit-up | hvdGWObB4mQ | programado |
-| 2026-12-05 | 14:00 | Plan 5/día (orden aleatorio) | ghd-sit-up | NfKgLL9w4Tw | programado |
-| 2026-12-05 | 17:00 | Plan 5/día (orden aleatorio) | squat-press-out | MhYF_Lhw-FQ | programado |
-| 2026-12-05 | 20:00 | Plan 5/día (orden aleatorio) | walking | kLvCLZ-sHZU | programado |
-| 2026-12-06 | 08:00 | Plan 5/día (orden aleatorio) | hip-rotations-in-squat | 2TjIGONm630 | programado |
-| 2026-12-06 | 11:00 | Plan 5/día (orden aleatorio) | weighted-lunge | l_CC5oTsjSQ | programado |
-| 2026-12-06 | 14:00 | Plan 5/día (orden aleatorio) | side-lying-thoracic-opening | MXrQ-3cYJqk | programado |
-| 2026-12-06 | 17:00 | Plan 5/día (orden aleatorio) | skierg | u33JaYJDA04 | programado |
-| 2026-12-06 | 20:00 | Plan 5/día (orden aleatorio) | smith-machine-bench-press | JcU2L2D2QtQ | programado |
-| 2026-12-07 | 08:00 | Plan 5/día (orden aleatorio) | bar-muscle-up | tq6NQEL-f4c | programado |
-| 2026-12-07 | 11:00 | Plan 5/día (orden aleatorio) | kettlebell-ankle-mobility-drill | Ke_i3CabXF4 | programado |
-| 2026-12-07 | 14:00 | Plan 5/día (orden aleatorio) | power-clean | MoEDdC9OqDY | programado |
-| 2026-12-07 | 17:00 | Plan 5/día (orden aleatorio) | sandbag-walking-lunges | tmUPvXQoPy4 | programado |
-| 2026-12-07 | 20:00 | Plan 5/día (orden aleatorio) | farmer-s-carry | bymkkgRLdFk | programado |
-| 2026-12-08 | 08:00 | Plan 5/día (orden aleatorio) | prone-around-the-world | AIEUakgGHn4 | programado |
-| 2026-12-08 | 11:00 | Plan 5/día (orden aleatorio) | wall-shoulder-stretch | ZsrI7ayIGdE | programado |
-| 2026-12-08 | 14:00 | Plan 5/día (orden aleatorio) | isometric-lunge | 2_4Ik10_lo8 | programado |
-| 2026-12-08 | 17:00 | Plan 5/día (orden aleatorio) | shuttle-run | EXqchRL6ok4 | programado |
-| 2026-12-08 | 20:00 | Plan 5/día (orden aleatorio) | sandbag-carry | z2gWVwfJYvY | programado |
-| 2026-12-09 | 08:00 | Plan 5/día (orden aleatorio) | dumbbell-push-press | qcH0ukuGVuo | programado |
-| 2026-12-09 | 11:00 | Plan 5/día (orden aleatorio) | standing-cross-crunch | af-znhrttng | programado |
-| 2026-12-09 | 14:00 | Plan 5/día (orden aleatorio) | stability-ball-plate-crunch | vdTmJgkRDxg | programado |
-| 2026-12-09 | 17:00 | Plan 5/día (orden aleatorio) | yoga-push-up | bQIk_XIu3cQ | programado |
-| 2026-12-09 | 20:00 | Plan 5/día (orden aleatorio) | ring-dip | _X0ZtbFF1O8 | programado |
+| 2026-11-28 | 11:00 | Plan 5/día (orden aleatorio) | calf-raise-hold | -RaXKFnUQi4 | publicado |
+| 2026-11-28 | 14:00 | Plan 5/día (orden aleatorio) | skater-jump | i1hWBQUR_8w | publicado |
+| 2026-11-28 | 17:00 | Plan 5/día (orden aleatorio) | scapular-push-up | 8aTVRhRq-q0 | publicado |
+| 2026-11-28 | 20:00 | Plan 5/día (orden aleatorio) | rowing-machine | QJe4wwjcZbk | publicado |
+| 2026-11-29 | 08:00 | Plan 5/día (orden aleatorio) | barbell-inverted-row | fsVh2FBEpzI | publicado |
+| 2026-11-29 | 11:00 | Plan 5/día (orden aleatorio) | ring-strict-muscle-up | fp6FgIYpKKQ | publicado |
+| 2026-11-29 | 14:00 | Plan 5/día (orden aleatorio) | ankle-mobility-rock | HGgGPnDOo8A | publicado |
+| 2026-11-29 | 17:00 | Plan 5/día (orden aleatorio) | wall-walk | q7uyfZyqSFE | publicado |
+| 2026-11-29 | 20:00 | Plan 5/día (orden aleatorio) | kettlebell-turkish-sit-up | wjjdAepJdmg | publicado |
+| 2026-11-30 | 08:00 | Plan 5/día (orden aleatorio) | v-up | fJOjpza8GLg | publicado |
+| 2026-11-30 | 11:00 | Plan 5/día (orden aleatorio) | hanging-leg-raise-with-rotation-over-box | 2TfDh44E5lc | publicado |
+| 2026-11-30 | 14:00 | Plan 5/día (orden aleatorio) | kettlebell-good-morning-to-squat | ud1nn-hbH6o | publicado |
+| 2026-11-30 | 17:00 | Plan 5/día (orden aleatorio) | bird-dog-crunch | 8Zvth3p8REw | publicado |
+| 2026-11-30 | 20:00 | Plan 5/día (orden aleatorio) | ring-row | zVvcFDvObUo | publicado |
+| 2026-12-01 | 08:00 | Plan 5/día (orden aleatorio) | jumping-jack | zZlMz1CfLCc | publicado |
+| 2026-12-01 | 11:00 | Plan 5/día (orden aleatorio) | goblet-squat-hold-press | iv1Ujdy6Ms0 | publicado |
+| 2026-12-01 | 14:00 | Plan 5/día (orden aleatorio) | descanso | ptE-3avSUsU | publicado |
+| 2026-12-01 | 17:00 | Plan 5/día (orden aleatorio) | cossack-squat | 4F6gco8w5Rk | publicado |
+| 2026-12-01 | 20:00 | Plan 5/día (orden aleatorio) | 4-6-breathing | 0W6cmqqlTUU | publicado |
+| 2026-12-02 | 08:00 | Plan 5/día (orden aleatorio) | partner-wall-ball-sit-up | cPXQ015vnfQ | publicado |
+| 2026-12-02 | 11:00 | Plan 5/día (orden aleatorio) | band-woodchopper | _mwW76HkmEU | publicado |
+| 2026-12-02 | 14:00 | Plan 5/día (orden aleatorio) | wall-sit | uYJtEDEVyXw | publicado |
+| 2026-12-02 | 17:00 | Plan 5/día (orden aleatorio) | upward-to-downward-dog | Jrth-OZmx4o | publicado |
+| 2026-12-02 | 20:00 | Plan 5/día (orden aleatorio) | stair-climber | tRk7kI9gXHY | publicado |
+| 2026-12-03 | 08:00 | Plan 5/día (orden aleatorio) | hollow-to-superman-roll | Gz9ufwM4gUk | publicado |
+| 2026-12-03 | 11:00 | Plan 5/día (orden aleatorio) | lateral-raise-to-overhead | BaSF1awuv3Q | publicado |
+| 2026-12-03 | 14:00 | Plan 5/día (orden aleatorio) | ring-handstand-push-up | iTe8X_kOawo | publicado |
+| 2026-12-03 | 17:00 | Plan 5/día (orden aleatorio) | weighted-bird-dog | QWLyT0XcqtU | publicado |
+| 2026-12-03 | 20:00 | Plan 5/día (orden aleatorio) | standing-knees-to-elbow | 9UGBuUIv4YA | publicado |
+| 2026-12-04 | 08:00 | Plan 5/día (orden aleatorio) | plank-to-opposite-toe-touch | Ix1iKRYMg80 | publicado |
+| 2026-12-04 | 11:00 | Plan 5/día (orden aleatorio) | ghd-back-extension | tnypXSH1zUg | publicado |
+| 2026-12-04 | 14:00 | Plan 5/día (orden aleatorio) | tibialis-raise | fXWdHOrmzmE | publicado |
+| 2026-12-04 | 17:00 | Plan 5/día (orden aleatorio) | superman-hold | U4tLt7kJEQE | publicado |
+| 2026-12-04 | 20:00 | Plan 5/día (orden aleatorio) | lateral-shuffle | _Z9Yjf-G2kQ | publicado |
+| 2026-12-05 | 08:00 | Plan 5/día (orden aleatorio) | squat-thoracic-rotation | 2tCeGqVlN5E | publicado |
+| 2026-12-05 | 11:00 | Plan 5/día (orden aleatorio) | toe-touch-sit-up | hvdGWObB4mQ | publicado |
+| 2026-12-05 | 14:00 | Plan 5/día (orden aleatorio) | ghd-sit-up | NfKgLL9w4Tw | publicado |
+| 2026-12-05 | 17:00 | Plan 5/día (orden aleatorio) | squat-press-out | MhYF_Lhw-FQ | publicado |
+| 2026-12-05 | 20:00 | Plan 5/día (orden aleatorio) | walking | kLvCLZ-sHZU | publicado |
+| 2026-12-06 | 08:00 | Plan 5/día (orden aleatorio) | hip-rotations-in-squat | 2TjIGONm630 | publicado |
+| 2026-12-06 | 11:00 | Plan 5/día (orden aleatorio) | weighted-lunge | l_CC5oTsjSQ | publicado |
+| 2026-12-06 | 14:00 | Plan 5/día (orden aleatorio) | side-lying-thoracic-opening | MXrQ-3cYJqk | publicado |
+| 2026-12-06 | 17:00 | Plan 5/día (orden aleatorio) | skierg | u33JaYJDA04 | publicado |
+| 2026-12-06 | 20:00 | Plan 5/día (orden aleatorio) | smith-machine-bench-press | JcU2L2D2QtQ | publicado |
+| 2026-12-07 | 08:00 | Plan 5/día (orden aleatorio) | bar-muscle-up | tq6NQEL-f4c | publicado |
+| 2026-12-07 | 11:00 | Plan 5/día (orden aleatorio) | kettlebell-ankle-mobility-drill | Ke_i3CabXF4 | publicado |
+| 2026-12-07 | 14:00 | Plan 5/día (orden aleatorio) | power-clean | MoEDdC9OqDY | publicado |
+| 2026-12-07 | 17:00 | Plan 5/día (orden aleatorio) | sandbag-walking-lunges | tmUPvXQoPy4 | publicado |
+| 2026-12-07 | 20:00 | Plan 5/día (orden aleatorio) | farmer-s-carry | bymkkgRLdFk | publicado |
+| 2026-12-08 | 08:00 | Plan 5/día (orden aleatorio) | prone-around-the-world | AIEUakgGHn4 | publicado |
+| 2026-12-08 | 11:00 | Plan 5/día (orden aleatorio) | wall-shoulder-stretch | ZsrI7ayIGdE | publicado |
+| 2026-12-08 | 14:00 | Plan 5/día (orden aleatorio) | isometric-lunge | 2_4Ik10_lo8 | publicado |
+| 2026-12-08 | 17:00 | Plan 5/día (orden aleatorio) | shuttle-run | EXqchRL6ok4 | publicado |
+| 2026-12-08 | 20:00 | Plan 5/día (orden aleatorio) | sandbag-carry | z2gWVwfJYvY | publicado |
+| 2026-12-09 | 08:00 | Plan 5/día (orden aleatorio) | dumbbell-push-press | qcH0ukuGVuo | publicado |
+| 2026-12-09 | 11:00 | Plan 5/día (orden aleatorio) | standing-cross-crunch | af-znhrttng | publicado |
+| 2026-12-09 | 14:00 | Plan 5/día (orden aleatorio) | stability-ball-plate-crunch | vdTmJgkRDxg | publicado |
+| 2026-12-09 | 17:00 | Plan 5/día (orden aleatorio) | yoga-push-up | bQIk_XIu3cQ | publicado |
+| 2026-12-09 | 20:00 | Plan 5/día (orden aleatorio) | ring-dip | _X0ZtbFF1O8 | publicado |
 | 2026-12-10 | 08:00 | Plan 5/día (orden aleatorio) | dumbbell-hang-clean-and-push-jerk | 8rGqXr3hhsE | programado |
 | 2026-12-10 | 11:00 | Plan 5/día (orden aleatorio) | kettlebell-farmer-carry | yOhuajdpUbg | programado |
 | 2026-12-10 | 14:00 | Plan 5/día (orden aleatorio) | weighted-sit-up | ntR5bfM-pQ4 | programado |
@@ -353,3 +353,306 @@ Horario Uruguay: 08:00 · 11:00 · 14:00 · 17:00 · 20:00. Subidos por Studio c
 | 2027-01-18 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | bicycle-crunch | 8uFEAdtzMXs | programado |
 | 2026-12-22 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | plate-jump-over-and-squat | nFqS-HptSC8 | programado |
 | 2026-12-27 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | kettlebell-leg-overs | SXi1nD6qdjA | programado |
+| 2026-11-28 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | barbell-hang-power-snatch | ELIMINADO-duplicado(aRTNIC7zuOM)-vale-o5guIJ0BltQ-publico | publicado |
+| 2026-11-28 | 14:00 | Plan 3 (4/día, sin miniatura propia aún) | skater-jump | i1hWBQUR_8w | publicado |
+| 2026-12-07 | 14:00 | Plan 3 (4/día, sin miniatura propia aún) | power-clean | MoEDdC9OqDY | publicado |
+| 2026-12-08 | 17:00 | Plan 3 (4/día, sin miniatura propia aún) | shuttle-run | EXqchRL6ok4 | publicado |
+| 2027-01-08 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | kb-dead-bug | 4DDhNlLd7uw | programado |
+| 2027-01-19 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-alternate-shoulder-press | cevGgruEt3s | programado |
+| 2027-01-19 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-alternate-triceps-extension | Hdvq7FG0rxU | programado |
+| 2027-01-19 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-assisted-inverse-leg-curl | cQAZuM_eL9M | programado |
+| 2027-01-19 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-bench-press | XDQ92zbJEY4 | programado |
+| 2027-01-20 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-close-grip-curl | ULiTv5OUhfw | programado |
+| 2027-01-20 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-concentration-curl | 8-gg9blKnl4 | programado |
+| 2027-01-20 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-concentration-extension-on-knee | y12hxufZCTs | programado |
+| 2027-01-20 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-deadlift | rk0caXPe78M | programado |
+| 2027-01-21 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-decline-one-arm-press | I7mS00JW3LI | programado |
+| 2027-01-21 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-decline-press | WbenUMHWYFU | programado |
+| 2027-01-21 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-drag-curl | _ZUmWLvlPjA | programado |
+| 2027-01-21 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-forward-raise | 8QUNIY_CCEg | programado |
+| 2027-01-22 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-front-raise | yv2uTIDBb6w | programado |
+| 2027-01-22 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-front-shoulder-raise | PPQqxlTgYsc | programado |
+| 2027-01-22 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-high-pulley-overhead-tricep-extension | c_GLhTyvAsc | programado |
+| 2027-01-22 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-hammer-curl-with-rope | Nx3NVIEH_cM | programado |
+| 2027-01-23 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-high-row-kneeling | FT7gYw7tNy0 | programado |
+| 2027-01-23 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-hip-adduction | mIfCzhRwVsA | programado |
+| 2027-01-23 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-incline-bench-press | i9hfqXQO6sY | programado |
+| 2027-01-23 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-incline-bench-row | UqmIMXiKjvs | programado |
+| 2027-01-24 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-incline-pushdown | 14lTJsBM6T8 | programado |
+| 2027-01-24 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-incline-triceps-extension | ciGMtBHBKUI | programado |
+| 2027-01-24 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-judo-flip | WtdSGxXA-Vk | programado |
+| 2027-01-24 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-kickback | Ik33uCFAW2w | programado |
+| 2027-01-25 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-kneeling-crunch | EIYxtwZ4pHs | programado |
+| 2027-01-25 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-kneeling-rear-delt-row-with-rope | VwWzMVI_L2A | programado |
+| 2027-01-25 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-kneeling-triceps-extension | 9JZhFNHh5Hc | programado |
+| 2027-01-25 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-lateral-raise | cC6pyzkTB4o | programado |
+| 2027-01-26 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-lying-bicep-curl | v-f9MPrCpcE | programado |
+| 2027-01-26 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-lying-close-grip-curl | Wonyfbih1vg | programado |
+| 2027-01-26 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-lying-extension-pullover-with-rope-attachment | VR4la8qyDuc | programado |
+| 2027-01-26 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-lying-triceps-extension-v-2 | mOs-vI_XFlg | programado |
+| 2027-01-27 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-one-arm-bent-over-row | Em0KnvwO0Ps | programado |
+| 2027-01-27 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-one-arm-curl | xnqGQtIg9no | programado |
+| 2027-01-27 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-one-arm-incline-press | DKpmTznuw34 | programado |
+| 2027-01-27 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-one-arm-incline-press-on-exercise-ball | TaM-Wtpwrgs | programado |
+| 2027-01-28 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-one-arm-lateral-bent-over | bvptIHV_-ao | programado |
+| 2027-01-28 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-one-arm-lateral-raise | C9xUOQRe3kg | programado |
+| 2027-01-28 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-one-arm-preacher-curl | haX9FycsM0Y | programado |
+| 2027-01-28 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-one-arm-press-on-exercise-ball | lHQxBX23YqI | programado |
+| 2027-01-29 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-one-arm-reverse-preacher-curl | nJDFT-Vyv9k | programado |
+| 2027-01-29 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-one-arm-straight-back-high-row | yZv0NRg00Xs | programado |
+| 2027-01-29 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-one-arm-tricep-pushdown | hqcJHAhBwXs | programado |
+| 2027-01-29 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-overhead-curl | JRm0PAzcerI | programado |
+| 2027-01-30 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-overhead-curl-on-exercise-ball | QN4_hHErFe8 | programado |
+| 2027-01-30 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-overhead-triceps-extension | akMV-l4bGig | programado |
+| 2027-01-30 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-palm-rotational-row | nutp3u3bjnU | programado |
+| 2027-01-30 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-preacher-curl | JS5efK6wUYM | programado |
+| 2027-01-31 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-press-on-exercise-ball | Wj8cTSwMbxI | programado |
+| 2027-01-31 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-pull-through | YXY7PGaVd4o | programado |
+| 2027-01-31 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | hack-calf-raise | jd3SvkcUtH8 | programado |
+| 2027-01-31 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | hack-one-leg-calf-raise | YUltrUj21mU | programado |
+| 2027-02-01 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-gripless-shrug | 6IpeYCQKXlw | programado |
+| 2027-02-01 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-gripless-shrug-v-2 | wRGk18eU4mo | programado |
+| 2027-02-01 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-one-arm-lateral-high-row | mDe8XqWRi2Y | programado |
+| 2027-02-01 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-reverse-grip-vertical-row | 7W2TtW5DgRc | programado |
+| 2027-02-02 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-reverse-t-bar-row | 982ULw1U1K4 | programado |
+| 2027-02-02 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-seated-row | JD8lNr0mPBk | programado |
+| 2027-02-02 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-shrug | crFLnd7Rb0A | programado |
+| 2027-02-02 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-t-bar-reverse-grip-row | 1ay49YRQNzo | programado |
+| 2027-02-03 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-t-bar-row | WicweXXnJxY | programado |
+| 2027-02-03 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-unilateral-row | TNamrFWsSGo | programado |
+| 2027-02-03 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | sled-45-calf-press | SslMKHa4kC4 | programado |
+| 2027-02-03 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | sled-45-degrees-one-leg-press | lMVHybr-9ms | programado |
+| 2027-02-04 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | sled-45-leg-wide-press | CLkNtCh0evw | programado |
+| 2027-02-04 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | sled-calf-press-on-leg-press | KOkcgbU0dzU | programado |
+| 2027-02-04 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | sled-closer-hack-squat | gYwElnfwrkg | programado |
+| 2027-02-04 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | sled-forward-angled-calf-raise | qEgALB2E7SE | programado |
+| 2027-02-05 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | sled-hack-squat | bnZbVaxcz9Q | programado |
+| 2027-02-05 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | sled-lying-calf-press | _paMHOA-csI | programado |
+| 2027-02-05 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | sled-lying-squat | N9wGfKuhA-M | programado |
+| 2027-02-05 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | sled-one-leg-calf-press-on-leg-press | HXCUEV2rjNE | programado |
+| 2027-02-06 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-back-shrug | SoLfkjQ314c | programado |
+| 2027-02-06 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-behind-neck-press | BBQqunMxSIU | programado |
+| 2027-02-06 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-bent-knee-good-morning | jTHqaB3W868 | programado |
+| 2027-02-06 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-bent-over-row | meXlPlPCfKY | programado |
+| 2027-02-07 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-chair-squat | NsFJ1h0R9IA | programado |
+| 2027-02-07 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-close-grip-bench-press | S4NUHyUYhvA | programado |
+| 2027-02-07 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-deadlift | hbIV8SHQSWg | programado |
+| 2027-02-07 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-decline-bench-press | KDFe6Wwl4QE | programado |
+| 2027-02-08 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-decline-reverse-grip-press | adwcwX7TDF0 | programado |
+| 2027-02-08 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-front-squat-clean-grip | WqmXvlImt9Q | programado |
+| 2027-02-08 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-full-squat | f9tMsrnIx6A | programado |
+| 2027-02-08 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-hack-squat | xiUqiokRXho | programado |
+| 2027-02-09 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-hip-raise | cEFRjnmFYvk | programado |
+| 2027-02-09 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-incline-bench-press | JiyaVgS06Q0 | programado |
+| 2027-02-09 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-incline-reverse-grip-press | H3dh85TdgOA | programado |
+| 2027-02-09 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-incline-shoulder-raises | FRUENSZ5IcM | programado |
+| 2027-02-10 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-leg-press | etRU7D3CWx8 | programado |
+| 2027-02-10 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-low-bar-squat | KTEOx9_F2rw | programado |
+| 2027-02-10 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-machine-bicep-curl | zJseOr8EpYM | programado |
+| 2027-02-10 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-machine-decline-close-grip-bench-press | AAzXcrmZvYY | programado |
+| 2027-02-11 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-machine-incline-tricep-extension | kWQA3tk2x7E | programado |
+| 2027-02-11 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-machine-reverse-decline-close-grip-bench-press | 5651WQxgftc | programado |
+| 2027-02-11 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-narrow-row | U157u4WYsvM | programado |
+| 2027-02-11 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-one-arm-row | xBuY6XeTxtE | programado |
+| 2027-02-12 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-one-leg-floor-calf-raise | n7PkAPKD5MA | programado |
+| 2027-02-12 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-rear-delt-row | r-o6Rm10ch0 | programado |
+| 2027-02-12 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-reverse-calf-raises | LZOb6_0sEoU | programado |
+| 2027-02-12 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | barbell-back-squat | vj7DlD_4GkU | programado |
+| 2027-02-13 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | wall-ball-shot | s2dOfmMQ2iU | programado |
+| 2027-02-13 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | alternating-single-arm-dumbbell-power-snatch | 0ptLGV-TJko | programado |
+| 2027-02-13 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | barbell-muscle-snatch | -W4jZF6RaKs | programado |
+| 2027-02-13 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | band-triceps-pushdown | BZjBmmVRBo0 | programado |
+| 2027-02-14 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | barbell-bicep-curl | j5JVCK5ZHLc | programado |
+| 2027-02-14 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | supinated-band-pull-apart | GTx3wx9jIsQ | programado |
+| 2027-02-14 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | alternating-heel-touches | lzXMwF5F29I | programado |
+| 2027-02-14 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | 90-90-hip-internal-rotation-lift-off | 2sXeYlVAi4s | programado |
+| 2027-02-15 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | wall-shoulder-external-rotation | MA2u1fYHKBc | programado |
+| 2027-02-15 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | alternating-spiderman-stretch | L3obsiPZ37M | programado |
+| 2027-02-15 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | shoulder-press | BsNFOwzl-EA | programado |
+| 2027-02-15 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | single-leg-v-up | 2A9Cw_0nPEc | programado |
+| 2027-02-16 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | snatch | 8svezogi56Y | programado |
+| 2027-02-16 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | snatch-with-pause-at-knee | bEQpgk_C3Jc | programado |
+| 2027-02-16 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | split-squat-calf-raise | 0VjTz2RXSek | programado |
+| 2027-02-16 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | dumbbell-front-rack-lunge | DYxwvbvG3s0 | programado |
+| 2027-02-17 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | nordic-hamstring-curl | jb4wVYgviXs | programado |
+| 2027-02-17 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-reverse-grip-bent-over-row | namPu7sioQc | programado |
+| 2027-02-17 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-reverse-grip-press | rDdkb5iqvTY | programado |
+| 2027-02-17 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-seated-one-leg-calf-raise | 2sAbpNJc8o0 | programado |
+| 2027-02-18 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-seated-wrist-curl | 8PpBzud6B7Q | programado |
+| 2027-02-18 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-shoulder-press | dJp9RSzKF-Q | programado |
+| 2027-02-18 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-shrug | cf9jTXLkg_s | programado |
+| 2027-02-18 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-single-leg-split-squat | WNfBpPFSO4w | programado |
+| 2027-02-19 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-sprint-lunge | -wavJNns3L8 | programado |
+| 2027-02-19 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-standing-back-wrist-curl | ibgopW5d9Bk | programado |
+| 2027-02-19 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-standing-behind-head-military-press | _N4UC7AS9BM | programado |
+| 2027-02-19 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-standing-leg-calf-raise | q7s8MaPrAyM | programado |
+| 2027-02-20 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-standing-military-press | _f_K5mq6TDk | programado |
+| 2027-02-20 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-sumo-squat | BDmbfbfJHRY | programado |
+| 2027-02-20 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-toe-raise | hXR2m9re9iI | programado |
+| 2027-02-20 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-upright-row | FQEXEtTRRYs | programado |
+| 2027-02-21 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-wide-grip-bench-press | iFxObmcRW3U | programado |
+| 2027-02-21 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | smith-wide-grip-decline-bench-press | bfi7ZoczM_c | programado |
+| 2027-02-21 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | assisted-chest-dip-kneeling | xU-SNdvEUjM | programado |
+| 2027-02-21 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | assisted-parallel-close-grip-pull-up | mVS6DzH2UhE | programado |
+| 2027-02-22 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | assisted-standing-chin-up | YCpn4fN7Ueg | programado |
+| 2027-02-22 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | assisted-standing-pull-up | HTeX3SZtNTY | programado |
+| 2027-02-22 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | assisted-triceps-dip-kneeling | 99pFYOT3Qrw | programado |
+| 2027-02-22 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | assisted-wide-grip-chest-dip-kneeling | zKM-BEKRbqI | programado |
+| 2027-02-23 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-pushdown-straight-arm-v-2 | kNif_jUx8kk | programado |
+| 2027-02-23 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-pushdown-with-rope-attachment | 3mw5Mv8CtWc | programado |
+| 2027-02-23 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-rear-delt-row-stirrups | CIEQUp4AQ6E | programado |
+| 2027-02-23 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-rear-delt-row-with-rope | zNamxP_4otI | programado |
+| 2027-02-24 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-rear-drive | FoKICJf0LpI | programado |
+| 2027-02-24 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-reverse-crunch | JOhJp_9Z1YU | programado |
+| 2027-02-24 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-reverse-curl | kJFpWKrNL9E | programado |
+| 2027-02-24 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-reverse-grip-pushdown | XHdpCLAJrfM | programado |
+| 2027-02-25 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-reverse-grip-triceps-pushdown-sz-bar-with-arm-blaster | s9iJ8VZeaDM | programado |
+| 2027-02-25 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-reverse-one-arm-curl | 4pzD0IKcjBA | programado |
+| 2027-02-25 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-reverse-preacher-curl | pvDeRl5cZOM | programado |
+| 2027-02-25 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-rope-extension-incline-bench-row | fTqW0x34gb8 | programado |
+| 2027-02-26 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | cycle-cross-trainer | 4XNeLyTuQQk | programado |
+| 2027-02-26 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-alternate-leg-press | 2wKndx0flsw | programado |
+| 2027-02-26 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-alternating-narrow-grip-seated-row | J4U1KTw-Qwc | programado |
+| 2027-02-26 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-assisted-chin-up | THBrrRLqok4 | programado |
+| 2027-02-27 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-back-extension | qsblH5Ye_pA | programado |
+| 2027-02-27 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-bent-over-row-with-v-bar | h1_RciNZUTc | programado |
+| 2027-02-27 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-bicep-curl | Pv3Lp_1WW5g | programado |
+| 2027-02-27 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-calf-press | TizGV5HAaf0 | programado |
+| 2027-02-28 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-deadlift | aPVOZdzazss | programado |
+| 2027-02-28 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-decline-chest-press | UqzR_9wbk_4 | programado |
+| 2027-02-28 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-donkey-calf-raise | h34XNmiEViU | programado |
+| 2027-02-28 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-front-pulldown | AnIt3U3xJuA | programado |
+| 2027-03-01 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-gripper-hands | 5zzy8zmc4mQ | programado |
+| 2027-03-01 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-hammer-grip-preacher-curl | I4EqbxnBmmw | programado |
+| 2027-03-01 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-high-row | 7eJe89JtFl4 | programado |
+| 2027-03-01 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-hip-extension-v-2 | 9PWRAkZUxVc | programado |
+| 2027-03-02 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-horizontal-one-leg-press | HIp4oDYXeHw | programado |
+| 2027-03-02 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-incline-chest-press | esJq085g8ZI | programado |
+| 2027-03-02 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-kneeling-leg-curl | PhBleda6IBY | programado |
+| 2027-03-02 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-kneeling-twist | d1rl9U4y-JU | programado |
+| 2027-03-03 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-lying-two-one-leg-curl | ty_L173W0GU | programado |
+| 2027-03-03 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-military-press | bUVKLbSS4JU | programado |
+| 2027-03-03 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-narrow-grip-seated-row | ajxjsR6KP8I | programado |
+| 2027-03-03 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-one-arm-lateral-wide-pulldown | zRm60VWzsZI | programado |
+| 2027-03-04 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-one-arm-shoulder-press | pGcWyVN8N80 | programado |
+| 2027-03-04 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-overhand-triceps-dip | ztBegNl9jdU | programado |
+| 2027-03-04 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-preacher-curl-v-2 | b0-UmluWjOk | programado |
+| 2027-03-04 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-pullover | MVGViFGFuT8 | programado |
+| 2027-03-05 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-reverse-grip-lateral-pulldown | pddIW2AA-4E | programado |
+| 2027-03-05 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-reverse-grip-preacher-curl | KxMBb-zQ_ug | programado |
+| 2027-03-05 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-reverse-hyperextension | JQN1uWtwVrE | programado |
+| 2027-03-05 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-rotary-calf | kSTthgEBFU4 | programado |
+| 2027-03-06 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-seated-calf-press | UBEWQ0hjY_8 | programado |
+| 2027-03-06 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-seated-crunch-chest-pad | yPZm4ebD9yY | programado |
+| 2027-03-06 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-seated-good-morning | XN6nnXdlEEs | programado |
+| 2027-03-06 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-seated-leg-raise-crunch | gzpNEtwvzu8 | programado |
+| 2027-03-07 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-seated-reverse-fly-parallel-grip | F5gGRb4ov_A | programado |
+| 2027-03-07 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-seated-reverse-fly | B7Vy6WXKGUQ | programado |
+| 2027-03-07 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-seated-squat-calf-raise-on-leg-press-machine | D1fndN69YvM | programado |
+| 2027-03-07 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-shoulder-press-v-2 | j1884CDT5dM | programado |
+| 2027-03-08 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-shoulder-press-v-3 | UXWz7hU3t5U | programado |
+| 2027-03-08 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-standing-chest-press | l_7Z5n6IBhI | programado |
+| 2027-03-08 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | lever-triceps-extension | cVEeZJBmuIQ | programado |
+| 2027-03-08 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | machine-inner-chest-press | 1TKRZZAv_Ps | programado |
+| 2027-03-09 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | reverse-grip-machine-lat-pulldown | s6W9Sqlgguw | programado |
+| 2027-03-09 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-rope-hammer-preacher-curl | spEWJj6bAN4 | programado |
+| 2027-03-09 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-seated-shoulder-internal-rotation | tRPSu01Pg38 | programado |
+| 2027-03-09 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-biceps-curl-with-arm-blaster | d_QIOPTcvx4 | programado |
+| 2027-03-10 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-twist-up-down | 9aj4NLQKqeM | programado |
+| 2027-03-10 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-two-arm-curl-on-incline-bench | aqAHdffHDNk | programado |
+| 2027-03-10 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-thibaudeau-kayak-row | Do9ecmzr36o | programado |
+| 2027-03-10 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-standing-rear-delt-row-with-rope | ezrIqzXf53s | programado |
+| 2027-03-11 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-one-arm-bent-over-row | KNfYyPH8Nbg | programado |
+| 2027-03-11 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-straight-back-seated-row | fA-79TiUcvo | programado |
+| 2027-03-11 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-straight-arm-pulldown-with-rope | Xl-DpgndMAU | programado |
+| 2027-03-11 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-side-crunch | WC5XY53tW-U | programado |
+| 2027-03-12 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-reverse-grip-straight-back-seated-high-row | O2aKtzjghu8 | programado |
+| 2027-03-12 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-upper-row | je5p-rRvhf4 | programado |
+| 2027-03-12 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-wrist-curl | m-X4cMLoeqc | programado |
+| 2027-03-12 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-twist | kXkJlLZSILo | programado |
+| 2027-03-13 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-cross-over-variation | IONpnjd7-Gs | programado |
+| 2027-03-13 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-standing-crunch-with-rope-attachment | 7yze2Yuqo2w | programado |
+| 2027-03-13 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-standing-shoulder-external-rotation | zLU_llMWndc | programado |
+| 2027-03-13 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-seated-wide-grip-row | gDIWPIKjFP8 | programado |
+| 2027-03-14 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-middle-fly | qzA2mMHPOAc | programado |
+| 2027-03-14 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-low-bar-squat | 1pDNLDNw8zw | programado |
+| 2027-03-14 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-upper-chest-crossovers | usvmBQy2Of4 | programado |
+| 2027-03-14 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-bar-lateral-pulldown | 0fjqISOiOdw | programado |
+| 2027-03-15 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-twisting-pull | nh1rvBlli8c | programado |
+| 2027-03-15 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-cross-over-lateral-pulldown | 6ZpLDzl13f8 | programado |
+| 2027-03-15 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-one-arm-floor-press | HmwJhu9m8Ew | programado |
+| 2027-03-15 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-rope-incline-tricep-extension | S9BbjbcKcSA | programado |
+| 2027-03-16 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-russian-twists-on-stability-ball | cksDPS9l8CY | programado |
+| 2027-03-16 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-standing-pulldown-with-rope | ud3vter5MvU | programado |
+| 2027-03-16 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-clean-grip-front-squat | bWHBPjzM_oo | programado |
+| 2027-03-16 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | twin-handle-parallel-grip-lat-pulldown | sNOowjK7Juo | programado |
+| 2027-03-17 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-straight-arm-pulldown | 91sXK1ZI2AY | programado |
+| 2027-03-17 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-drag-curl | 3WN1182hnVw | programado |
+| 2027-03-17 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-shrug | GapGbIiPDAg | programado |
+| 2027-03-17 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-front-chest-squat | GIb5fPUxRjc | programado |
+| 2027-03-18 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-standing-up-straight-crossovers | s31Bw2cORkE | programado |
+| 2027-03-18 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-rear-pulldown | A7xU_QSu0ls | programado |
+| 2027-03-18 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-upright-row | MTbDUmNUvAw | programado |
+| 2027-03-18 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-underhand-pulldown | rFEg3lc-BXg | programado |
+| 2027-03-19 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-rope-one-arm-hammer-preacher-curl | g6PgrOwAK4o | programado |
+| 2027-03-19 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-supine-reverse-fly | 4NUfGky3gQc | programado |
+| 2027-03-19 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-squat-row-with-rope-attachment | wr8yI3-0dkM | programado |
+| 2027-03-19 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-two-arm-tricep-kickback | yEucjvYVU3g | programado |
+| 2027-03-20 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-lateral-lunge | 5yuzZNAYAas | programado |
+| 2027-03-20 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-lying-fly | 9Io5tTbgS4s | programado |
+| 2027-03-20 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-seated-high-row-v-bar | Tgtis-rNx6w | programado |
+| 2027-03-20 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-seated-chest-press | CHR2DGtOPf0 | programado |
+| 2027-03-21 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-one-arm-pulldown | 7wodQ6CLAKQ | programado |
+| 2027-03-21 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-standing-fly | JmI6PiiLNpc | programado |
+| 2027-03-21 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-standing-lift | nZe0zZNbnps | programado |
+| 2027-03-21 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-standing-row-v-bar | 5zeHZd9tsPc | programado |
+| 2027-03-22 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-floor-calf-raise | NqxcqVQ9WFU | programado |
+| 2027-03-22 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-lateral-pulldown-with-v-bar | FStzuSLe_yo | programado |
+| 2027-03-22 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-one-arm-decline-chest-fly | eqUoY6k3Dv4 | programado |
+| 2027-03-22 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-standing-back-wrist-curl | 1WG8ZQh19Uw | programado |
+| 2027-03-23 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-decline-fly | h20p20Mjgik | programado |
+| 2027-03-23 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-curl | KSn7b_kw4Mc | programado |
+| 2027-03-23 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-floor-seated-wide-grip-row | m0GlKf9bF8w | programado |
+| 2027-03-23 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-incline-fly | hhx0a4wmp60 | programado |
+| 2027-03-24 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-seated-twist | xfQVP9ul0aI | programado |
+| 2027-03-24 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-cross-over-revers-fly | LAfEw_VhRWg | programado |
+| 2027-03-24 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-triceps-pushdown-v-bar-with-arm-blaster | -1yT4TMRB9c | programado |
+| 2027-03-24 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-seated-curl | B0KAl_P-bLI | programado |
+| 2027-03-25 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-clean-and-press | VDXfOtp7HIs | programado |
+| 2027-03-25 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-pulldown-bicep-curl | ahcp7bmqJCE | programado |
+| 2027-03-25 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-narrow-stance-squat | S2xhoLiwfmg | programado |
+| 2027-03-25 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-seated-rear-lateral-raise | oe9aRL6W9UA | programado |
+| 2027-03-26 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-standing-twist-row-v-bar | FOh2IMO7INQ | programado |
+| 2027-03-26 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-one-arm-incline-fly-on-exercise-ball | bVML7_F46IU | programado |
+| 2027-03-26 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-squatting-curl | aC9LAph4XFY | programado |
+| 2027-03-26 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-glute-bridge | Yxpxn2oV_wQ | programado |
+| 2027-03-27 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-reverse-wrist-curl | xOMHqIJQaD4 | programado |
+| 2027-03-27 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-front-raise | G5_lzlZYYIs | programado |
+| 2027-03-27 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-wide-grip-rear-pulldown-behind-neck | w9unNpn50GQ | programado |
+| 2027-03-27 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-rope-lying-on-floor-tricep-extension | SNA6_IGang0 | programado |
+| 2027-03-28 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-rope-elevated-seated-row | C7v9T7dg-q0 | programado |
+| 2027-03-28 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-rope-crossover-seated-row | BJbMZZInDuE | programado |
+| 2027-03-28 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-low-fly | 0sA5VdSb3eA | programado |
+| 2027-03-28 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-rope-seated-row | kT0ltahrbzA | programado |
+| 2027-03-29 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-decline-seated-wide-grip-row | 40QL6qACNIw | programado |
+| 2027-03-29 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | hands-bike | zfY5Jg9ayoQ | programado |
+| 2027-03-29 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-tuck-reverse-crunch | QFKT2XDKHeU | programado |
+| 2027-03-29 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-alternate-biceps-curl | Slepwk3EPNQ | programado |
+| 2027-03-30 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-seated-overhead-curl | qD43_xGEo-4 | programado |
+| 2027-03-30 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-hack-squat | ZAA0QaObwAk | programado |
+| 2027-03-30 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-one-arm-fly-on-exercise-ball | kRR7dnH9b4k | programado |
+| 2027-03-30 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-jefferson-squat | qV2LpNMMRIA | programado |
+| 2027-03-31 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-full-zercher-squat | nMqEMljibZs | programado |
+| 2027-03-31 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-standing-one-arm-triceps-extension | yhFmI2VSTQk | programado |
+| 2027-03-31 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | alternate-lateral-pulldown | T9JtB2Tt4Jk | programado |
+| 2027-03-31 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-lateral-pulldown-with-rope-attachment | OnF6rGUUszI | programado |
+| 2027-04-01 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-seated-one-arm-alternate-row | Xu6v6oeDsTM | programado |
+| 2027-04-01 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-standing-hip-extension | jWpdBoOSpEI | programado |
+| 2027-04-01 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-shoulder-press | pHtqlrZgvSY | programado |
+| 2027-04-01 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-triceps-pushdown-v-bar | t-gPJOSXbfY | programado |
+| 2027-04-02 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-standing-calf-raise | YDijcscHBLs | programado |
+| 2027-04-02 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-standing-crunch | iUY9Wu9_JbI | programado |
+| 2027-04-02 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-seated-crunch | Bb51BOiDivg | programado |
+| 2027-04-02 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-standing-cross-over-high-reverse-fly | z_l_f6BW50g | programado |
+| 2027-04-03 | 08:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-standing-one-leg-calf-raise | 9CPe_9fluQU | programado |
+| 2027-04-03 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | cable-standing-inner-curl | 8AAALaH_WdY | programado |
