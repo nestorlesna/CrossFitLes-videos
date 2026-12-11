@@ -4,21 +4,7 @@ Inventario de Studio (10-dic-2026, 23 h): **1075 videos** (591 públicos, 483 pr
 
 Archivos: `inv.json` (inventario), `pend.json` (los 329 sin miniatura con slug y PNG), `thr.json` (resultado por ID: `s` guardado, `ia` si/fix, `k` no-para-niños ok/fix).
 
-**Procesados con miniatura guardada:** 99 de 329. Faltan 230.
-
-## Sesiones
-
-- 10/11-dic (noche, hasta 00:29): 59 cortos (55 normales + 4 de máquinas). Se cortó por el reinicio del equipo; no había quedado registrado en los CSV.
-- 11-dic (mañana): 2 cortos de máquinas + 38 largos del dataset. Tope «Límite de miniaturas» en el 100.º (`barbell-revers-wrist-curl-v-2`). Retomar ~24 h después.
-- 19 de esos cortos figuraban `si` en `cortos-subidos.csv` pero en Studio tenían la miniatura automática; ahora sí la tienen.
-- IA / niños: en los 99 procesados, 8 cortos tenían IA sin marcar (corregidos a «Sí»); «no es para niños» ya estaba en todos. Los 230 largos que faltan se subieron con IA = Sí y «no es para niños» (flujo S1); los 38 largos del mismo lote revisados hoy estaban todos bien.
-
-## Duplicados: decisiones del 2026-12-11
-
-- `3PQEuBrQgUg` «Barbell Low Hang Power Clean», programado 23-dic-2026, duplicado de `CdUD5-goqRs`: **se deja repetido en YouTube a propósito, no se borra.**
-- `DbId9-hKhv0` «Cable Hammer Curl», privado, subido 27-nov-2026 (duplicado de cable-hammer-curl-with-rope `Nx3NVIEH_cM`): **eliminado de YouTube.**
-- `U6jA2xfkCQs` «Sandbag Carry», corto público del 21-nov (5 visualizaciones), duplicado del registrado `__Ujy19CiG0`: **eliminado de YouTube**; queda un solo corto.
-- Versiones viejas públicas (oct-2026) de largos que también están programados en el Plan 3: **se dejan por ahora.** air-squat `m9bpMsuR_I8` (nuevo `wrrzVdeg-gg`), band-triceps-pushdown `7zH0SOBkaYc` (`BZjBmmVRBo0`), barbell-bicep-curl `Fh-C00-UTZ0` (`j5JVCK5ZHLc`), barbell-muscle-snatch `2PvHgCThWaI` (`-W4jZF6RaKs`), alternating-single-arm-dumbbell-power-snatch `M9Q_h-473fc` (`0ptLGV-TJko`), barbell-back-squat `1Gnk3JDDs3A` (`vj7DlD_4GkU`), wall-ball-shot `739bkdUhh5w` (`s2dOfmMQ2iU`).
+**Procesados con miniatura guardada:** 100 de 329. Faltan 229.
 
 ## Corregidos (IA marcada en «Sí» o «no es para niños»)
 
@@ -33,8 +19,7 @@ Archivos: `inv.json` (inventario), `pend.json` (los 329 sin miniatura con slug y
 
 ## Pendientes de miniatura
 
-- barbell-revers-wrist-curl-v-2 (largo) `ppck5rfUqeA` limit
-- barbell-reverse-curl (largo) `6nfljemUFp4` 
+- barbell-reverse-curl (largo) `6nfljemUFp4` limit
 - barbell-reverse-grip-bent-over-row (largo) `BpNMKeUQqR0` 
 - barbell-reverse-wrist-curl (largo) `W9BBCCnEmLg` 
 - barbell-rollerout (largo) `QABWNIFosOQ` 
