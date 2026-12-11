@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Speed Squat",
+      "text": "Sentadilla con barra para subir con la mayor intención posible."
+    },
+    {
+      "id": "02",
+      "text": "Apoyá la barra en la espalda alta, con los pies al ancho de los hombros y el abdomen firme."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Bajá con control hasta que los muslos queden cerca de la paralela, sin perder el pecho arriba."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Subí con la mayor intención posible, empujando el piso y extendiendo caderas y rodillas."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Volvé a bajar y repetí. La velocidad es el objetivo, pero la técnica manda."
+    },
+    {
+      "id": "06",
+      "text": "Claves: pecho arriba, peso en el medio pie, rodillas alineadas, subida explosiva y un peso que te permita acelerar."
+    },
+    {
+      "id": "07",
+      "text": "Cinco repeticiones, cinco series. Priorizá la velocidad: si la subida se vuelve lenta, bajá el peso."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

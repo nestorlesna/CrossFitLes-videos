@@ -1,0 +1,369 @@
+{
+  "slug": "barbell-split-squat-v-2",
+  "name": "Barbell Split Squat V. 2",
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Cuádriceps",
+    "Glúteos",
+    "Unilateral"
+  ],
+  "descripcion": "Sentadilla dividida con la barra a la altura de la cadera: paso largo, bajá flexionando las dos rodillas y subí empujando con el talón de adelante. La barra queda detrás de la cadera, no en la espalda.",
+  "revisado": false,
+  "notas": "El GIF muestra un split squat con la barra sostenida detrás de la cadera. La versión original dice barra en la espalda, pero manda el GIF.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 520,
+    "y": 1505,
+    "scale": 0.8
+  },
+  "initialPose": "TOP",
+  "props": [
+    {
+      "type": "barbell",
+      "r": 72
+    }
+  ],
+  "poses": {
+    "TOP": {
+      "hip": [
+        0,
+        -440
+      ],
+      "ankle": [
+        200,
+        0
+      ],
+      "ankle2": [
+        -200,
+        0
+      ],
+      "b": 0,
+      "hd": 0,
+      "g": 1,
+      "g2": 1,
+      "hx": -30,
+      "hy": -430,
+      "ed": -1,
+      "ed2": -1,
+      "ft2": -25
+    },
+    "HALF": {
+      "hip": [
+        -30,
+        -360
+      ],
+      "ankle": [
+        210,
+        0
+      ],
+      "ankle2": [
+        -190,
+        0
+      ],
+      "b": 8,
+      "hd": 4,
+      "g": 1,
+      "g2": 1,
+      "hx": -40,
+      "hy": -350,
+      "ed": -1,
+      "ed2": -1,
+      "ft2": -35
+    },
+    "BOTTOM": {
+      "hip": [
+        -40,
+        -300
+      ],
+      "ankle": [
+        210,
+        0
+      ],
+      "ankle2": [
+        -180,
+        0
+      ],
+      "b": 14,
+      "hd": 10,
+      "g": 1,
+      "g2": 1,
+      "hx": -50,
+      "hy": -290,
+      "ed": -1,
+      "ed2": -1,
+      "ft2": -40
+    },
+    "LEAN_BAD": {
+      "hip": [
+        -40,
+        -300
+      ],
+      "ankle": [
+        210,
+        0
+      ],
+      "ankle2": [
+        -180,
+        0
+      ],
+      "b": 34,
+      "hd": 22,
+      "g": 1,
+      "g2": 1,
+      "hx": -50,
+      "hy": -290,
+      "ed": -1,
+      "ed2": -1,
+      "ft2": -40
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.0,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "SPLIT SQUAT",
+        "CON BARRA"
+      ],
+      "sub": "Paso largo",
+      "vo": "Barbell Split Squat: barra a la cadera, paso largo, bajá y subí empujando con el talón de adelante.",
+      "moves": [
+        {
+          "cut": "TOP",
+          "at": 0
+        },
+        {
+          "to": "BOTTOM",
+          "at": 0.7,
+          "dur": 0.7
+        },
+        {
+          "to": "TOP",
+          "at": 1.5,
+          "dur": 0.7
+        },
+        {
+          "to": "BOTTOM",
+          "at": 2.3,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "PASO",
+        "LARGO"
+      ],
+      "sub": "Barra en la cadera",
+      "vo": "Adelantá un pie en un paso largo y sostené la barra detrás de la cadera, con el torso arriba y los pies firmes.",
+      "moves": [
+        {
+          "cut": "TOP",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            720,
+            900
+          ],
+          "text": "BARRA EN CADERA",
+          "anchor": "start",
+          "at": 1.3
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "BAJÁ",
+        "LAS DOS RODILLAS"
+      ],
+      "sub": "Torso arriba",
+      "vo": "Paso uno. Bajá flexionando las dos rodillas. La rodilla de adelante viaja hacia adelante y la de atrás baja al piso.",
+      "moves": [
+        {
+          "cut": "TOP",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 0.7,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "LLEGÁ",
+        "ABAJO"
+      ],
+      "sub": "Sin perder el pecho",
+      "vo": "Paso dos. Llegá a la profundidad que controles, con el pecho arriba y el peso repartido entre las dos piernas.",
+      "moves": [
+        {
+          "cut": "HALF",
+          "at": 0
+        },
+        {
+          "to": "BOTTOM",
+          "at": 0.6,
+          "dur": 0.6
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            740,
+            1000
+          ],
+          "text": "PECHO ARRIBA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "SUBÍ",
+        "CON EL TALÓN"
+      ],
+      "sub": "Empujá adelante",
+      "vo": "Paso tres. Subí empujando con el talón del pie de adelante y extendé las dos piernas sin inclinar el torso.",
+      "moves": [
+        {
+          "cut": "BOTTOM",
+          "at": 0
+        },
+        {
+          "to": "LEAN_BAD",
+          "at": 0.6,
+          "dur": 0.6
+        },
+        {
+          "to": "TOP",
+          "at": 1.9,
+          "dur": 0.7
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            740,
+            900
+          ],
+          "text": "SIN INCLINARTE",
+          "anchor": "start",
+          "at": 0.8,
+          "out": 1.9
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Paso largo",
+        "Torso arriba",
+        "Rodilla alineada",
+        "Talón de adelante",
+        "Barra en cadera"
+      ],
+      "vo": "Claves: paso largo, torso arriba, rodilla alineada, empuje con el talón de adelante y barra en la cadera.",
+      "moves": [
+        {
+          "cut": "TOP",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "8 POR LADO"
+      ],
+      "sub": "3 series",
+      "vo": "Ocho repeticiones por lado, tres series. Si perdés el equilibrio, acortá un poco el paso.",
+      "chips": [
+        {
+          "label": "8 reps",
+          "at": 0.6
+        },
+        {
+          "label": "por lado",
+          "at": 1.2
+        },
+        {
+          "label": "3 series",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "BOTTOM",
+              0.7
+            ],
+            [
+              "TOP",
+              0.7
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "BOTTOM",
+    "grip": 1,
+    "zoom": 1.08,
+    "dy": 150
+  },
+  "youtube": {
+    "titulo": "Barbell Split Squat V.2 | Sentadilla dividida con barra a la cadera | Gimnasio",
+    "tags": [
+      "barbell split squat",
+      "split squat v2",
+      "sentadilla dividida",
+      "sentadilla búlgara",
+      "piernas",
+      "cuádriceps",
+      "glúteos",
+      "unilateral",
+      "barra",
+      "gimnasio"
+    ],
+    "descripcion": "BARBELL SPLIT SQUAT V.2 — sentadilla dividida con barra a la cadera\n\nEl split squat es uno de los mejores ejercicios para piernas porque trabaja cada lado por separado y exige estabilidad. En esta versión la barra va detrás de la cadera, no apoyada en la espalda.\n\nPASO A PASO\n1. Adelantá un pie en un paso largo y sostené la barra detrás de la cadera.\n2. Bajá flexionando las dos rodillas, con el torso arriba.\n3. La rodilla de adelante viaja hacia adelante y la de atrás baja hacia el piso.\n4. Subí empujando con el talón del pie de adelante.\n5. Extendé las piernas sin inclinar el torso y repetí.\n\nCLAVES DE TÉCNICA\n• Paso largo y estable.\n• Torso arriba durante todo el recorrido.\n• Rodilla de adelante alineada con el pie.\n• Empuje con el talón de adelante.\n• Barra firme detrás de la cadera.\n\nERRORES COMUNES\n• Paso demasiado corto → la rodilla se va muy adelante.\n• Torso inclinado → pecho arriba y abdomen firme.\n• Perder el equilibrio → acortá el rango o el paso.\n• Barra en la espalda por error → en esta versión va en la cadera.\n\nQUÉ TRABAJA\nCuádriceps · Glúteos · Isquiotibiales · Aductores · Core\n\nCUÁNTO\n8 repeticiones por lado, 3 series. Empezá con una barra liviana y priorizá el control.\n\nANTES DE ARRANCAR\nEste video es educativo y no reemplaza la indicación de un profesional. Si tenés dolor de rodilla, cadera o espalda, consultá antes de empezar. Entrenás bajo tu propia responsabilidad.\n\n#Gimnasio #Piernas #SplitSquat #Unilateral #Barra #Tecnica"
+  },
+  "pronuncia": {
+    "Barbell": "Bárbel",
+    "Split Squat": "Esplit Escuat",
+    "Squat": "Escuat",
+    "V. 2": "Versión dos"
+  }
+}

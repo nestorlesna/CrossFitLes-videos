@@ -1,0 +1,347 @@
+{
+  "slug": "barbell-speed-squat",
+  "name": "Barbell Speed Squat",
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Cuádriceps",
+    "Glúteos",
+    "Potencia"
+  ],
+  "descripcion": "Sentadilla con barra pensada para ser rápida: bajá con control y subí con la mayor intención posible, sin perder la técnica. El peso debe permitirte acelerar de verdad.",
+  "revisado": false,
+  "notas": "El GIF muestra una sentadilla trasera estándar con intención explosiva. Se prioriza la velocidad de subida, no el peso máximo.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 520,
+    "y": 1505,
+    "scale": 0.8
+  },
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "barbell",
+      "torso": [
+        -30,
+        6
+      ],
+      "r": 80
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "hip": [
+        0,
+        -470
+      ],
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174
+    },
+    "BOTTOM": {
+      "hip": [
+        -150,
+        -150
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 42,
+      "hd": 24,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174
+    },
+    "POWER": {
+      "hip": [
+        0,
+        -482
+      ],
+      "s": 0,
+      "t": 0,
+      "b": 2,
+      "hd": -6,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174,
+      "ft": 12,
+      "ft2": 12
+    },
+    "LEAN_BAD": {
+      "hip": [
+        -150,
+        -150
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 64,
+      "hd": 38,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.0,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "BARBELL",
+        "SPEED SQUAT"
+      ],
+      "sub": "Rápido y técnico",
+      "vo": "Barbell Speed Squat: sentadilla con barra para subir con la mayor intención posible.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "BOTTOM",
+          "at": 0.6,
+          "dur": 0.5
+        },
+        {
+          "to": "POWER",
+          "at": 1.2,
+          "dur": 0.35
+        },
+        {
+          "to": "BOTTOM",
+          "at": 1.8,
+          "dur": 0.5
+        },
+        {
+          "to": "POWER",
+          "at": 2.4,
+          "dur": 0.35
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "EN LA ESPALDA"
+      ],
+      "sub": "Pies firmes",
+      "vo": "Apoyá la barra en la espalda alta, con los pies al ancho de los hombros y el abdomen firme.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            760,
+            900
+          ],
+          "text": "ABDOMEN FIRME",
+          "anchor": "start",
+          "at": 1.3
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "BAJÁ",
+        "CONTROLADO"
+      ],
+      "sub": "Hasta paralelo",
+      "vo": "Paso uno. Bajá con control hasta que los muslos queden cerca de la paralela, sin perder el pecho arriba.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "BOTTOM",
+          "at": 0.7,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "SUBÍ",
+        "EXPLOSIVO"
+      ],
+      "sub": "Empujá el piso",
+      "vo": "Paso dos. Subí con la mayor intención posible, empujando el piso y extendiendo caderas y rodillas.",
+      "moves": [
+        {
+          "cut": "BOTTOM",
+          "at": 0
+        },
+        {
+          "to": "POWER",
+          "at": 0.5,
+          "dur": 0.35,
+          "ease": "power2.out"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            780,
+            1180
+          ],
+          "to": [
+            780,
+            840
+          ],
+          "at": 0.7,
+          "dur": 0.45
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "REPETÍ",
+        "RÁPIDO"
+      ],
+      "sub": "Sin perder técnica",
+      "vo": "Paso tres. Volvé a bajar y repetí. La velocidad es el objetivo, pero la técnica manda.",
+      "moves": [
+        {
+          "cut": "POWER",
+          "at": 0
+        },
+        {
+          "to": "BOTTOM",
+          "at": 0.5,
+          "dur": 0.6
+        },
+        {
+          "to": "POWER",
+          "at": 1.3,
+          "dur": 0.35
+        },
+        {
+          "to": "BOTTOM",
+          "at": 2.0,
+          "dur": 0.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Pecho arriba",
+        "Peso en medio pie",
+        "Rodillas alineadas",
+        "Subida explosiva",
+        "Peso liviano"
+      ],
+      "vo": "Claves: pecho arriba, peso en el medio pie, rodillas alineadas, subida explosiva y un peso que te permita acelerar.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.4,
+      "badge": "A ENTRENAR",
+      "head": [
+        "5 REPS"
+      ],
+      "sub": "5 series",
+      "vo": "Cinco repeticiones, cinco series. Priorizá la velocidad: si la subida se vuelve lenta, bajá el peso.",
+      "chips": [
+        {
+          "label": "5 reps",
+          "at": 0.6
+        },
+        {
+          "label": "5 series",
+          "at": 1.2
+        },
+        {
+          "label": "Velocidad",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "BOTTOM",
+              0.6
+            ],
+            [
+              "POWER",
+              0.35
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "BOTTOM",
+    "grip": 1,
+    "zoom": 1.1,
+    "dy": 140
+  },
+  "youtube": {
+    "titulo": "Barbell Speed Squat | Sentadilla explosiva con barra | Gimnasio",
+    "tags": [
+      "barbell speed squat",
+      "sentadilla explosiva",
+      "sentadilla rápida",
+      "speed squat",
+      "potencia",
+      "cuádriceps",
+      "glúteos",
+      "barra",
+      "gimnasio",
+      "técnica"
+    ],
+    "descripcion": "BARBELL SPEED SQUAT — sentadilla explosiva con barra\n\nLa sentadilla rápida no es una sentadilla apurada: es una sentadilla técnica con intención de acelerar. El peso tiene que ser lo bastante liviano para que la subida sea realmente veloz.\n\nPASO A PASO\n1. Apoyá la barra en la espalda alta y separá los pies al ancho de los hombros.\n2. Bajá con control hasta cerca de la paralela.\n3. Subí con la mayor intención posible, empujando el piso.\n4. Extendé caderas y rodillas arriba, sin hiperextender la lumbar.\n5. Volvé a bajar con control y repetí.\n\nCLAVES DE TÉCNICA\n• Pecho arriba y abdomen firme.\n• Peso repartido en todo el pie.\n• Rodillas alineadas con los pies.\n• Subida explosiva, bajada controlada.\n• Carga liviana: la velocidad es el objetivo.\n\nERRORES COMUNES\n• Usar demasiado peso → la subida deja de ser rápida.\n• Perder el pecho arriba → bajá el peso y corregí la técnica.\n• Rodillas hacia adentro → empujá hacia afuera.\n• Rebotar sin control → bajá con tensión.\n\nQUÉ TRABAJA\nCuádriceps · Glúteos · Isquiotibiales · Core\n\nCUÁNTO\n5 repeticiones, 5 series. Usá una carga que te permita acelerar en todas las reps.\n\nANTES DE ARRANCAR\nEste video es educativo y no reemplaza la indicación de un profesional. Si tenés dolor de rodilla, cadera o espalda, consultá antes de empezar. Entrenás bajo tu propia responsabilidad.\n\n#Gimnasio #Piernas #Potencia #Sentadilla #Barra #Tecnica"
+  },
+  "pronuncia": {
+    "Barbell": "Bárbel",
+    "Speed Squat": "Espid Escuat",
+    "Squat": "Escuat"
+  }
+}

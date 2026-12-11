@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Squat Jump Step Rear Lunge",
+      "text": "Sentadilla, salto al cajón y zancada trasera con barra."
+    },
+    {
+      "id": "02",
+      "text": "De pie frente a un cajón firme, con la barra en la espalda alta y los pies al ancho de los hombros."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Hacé una sentadilla y saltá con fuerza hacia el cajón, manteniendo la barra estable."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Aterrizá arriba del cajón con los dos pies, rodillas flexionadas y el torso arriba."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Desde el cajón, llevá un pie atrás y bajá en zancada, con el pie trasero en el piso y el delantero arriba."
+    },
+    {
+      "id": "06",
+      "text": "Claves: cajón firme, aterrizaje suave, rodilla alineada, torso arriba y peso liviano."
+    },
+    {
+      "id": "07",
+      "text": "Seis repeticiones por lado, tres series. Es un ejercicio exigente: priorizá la técnica y bajá el peso si hace falta."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

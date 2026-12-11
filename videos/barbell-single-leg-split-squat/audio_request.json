@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Single Leg Split Squat",
+      "text": "Sentadilla a una pierna con barra y el pie de atrás elevado en un banco."
+    },
+    {
+      "id": "02",
+      "text": "Parate con la barra sobre la espalda alta y el pie de atrás apoyado en el banco. El peso queda sobre la pierna de adelante."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Bajá con control: la rodilla de adelante va hacia adelante y la cadera atrás, con el pecho arriba."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Seguí bajando hasta que el muslo de adelante quede paralelo al piso, con el talón bien apoyado."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Empujá con el talón de adelante y subí sin tirar el torso adelante. Si el pecho se cae, bajá el peso y cambiá de pierna."
+    },
+    {
+      "id": "06",
+      "text": "Claves: pecho arriba, rodilla en línea con el pie, talón apoyado y subís empujando el talón."
+    },
+    {
+      "id": "07",
+      "text": "Ocho repeticiones por pierna, tres series. Bajá profundo y subí sin rebotar."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

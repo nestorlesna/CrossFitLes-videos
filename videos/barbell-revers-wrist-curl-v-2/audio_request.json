@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Revers Wrist Curl v. 2",
+      "text": "Bárbel Ribérs Rist Kerl: curl de muñeca inverso sentado. Antebrazos apoyados y solo las muñecas mueven la barra."
+    },
+    {
+      "id": "02",
+      "text": "Sentate en el banco con los antebrazos apoyados sobre los muslos, las manos afuera y las palmas hacia abajo."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Con los antebrazos quietos, extendé las muñecas y subí la barra todo lo que puedas."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Hacé una pausa breve arriba, sin separar los antebrazos de los muslos."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Bajá la barra despacio hasta estirar las muñecas. No levantes los antebrazos ni uses impulso."
+    },
+    {
+      "id": "06",
+      "text": "Claves: antebrazos apoyados y quietos, solo la muñeca se mueve, pausa arriba y bajada lenta."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de quince a veinte repeticiones, con un minuto de pausa. Usá un peso liviano y priorizá el recorrido completo."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

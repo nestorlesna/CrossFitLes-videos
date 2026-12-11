@@ -1,0 +1,400 @@
+{
+  "slug": "barbell-standing-calf-raise",
+  "name": "Barbell Standing Calf Raise",
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Gemelos",
+    "Sóleo",
+    "Tobillo"
+  ],
+  "descripcion": "De pie con la barra en la espalda alta, subí los talones lo más alto posible y bajá hasta el piso. Las rodillas quedan casi rectas y el movimiento sale del tobillo, sin rebotes ni medias repeticiones.",
+  "revisado": false,
+  "notas": "El GIF muestra la elevación de talones de pie con barra. La versión del dataset usa una plataforma/disco bajo los pies; se omite para simplificar y el rango se mantiene con los talones al piso.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 500,
+    "y": 1502,
+    "scale": 0.8
+  },
+  "shadow": false,
+  "initialPose": "STRETCH",
+  "props": [
+    {
+      "type": "barbell",
+      "torso": [
+        -30,
+        16
+      ],
+      "r": 78
+    }
+  ],
+  "poses": {
+    "STRETCH": {
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174,
+      "s": 0,
+      "t": 0,
+      "ft": 0,
+      "ft2": 0
+    },
+    "UP": {
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174,
+      "s": 0,
+      "t": 0,
+      "rx": 0,
+      "ry": -44.6,
+      "ft": 32,
+      "ft2": 32
+    },
+    "HALF_BAD": {
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174,
+      "s": 18,
+      "t": -18,
+      "rx": 0,
+      "ry": -20,
+      "ft": 14,
+      "ft2": 14
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.2,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "TALONES",
+        "CON BARRA"
+      ],
+      "sub": "Rango completo",
+      "vo": "Barbell Standing Calf Raise: con la barra en la espalda, subí a la punta de los pies y bajá lento.",
+      "moves": [
+        {
+          "cut": "STRETCH",
+          "at": 0
+        },
+        {
+          "to": "UP",
+          "at": 0.9,
+          "dur": 0.6
+        },
+        {
+          "to": "STRETCH",
+          "at": 1.8,
+          "dur": 0.7
+        },
+        {
+          "to": "UP",
+          "at": 2.5,
+          "dur": 0.6
+        }
+      ]
+    },
+    {
+      "min": 5.0,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA EN",
+        "LA ESPALDA"
+      ],
+      "sub": "Talones al piso",
+      "vo": "Apoyá la barra en la espalda alta y separá los pies al ancho de la cadera, con los talones bien apoyados.",
+      "moves": [
+        {
+          "cut": "STRETCH",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            500,
+            1502
+          ],
+          "r": 42,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "TALONES AL PISO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "numeral": "1",
+      "badge": "PASO 1 / 2",
+      "head": [
+        "SUBÍ LOS",
+        "TALONES"
+      ],
+      "sub": "Todo el tobillo",
+      "vo": "Paso uno. Subí los talones lo más alto posible, con las rodillas casi rectas. Apretá el gemelo arriba.",
+      "moves": [
+        {
+          "cut": "STRETCH",
+          "at": 0
+        },
+        {
+          "to": "UP",
+          "at": 0.6,
+          "dur": 0.7
+        }
+      ],
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            500,
+            1502
+          ],
+          "to": [
+            500,
+            1468
+          ],
+          "at": 0.8,
+          "dur": 1.0,
+          "bend": [
+            40,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "SUBÍ BIEN ARRIBA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 2",
+      "head": [
+        "BAJÁ HASTA",
+        "EL PISO"
+      ],
+      "sub": "Estirá el gemelo",
+      "vo": "Paso dos. Bajá lento hasta que los talones toquen el piso y sentí el estiramiento completo del gemelo.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "to": "STRETCH",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            500,
+            1468
+          ],
+          "to": [
+            500,
+            1502
+          ],
+          "at": 0.8,
+          "dur": 1.0,
+          "bend": [
+            -40,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "TALONES AL PISO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "ASÍ NO",
+      "head": [
+        "DOBLAR",
+        "LAS RODILLAS"
+      ],
+      "sub": "Rodillas casi rectas",
+      "vo": "Así no. Si doblás las rodillas y hacés medias repeticiones, el gemelo no llega ni a estirarse ni a contraerse.",
+      "moves": [
+        {
+          "cut": "STRETCH",
+          "at": 0
+        },
+        {
+          "to": "HALF_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            780
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            548,
+            1320
+          ],
+          "r": 50,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Rodillas casi rectas",
+        "Subida máxima",
+        "Talones bien abajo",
+        "Sin rebotes",
+        "Barra firme"
+      ],
+      "vo": "Claves: rodillas casi rectas, subida máxima, talones al piso, sin rebotes y barra firme.",
+      "moves": [
+        {
+          "cut": "STRETCH",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              0.8
+            ],
+            [
+              "STRETCH",
+              1.0
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.0,
+      "badge": "A ENTRENAR",
+      "head": [
+        "4 X 15-20"
+      ],
+      "sub": "Rango completo",
+      "vo": "Cuatro series de quince a veinte, con un minuto de pausa. Si no llegás arriba, bajá el peso.",
+      "chips": [
+        {
+          "label": "1 · SUBÍ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "STRETCH",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              0.8
+            ],
+            [
+              "STRETCH",
+              1.0
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "UP",
+    "grip": 0,
+    "zoom": 1.1,
+    "dy": 200
+  },
+  "youtube": {
+    "titulo": "Barbell Standing Calf Raise | Elevación de talones de pie con barra | Gimnasio",
+    "tags": [
+      "barbell standing calf raise",
+      "elevación de talones",
+      "calf raise de pie",
+      "gemelos",
+      "pantorrillas",
+      "sóleo",
+      "barra",
+      "talones",
+      "gimnasio",
+      "piernas"
+    ],
+    "descripcion": "BARBELL STANDING CALF RAISE — elevación de talones de pie con barra\n\nLos gemelos responden al rango completo: subir bien arriba, apretar y bajar hasta estirar. Si hacés medias repeticiones o rebotás, el estímulo se pierde.\n\nPASO A PASO\n1. Apoyá la barra en la espalda alta y separá los pies al ancho de la cadera.\n2. Subí los talones lo más alto posible, con las rodillas casi rectas.\n3. Apretá el gemelo arriba.\n4. Bajá lento hasta que los talones toquen el piso.\n5. Repetí sin rebotar.\n\nCLAVES DE TÉCNICA\n• Rodillas casi rectas.\n• Subida máxima y pausa breve arriba.\n• Talones bien abajo, hasta el piso.\n• Bajada lenta y controlada.\n• Barra firme en la espalda.\n\nERRORES COMUNES\n• Doblar las rodillas → mantenelas casi rectas.\n• Medias repeticiones → subí y bajá completo.\n• Rebotar abajo → bajada lenta.\n• Peso excesivo → priorizá el rango completo.\n\nQUÉ TRABAJA\nGemelos · Sóleo · Tobillo\n\nCUÁNTO\n4 series de 15 a 20 repeticiones, con 1 minuto de pausa. Si no llegás arriba, bajá el peso.\n\nANTES DE ARRANCAR\nEste video es educativo y no reemplaza la indicación de un profesional. Si tenés dolor de tobillo, rodilla o una lesión, consultá antes de empezar. Entrenás bajo tu propia responsabilidad.\n\n#Gimnasio #Gemelos #Pantorrillas #Talones #Barra #Tecnica"
+  },
+  "pronuncia": {
+    "Barbell": "Bárbel",
+    "Standing Calf Raise": "Estandin Calf Reis",
+    "Calf Raise": "Calf Reis"
+  }
+}

@@ -1,0 +1,411 @@
+{
+  "slug": "barbell-side-split-squat-v-2",
+  "name": "Barbell Side Split Squat v. 2",
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Cuádriceps",
+    "Glúteos",
+    "Aductores"
+  ],
+  "descripcion": "Sentadilla con stance bien ancha y barra en la espalda: bajás con las rodillas hacia afuera y el torso erguido, hasta donde controles, y subís empujando con los pies. El trabajo se reparte entre cuádriceps, glúteos y aductores.",
+  "revisado": false,
+  "notas": "El GIF muestra una sentadilla de stance ancha, con la barra en la espalda y las rodillas hacia afuera. La tarjeta de frente marca el ancho de pies; el perfil muestra la bajada.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1500,
+    "scale": 0.8
+  },
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "barbell",
+      "torso": [
+        -34,
+        18
+      ],
+      "r": 80
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "hip": [
+        -10,
+        -452
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "ankle2": [
+        -22,
+        -4
+      ],
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174,
+      "cs": 0
+    },
+    "HALF": {
+      "hip": [
+        -40,
+        -350
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "ankle2": [
+        -22,
+        -4
+      ],
+      "b": 16,
+      "hd": 8,
+      "g": 0,
+      "ua": -14,
+      "fa": 178,
+      "ua2": -10,
+      "fa2": 174,
+      "cs": 0
+    },
+    "BOTTOM": {
+      "hip": [
+        -60,
+        -290
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "ankle2": [
+        -22,
+        -4
+      ],
+      "b": 28,
+      "hd": 16,
+      "g": 0,
+      "ua": -20,
+      "fa": 178,
+      "ua2": -16,
+      "fa2": 174,
+      "cs": 0
+    },
+    "LEAN_BAD": {
+      "hip": [
+        -60,
+        -290
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "ankle2": [
+        -22,
+        -4
+      ],
+      "b": 46,
+      "hd": 30,
+      "g": 0,
+      "ua": -24,
+      "fa": 178,
+      "ua2": -20,
+      "fa2": 174,
+      "cs": 0
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "SIDE SPLIT",
+        "SQUAT v. 2"
+      ],
+      "sub": "Stance ancha",
+      "vo": "Barbell Side Split Squat versión dos: sentadilla con stance ancha y barra en la espalda. Rodillas hacia afuera y torso erguido.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 0.8,
+          "dur": 0.6
+        },
+        {
+          "to": "BOTTOM",
+          "at": 1.5,
+          "dur": 0.6
+        },
+        {
+          "to": "STAND",
+          "at": 2.6,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "PIES",
+        "BIEN ABIERTOS"
+      ],
+      "sub": "Barra en la espalda",
+      "vo": "Parate con los pies bien abiertos, las puntas hacia afuera y la barra sobre la espalda alta.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ],
+      "topview": {
+        "mode": "cossack",
+        "label": "PIES BIEN ABIERTOS"
+      }
+    },
+    {
+      "min": 5.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "BAJÁ",
+        "CON LAS RODILLAS AFUERA"
+      ],
+      "sub": "Torso erguido",
+      "vo": "Paso uno. Bajá con las rodillas hacia afuera y el torso erguido, hasta donde puedas controlar.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 0.6,
+          "dur": 0.8
+        }
+      ],
+      "topview": {
+        "mode": "cossack",
+        "label": "RODILLAS AFUERA"
+      },
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            650,
+            1200
+          ],
+          "to": [
+            650,
+            1400
+          ],
+          "at": 1.2,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "LLEGÁ",
+        "ABAJO"
+      ],
+      "sub": "Sin redondear la espalda",
+      "vo": "Paso dos. Llegá abajo con la espalda neutra y el pecho arriba. No redondees la espalda para bajar más.",
+      "moves": [
+        {
+          "cut": "HALF",
+          "at": 0
+        },
+        {
+          "to": "BOTTOM",
+          "at": 0.6,
+          "dur": 0.8
+        }
+      ],
+      "topview": {
+        "mode": "cossack",
+        "label": "PECHO ARRIBA"
+      }
+    },
+    {
+      "min": 6.0,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "SUBÍ",
+        "EMPUJANDO"
+      ],
+      "sub": "Pies firmes",
+      "vo": "Paso tres. Subí empujando con los pies y apretando el glúteo. Si el torso se cae adelante, bajá el peso.",
+      "moves": [
+        {
+          "cut": "BOTTOM",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 0.5,
+          "dur": 0.7
+        },
+        {
+          "to": "STAND",
+          "at": 1.3,
+          "dur": 0.7
+        },
+        {
+          "to": "LEAN_BAD",
+          "at": 3.0,
+          "dur": 0.7
+        },
+        {
+          "to": "STAND",
+          "at": 4.4,
+          "dur": 0.7
+        }
+      ],
+      "topview": {
+        "mode": "cossack",
+        "label": "PIES FIRMES"
+      },
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            800
+          ],
+          "text": "PECHO ARRIBA",
+          "anchor": "middle",
+          "at": 3.0,
+          "out": 4.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Pies bien abiertos",
+        "Rodillas hacia afuera",
+        "Pecho arriba",
+        "Subí empujando los pies"
+      ],
+      "vo": "Claves: pies bien abiertos, rodillas hacia afuera, pecho arriba y subís empujando los pies.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0.1
+        },
+        {
+          "seq": [
+            [
+              "HALF",
+              0.7
+            ],
+            [
+              "BOTTOM",
+              0.6
+            ],
+            [
+              "STAND",
+              0.7
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "8 REPETICIONES"
+      ],
+      "sub": "3 series",
+      "vo": "Ocho repeticiones, tres series. Bajá con control y subí sin rebotar.",
+      "chips": [
+        {
+          "label": "8 reps",
+          "at": 0.6
+        },
+        {
+          "label": "3 series",
+          "at": 1.2
+        },
+        {
+          "label": "Control",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "HALF",
+              0.7
+            ],
+            [
+              "BOTTOM",
+              0.6
+            ],
+            [
+              "STAND",
+              0.7
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "BOTTOM",
+    "grip": 0,
+    "zoom": 1.06,
+    "dy": 150
+  },
+  "youtube": {
+    "titulo": "Barbell Side Split Squat v. 2 🔥 Sentadilla con stance ancha | Gimnasio",
+    "tags": [
+      "barbell side split squat",
+      "side split squat v2",
+      "sentadilla stance ancha",
+      "sumo squat",
+      "cuadriceps",
+      "gluteos",
+      "aductores",
+      "piernas",
+      "barra",
+      "gimnasio"
+    ],
+    "descripcion": "🔥 BARBELL SIDE SPLIT SQUAT v. 2 — sentadilla con stance ancha y barra\n\nPies bien abiertos, rodillas hacia afuera y pecho arriba. Es una variante que suma aductores y glúteo, y te obliga a controlar la bajada. 💪\n\n📋 PASO A PASO\n1️⃣ Parate con los pies bien abiertos, las puntas hacia afuera y la barra en la espalda.\n2️⃣ Bajá con las rodillas hacia afuera y el torso erguido.\n3️⃣ Llegá abajo con la espalda neutra.\n4️⃣ Subí empujando con los pies y apretando el glúteo.\n5️⃣ Repetí con control, sin rebotar.\n\n✅ CLAVES DE TÉCNICA\n• Pies bien abiertos\n• Rodillas hacia afuera\n• Pecho arriba\n• Subí empujando los pies\n\n❌ ERRORES COMUNES\n• Torso se cae adelante → pecho arriba.\n• Rodillas se meten → rodillas hacia afuera.\n• Rebote abajo → bajada controlada.\n\n🎯 QUÉ TRABAJA\nCuádriceps · Glúteo · Aductores · Core\n\n⏱️ CUÁNTO\n8 repeticiones, 3 series. Con control, sin rebotar.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Sentadilla #StanceAncha #Piernas #Gluteos #Barra"
+  },
+  "pronuncia": {
+    "Barbell": "Bárbel",
+    "Side Split Squat": "Sáid Split Escuat",
+    "Side": "Sáid",
+    "Squat": "Escuat"
+  }
+}

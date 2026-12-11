@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Rollerout",
+      "text": "Rolaut con barra desde arrodillado. Abdomen firme, rodillas fijas y la barra rueda hacia adelante."
+    },
+    {
+      "id": "02",
+      "text": "Arrodillate con las rodillas en el piso y las manos en la barra, que queda apoyada adelante. El abdomen ya está firme."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Empujá la barra hacia adelante y dejá que el cuerpo se extienda, sin mover las rodillas del piso."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Mantené el abdomen firme y el glúteo apretado. No dejes que la lumbar se arquee."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Volvé tirando con el abdomen y apretando el glúteo, hasta la posición de arrodillado."
+    },
+    {
+      "id": "06",
+      "text": "Claves: rodillas fijas, abdomen firme, glúteo apretado y volvés con control."
+    },
+    {
+      "id": "07",
+      "text": "Ocho a doce repeticiones, tres series. Si la lumbar se arquea, acortá el recorrido."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

@@ -1,0 +1,344 @@
+{
+  "slug": "barbell-side-bent-v-2",
+  "name": "Barbell Side Bent v. 2",
+  "category": "GIMNASIO · ABDOMINALES",
+  "tags": [
+    "Abdominales",
+    "Oblicuos",
+    "Core"
+  ],
+  "descripcion": "Flexión lateral de tronco con barra en la espalda: de pie, con la barra sobre los hombros, inclinás el torso hacia un costado y volvés al centro. El movimiento es lateral y corto, sin girar el tronco.",
+  "revisado": false,
+  "notas": "El GIF muestra una flexión lateral de tronco con barra sobre la espalda. La vista de perfil no puede mostrar la inclinación lateral; se usa la tarjeta de frente para marcar la dirección del movimiento.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1500,
+    "scale": 0.8
+  },
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "barbell",
+      "torso": [
+        -34,
+        18
+      ],
+      "r": 80
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "hip": [
+        -10,
+        -452
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "ankle2": [
+        -22,
+        -4
+      ],
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174
+    },
+    "BEND_R": {
+      "hip": [
+        -70,
+        -448
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "ankle2": [
+        -22,
+        -4
+      ],
+      "b": 2,
+      "hd": 0,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174
+    },
+    "BEND_L": {
+      "hip": [
+        40,
+        -448
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "ankle2": [
+        -22,
+        -4
+      ],
+      "b": 2,
+      "hd": 0,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "GIMNASIO · ABDOMINALES",
+      "head": [
+        "BARBELL",
+        "SIDE BEND"
+      ],
+      "sub": "Barra en la espalda",
+      "vo": "Barbell Side Bent: flexión lateral de tronco con barra. Oblicuos y core, con un movimiento corto y controlado.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "BEND_R",
+          "at": 0.8,
+          "dur": 0.6
+        },
+        {
+          "to": "STAND",
+          "at": 1.6,
+          "dur": 0.6
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "EN LOS HOMBROS"
+      ],
+      "sub": "Pies al ancho de cadera",
+      "vo": "De pie, con la barra apoyada sobre los hombros y los pies al ancho de la cadera. El torso queda erguido.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ],
+      "topview": {
+        "mode": "front",
+        "label": "BARRA EN LA ESPALDA",
+        "plates": true
+      }
+    },
+    {
+      "min": 5.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "INCLINATE",
+        "AL COSTADO"
+      ],
+      "sub": "Movimiento lateral",
+      "vo": "Paso uno. Incliná el torso hacia un costado, llevando la cadera en la misma dirección. El movimiento es lateral y corto.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "BEND_R",
+          "at": 0.6,
+          "dur": 0.8
+        }
+      ],
+      "topview": {
+        "mode": "front",
+        "label": "COSTADO",
+        "plates": true
+      }
+    },
+    {
+      "min": 5.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "VOLVÉ",
+        "AL CENTRO"
+      ],
+      "sub": "Sin girar el tronco",
+      "vo": "Paso dos. Volvé al centro con control, sin girar el tronco ni usar impulso.",
+      "moves": [
+        {
+          "cut": "BEND_R",
+          "at": 0
+        },
+        {
+          "to": "STAND",
+          "at": 0.6,
+          "dur": 0.8
+        }
+      ],
+      "topview": {
+        "mode": "front",
+        "label": "CENTRO",
+        "plates": true
+      }
+    },
+    {
+      "min": 5.8,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "REPETÍ",
+        "DEL OTRO LADO"
+      ],
+      "sub": "Mismo recorrido",
+      "vo": "Paso tres. Repetí del otro lado con el mismo recorrido. No gires el tronco: la barra se mantiene sobre los hombros.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "BEND_L",
+          "at": 0.6,
+          "dur": 0.8
+        },
+        {
+          "to": "STAND",
+          "at": 1.6,
+          "dur": 0.8
+        }
+      ],
+      "topview": {
+        "mode": "front",
+        "label": "OTRO LADO",
+        "plates": true
+      }
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Movimiento lateral y corto",
+        "Sin girar el tronco",
+        "Cadera acompaña",
+        "Peso moderado"
+      ],
+      "vo": "Claves: movimiento lateral y corto, sin girar el tronco, la cadera acompaña y peso moderado.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0.1
+        },
+        {
+          "seq": [
+            [
+              "BEND_R",
+              0.7
+            ],
+            [
+              "STAND",
+              0.7
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "10 POR LADO"
+      ],
+      "sub": "2 o 3 series",
+      "vo": "Diez repeticiones por lado, dos o tres series. Movimiento corto, sin rebotar y con la barra firme.",
+      "chips": [
+        {
+          "label": "10 por lado",
+          "at": 0.6
+        },
+        {
+          "label": "2-3 series",
+          "at": 1.2
+        },
+        {
+          "label": "Sin girar",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "BEND_R",
+              0.8
+            ],
+            [
+              "STAND",
+              0.8
+            ],
+            [
+              "BEND_L",
+              0.8
+            ],
+            [
+              "STAND",
+              0.8
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "BEND_R",
+    "grip": 0,
+    "zoom": 1.08,
+    "dy": 150
+  },
+  "youtube": {
+    "titulo": "Barbell Side Bent 🔥 Flexión lateral con barra para oblicuos | Gimnasio",
+    "tags": [
+      "barbell side bent",
+      "side bend",
+      "flexion lateral",
+      "oblicuos",
+      "abdominales",
+      "core",
+      "barra",
+      "gimnasio"
+    ],
+    "descripcion": "🔥 BARBELL SIDE BENT v. 2 — flexión lateral de tronco con barra\n\nOblicuos y core con un movimiento corto: la barra queda sobre los hombros y el torso se inclina hacia un costado, sin girar. Si el peso es alto, el recorrido se acorta. 💪\n\n📋 PASO A PASO\n1️⃣ De pie, con la barra sobre los hombros y los pies al ancho de la cadera.\n2️⃣ Incliná el torso hacia un costado, con la cadera acompañando.\n3️⃣ Volvé al centro con control.\n4️⃣ Repetí del otro lado con el mismo recorrido.\n5️⃣ No gires el tronco ni uses impulso.\n\n✅ CLAVES DE TÉCNICA\n• Movimiento lateral y corto\n• Sin girar el tronco\n• Cadera acompaña\n• Peso moderado\n\n❌ ERRORES COMUNES\n• Girar el tronco → movimiento solo lateral.\n• Rebajar con impulso → volvé con control.\n• Cargar de más → recorrido corto y limpio.\n\n🎯 QUÉ TRABAJA\nOblicuos · Cuadrado lumbar · Core\n\n⏱️ CUÁNTO\n10 repeticiones por lado, 2 o 3 series. Movimiento corto y controlado.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Oblicuos #Core #SideBend #Barra #Abdominales"
+  },
+  "pronuncia": {
+    "Barbell": "Bárbel",
+    "Side Bent": "Sáid Bent",
+    "Side": "Sáid"
+  }
+}

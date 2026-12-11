@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Skier",
+      "text": "Con la barra colgada, hacé una bisagra y tirá la barra al pecho mientras extendés todo."
+    },
+    {
+      "id": "02",
+      "text": "Con los pies al ancho de los hombros, llevá la cadera atrás y dejá la barra frente a las rodillas, con la espalda recta y el pecho arriba."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Extendé caderas y rodillas y tirá la barra hacia el pecho, con los codos cerca del cuerpo."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Terminá bien arriba, con el pecho afuera, los glúteos apretados y la barra a la altura de los hombros."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Volvé a la bisagra con la barra cerca del cuerpo y la espalda recta. No redondees la lumbar."
+    },
+    {
+      "id": "06",
+      "text": "Claves: cadera atrás, espalda recta, barra al pecho, codos cerca y extensión completa."
+    },
+    {
+      "id": "07",
+      "text": "Diez repeticiones, tres series. Usá un peso liviano y priorizá la velocidad del tirón."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

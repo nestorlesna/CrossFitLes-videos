@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Seated Alternate Leg Raise",
+      "text": "Sentado con la barra arriba, subí una pierna recta y alterná."
+    },
+    {
+      "id": "02",
+      "text": "Sentate en el piso, incliná un poco el torso atrás y sostené la barra arriba de la cabeza, con los brazos extendidos."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Con las piernas rectas, subí una pierna lo más alto que puedas sin despegar la otra del piso."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Bajá la pierna y subí la otra, alternando sin apoyar la barra ni perder el abdomen firme."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Bajá la pierna con control y mantené la barra arriba. No uses impulso ni arquees la lumbar."
+    },
+    {
+      "id": "06",
+      "text": "Claves: piernas rectas, barra arriba firme, abdomen activo, sin impulso y alterná con control."
+    },
+    {
+      "id": "07",
+      "text": "Diez repeticiones por pierna, tres series. Si la espalda se arquea, bajá las piernas más despacio."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

@@ -1,0 +1,460 @@
+{
+  "slug": "barbell-side-split-squat",
+  "name": "Barbell Side Split Squat",
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Cuádriceps",
+    "Glúteos",
+    "Aductores"
+  ],
+  "descripcion": "Sentadilla lateral con barra: abrís bien los pies, bajás la cadera hacia un lado flexionando esa rodilla mientras la otra pierna queda extendida, y volvés al centro. Después cambiás de lado.",
+  "revisado": false,
+  "notas": "El GIF muestra una sentadilla lateral tipo cossack: una pierna se flexiona y la otra queda extendida, con la barra en la espalda. La vista de frente de la tarjeta marca el ancho de pies y el cambio de cadera.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1500,
+    "scale": 0.8
+  },
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "barbell",
+      "torso": [
+        -30,
+        6
+      ],
+      "r": 80
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": -8,
+      "fa": 178,
+      "ua2": -4,
+      "fa2": 174,
+      "cs": 0
+    },
+    "WIDE": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": -8,
+      "fa": 178,
+      "ua2": -4,
+      "fa2": 174,
+      "cs": 0
+    },
+    "MID_N": {
+      "hip": [
+        -50,
+        -330
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "s2": -14,
+      "t2": -14,
+      "ll2": 0.72,
+      "ft2": -40,
+      "b": 16,
+      "hd": 8,
+      "cs": 0.55,
+      "g": 0,
+      "ua": -8,
+      "fa": 178,
+      "ua2": -4,
+      "fa2": 174
+    },
+    "LUNGE_N": {
+      "hip": [
+        -100,
+        -175
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "s2": -29.7,
+      "t2": -29.7,
+      "ll2": 0.429,
+      "ft2": -70,
+      "b": 24,
+      "hd": 12,
+      "cs": 1,
+      "g": 0,
+      "ua": -8,
+      "fa": 178,
+      "ua2": -4,
+      "fa2": 174
+    },
+    "LUNGE_F": {
+      "hip": [
+        -100,
+        -175
+      ],
+      "s": -29.7,
+      "t": -29.7,
+      "ll": 0.429,
+      "ft": -70,
+      "s2": 37.5,
+      "t2": -91.8,
+      "b": 24,
+      "hd": 12,
+      "cs": -1,
+      "g": 0,
+      "ua": -8,
+      "fa": 178,
+      "ua2": -4,
+      "fa2": 174
+    },
+    "HEEL_BAD": {
+      "hip": [
+        -40,
+        -190
+      ],
+      "ankle": [
+        30,
+        -34
+      ],
+      "ft": -34,
+      "s2": -29.7,
+      "t2": -29.7,
+      "ll2": 0.429,
+      "ft2": -70,
+      "b": 28,
+      "hd": 14,
+      "cs": 1,
+      "g": 0,
+      "ua": -8,
+      "fa": 178,
+      "ua2": -4,
+      "fa2": 174
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "SIDE SPLIT",
+        "SQUAT"
+      ],
+      "sub": "Barra en la espalda",
+      "vo": "Barbell Side Split Squat: sentadilla lateral con barra. Una pierna se flexiona, la otra se estira y la cadera baja hacia el costado.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "WIDE",
+          "at": 0.2,
+          "dur": 0.4
+        },
+        {
+          "seq": [
+            [
+              "MID_N",
+              0.55
+            ],
+            [
+              "LUNGE_N",
+              0.75
+            ],
+            [
+              "WIDE",
+              0.8
+            ],
+            [
+              "LUNGE_F",
+              0.95
+            ],
+            [
+              "WIDE",
+              0.8
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "PIES",
+        "BIEN ABIERTOS"
+      ],
+      "sub": "Barra firme en la espalda",
+      "vo": "Parate con los pies bien abiertos, las puntas hacia afuera y la barra firme sobre la espalda.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "WIDE",
+          "at": 1.0,
+          "dur": 0.8
+        }
+      ],
+      "topview": {
+        "mode": "cossack",
+        "label": "PIES BIEN ABIERTOS"
+      }
+    },
+    {
+      "min": 5.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "BAJÁ",
+        "AL COSTADO"
+      ],
+      "sub": "Una rodilla se flexiona",
+      "vo": "Paso uno. Bajá la cadera hacia un lado flexionando esa rodilla, mientras la otra pierna se estira.",
+      "moves": [
+        {
+          "cut": "WIDE",
+          "at": 0
+        },
+        {
+          "to": "MID_N",
+          "at": 0.6,
+          "dur": 0.7
+        },
+        {
+          "to": "LUNGE_N",
+          "at": 1.4,
+          "dur": 0.8
+        }
+      ],
+      "topview": {
+        "mode": "cossack",
+        "label": "PIERNA ESTIRADA"
+      },
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            870,
+            900
+          ],
+          "to": [
+            690,
+            900
+          ],
+          "at": 1.2,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "VOLVÉ",
+        "AL CENTRO"
+      ],
+      "sub": "Empujá con el pie",
+      "vo": "Paso dos. Empujá con el pie de la pierna flexionada y volvé al centro, con la barra estable.",
+      "moves": [
+        {
+          "cut": "LUNGE_N",
+          "at": 0
+        },
+        {
+          "to": "WIDE",
+          "at": 0.6,
+          "dur": 0.8
+        }
+      ],
+      "topview": {
+        "mode": "cossack",
+        "label": "CENTRO"
+      }
+    },
+    {
+      "min": 5.8,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "CAMBIÁ",
+        "DE LADO"
+      ],
+      "sub": "Mismo recorrido",
+      "vo": "Paso tres. Repetí del otro lado, con el mismo recorrido y el pecho arriba. Si el talón se despega, acortá la bajada.",
+      "moves": [
+        {
+          "cut": "WIDE",
+          "at": 0
+        },
+        {
+          "to": "LUNGE_F",
+          "at": 0.7,
+          "dur": 0.9
+        },
+        {
+          "to": "WIDE",
+          "at": 1.8,
+          "dur": 0.8
+        },
+        {
+          "to": "HEEL_BAD",
+          "at": 3.0,
+          "dur": 0.6
+        },
+        {
+          "to": "WIDE",
+          "at": 4.3,
+          "dur": 0.7
+        }
+      ],
+      "topview": {
+        "mode": "cossack",
+        "label": "OTRO LADO"
+      },
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            800
+          ],
+          "text": "TALÓN APOYADO",
+          "anchor": "middle",
+          "at": 3.0,
+          "out": 4.3
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Pies bien abiertos",
+        "Una pierna se estira",
+        "Pecho arriba",
+        "Talón apoyado"
+      ],
+      "vo": "Claves: pies bien abiertos, una pierna se estira, pecho arriba y talón apoyado.",
+      "moves": [
+        {
+          "cut": "WIDE",
+          "at": 0.1
+        },
+        {
+          "seq": [
+            [
+              "LUNGE_N",
+              0.9
+            ],
+            [
+              "WIDE",
+              0.8
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "8 POR LADO"
+      ],
+      "sub": "3 series",
+      "vo": "Ocho repeticiones por lado, tres series. Bajá con control y cambiá de lado sin apurarte.",
+      "chips": [
+        {
+          "label": "8 por lado",
+          "at": 0.6
+        },
+        {
+          "label": "3 series",
+          "at": 1.2
+        },
+        {
+          "label": "Control",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "cut": "WIDE",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "LUNGE_N",
+              0.8
+            ],
+            [
+              "WIDE",
+              0.7
+            ],
+            [
+              "LUNGE_F",
+              0.8
+            ],
+            [
+              "WIDE",
+              0.7
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "LUNGE_N",
+    "grip": 0,
+    "zoom": 1.02,
+    "dy": 150
+  },
+  "youtube": {
+    "titulo": "Barbell Side Split Squat 🔥 Sentadilla lateral con barra | Gimnasio",
+    "tags": [
+      "barbell side split squat",
+      "side split squat",
+      "sentadilla lateral",
+      "cossack squat",
+      "cuadriceps",
+      "gluteos",
+      "aductores",
+      "piernas",
+      "barra",
+      "gimnasio"
+    ],
+    "descripcion": "🔥 BARBELL SIDE SPLIT SQUAT — sentadilla lateral con barra\n\nPies bien abiertos, cadera hacia un costado y la otra pierna extendida. Trabajás cuádriceps, glúteo y aductores con un movimiento que casi no se ve en las rutinas comunes. 💪\n\n📋 PASO A PASO\n1️⃣ Parate con los pies bien abiertos y las puntas hacia afuera, con la barra en la espalda.\n2️⃣ Bajá la cadera hacia un lado flexionando esa rodilla.\n3️⃣ La otra pierna queda extendida, con el pie apoyado.\n4️⃣ Empujá con el pie y volvé al centro.\n5️⃣ Repetí del otro lado con el mismo recorrido.\n\n✅ CLAVES DE TÉCNICA\n• Pies bien abiertos\n• Una pierna se estira\n• Pecho arriba\n• Talón apoyado\n\n❌ ERRORES COMUNES\n• Despegar el talón → pie completo apoyado.\n• Redondear la espalda → pecho arriba.\n• Bajar de más → recorrido que controles.\n\n🎯 QUÉ TRABAJA\nCuádriceps · Glúteo · Aductores · Core\n\n⏱️ CUÁNTO\n8 repeticiones por lado, 3 series. Con control, sin rebotar.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #SentadillaLateral #Piernas #Gluteos #Aductores #Barra"
+  },
+  "pronuncia": {
+    "Barbell": "Bárbel",
+    "Side Split Squat": "Sáid Split Escuat",
+    "Side": "Sáid",
+    "Squat": "Escuat"
+  }
+}

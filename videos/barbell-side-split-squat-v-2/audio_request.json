@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Side Split Squat v. 2",
+      "text": "Bárbel Sáid Split Escuat versión dos: sentadilla con stance ancha y barra en la espalda. Rodillas hacia afuera y torso erguido."
+    },
+    {
+      "id": "02",
+      "text": "Parate con los pies bien abiertos, las puntas hacia afuera y la barra sobre la espalda alta."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Bajá con las rodillas hacia afuera y el torso erguido, hasta donde puedas controlar."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Llegá abajo con la espalda neutra y el pecho arriba. No redondees la espalda para bajar más."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Subí empujando con los pies y apretando el glúteo. Si el torso se cae adelante, bajá el peso."
+    },
+    {
+      "id": "06",
+      "text": "Claves: pies bien abiertos, rodillas hacia afuera, pecho arriba y subís empujando los pies."
+    },
+    {
+      "id": "07",
+      "text": "Ocho repeticiones, tres series. Bajá con control y subí sin rebotar."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

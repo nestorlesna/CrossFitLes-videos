@@ -1,0 +1,337 @@
+{
+  "slug": "barbell-reverse-grip-bent-over-row",
+  "name": "Barbell Reverse Grip Bent Over Row",
+  "category": "GIMNASIO · ESPALDA",
+  "tags": [
+    "Espalda alta",
+    "Bíceps",
+    "Agarre supino"
+  ],
+  "descripcion": "Remo inclinado con barra en agarre supino: bisagra de cadera, espalda recta y la barra hacia el abdomen bajo. Los codos van atrás y el agarre inverso suma trabajo de bíceps.",
+  "revisado": false,
+  "notas": "Misma bisagra que el remo con barra, pero con agarre supino y tirón un poco más bajo, al abdomen. El torso no se levanta.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1500,
+    "scale": 0.8
+  },
+  "initialPose": "HINGE",
+  "props": [
+    {
+      "type": "barbell",
+      "r": 96
+    }
+  ],
+  "poses": {
+    "HINGE": {
+      "hip": [
+        -150,
+        -300
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 62,
+      "hd": 48,
+      "g": 1,
+      "ed": 1,
+      "hx": 30,
+      "hy": -95
+    },
+    "ROW": {
+      "hip": [
+        -150,
+        -300
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 62,
+      "hd": 48,
+      "g": 1,
+      "ed": -1,
+      "hx": 140,
+      "hy": -230
+    },
+    "SWING_BAD": {
+      "hip": [
+        -150,
+        -300
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 40,
+      "hd": 30,
+      "g": 1,
+      "ed": 1,
+      "hx": 60,
+      "hy": -180
+    },
+    "BACK_BAD": {
+      "hip": [
+        -150,
+        -300
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 70,
+      "hd": 100,
+      "cv": 30,
+      "g": 1,
+      "ed": 1,
+      "hx": 30,
+      "hy": -90
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "GIMNASIO · ESPALDA",
+      "head": [
+        "REVERSE GRIP",
+        "BENT OVER ROW"
+      ],
+      "sub": "Agarre supino",
+      "vo": "Barbell Reverse Grip Bent Over Row: remo inclinado con agarre supino. Espalda alta y bíceps, sin mover el tronco.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0
+        },
+        {
+          "to": "ROW",
+          "at": 0.8,
+          "dur": 0.6
+        },
+        {
+          "to": "HINGE",
+          "at": 1.6,
+          "dur": 0.6
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BISAGRA",
+        "ESPALDA RECTA"
+      ],
+      "sub": "Palmas hacia arriba",
+      "vo": "Hacé bisagra de cadera con las rodillas blandas y la espalda recta. Agarrá la barra con las palmas hacia arriba.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            760,
+            1240
+          ],
+          "text": "AGARRE SUPINO",
+          "anchor": "start",
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "TIRÁ",
+        "AL ABDOMEN"
+      ],
+      "sub": "Codos atrás",
+      "vo": "Paso uno. Tirá la barra hacia el abdomen bajo llevando los codos atrás, sin mover el tronco.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0
+        },
+        {
+          "to": "ROW",
+          "at": 0.7,
+          "dur": 0.7
+        }
+      ],
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            700,
+            1120
+          ],
+          "to": [
+            540,
+            980
+          ],
+          "at": 1.2,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "BAJÁ",
+        "CONTROLADO"
+      ],
+      "sub": "Estirá los brazos",
+      "vo": "Paso dos. Bajá la barra controlado hasta estirar los brazos, manteniendo la espalda recta y el torso quieto.",
+      "moves": [
+        {
+          "cut": "ROW",
+          "at": 0
+        },
+        {
+          "to": "HINGE",
+          "at": 0.6,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 6.0,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "ASÍ NO"
+      ],
+      "sub": "Tirón de espalda",
+      "vo": "Paso tres. Si el tronco sube y bajás a los tirones, el remo se vuelve un peso muerto mal hecho. Mantené la bisagra.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0
+        },
+        {
+          "to": "SWING_BAD",
+          "at": 0.7,
+          "dur": 0.8
+        },
+        {
+          "to": "HINGE",
+          "at": 2.6,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            900
+          ],
+          "text": "TRONCO QUIETO",
+          "anchor": "middle",
+          "at": 3.0
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Espalda recta",
+        "Codos atrás",
+        "Tronco quieto",
+        "Bajada controlada"
+      ],
+      "vo": "Claves: espalda recta, codos atrás, tronco quieto y bajada controlada.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "8 REPETICIONES"
+      ],
+      "sub": "4 series",
+      "vo": "Ocho repeticiones, cuatro series. Si el tronco se levanta, bajá el peso.",
+      "chips": [
+        {
+          "label": "8 reps",
+          "at": 0.6
+        },
+        {
+          "label": "4 series",
+          "at": 1.2
+        },
+        {
+          "label": "90 s",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "ROW",
+              0.7
+            ],
+            [
+              "HINGE",
+              0.7
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "ROW",
+    "grip": 1,
+    "zoom": 1.1,
+    "dy": 140
+  },
+  "youtube": {
+    "titulo": "Reverse Grip Bent Over Row 🎯 Remo con agarre supino | Gimnasio",
+    "tags": [
+      "barbell reverse grip bent over row",
+      "reverse grip row",
+      "remo agarre supino",
+      "remo inclinado",
+      "espalda alta",
+      "biceps",
+      "agarre supino",
+      "barra",
+      "gimnasio"
+    ],
+    "descripcion": "🔥 BARBELL REVERSE GRIP BENT OVER ROW — remo inclinado con agarre supino\n\nLa bisagra de cadera no se negocia: espalda recta, torso quieto y la barra al abdomen bajo. El agarre supino suma bíceps y cambia el ángulo del tirón. 💪\n\n📋 PASO A PASO\n1️⃣ Hacé bisagra de cadera con las rodillas blandas y la espalda recta.\n2️⃣ Agarrá la barra con las palmas hacia arriba.\n3️⃣ Tirá la barra hacia el abdomen bajo, con los codos atrás.\n4️⃣ Bajá controlado hasta estirar los brazos, sin mover el tronco.\n5️⃣ Mantené la espalda recta todo el recorrido.\n\n✅ CLAVES DE TÉCNICA\n• Espalda recta\n• Codos atrás\n• Tronco quieto\n• Bajada controlada\n\n❌ ERRORES COMUNES\n• Levantar el tronco → mantené la bisagra.\n• Tirar con la espalda → codos atrás.\n• Soltar la barra de golpe → bajada controlada.\n\n🎯 QUÉ TRABAJA\nEspalda alta · Dorsal · Romboides · Bíceps · Antebrazo\n\n⏱️ CUÁNTO\n8 repeticiones, 4 series. Si el tronco se levanta, bajá el peso.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Espalda #Remo #AgarreSupino #Barra #Fuerza"
+  },
+  "pronuncia": {
+    "Barbell": "Bárbel",
+    "Reverse": "Ribérs",
+    "Grip": "Grip",
+    "Bent Over Row": "Bent Óuver Rou",
+    "Row": "Rou"
+  }
+}

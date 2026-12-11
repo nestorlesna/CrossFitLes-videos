@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Standing Back Wrist Curl",
+      "text": "Barra detrás de la cadera y flexión de muñecas sin mover los brazos."
+    },
+    {
+      "id": "02",
+      "text": "De pie, con la barra detrás de los muslos y las palmas hacia atrás, dejá los brazos extendidos y quietos."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Sin mover los brazos, flexioná las muñecas hacia arriba todo lo que puedas."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Sostené un instante arriba, con la barra controlada y los codos quietos."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Bajá la barra con control hasta estirar bien las muñecas. No dejes caer el peso."
+    },
+    {
+      "id": "06",
+      "text": "Claves: brazos quietos, solo muñecas, pausa arriba, bajada lenta y sin balanceo."
+    },
+    {
+      "id": "07",
+      "text": "Doce repeticiones, tres series. Usá una barra liviana y priorizá el recorrido completo de la muñeca."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

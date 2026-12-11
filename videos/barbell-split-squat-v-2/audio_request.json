@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Split Squat V. 2",
+      "text": "Bárbel Esplit Escuat: barra a la cadera, paso largo, bajá y subí empujando con el talón de adelante."
+    },
+    {
+      "id": "02",
+      "text": "Adelantá un pie en un paso largo y sostené la barra detrás de la cadera, con el torso arriba y los pies firmes."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Bajá flexionando las dos rodillas. La rodilla de adelante viaja hacia adelante y la de atrás baja al piso."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Llegá a la profundidad que controles, con el pecho arriba y el peso repartido entre las dos piernas."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Subí empujando con el talón del pie de adelante y extendé las dos piernas sin inclinar el torso."
+    },
+    {
+      "id": "06",
+      "text": "Claves: paso largo, torso arriba, rodilla alineada, empuje con el talón de adelante y barra en la cadera."
+    },
+    {
+      "id": "07",
+      "text": "Ocho repeticiones por lado, tres series. Si perdés el equilibrio, acortá un poco el paso."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

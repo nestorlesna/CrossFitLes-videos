@@ -1,0 +1,362 @@
+{
+  "slug": "barbell-standing-bradford-press",
+  "name": "Barbell Standing Bradford Press",
+  "category": "GIMNASIO · HOMBROS",
+  "tags": [
+    "Hombros",
+    "Deltoides",
+    "Tríceps"
+  ],
+  "descripcion": "Press de hombros con barra que combina el frente y la parte de atrás de la cabeza: subí al frente, bajá detrás de la nuca, volvé a subir y regresá al frente. Mantené el core firme y no arquees la espalda.",
+  "revisado": false,
+  "notas": "El GIF muestra el recorrido completo: barra al frente, press arriba, bajada detrás de la nuca, nuevo press y vuelta al frente. La barra sigue las manos.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 530,
+    "y": 1502,
+    "scale": 0.8
+  },
+  "initialPose": "FRONT",
+  "props": [
+    {
+      "type": "barbell",
+      "r": 70
+    }
+  ],
+  "poses": {
+    "FRONT": {
+      "hip": [
+        0,
+        -470
+      ],
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 1,
+      "g2": 1,
+      "hx": 110,
+      "hy": -650,
+      "ed": 1,
+      "ed2": 1
+    },
+    "OVER": {
+      "hip": [
+        0,
+        -470
+      ],
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 1,
+      "g2": 1,
+      "hx": 10,
+      "hy": -1065,
+      "ed": 1,
+      "ed2": 1
+    },
+    "BEHIND": {
+      "hip": [
+        0,
+        -470
+      ],
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 1,
+      "g2": 1,
+      "hx": -100,
+      "hy": -660,
+      "ed": -1,
+      "ed2": -1
+    },
+    "ARCH_BAD": {
+      "hip": [
+        0,
+        -470
+      ],
+      "s": 0,
+      "t": 0,
+      "b": -22,
+      "hd": 10,
+      "g": 1,
+      "g2": 1,
+      "hx": 10,
+      "hy": -1065,
+      "ed": 1,
+      "ed2": 1
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.0,
+      "badge": "GIMNASIO · HOMBROS",
+      "head": [
+        "BRADFORD",
+        "PRESS"
+      ],
+      "sub": "Frente y detrás",
+      "vo": "Barbell Standing Bradford Press: press al frente, bajada detrás de la nuca y vuelta al frente.",
+      "moves": [
+        {
+          "cut": "FRONT",
+          "at": 0
+        },
+        {
+          "to": "OVER",
+          "at": 0.6,
+          "dur": 0.5
+        },
+        {
+          "to": "BEHIND",
+          "at": 1.2,
+          "dur": 0.5
+        },
+        {
+          "to": "OVER",
+          "at": 1.8,
+          "dur": 0.5
+        },
+        {
+          "to": "FRONT",
+          "at": 2.4,
+          "dur": 0.5
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "AL FRENTE"
+      ],
+      "sub": "Codos abajo",
+      "vo": "De pie, con la barra al frente a la altura de los hombros y los codos abajo, el abdomen firme y la espalda neutra.",
+      "moves": [
+        {
+          "cut": "FRONT",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            740,
+            880
+          ],
+          "text": "CORE FIRME",
+          "anchor": "start",
+          "at": 1.3
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "PRESIONÁ",
+        "ARRIBA"
+      ],
+      "sub": "Sin arquear",
+      "vo": "Paso uno. Presioná la barra arriba de la cabeza, extendiendo los brazos sin arquear la espalda.",
+      "moves": [
+        {
+          "cut": "FRONT",
+          "at": 0
+        },
+        {
+          "to": "OVER",
+          "at": 0.7,
+          "dur": 0.6
+        }
+      ],
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            760,
+            1000
+          ],
+          "to": [
+            760,
+            760
+          ],
+          "at": 0.9,
+          "dur": 0.5
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "BAJÁ",
+        "DETRÁS"
+      ],
+      "sub": "Detrás de la nuca",
+      "vo": "Paso dos. Bajá la barra detrás de la nuca con control, manteniendo los codos altos y el torso quieto.",
+      "moves": [
+        {
+          "cut": "OVER",
+          "at": 0
+        },
+        {
+          "to": "BEHIND",
+          "at": 0.7,
+          "dur": 0.6
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "VOLVÉ",
+        "AL FRENTE"
+      ],
+      "sub": "Press otra vez",
+      "vo": "Paso tres. Volvé a presionar arriba y bajá la barra al frente. No arquees la lumbar para empujar.",
+      "moves": [
+        {
+          "cut": "BEHIND",
+          "at": 0
+        },
+        {
+          "to": "OVER",
+          "at": 0.6,
+          "dur": 0.5
+        },
+        {
+          "to": "ARCH_BAD",
+          "at": 1.6,
+          "dur": 0.5
+        },
+        {
+          "to": "FRONT",
+          "at": 2.6,
+          "dur": 0.6
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            740,
+            900
+          ],
+          "text": "SIN ARQUEAR",
+          "anchor": "start",
+          "at": 1.8,
+          "out": 2.8
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Codos altos",
+        "Barra cerca",
+        "Sin arquear",
+        "Core firme",
+        "Rango controlado"
+      ],
+      "vo": "Claves: codos altos, barra cerca, sin arquear, core firme y rango controlado.",
+      "moves": [
+        {
+          "cut": "FRONT",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.4,
+      "badge": "A ENTRENAR",
+      "head": [
+        "8 REPS"
+      ],
+      "sub": "3 series",
+      "vo": "Ocho repeticiones, tres series. Usá una barra liviana y priorizá el control detrás de la nuca.",
+      "chips": [
+        {
+          "label": "8 reps",
+          "at": 0.6
+        },
+        {
+          "label": "3 series",
+          "at": 1.2
+        },
+        {
+          "label": "Liviano",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "OVER",
+              0.5
+            ],
+            [
+              "BEHIND",
+              0.5
+            ],
+            [
+              "OVER",
+              0.5
+            ],
+            [
+              "FRONT",
+              0.5
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "OVER",
+    "grip": 1,
+    "zoom": 1.0,
+    "dy": 120
+  },
+  "youtube": {
+    "titulo": "Barbell Standing Bradford Press | Press de hombros frente y detrás | Gimnasio",
+    "tags": [
+      "barbell standing bradford press",
+      "bradford press",
+      "press de hombros",
+      "press militar",
+      "hombros",
+      "deltoides",
+      "tríceps",
+      "barra",
+      "gimnasio",
+      "técnica"
+    ],
+    "descripcion": "BARBELL STANDING BRADFORD PRESS — press de hombros frente y detrás\n\nEl Bradford press combina dos recorridos: press al frente y bajada detrás de la nuca. Es muy bueno para hombros, pero exige movilidad y control. Si no tenés movilidad suficiente, usá un rango más corto o una barra liviana.\n\nPASO A PASO\n1. De pie, con la barra al frente a la altura de los hombros.\n2. Presioná la barra arriba de la cabeza.\n3. Bajá la barra detrás de la nuca con control.\n4. Volvé a presionar arriba.\n5. Bajá la barra al frente y repetí.\n\nCLAVES DE TÉCNICA\n• Codos altos y barra cerca.\n• Core firme y lumbar neutra.\n• No arquees la espalda para empujar.\n• Rango controlado, sobre todo detrás de la nuca.\n• Peso liviano hasta dominar el recorrido.\n\nERRORES COMUNES\n• Arquear la lumbar → apretá abdomen y glúteos.\n• Bajar demasiado detrás de la nuca sin movilidad → acortá el rango.\n• Abrir los codos de más → mantenelos altos y cerca.\n• Peso excesivo → priorizá la técnica.\n\nQUÉ TRABAJA\nDeltoides anterior y lateral · Tríceps · Trapecio superior · Core\n\nCUÁNTO\n8 repeticiones, 3 series. Usá una barra liviana y priorizá el control.\n\nANTES DE ARRANCAR\nEste video es educativo y no reemplaza la indicación de un profesional. Si tenés dolor de hombro, cuello o espalda, consultá antes de empezar. Entrenás bajo tu propia responsabilidad.\n\n#Gimnasio #Hombros #Press #Barra #Tecnica"
+  },
+  "pronuncia": {
+    "Barbell": "Bárbel",
+    "Standing Bradford Press": "Estandin Bradford Pres",
+    "Bradford": "Bradford",
+    "Press": "Pres"
+  }
+}

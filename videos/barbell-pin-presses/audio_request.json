@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Pin Presses",
+      "text": "Press desde topes. Arrancás desde la pausa sobre los topes y bloqueás sin rebote."
+    },
+    {
+      "id": "02",
+      "text": "Acostate en el banco debajo del rack, con la barra apoyada en los topes a la altura del pecho y las manos un poco más anchas que los hombros."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Apoyá la barra en los topes y hacé una pausa breve. Nada de rebote: de ahí se empuja."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Empujá desde la pausa hasta extender los brazos, con los codos cerca del cuerpo y el glúteo apoyado en el banco."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Bajá controlado hasta los topes otra vez. Si despegás la cola del banco, perdés base y el press se vuelve inseguro."
+    },
+    {
+      "id": "06",
+      "text": "Claves: pausa sobre los topes, codos cerca del cuerpo, glúteo apoyado y bloqueás sin rebotar."
+    },
+    {
+      "id": "07",
+      "text": "Cinco repeticiones, cuatro series. Cada una sale de la pausa sobre los topes."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

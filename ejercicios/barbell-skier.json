@@ -1,0 +1,371 @@
+{
+  "slug": "barbell-skier",
+  "name": "Barbell Skier",
+  "category": "GIMNASIO · HOMBROS",
+  "tags": [
+    "Deltoides",
+    "Trapecio",
+    "Potencia"
+  ],
+  "descripcion": "Con la barra colgando frente a las piernas, hacé una bisagra de cadera y después extendé todo el cuerpo mientras tirás la barra al pecho. Es un movimiento explosivo de hombros y espalda alta, con la barra cerca del cuerpo.",
+  "revisado": false,
+  "notas": "El GIF muestra una bisagra con la barra colgada y un tirón explosivo hasta el pecho, con extensión completa. La barra sigue las manos en todo el recorrido.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 500,
+    "y": 1502,
+    "scale": 0.84
+  },
+  "initialPose": "HINGE",
+  "props": [
+    {
+      "type": "barbell",
+      "r": 72
+    }
+  ],
+  "poses": {
+    "HINGE": {
+      "hip": [
+        10,
+        -450
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 55,
+      "hd": 30,
+      "g": 1,
+      "g2": 1,
+      "hx": 230,
+      "hy": -280,
+      "ed": 1
+    },
+    "TOP": {
+      "hip": [
+        0,
+        -480
+      ],
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": -4,
+      "g": 1,
+      "g2": 1,
+      "hx": 120,
+      "hy": -650,
+      "ed": 1
+    },
+    "TOE": {
+      "hip": [
+        0,
+        -500
+      ],
+      "s": 0,
+      "t": 0,
+      "b": -2,
+      "hd": -4,
+      "g": 1,
+      "g2": 1,
+      "hx": 120,
+      "hy": -650,
+      "ed": 1,
+      "ft": 24,
+      "ft2": 24
+    },
+    "ROUND_BAD": {
+      "hip": [
+        10,
+        -440
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 68,
+      "hd": 12,
+      "cv": 24,
+      "g": 1,
+      "g2": 1,
+      "hx": 230,
+      "hy": -250,
+      "ed": 1
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.2,
+      "badge": "GIMNASIO · HOMBROS",
+      "head": [
+        "BARBELL",
+        "SKIER"
+      ],
+      "sub": "Bisagra y tirón",
+      "vo": "Barbell Skier: con la barra colgada, hacé una bisagra y tirá la barra al pecho mientras extendés todo.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0
+        },
+        {
+          "to": "TOP",
+          "at": 0.8,
+          "dur": 0.5
+        },
+        {
+          "to": "TOE",
+          "at": 1.4,
+          "dur": 0.35
+        },
+        {
+          "to": "HINGE",
+          "at": 1.9,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BISAGRA",
+        "BARRA ABAJO"
+      ],
+      "sub": "Espalda recta",
+      "vo": "Con los pies al ancho de los hombros, llevá la cadera atrás y dejá la barra frente a las rodillas, con la espalda recta y el pecho arriba.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            740,
+            920
+          ],
+          "text": "ESPALDA RECTA",
+          "anchor": "start",
+          "at": 1.3
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "TIRÁ",
+        "AL PECHO"
+      ],
+      "sub": "Codos cerca",
+      "vo": "Paso uno. Extendé caderas y rodillas y tirá la barra hacia el pecho, con los codos cerca del cuerpo.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0
+        },
+        {
+          "to": "TOP",
+          "at": 0.7,
+          "dur": 0.5,
+          "ease": "power2.out"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            760,
+            1280
+          ],
+          "to": [
+            760,
+            900
+          ],
+          "at": 1.0,
+          "dur": 0.5
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "EXTENDÉ",
+        "TODO"
+      ],
+      "sub": "Punta de pies",
+      "vo": "Paso dos. Terminá bien arriba, con el pecho afuera, los glúteos apretados y la barra a la altura de los hombros.",
+      "moves": [
+        {
+          "cut": "TOP",
+          "at": 0
+        },
+        {
+          "to": "TOE",
+          "at": 0.6,
+          "dur": 0.4
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            690,
+            780
+          ],
+          "text": "PECHO AFUERA",
+          "anchor": "start",
+          "at": 0.9
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "BAJÁ",
+        "CONTROLADO"
+      ],
+      "sub": "Barra cerca",
+      "vo": "Paso tres. Volvé a la bisagra con la barra cerca del cuerpo y la espalda recta. No redondees la lumbar.",
+      "moves": [
+        {
+          "cut": "TOE",
+          "at": 0
+        },
+        {
+          "to": "HINGE",
+          "at": 0.7,
+          "dur": 0.8
+        },
+        {
+          "to": "ROUND_BAD",
+          "at": 2.2,
+          "dur": 0.6
+        },
+        {
+          "to": "HINGE",
+          "at": 3.7,
+          "dur": 0.7
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            740,
+            880
+          ],
+          "text": "SIN REDONDEAR",
+          "anchor": "start",
+          "at": 2.4,
+          "out": 3.7
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Cadera atrás",
+        "Espalda recta",
+        "Barra al pecho",
+        "Codos cerca",
+        "Extensión completa"
+      ],
+      "vo": "Claves: cadera atrás, espalda recta, barra al pecho, codos cerca y extensión completa.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "10 REPS"
+      ],
+      "sub": "3 series",
+      "vo": "Diez repeticiones, tres series. Usá un peso liviano y priorizá la velocidad del tirón.",
+      "chips": [
+        {
+          "label": "10 reps",
+          "at": 0.6
+        },
+        {
+          "label": "3 series",
+          "at": 1.2
+        },
+        {
+          "label": "Liviano",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "HINGE",
+              0.7
+            ],
+            [
+              "TOP",
+              0.5
+            ],
+            [
+              "TOE",
+              0.3
+            ],
+            [
+              "HINGE",
+              0.7
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "TOP",
+    "grip": 1,
+    "zoom": 1.08,
+    "dy": 190
+  },
+  "youtube": {
+    "titulo": "Barbell Skier | Tirón explosivo con barra para hombros y espalda alta | Gimnasio",
+    "tags": [
+      "barbell skier",
+      "skier con barra",
+      "tirón explosivo",
+      "hombros",
+      "deltoides",
+      "trapecio",
+      "espalda alta",
+      "potencia",
+      "barra",
+      "gimnasio"
+    ],
+    "descripcion": "BARBELL SKIER — tirón explosivo con barra\n\nUn movimiento simple con mucha transferencia: bisagra de cadera, extensión completa y tirón de la barra al pecho. La clave es que la barra vaya cerca del cuerpo y que la espalda no se redondee.\n\nPASO A PASO\n1. De pie, con los pies al ancho de los hombros y la barra colgando frente a las piernas.\n2. Llevá la cadera atrás y bajá la barra hasta las rodillas, con la espalda recta.\n3. Extendé caderas y rodillas con fuerza y tirá la barra al pecho.\n4. Terminá en punta de pies, con el pecho afuera.\n5. Bajá controlado, con la barra cerca del cuerpo.\n\nCLAVES DE TÉCNICA\n• Cadera atrás, no rodillas adelante.\n• Espalda recta y pecho arriba.\n• Barra cerca del cuerpo.\n• Codos cerca y altos en el tirón.\n• Extensión completa arriba, sin hiperextender la lumbar.\n\nERRORES COMUNES\n• Redondear la espalda → pecho arriba y cadera atrás.\n• Tirar con los brazos → la extensión de cadera inicia el movimiento.\n• Barra lejos del cuerpo → mantenela cerca.\n• Peso excesivo → usá una carga liviana para acelerar.\n\nQUÉ TRABAJA\nDeltoides · Trapecio · Espalda alta · Glúteos · Isquiotibiales\n\nCUÁNTO\n10 repeticiones, 3 series. Con un peso liviano que te permita ser explosivo.\n\nANTES DE ARRANCAR\nEste video es educativo y no reemplaza la indicación de un profesional. Si tenés dolor de espalda, hombro o una lesión, consultá antes de empezar. Entrenás bajo tu propia responsabilidad.\n\n#Gimnasio #Hombros #Trapecio #Potencia #Barra #Tecnica"
+  },
+  "pronuncia": {
+    "Barbell": "Bárbel",
+    "Skier": "Esquíer"
+  }
+}

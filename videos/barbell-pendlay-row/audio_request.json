@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Pendlay Row",
+      "text": "Remo Pendlay con barra. Cada repetición arranca desde el piso y el tronco no se mueve."
+    },
+    {
+      "id": "02",
+      "text": "Inclinate desde la cadera con la espalda recta y el pecho arriba. Agarrá la barra pronada y dejá el torso casi paralelo al piso."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Tirá la barra explosivo hacia la parte alta del abdomen, llevando los codos atrás."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Arriba, juntá los omóplatos y apretá la espalda. El tronco se queda quieto: no lo uses para ayudar."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Bajá y apoyá la barra en el piso en cada repetición, sin rebotar y sin perder la espalda recta."
+    },
+    {
+      "id": "06",
+      "text": "Claves: torso quieto y casi paralelo, tirón explosivo desde el piso, omóplatos juntos arriba y espalda recta siempre."
+    },
+    {
+      "id": "07",
+      "text": "Seis repeticiones, cuatro series. Apoyá la barra en el piso en cada una y mantené el tronco quieto."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

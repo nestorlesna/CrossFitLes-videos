@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell One Arm Snatch",
+      "text": "Arrancada a un brazo. Del piso al techo en un solo movimiento explosivo."
+    },
+    {
+      "id": "02",
+      "text": "Parate con la barra en el piso y una mano al centro. Flexioná rodillas y cadera, espalda recta y pecho arriba."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Empujá el piso y extendé cadera, rodillas y tobillos de forma explosiva, con la barra pegada al cuerpo."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Cuando la barra llega a la altura del pecho, tirá de ella y rotá el codo por debajo para dejarla arriba."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Parate y bloqueá el brazo bien arriba, con el codo firme. No dejes la barra adelante: si se va, perdés el control."
+    },
+    {
+      "id": "06",
+      "text": "Claves: empujá el piso, barra pegada al cuerpo, codo firme arriba. Empezá liviano y sumá de a poco."
+    },
+    {
+      "id": "07",
+      "text": "Cinco repeticiones por brazo, cuatro series. Si la barra se aleja o el codo no bloquea, bajá el peso."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

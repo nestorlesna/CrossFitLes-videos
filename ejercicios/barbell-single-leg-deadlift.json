@@ -1,0 +1,386 @@
+{
+  "slug": "barbell-single-leg-deadlift",
+  "name": "Barbell Single Leg Deadlift",
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Glúteos",
+    "Isquiotibiales",
+    "Unilateral"
+  ],
+  "descripcion": "Peso muerto a una pierna con barra: te apoyás en una pierna, llevás la cadera atrás y bajás la barra pegada a la pierna mientras la otra pierna se extiende atrás. Subís apretando el glúteo.",
+  "revisado": false,
+  "notas": "El GIF muestra el peso muerto a una pierna con la barra en las manos y la pierna libre extendida atrás. La pierna de apoyo queda casi extendida; la barra baja cerca de la pierna.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 550,
+    "y": 1500,
+    "scale": 0.8
+  },
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "barbell",
+      "r": 88
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "hip": [
+        -20,
+        -450
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "ankle2": [
+        -100,
+        -20
+      ],
+      "ft": 0,
+      "ft2": 20,
+      "b": 0,
+      "hd": 0,
+      "g": 1,
+      "hx": 20,
+      "hy": -400,
+      "ed": 1
+    },
+    "HINGE": {
+      "hip": [
+        -40,
+        -440
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "ankle2": [
+        -450,
+        -440
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 55,
+      "hd": 30,
+      "g": 1,
+      "hx": 120,
+      "hy": -280,
+      "ed": 1
+    },
+    "BOTTOM": {
+      "hip": [
+        -20,
+        -420
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "ankle2": [
+        -480,
+        -420
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 85,
+      "hd": 50,
+      "g": 1,
+      "hx": 180,
+      "hy": -130,
+      "ed": 1
+    },
+    "ROUND_BAD": {
+      "hip": [
+        -20,
+        -420
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "ankle2": [
+        -480,
+        -420
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 88,
+      "hd": 80,
+      "cv": 32,
+      "g": 1,
+      "hx": 180,
+      "hy": -130,
+      "ed": 1
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "SINGLE LEG",
+        "DEADLIFT"
+      ],
+      "sub": "Una pierna, barra en manos",
+      "vo": "Barbell Single Leg Deadlift: peso muerto a una pierna. Glúteo e isquio de la pierna de apoyo, con la otra pierna extendida atrás.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HINGE",
+          "at": 0.7,
+          "dur": 0.7
+        },
+        {
+          "to": "BOTTOM",
+          "at": 1.6,
+          "dur": 0.7
+        },
+        {
+          "to": "HINGE",
+          "at": 2.6,
+          "dur": 0.6
+        },
+        {
+          "to": "STAND",
+          "at": 3.5,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "UNA PIERNA",
+        "FIRME"
+      ],
+      "sub": "Barra en las manos",
+      "vo": "Parate sobre una pierna con la barra en las manos y la otra pierna apenas despegada del piso. La cadera queda alta.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            1330
+          ],
+          "text": "CADERA ALTA",
+          "anchor": "middle",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "CADERA",
+        "ATRÁS"
+      ],
+      "sub": "La pierna libre va atrás",
+      "vo": "Paso uno. Llevá la cadera atrás y bajá la barra pegada a la pierna, mientras la pierna libre se extiende atrás.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HINGE",
+          "at": 0.6,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            520,
+            1000
+          ],
+          "to": [
+            250,
+            1000
+          ],
+          "at": 1.2,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "BAJÁ",
+        "HASTA EL ISQUIO"
+      ],
+      "sub": "Espalda neutra",
+      "vo": "Paso dos. Seguí bajando hasta sentir el estiramiento en el isquio, con la espalda neutra y la barra cerca de la pierna.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0
+        },
+        {
+          "to": "BOTTOM",
+          "at": 0.6,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "SUBÍ",
+        "APRETANDO EL GLÚTEO"
+      ],
+      "sub": "Sin redondear",
+      "vo": "Paso tres. Subí apretando el glúteo y volvé a la posición inicial. No redondees la espalda ni gires la cadera.",
+      "moves": [
+        {
+          "cut": "BOTTOM",
+          "at": 0
+        },
+        {
+          "to": "HINGE",
+          "at": 0.6,
+          "dur": 0.7
+        },
+        {
+          "to": "STAND",
+          "at": 1.4,
+          "dur": 0.8
+        },
+        {
+          "to": "ROUND_BAD",
+          "at": 3.2,
+          "dur": 0.6
+        },
+        {
+          "to": "STAND",
+          "at": 4.6,
+          "dur": 0.7
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            800
+          ],
+          "text": "ESPALDA NEUTRA",
+          "anchor": "middle",
+          "at": 2.8,
+          "out": 4.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Cadera atrás, no rodilla",
+        "Barra pegada a la pierna",
+        "Espalda neutra",
+        "Cadera sin girar"
+      ],
+      "vo": "Claves: cadera atrás, barra pegada a la pierna, espalda neutra y cadera sin girar.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "8 POR PIERNA"
+      ],
+      "sub": "3 series",
+      "vo": "Ocho repeticiones por pierna, tres series. Si perdés el equilibrio, apoyá la punta del pie libre o bajá el peso.",
+      "chips": [
+        {
+          "label": "8 reps",
+          "at": 0.6
+        },
+        {
+          "label": "cada pierna",
+          "at": 1.2
+        },
+        {
+          "label": "3 series",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "HINGE",
+              0.7
+            ],
+            [
+              "BOTTOM",
+              0.6
+            ],
+            [
+              "STAND",
+              0.8
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "BOTTOM",
+    "grip": 0,
+    "zoom": 1.06,
+    "dy": 100
+  },
+  "youtube": {
+    "titulo": "Barbell Single Leg Deadlift 🔥 Peso muerto a una pierna | Gimnasio",
+    "tags": [
+      "barbell single leg deadlift",
+      "single leg deadlift",
+      "peso muerto a una pierna",
+      "peso muerto unilateral",
+      "gluteos",
+      "isquiotibiales",
+      "cadena posterior",
+      "barra",
+      "gimnasio"
+    ],
+    "descripcion": "🔥 BARBELL SINGLE LEG DEADLIFT — peso muerto a una pierna con barra\n\nGlúteo e isquio, un lado por vez. La clave es la cadera atrás, la barra pegada a la pierna y la espalda neutra. La pierna libre se extiende atrás para equilibrar. 💪\n\n📋 PASO A PASO\n1️⃣ Parate sobre una pierna con la barra en las manos y la cadera alta.\n2️⃣ Llevá la cadera atrás y bajá la barra pegada a la pierna.\n3️⃣ Extendé la pierna libre atrás, sin girar la cadera.\n4️⃣ Frená cuando el isquio tire.\n5️⃣ Subí apretando el glúteo y volvé a la posición inicial.\n\n✅ CLAVES DE TÉCNICA\n• Cadera atrás, no rodilla\n• Barra pegada a la pierna\n• Espalda neutra\n• Cadera sin girar\n\n❌ ERRORES COMUNES\n• Redondear la espalda → pecho arriba y espalda neutra.\n• Girar la cadera → cadera de frente.\n• Perder el equilibrio → apoyá la punta o bajá el peso.\n\n🎯 QUÉ TRABAJA\nGlúteo mayor · Isquiotibiales · Erectores · Estabilizadores de cadera\n\n⏱️ CUÁNTO\n8 repeticiones por pierna, 3 series. Con control, sin rebotar.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #SingleLegDeadlift #Gluteos #Isquios #Barra #Unilateral"
+  },
+  "pronuncia": {
+    "Barbell": "Bárbel",
+    "Single Leg Deadlift": "Singol Leg Dedlift",
+    "Deadlift": "Dedlift",
+    "Single": "Singol"
+  }
+}

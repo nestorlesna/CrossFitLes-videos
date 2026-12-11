@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Side Bent v. 2",
+      "text": "Bárbel Sáid Bent: flexión lateral de tronco con barra. Oblicuos y core, con un movimiento corto y controlado."
+    },
+    {
+      "id": "02",
+      "text": "De pie, con la barra apoyada sobre los hombros y los pies al ancho de la cadera. El torso queda erguido."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Incliná el torso hacia un costado, llevando la cadera en la misma dirección. El movimiento es lateral y corto."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Volvé al centro con control, sin girar el tronco ni usar impulso."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Repetí del otro lado con el mismo recorrido. No gires el tronco: la barra se mantiene sobre los hombros."
+    },
+    {
+      "id": "06",
+      "text": "Claves: movimiento lateral y corto, sin girar el tronco, la cadera acompaña y peso moderado."
+    },
+    {
+      "id": "07",
+      "text": "Diez repeticiones por lado, dos o tres series. Movimiento corto, sin rebotar y con la barra firme."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

@@ -1,0 +1,301 @@
+{
+  "slug": "barbell-pendlay-row",
+  "name": "Barbell Pendlay Row",
+  "category": "GIMNASIO · ESPALDA",
+  "tags": [
+    "Espalda alta",
+    "Bíceps",
+    "Espalda"
+  ],
+  "descripcion": "Remo Pendlay: con el torso casi paralelo al piso, la barra apoyada en el suelo en cada repetición. Tirás explosivo hacia el abdomen, juntás los omóplatos y volvés a apoyar la barra sin mover el tronco.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Remo Pendlay con Barra | Gimnasio",
+    "tags": [
+      "barbell pendlay row",
+      "remo pendlay",
+      "pendlay row",
+      "remo con barra",
+      "espalda alta",
+      "dorsal",
+      "bíceps",
+      "barra",
+      "gimnasio",
+      "fuerza"
+    ],
+    "descripcion": "🔥 BARBELL PENDLAY ROW (remo Pendlay con barra) — espalda alta y potencia\n\n¿Querés una espalda fuerte y un tirón explosivo? El remo Pendlay arranca desde el piso en cada repetición y no perdona: o movés la barra, o movés el tronco. 💪\n\n🛠️ CÓMO ARMARLO\n1️⃣ Torso casi paralelo al piso.\n2️⃣ Barra en el suelo, agarre pronado.\n3️⃣ Pies al ancho de la cadera, rodillas blandas.\n\n📋 PASO A PASO\n1️⃣ Inclinate desde la cadera con la espalda recta y el pecho arriba.\n2️⃣ Tirá la barra explosivo hacia la parte alta del abdomen.\n3️⃣ Juntá los omóplatos arriba.\n4️⃣ Bajá y apoyá la barra en el piso en cada repetición.\n\n❌ ERRORES COMUNES\n• El tronco sube con cada tirón → tronco quieto.\n• Espalda redondeada → espalda neutra.\n• La barra no llega al piso → apoyala en cada repetición.\n\n💡 TIPS DEL PROFE\n• Torso quieto, casi paralelo.\n• Tirón explosivo, bajada controlada.\n• Si el tronco se mueve, bajá el peso.\n\n🎯 QUÉ TRABAJA\nEspalda alta · Dorsal ancho · Romboides · Bíceps · Antebrazos\n\n⏱️ CUÁNTO\n5 a 8 repeticiones, 4 series. Cada repetición sale del piso.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Remo #PendlayRow #Espalda #Barra #Fuerza #Entrenamiento"
+  },
+  "miniatura": {
+    "pose": "ROW",
+    "grip": 0,
+    "zoom": 1.08,
+    "dy": 140
+  },
+  "initialPose": "FLOOR",
+  "rig": {
+    "x": 470,
+    "y": 1500,
+    "scale": 0.8
+  },
+  "props": [
+    {
+      "type": "barbell",
+      "r": 96
+    }
+  ],
+  "poses": {
+    "FLOOR": {
+      "hip": [
+        -150,
+        -300
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 66,
+      "hd": 48,
+      "g": 1,
+      "g2": 1,
+      "ed": 1,
+      "hx": 24,
+      "hy": -62
+    },
+    "ROW": {
+      "hip": [
+        -150,
+        -300
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 66,
+      "hd": 48,
+      "g": 1,
+      "g2": 1,
+      "ed": -1,
+      "hx": 150,
+      "hy": -280
+    },
+    "SWING_BAD": {
+      "hip": [
+        -150,
+        -300
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 42,
+      "hd": 30,
+      "g": 1,
+      "g2": 1,
+      "ed": -1,
+      "hx": 120,
+      "hy": -230
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "GIMNASIO · ESPALDA",
+      "head": [
+        "REMO",
+        "PENDLAY"
+      ],
+      "vo": "Barbell Pendlay Row: remo Pendlay con barra. Cada repetición arranca desde el piso y el tronco no se mueve.",
+      "moves": [
+        {
+          "cut": "FLOOR",
+          "at": 0
+        },
+        {
+          "to": "ROW",
+          "at": 0.7,
+          "dur": 0.5
+        },
+        {
+          "to": "FLOOR",
+          "at": 1.4,
+          "dur": 0.6
+        },
+        {
+          "to": "ROW",
+          "at": 2.2,
+          "dur": 0.5
+        },
+        {
+          "to": "FLOOR",
+          "at": 2.9,
+          "dur": 0.6
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "EN EL PISO"
+      ],
+      "sub": "Torso casi paralelo",
+      "vo": "Inclinate desde la cadera con la espalda recta y el pecho arriba. Agarrá la barra pronada y dejá el torso casi paralelo al piso.",
+      "moves": [
+        {
+          "cut": "FLOOR",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "TIRÁ",
+        "EXPLOSIVO"
+      ],
+      "sub": "Hacia el abdomen",
+      "vo": "Paso uno. Tirá la barra explosivo hacia la parte alta del abdomen, llevando los codos atrás.",
+      "moves": [
+        {
+          "cut": "FLOOR",
+          "at": 0
+        },
+        {
+          "to": "ROW",
+          "at": 0.6,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "JUNTÁ",
+        "LOS OMÓPLATOS"
+      ],
+      "sub": "Arriba, sin mover el tronco",
+      "vo": "Paso dos. Arriba, juntá los omóplatos y apretá la espalda. El tronco se queda quieto: no lo uses para ayudar.",
+      "moves": [
+        {
+          "cut": "ROW",
+          "at": 0
+        },
+        {
+          "to": "SWING_BAD",
+          "at": 0.8,
+          "dur": 0.7
+        },
+        {
+          "to": "ROW",
+          "at": 2.2,
+          "dur": 0.7
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            800
+          ],
+          "text": "TRONCO QUIETO",
+          "anchor": "middle",
+          "at": 1.0,
+          "out": 2.2
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "APOYÁ",
+        "EN EL PISO"
+      ],
+      "sub": "Cada repetición",
+      "vo": "Paso tres. Bajá y apoyá la barra en el piso en cada repetición, sin rebotar y sin perder la espalda recta.",
+      "moves": [
+        {
+          "cut": "ROW",
+          "at": 0
+        },
+        {
+          "to": "FLOOR",
+          "at": 0.6,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Torso quieto y casi paralelo",
+        "Tirón explosivo desde el piso",
+        "Omóplatos juntos arriba",
+        "Espalda recta siempre"
+      ],
+      "vo": "Claves: torso quieto y casi paralelo, tirón explosivo desde el piso, omóplatos juntos arriba y espalda recta siempre.",
+      "moves": [
+        {
+          "cut": "FLOOR",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "6 REPS"
+      ],
+      "sub": "4 series",
+      "vo": "Seis repeticiones, cuatro series. Apoyá la barra en el piso en cada una y mantené el tronco quieto.",
+      "chips": [
+        {
+          "label": "6 reps",
+          "at": 0.6
+        },
+        {
+          "label": "desde el piso",
+          "at": 1.2
+        },
+        {
+          "label": "4 series",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "ROW",
+              0.6
+            ],
+            [
+              "FLOOR",
+              0.7
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ]
+}

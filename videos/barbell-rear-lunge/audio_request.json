@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Rear Lunge",
+      "text": "Zancada atrás con barra. Piernas fuertes y equilibrio, un lado por vez."
+    },
+    {
+      "id": "02",
+      "text": "Parate con la barra sobre la espalda alta, los pies al ancho de la cadera y el core activo."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Da un paso hacia atrás con un pie y apoyate en la punta, manteniendo el torso erguido."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Flexioná las dos rodillas y bajá hasta que el muslo de adelante quede paralelo al piso, con el pecho arriba."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Empujá con el talón de adelante para volver a pararte. Si el torso se cae adelante, bajá el peso y cambiá de pierna."
+    },
+    {
+      "id": "06",
+      "text": "Claves: pecho arriba, paso atrás controlado, rodilla en línea con el pie y empujás con el talón de adelante."
+    },
+    {
+      "id": "07",
+      "text": "Ocho repeticiones por pierna, tres series. Bajá con control y volvé empujando el talón."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

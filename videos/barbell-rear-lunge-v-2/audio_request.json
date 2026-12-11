@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Rear Lunge v. 2",
+      "text": "Barbell Rear Lunge versión cajón: arrancás parado sobre la plataforma y bajás un pie al piso para la zancada atrás."
+    },
+    {
+      "id": "02",
+      "text": "Parate con la barra sobre la espalda alta y los dos pies sobre el cajón, al ancho de la cadera."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Llevá un pie hacia atrás y bajalo al piso, apoyando la punta y manteniendo el torso erguido."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Flexioná las dos rodillas y bajá hasta que el muslo de adelante quede paralelo al piso, con el pecho arriba."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Empujá con el talón de adelante y volvé a subir el pie al cajón. Si el torso se cae, bajá el peso."
+    },
+    {
+      "id": "06",
+      "text": "Claves: pecho arriba, pie de atrás a la punta, rodilla en línea con el pie y empujás con el talón de adelante."
+    },
+    {
+      "id": "07",
+      "text": "Ocho repeticiones por pierna, tres series. Bajá con control y volvé empujando el talón."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

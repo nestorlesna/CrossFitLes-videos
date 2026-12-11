@@ -1,0 +1,346 @@
+{
+  "slug": "barbell-pin-presses",
+  "name": "Barbell Pin Presses",
+  "category": "GIMNASIO · BRAZOS",
+  "tags": [
+    "Tríceps",
+    "Hombros",
+    "Brazos"
+  ],
+  "descripcion": "Press desde topes: acostado en el banco, con la barra apoyada en los topes del rack a la altura del pecho. Empujás desde esa pausa hasta extender los brazos y bajás controlado hasta los topes otra vez.",
+  "revisado": false,
+  "notas": "El GIF muestra press acostado en banco con la barra en los topes a la altura del pecho (pin press), no de pie. Se usa el prop smith como rack con topes.",
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Press desde Topes con Barra | Gimnasio",
+    "tags": [
+      "barbell pin presses",
+      "pin press",
+      "press desde topes",
+      "press de banca",
+      "tríceps",
+      "hombros",
+      "pecho",
+      "barra",
+      "gimnasio",
+      "fuerza"
+    ],
+    "descripcion": "🔥 BARBELL PIN PRESSES (press desde topes con barra) — tríceps y bloqueo\n\n¿Te trabás en la parte baja del press? El pin press arranca desde una pausa sobre los topes y te obliga a empujar sin rebote. 💪\n\n🛠️ CÓMO ARMARLO\n1️⃣ Banco plano debajo del rack.\n2️⃣ Topes a la altura del pecho.\n3️⃣ Barra apoyada arriba de los topes.\n\n📋 PASO A PASO\n1️⃣ Acostate y agarrala un poco más ancho que los hombros.\n2️⃣ Apoyá la barra en los topes, a la altura del pecho.\n3️⃣ Empujá desde la pausa hasta extender los brazos.\n4️⃣ Bajá controlado hasta los topes y repetí.\n\n❌ ERRORES COMUNES\n• Rebote en los topes → pausa y empujá.\n• Codos muy abiertos → codos cerca del cuerpo.\n• Cola despegada → glúteo en el banco.\n\n💡 TIPS DEL PROFE\n• Pausa de un segundo en los topes.\n• Empujá con los pies también.\n• Si no llegás a bloquear, bajá el peso.\n\n🎯 QUÉ TRABAJA\nTríceps · Hombros · Pectoral\n\n⏱️ CUÁNTO\n5 repeticiones, 4 series. Cada repetición sale de la pausa sobre los topes.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #PinPress #PressDeBanca #Triceps #Hombros #Barra #Fuerza"
+  },
+  "miniatura": {
+    "pose": "MID",
+    "grip": 0,
+    "zoom": 1.1,
+    "dy": 130
+  },
+  "initialPose": "BOTTOM",
+  "rig": {
+    "x": 600,
+    "y": 1508,
+    "scale": 0.7
+  },
+  "props": [
+    {
+      "type": "bench",
+      "x0": -560,
+      "x1": 120,
+      "h": 200
+    },
+    {
+      "type": "smith",
+      "x": -200,
+      "top": -1180,
+      "stops": -300,
+      "track": "hands",
+      "r": 70
+    }
+  ],
+  "poses": {
+    "BOTTOM": {
+      "hip": [
+        0,
+        -196
+      ],
+      "ankle": [
+        250,
+        0
+      ],
+      "b": -90,
+      "hd": -92,
+      "ft": 0,
+      "g": 1,
+      "g2": 1,
+      "ed": 1,
+      "hx": -200,
+      "hy": -292
+    },
+    "MID": {
+      "hip": [
+        0,
+        -196
+      ],
+      "ankle": [
+        250,
+        0
+      ],
+      "b": -90,
+      "hd": -92,
+      "ft": 0,
+      "g": 1,
+      "g2": 1,
+      "ed": 1,
+      "hx": -200,
+      "hy": -400
+    },
+    "TOP": {
+      "hip": [
+        0,
+        -196
+      ],
+      "ankle": [
+        250,
+        0
+      ],
+      "b": -90,
+      "hd": -92,
+      "ft": 0,
+      "g": 1,
+      "g2": 1,
+      "ed": 1,
+      "hx": -200,
+      "hy": -516
+    },
+    "BUTT_BAD": {
+      "hip": [
+        0,
+        -262
+      ],
+      "ankle": [
+        250,
+        0
+      ],
+      "b": -104,
+      "hd": -100,
+      "ft": 0,
+      "g": 1,
+      "g2": 1,
+      "ed": 1,
+      "hx": -200,
+      "hy": -330,
+      "cv": -20
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "GIMNASIO · BRAZOS",
+      "head": [
+        "PRESS",
+        "DESDE TOPES"
+      ],
+      "vo": "Barbell Pin Presses: press desde topes. Arrancás desde la pausa sobre los topes y bloqueás sin rebote.",
+      "moves": [
+        {
+          "cut": "BOTTOM",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.7,
+          "dur": 0.5
+        },
+        {
+          "to": "TOP",
+          "at": 1.4,
+          "dur": 0.6
+        },
+        {
+          "to": "BOTTOM",
+          "at": 2.3,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "EN LOS TOPES"
+      ],
+      "sub": "A la altura del pecho",
+      "vo": "Acostate en el banco debajo del rack, con la barra apoyada en los topes a la altura del pecho y las manos un poco más anchas que los hombros.",
+      "moves": [
+        {
+          "cut": "BOTTOM",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "APOYÁ",
+        "Y PAUSÁ"
+      ],
+      "sub": "Sin rebote",
+      "vo": "Paso uno. Apoyá la barra en los topes y hacé una pausa breve. Nada de rebote: de ahí se empuja.",
+      "moves": [
+        {
+          "cut": "BOTTOM",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 1.0,
+          "dur": 0.4
+        },
+        {
+          "to": "BOTTOM",
+          "at": 1.8,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "EMPUJÁ",
+        "Y BLOQUEÁ"
+      ],
+      "sub": "Brazos extendidos",
+      "vo": "Paso dos. Empujá desde la pausa hasta extender los brazos, con los codos cerca del cuerpo y el glúteo apoyado en el banco.",
+      "moves": [
+        {
+          "cut": "BOTTOM",
+          "at": 0
+        },
+        {
+          "to": "TOP",
+          "at": 0.6,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 6.0,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "BAJÁ",
+        "CONTROLADO"
+      ],
+      "sub": "Hasta los topes",
+      "vo": "Paso tres. Bajá controlado hasta los topes otra vez. Si despegás la cola del banco, perdés base y el press se vuelve inseguro.",
+      "moves": [
+        {
+          "cut": "TOP",
+          "at": 0
+        },
+        {
+          "to": "BOTTOM",
+          "at": 0.6,
+          "dur": 0.8
+        },
+        {
+          "to": "BUTT_BAD",
+          "at": 2.6,
+          "dur": 0.7
+        },
+        {
+          "to": "BOTTOM",
+          "at": 4.1,
+          "dur": 0.7
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            800
+          ],
+          "text": "COLA EN EL BANCO",
+          "anchor": "middle",
+          "at": 2.8,
+          "out": 4.1
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Pausa sobre los topes",
+        "Codos cerca del cuerpo",
+        "Glúteo apoyado en el banco",
+        "Bloqueá sin rebotar"
+      ],
+      "vo": "Claves: pausa sobre los topes, codos cerca del cuerpo, glúteo apoyado y bloqueás sin rebotar.",
+      "moves": [
+        {
+          "cut": "BOTTOM",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "5 REPS"
+      ],
+      "sub": "4 series",
+      "vo": "Cinco repeticiones, cuatro series. Cada una sale de la pausa sobre los topes.",
+      "chips": [
+        {
+          "label": "5 reps",
+          "at": 0.6
+        },
+        {
+          "label": "pausa",
+          "at": 1.2
+        },
+        {
+          "label": "4 series",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "MID",
+              0.4
+            ],
+            [
+              "TOP",
+              0.5
+            ],
+            [
+              "MID",
+              0.4
+            ],
+            [
+              "BOTTOM",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ]
+}

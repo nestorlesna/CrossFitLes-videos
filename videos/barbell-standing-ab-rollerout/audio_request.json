@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Standing Ab Rollerout",
+      "text": "Desde de pie, empujá la barra al piso y extendé el cuerpo a plancha."
+    },
+    {
+      "id": "02",
+      "text": "De pie, con los pies firmes, llevá las manos a la barra apoyada en el piso y flexioná las rodillas y la cadera."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Empujá la barra hacia adelante y dejá que el cuerpo se extienda, sin perder el abdomen firme."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Mantené la plancha con el abdomen apretado y la lumbar sin arquear. La cadera no se hunde."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Volvé a la posición inicial tirando con el abdomen y llevando la barra hacia los pies."
+    },
+    {
+      "id": "06",
+      "text": "Claves: abdomen firme, lumbar neutra, cadera estable, sin impulso y barra controlada."
+    },
+    {
+      "id": "07",
+      "text": "Ocho repeticiones, tres series. Si la lumbar se arquea, acortá el recorrido y volvé más cerca."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

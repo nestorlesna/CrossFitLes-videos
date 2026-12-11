@@ -1,0 +1,332 @@
+{
+  "slug": "barbell-one-arm-side-deadlift",
+  "name": "Barbell One Arm Side Deadlift",
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Glúteos",
+    "Isquiotibiales",
+    "Piernas"
+  ],
+  "descripcion": "Peso muerto a un brazo con la barra al costado: con la espalda recta y el core activo, bajás en bisagra de cadera hasta dejar la barra en el piso, y volvés a subir empujando el suelo. Después cambiás de lado.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Peso Muerto a un Brazo de Costado | Gimnasio",
+    "tags": [
+      "barbell one arm side deadlift",
+      "peso muerto a un brazo",
+      "peso muerto de costado",
+      "suitcase deadlift",
+      "glúteos",
+      "isquiotibiales",
+      "cadena posterior",
+      "barra",
+      "gimnasio",
+      "fuerza"
+    ],
+    "descripcion": "🔥 BARBELL ONE ARM SIDE DEADLIFT (peso muerto a un brazo de costado) — glúteos e isquios\n\n¿Querés trabajar la cadena posterior de a un lado y corregir diferencias? El peso muerto a un brazo con barra al costado es directo y honesto. 💪\n\n🛠️ CÓMO ARMARLO\n1️⃣ Barra en una mano, al costado de la pierna.\n2️⃣ Pies al ancho de la cadera, espalda recta.\n3️⃣ Elegí un peso que puedas bajar sin perder la postura.\n\n📋 PASO A PASO\n1️⃣ Llevá la cadera atrás y bajá en bisagra con la espalda recta.\n2️⃣ Seguí hasta dejar la barra en el piso, con el brazo recto y el pecho arriba.\n3️⃣ Empujá el piso y subí extendiendo la cadera.\n4️⃣ Terminá las repeticiones y cambiá de mano.\n\n❌ ERRORES COMUNES\n• Espalda redondeada → pecho arriba y espalda neutra.\n• Barra lejos del cuerpo → barra pegada a la pierna.\n• Tirón → bajada y subida controladas.\n\n💡 TIPS DEL PROFE\n• Core activo antes de bajar.\n• Rodillas blandas, no bloqueadas.\n• Mismo control para los dos lados.\n\n🎯 QUÉ TRABAJA\nGlúteo mayor · Isquiotibiales · Cuádriceps · Zona lumbar\n\n⏱️ CUÁNTO\n8 repeticiones por lado, 4 series. Si la espalda se redondea, bajá el peso.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #PesoMuerto #OneArmDeadlift #Gluteos #Piernas #Barra #Entrenamiento"
+  },
+  "miniatura": {
+    "pose": "HINGE",
+    "grip": 0,
+    "zoom": 1.06,
+    "dy": 150
+  },
+  "initialPose": "STAND",
+  "rig": {
+    "x": 470,
+    "y": 1500,
+    "scale": 0.82
+  },
+  "props": [
+    {
+      "type": "barbell",
+      "r": 92
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "b": 0,
+      "hd": 0,
+      "g": 1,
+      "g2": 0,
+      "ed": 1,
+      "hx": 40,
+      "hy": -430,
+      "ua2": 4,
+      "fa2": 4
+    },
+    "HINGE": {
+      "hip": [
+        -150,
+        -300
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 66,
+      "hd": 52,
+      "g": 1,
+      "g2": 0,
+      "ed": 1,
+      "hx": 28,
+      "hy": -95,
+      "ua2": 4,
+      "fa2": 4
+    },
+    "SQUAT": {
+      "hip": [
+        -118,
+        -215
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 46,
+      "hd": 38,
+      "g": 1,
+      "g2": 0,
+      "ed": 1,
+      "hx": 20,
+      "hy": -60,
+      "ua2": 4,
+      "fa2": 4
+    },
+    "BACK_BAD": {
+      "hip": [
+        -150,
+        -300
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 80,
+      "hd": 105,
+      "cv": 30,
+      "g": 1,
+      "g2": 0,
+      "ed": 1,
+      "hx": 28,
+      "hy": -95,
+      "ua2": 4,
+      "fa2": 4
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "PESO MUERTO",
+        "A UN BRAZO"
+      ],
+      "vo": "Barbell One Arm Side Deadlift: peso muerto a un brazo de costado. Glúteos e isquios, un lado por vez.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HINGE",
+          "at": 0.8,
+          "dur": 0.6
+        },
+        {
+          "to": "SQUAT",
+          "at": 1.5,
+          "dur": 0.6
+        },
+        {
+          "to": "STAND",
+          "at": 2.6,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "UN BRAZO",
+        "AL COSTADO"
+      ],
+      "sub": "Barra afuera de la pierna",
+      "vo": "Parate con los pies al ancho de la cadera, la barra en una mano al costado de la pierna y la otra mano libre. Espalda recta y core activo.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "BAJÁ",
+        "EN BISAGRA"
+      ],
+      "sub": "Cadera atrás",
+      "vo": "Paso uno. Llevá la cadera atrás y bajá en bisagra de cadera, con la barra pegada al costado de la pierna y el pecho arriba.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HINGE",
+          "at": 0.7,
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "HASTA",
+        "EL PISO"
+      ],
+      "sub": "Brazo recto",
+      "vo": "Paso dos. Seguí bajando con las rodillas blandas hasta dejar la barra en el piso, con el brazo recto y el pecho arriba.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0
+        },
+        {
+          "to": "SQUAT",
+          "at": 0.6,
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "min": 6.0,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "SUBÍ",
+        "Y CAMBIÁ"
+      ],
+      "sub": "Mismo control",
+      "vo": "Paso tres. Empujá el piso y subí extendiendo la cadera. Si la espalda se redondea, bajá el peso. Terminá y cambiá de mano.",
+      "moves": [
+        {
+          "cut": "SQUAT",
+          "at": 0
+        },
+        {
+          "to": "HINGE",
+          "at": 0.5,
+          "dur": 0.8
+        },
+        {
+          "to": "STAND",
+          "at": 1.5,
+          "dur": 0.8
+        },
+        {
+          "to": "BACK_BAD",
+          "at": 3.4,
+          "dur": 0.7
+        },
+        {
+          "to": "STAND",
+          "at": 4.9,
+          "dur": 0.7
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            800
+          ],
+          "text": "ESPALDA REDONDA NO",
+          "anchor": "middle",
+          "at": 3.6,
+          "out": 4.9
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Espalda recta, pecho arriba",
+        "Barra pegada a la pierna",
+        "Cadera atrás, rodillas blandas",
+        "Mismo control de los dos lados"
+      ],
+      "vo": "Claves: espalda recta, barra pegada a la pierna, cadera atrás con rodillas blandas y el mismo control de los dos lados.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "8 POR LADO"
+      ],
+      "sub": "4 series",
+      "vo": "Ocho repeticiones por lado, cuatro series. Bajá controlando hasta el piso y subí sin rebotar.",
+      "chips": [
+        {
+          "label": "8 reps",
+          "at": 0.6
+        },
+        {
+          "label": "cada lado",
+          "at": 1.2
+        },
+        {
+          "label": "4 series",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "HINGE",
+              0.7
+            ],
+            [
+              "SQUAT",
+              0.7
+            ],
+            [
+              "HINGE",
+              0.6
+            ],
+            [
+              "STAND",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ]
+}

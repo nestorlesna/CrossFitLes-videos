@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Squat on Knees",
+      "text": "Bárbel Escuat On Nis: arrodillado con la barra en la espalda, llevá la cadera a los talones y subí."
+    },
+    {
+      "id": "02",
+      "text": "Arrodillate sobre una superficie cómoda, apoyá la barra en la espalda alta y mantené el torso erguido."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Llevá la cadera atrás y abajo, hacia los talones, sin dejar caer el pecho."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Bajá hasta donde puedas mantener las rodillas estables y la espalda firme. No rebotes."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Subí empujando con las piernas y mantené el torso erguido. No te inclines hacia adelante."
+    },
+    {
+      "id": "06",
+      "text": "Claves: rodillas estables, torso erguido, cadera atrás, sin rebote y core firme."
+    },
+    {
+      "id": "07",
+      "text": "Ocho repeticiones, tres series. Usá una superficie blanda bajo las rodillas y una carga moderada."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

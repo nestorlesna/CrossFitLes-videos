@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Reverse Curl",
+      "text": "Kerl con barra y agarre prono. Palmas hacia abajo, codos fijos y bajada controlada."
+    },
+    {
+      "id": "02",
+      "text": "De pie, con la barra en agarre prono al ancho de los hombros y los brazos extendidos. La barra queda a la altura de la cadera."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Flexioná los codos y subí la barra hasta el pecho, manteniendo las muñecas firmes."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Los codos quedan pegados al cuerpo y fijos: solo se mueve el antebrazo. No los lleves hacia adelante."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Bajá la barra controlando el movimiento hasta extender los brazos. No balancees el torso para subir."
+    },
+    {
+      "id": "06",
+      "text": "Claves: agarre prono con palmas abajo, codos pegados y fijos, muñecas firmes y bajada lenta y controlada."
+    },
+    {
+      "id": "07",
+      "text": "Ocho a doce repeticiones, tres series. Usá un peso moderado: el agarre prono cansa rápido el antebrazo."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

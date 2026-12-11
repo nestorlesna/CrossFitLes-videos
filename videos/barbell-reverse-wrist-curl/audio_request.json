@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Reverse Wrist Curl",
+      "text": "Kerl de muñeca inverso con los antebrazos apoyados en un banco."
+    },
+    {
+      "id": "02",
+      "text": "Inclinate sobre el banco y apoyá los antebrazos completos, dejando las muñecas afuera y las palmas hacia abajo."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Con los antebrazos apoyados, extendé las muñecas y subí la barra todo lo que puedas."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Hacé una pausa breve arriba, sin levantar los antebrazos del banco."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Bajá la barra despacio hasta estirar las muñecas. No despegues los antebrazos del banco."
+    },
+    {
+      "id": "06",
+      "text": "Claves: antebrazos apoyados, muñecas afuera, solo la muñeca se mueve y bajada lenta."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de quince a veinte repeticiones, con un minuto de pausa. Peso liviano y recorrido completo."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Rack Pull",
+      "text": "Peso muerto desde rack. La barra arranca a la altura de la rodilla y subís con la cadena posterior."
+    },
+    {
+      "id": "02",
+      "text": "Parate frente a la barra apoyada en los topes a la altura de la rodilla. Pies al ancho de la cadera y agarre pronado al ancho de los hombros."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Flexioná cadera y rodillas, agarrá la barra con la espalda recta y activá el core antes de tirar."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Empujá el piso y subí con la cadera y los hombros juntos, con la barra pegada a las piernas."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Arriba, apretá los glúteos sin tirarte atrás y bajá controlado al mismo punto. Si la espalda se redondea, bajá el peso."
+    },
+    {
+      "id": "06",
+      "text": "Claves: barra pegada a las piernas, espalda neutra, cadera y hombros juntos y bloqueás con glúteo."
+    },
+    {
+      "id": "07",
+      "text": "Cinco repeticiones, cuatro series. Cada una arranca desde los topes y baja controlada."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

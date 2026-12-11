@@ -1,0 +1,402 @@
+{
+  "slug": "barbell-reverse-wrist-curl",
+  "name": "Barbell Reverse Wrist Curl",
+  "category": "GIMNASIO · ANTEBRAZOS",
+  "tags": [
+    "Antebrazos",
+    "Extensores de muñeca",
+    "Muñecas"
+  ],
+  "descripcion": "Curl de muñeca inverso inclinado sobre un banco: los antebrazos apoyados en el banco, las palmas hacia abajo y las muñecas afuera. La barra sube y baja solo con la extensión de muñeca.",
+  "revisado": false,
+  "notas": "El GIF muestra el torso inclinado sobre un banco, con los antebrazos apoyados y las muñecas colgando del borde. El texto original decía sentado con los antebrazos en los muslos; manda el GIF.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 480,
+    "y": 1504.8,
+    "scale": 0.8
+  },
+  "initialPose": "DOWN",
+  "props": [
+    {
+      "type": "bench",
+      "x0": 170,
+      "x1": 540,
+      "h": 235
+    },
+    {
+      "type": "barbell",
+      "r": 70
+    }
+  ],
+  "poses": {
+    "DOWN": {
+      "hip": [
+        -150,
+        -300
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 62,
+      "hd": 48,
+      "g": 1,
+      "hx": 300,
+      "hy": -201,
+      "ed": 1,
+      "wr": 0,
+      "wr2": 0
+    },
+    "UP": {
+      "hip": [
+        -150,
+        -300
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 62,
+      "hd": 48,
+      "g": 1,
+      "hx": 300,
+      "hy": -243,
+      "ed": 1,
+      "wr": 46,
+      "wr2": 46
+    },
+    "HALF_BAD": {
+      "hip": [
+        -150,
+        -300
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 62,
+      "hd": 48,
+      "g": 1,
+      "hx": 300,
+      "hy": -221,
+      "ed": 1,
+      "wr": 22,
+      "wr2": 22
+    },
+    "FOREARM_BAD": {
+      "hip": [
+        -150,
+        -300
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 55,
+      "hd": 38,
+      "g": 1,
+      "hx": 300,
+      "hy": -175,
+      "ed": 1,
+      "wr": 0,
+      "wr2": 0
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.0,
+      "badge": "GIMNASIO · ANTEBRAZOS",
+      "head": [
+        "REVERSE",
+        "WRIST CURL"
+      ],
+      "sub": "Apoyado en el banco",
+      "vo": "Barbell Reverse Wrist Curl: curl de muñeca inverso con los antebrazos apoyados en un banco.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              0.9
+            ],
+            [
+              "DOWN",
+              0.9
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "INCLINATE",
+        "SOBRE EL BANCO"
+      ],
+      "sub": "Antebrazos apoyados",
+      "vo": "Inclinate sobre el banco y apoyá los antebrazos completos, dejando las muñecas afuera y las palmas hacia abajo.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            1330
+          ],
+          "text": "MUÑECAS AFUERA",
+          "anchor": "middle",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "EXTENDÉ",
+        "LAS MUÑECAS"
+      ],
+      "sub": "Subí la barra",
+      "vo": "Paso uno. Con los antebrazos apoyados, extendé las muñecas y subí la barra todo lo que puedas.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "UP",
+          "at": 0.6,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            760,
+            1290
+          ],
+          "to": [
+            760,
+            1160
+          ],
+          "at": 1.2,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "PAUSA",
+        "ARRIBA"
+      ],
+      "sub": "Antebrazo quieto",
+      "vo": "Paso dos. Hacé una pausa breve arriba, sin levantar los antebrazos del banco.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              0.8
+            ],
+            [
+              "HALF_BAD",
+              0.5
+            ],
+            [
+              "UP",
+              0.5
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "BAJÁ",
+        "DESPACIO"
+      ],
+      "sub": "Así no: despegar el antebrazo",
+      "vo": "Paso tres. Bajá la barra despacio hasta estirar las muñecas. No despegues los antebrazos del banco.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "to": "DOWN",
+          "at": 0.6,
+          "dur": 0.9
+        },
+        {
+          "to": "FOREARM_BAD",
+          "at": 2.6,
+          "dur": 0.6
+        },
+        {
+          "to": "DOWN",
+          "at": 4.0,
+          "dur": 0.6
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            800
+          ],
+          "text": "ANTEBRAZO APOYADO",
+          "anchor": "middle",
+          "at": 1.0,
+          "out": 2.6
+        },
+        {
+          "type": "label",
+          "pos": [
+            540,
+            800
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 2.7,
+          "out": 4.0
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Antebrazos apoyados",
+        "Muñecas afuera",
+        "Solo la muñeca se mueve",
+        "Bajada lenta"
+      ],
+      "vo": "Claves: antebrazos apoyados, muñecas afuera, solo la muñeca se mueve y bajada lenta.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0.1
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              0.8
+            ],
+            [
+              "DOWN",
+              0.8
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 15 A 20"
+      ],
+      "sub": "Peso liviano",
+      "vo": "Tres series de quince a veinte repeticiones, con un minuto de pausa. Peso liviano y recorrido completo.",
+      "chips": [
+        {
+          "label": "15-20 reps",
+          "at": 0.6
+        },
+        {
+          "label": "3 series",
+          "at": 1.2
+        },
+        {
+          "label": "1 min",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              0.8
+            ],
+            [
+              "DOWN",
+              0.8
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "UP",
+    "grip": 1,
+    "zoom": 1.06,
+    "dy": 60
+  },
+  "youtube": {
+    "titulo": "Reverse Wrist Curl en Banco con Barra 🔥 Antebrazos fuertes | Gimnasio",
+    "tags": [
+      "barbell reverse wrist curl",
+      "reverse wrist curl",
+      "curl de muneca inverso",
+      "antebrazos",
+      "extensores de muneca",
+      "munecas",
+      "barra",
+      "banco",
+      "gimnasio"
+    ],
+    "descripcion": "🔥 BARBELL REVERSE WRIST CURL (curl de muñeca inverso en banco) — antebrazos y muñecas\n\nApoyate en el banco, dejá las muñecas afuera y mové solo las muñecas. Así trabajan los extensores y el antebrazo se vuelve fuerte y parejo. 💪\n\n📋 PASO A PASO\n1️⃣ Inclinate sobre el banco y apoyá los antebrazos completos.\n2️⃣ Dejá las muñecas afuera del borde, con las palmas hacia abajo.\n3️⃣ Extendé las muñecas y subí la barra.\n4️⃣ Hacé una pausa breve arriba.\n5️⃣ Bajá despacio hasta estirar las muñecas.\n\n✅ CLAVES DE TÉCNICA\n• Antebrazos apoyados\n• Muñecas afuera\n• Solo la muñeca se mueve\n• Bajada lenta\n\n❌ ERRORES COMUNES\n• Despegar los antebrazos → quedan apoyados.\n• Usar impulso → movimiento lento.\n• Medio recorrido → muñeca completa.\n\n🎯 QUÉ TRABAJA\nExtensores de la muñeca · Antebrazo\n\n⏱️ CUÁNTO\n3 series de 15 a 20 repeticiones, con 1 minuto de pausa. Peso liviano.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Antebrazos #Munecas #ReverseWristCurl #Barra #Fuerza"
+  },
+  "pronuncia": {
+    "Barbell": "Bárbel",
+    "Reverse": "Ribérs",
+    "Wrist": "Rist",
+    "Curl": "Kerl"
+  }
+}

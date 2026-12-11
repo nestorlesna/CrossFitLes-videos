@@ -1,0 +1,357 @@
+{
+  "slug": "barbell-squat-on-knees",
+  "name": "Barbell Squat (On Knees)",
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Cuádriceps",
+    "Glúteos",
+    "Rodillas"
+  ],
+  "descripcion": "Arrodillado sobre ambas rodillas y con la barra en la espalda, llevá la cadera hacia los talones y volvé a subir. Es una variante de sentadilla que exige control de rodillas y core.",
+  "revisado": false,
+  "notas": "El GIF muestra a la persona arrodillada sobre las dos rodillas, con la barra en la espalda y un banco detrás como referencia. Se omite el banco para no sumar un prop que no cambia el movimiento.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 600,
+    "y": 1504,
+    "scale": 0.84
+  },
+  "initialPose": "TOP",
+  "props": [
+    {
+      "type": "barbell",
+      "torso": [
+        -34,
+        18
+      ],
+      "r": 80
+    }
+  ],
+  "poses": {
+    "TOP": {
+      "hip": [
+        0,
+        -240
+      ],
+      "s": 90,
+      "t": 0,
+      "s2": 90,
+      "t2": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174,
+      "ft": -20,
+      "ft2": -20
+    },
+    "HALF": {
+      "hip": [
+        -101,
+        -218
+      ],
+      "s": 90,
+      "t": -25,
+      "s2": 90,
+      "t2": -25,
+      "b": 8,
+      "hd": 4,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174,
+      "ft": -20,
+      "ft2": -20
+    },
+    "BOTTOM": {
+      "hip": [
+        -170,
+        -170
+      ],
+      "s": 90,
+      "t": -45,
+      "s2": 90,
+      "t2": -45,
+      "b": 16,
+      "hd": 10,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174,
+      "ft": -22,
+      "ft2": -22
+    },
+    "LEAN_BAD": {
+      "hip": [
+        -170,
+        -170
+      ],
+      "s": 90,
+      "t": -45,
+      "s2": 90,
+      "t2": -45,
+      "b": 38,
+      "hd": 26,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174,
+      "ft": -22,
+      "ft2": -22
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.0,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "SQUAT",
+        "ON KNEES"
+      ],
+      "sub": "Arrodillado",
+      "vo": "Barbell Squat On Knees: arrodillado con la barra en la espalda, llevá la cadera a los talones y subí.",
+      "moves": [
+        {
+          "cut": "TOP",
+          "at": 0
+        },
+        {
+          "to": "BOTTOM",
+          "at": 0.7,
+          "dur": 0.7
+        },
+        {
+          "to": "TOP",
+          "at": 1.6,
+          "dur": 0.7
+        },
+        {
+          "to": "BOTTOM",
+          "at": 2.4,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "ARRODILLATE",
+        "BARRA ARRIBA"
+      ],
+      "sub": "Rodillas al piso",
+      "vo": "Arrodillate sobre una superficie cómoda, apoyá la barra en la espalda alta y mantené el torso erguido.",
+      "moves": [
+        {
+          "cut": "TOP",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            760,
+            920
+          ],
+          "text": "TORSO ERGUIDO",
+          "anchor": "start",
+          "at": 1.3
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "CADERA",
+        "ATRÁS"
+      ],
+      "sub": "Hacia los talones",
+      "vo": "Paso uno. Llevá la cadera atrás y abajo, hacia los talones, sin dejar caer el pecho.",
+      "moves": [
+        {
+          "cut": "TOP",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 0.7,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "BAJÁ",
+        "CON CONTROL"
+      ],
+      "sub": "Rodillas firmes",
+      "vo": "Paso dos. Bajá hasta donde puedas mantener las rodillas estables y la espalda firme. No rebotes.",
+      "moves": [
+        {
+          "cut": "HALF",
+          "at": 0
+        },
+        {
+          "to": "BOTTOM",
+          "at": 0.6,
+          "dur": 0.6
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            760,
+            1000
+          ],
+          "text": "SIN REBOTAR",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "SUBÍ",
+        "SIN INCLINARTE"
+      ],
+      "sub": "Empujá con las piernas",
+      "vo": "Paso tres. Subí empujando con las piernas y mantené el torso erguido. No te inclines hacia adelante.",
+      "moves": [
+        {
+          "cut": "BOTTOM",
+          "at": 0
+        },
+        {
+          "to": "LEAN_BAD",
+          "at": 0.6,
+          "dur": 0.5
+        },
+        {
+          "to": "TOP",
+          "at": 1.9,
+          "dur": 0.7
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            730,
+            900
+          ],
+          "text": "TORSO ARRIBA",
+          "anchor": "start",
+          "at": 1.1,
+          "out": 2.3
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Rodillas estables",
+        "Torso erguido",
+        "Cadera atrás",
+        "Sin rebote",
+        "Core firme"
+      ],
+      "vo": "Claves: rodillas estables, torso erguido, cadera atrás, sin rebote y core firme.",
+      "moves": [
+        {
+          "cut": "TOP",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.4,
+      "badge": "A ENTRENAR",
+      "head": [
+        "8 REPS"
+      ],
+      "sub": "3 series",
+      "vo": "Ocho repeticiones, tres series. Usá una superficie blanda bajo las rodillas y una carga moderada.",
+      "chips": [
+        {
+          "label": "8 reps",
+          "at": 0.6
+        },
+        {
+          "label": "3 series",
+          "at": 1.2
+        },
+        {
+          "label": "Carga media",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "BOTTOM",
+              0.7
+            ],
+            [
+              "TOP",
+              0.7
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "BOTTOM",
+    "grip": 1,
+    "zoom": 1.12,
+    "dy": 170
+  },
+  "youtube": {
+    "titulo": "Barbell Squat On Knees | Sentadilla arrodillado con barra | Gimnasio",
+    "tags": [
+      "barbell squat on knees",
+      "sentadilla arrodillado",
+      "squat on knees",
+      "sentadilla con barra",
+      "piernas",
+      "cuádriceps",
+      "glúteos",
+      "rodillas",
+      "barra",
+      "gimnasio"
+    ],
+    "descripcion": "BARBELL SQUAT ON KNEES — sentadilla arrodillado con barra\n\nUna variante que cambia el ángulo y exige mucho control de rodillas y core. La cadera va hacia los talones y el torso se mantiene erguido.\n\nPASO A PASO\n1. Arrodillate sobre una superficie cómoda y apoyá la barra en la espalda alta.\n2. Llevá la cadera atrás y abajo, hacia los talones.\n3. Bajá hasta donde puedas mantener las rodillas estables.\n4. Subí empujando con las piernas.\n5. Mantené el torso erguido y repetí sin rebotar.\n\nCLAVES DE TÉCNICA\n• Rodillas estables y alineadas.\n• Torso erguido, sin inclarte hacia adelante.\n• Cadera atrás y abajo.\n• Bajada controlada, sin rebote.\n• Core firme en todo el recorrido.\n\nERRORES COMUNES\n• Inclinarse hacia adelante → pecho arriba.\n• Rebotar abajo → bajá con control.\n• Rodillas que se van hacia adentro → empujá hacia afuera.\n• Peso excesivo → usá una carga moderada.\n\nQUÉ TRABAJA\nCuádriceps · Glúteos · Isquiotibiales · Core\n\nCUÁNTO\n8 repeticiones, 3 series. Usá una superficie blanda bajo las rodillas y una carga moderada.\n\nANTES DE ARRANCAR\nEste video es educativo y no reemplaza la indicación de un profesional. Si tenés dolor de rodilla, cadera o espalda, consultá antes de empezar. Entrenás bajo tu propia responsabilidad.\n\n#Gimnasio #Piernas #Sentadilla #Rodillas #Barra #Tecnica"
+  },
+  "nombreEnVoz": "Barbell Squat on Knees",
+  "pronuncia": {
+    "Barbell": "Bárbel",
+    "Squat": "Escuat",
+    "On Knees": "On Nis"
+  }
+}

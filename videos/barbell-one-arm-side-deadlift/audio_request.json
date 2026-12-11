@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell One Arm Side Deadlift",
+      "text": "Peso muerto a un brazo de costado. Glúteos e isquios, un lado por vez."
+    },
+    {
+      "id": "02",
+      "text": "Parate con los pies al ancho de la cadera, la barra en una mano al costado de la pierna y la otra mano libre. Espalda recta y core activo."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Llevá la cadera atrás y bajá en bisagra de cadera, con la barra pegada al costado de la pierna y el pecho arriba."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Seguí bajando con las rodillas blandas hasta dejar la barra en el piso, con el brazo recto y el pecho arriba."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Empujá el piso y subí extendiendo la cadera. Si la espalda se redondea, bajá el peso. Terminá y cambiá de mano."
+    },
+    {
+      "id": "06",
+      "text": "Claves: espalda recta, barra pegada a la pierna, cadera atrás con rodillas blandas y el mismo control de los dos lados."
+    },
+    {
+      "id": "07",
+      "text": "Ocho repeticiones por lado, cuatro series. Bajá controlando hasta el piso y subí sin rebotar."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

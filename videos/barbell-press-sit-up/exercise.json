@@ -1,0 +1,337 @@
+{
+  "slug": "barbell-press-sit-up",
+  "name": "Barbell Press Sit-up",
+  "category": "GIMNASIO · CORE",
+  "tags": [
+    "Abdominales",
+    "Hombros",
+    "Core"
+  ],
+  "descripcion": "Abdominal con press: acostado en un banco con la barra apoyada en el pecho, te incorporás con el abdomen y, ya sentado, empujás la barra arriba de la cabeza. Bajás la barra al pecho y te recostás controlado.",
+  "revisado": false,
+  "notas": "El GIF muestra banco plano: barra al pecho acostado, sit-up y press overhead sentado. El movimiento combina abdominal y press.",
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Abdominal con Press de Barra | Gimnasio",
+    "tags": [
+      "barbell press sit-up",
+      "abdominal con press",
+      "press sit up",
+      "abdominales",
+      "core",
+      "hombros",
+      "pecho",
+      "barra",
+      "gimnasio",
+      "banco"
+    ],
+    "descripcion": "🔥 BARBELL PRESS SIT-UP (abdominal con press de barra) — core y hombros en un solo movimiento\n\n¿Querés trabajar el abdomen y sumar press? Este ejercicio combina las dos cosas: te incorporás con el abdomen y rematás con la barra arriba. 💪\n\n🛠️ CÓMO ARMARLO\n1️⃣ Banco plano.\n2️⃣ Barra liviana apoyada en el pecho.\n3️⃣ Pies firmes en el piso.\n\n📋 PASO A PASO\n1️⃣ Acostate con la barra sobre el pecho y las rodillas flexionadas.\n2️⃣ Activá el abdomen y sentate con control.\n3️⃣ Ya sentado, empujá la barra arriba de la cabeza.\n4️⃣ Bajá la barra al pecho y recostate despacio.\n\n❌ ERRORES COMUNES\n• Tirar con el cuello → el abdomen hace el trabajo.\n• Arquear la espalda al press → costillas abajo.\n• Soltar la barra → control en todo el recorrido.\n\n💡 TIPS DEL PROFE\n• Barra liviana: el core manda.\n• Subí y bajá sin rebotar.\n• Si te cuesta el press, hacé solo el sit-up.\n\n🎯 QUÉ TRABAJA\nRecto abdominal · Oblicuos · Hombros · Pectoral\n\n⏱️ CUÁNTO\n8 a 10 repeticiones, 3 series. Con un peso que puedas controlar.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Abdominales #PressSitUp #Core #Hombros #Barra #Entrenamiento"
+  },
+  "miniatura": {
+    "pose": "PRESS",
+    "grip": 0,
+    "zoom": 1.1,
+    "dy": 140
+  },
+  "initialPose": "LIE",
+  "rig": {
+    "x": 600,
+    "y": 1508,
+    "scale": 0.7
+  },
+  "props": [
+    {
+      "type": "bench",
+      "x0": -520,
+      "x1": 80,
+      "h": 200
+    },
+    {
+      "type": "barbell",
+      "r": 70
+    }
+  ],
+  "poses": {
+    "LIE": {
+      "hip": [
+        0,
+        -196
+      ],
+      "ankle": [
+        250,
+        0
+      ],
+      "b": -90,
+      "hd": -92,
+      "ft": 0,
+      "g": 1,
+      "g2": 1,
+      "ed": 1,
+      "hx": -140,
+      "hy": -225
+    },
+    "SIT": {
+      "hip": [
+        0,
+        -196
+      ],
+      "ankle": [
+        250,
+        0
+      ],
+      "b": -45,
+      "hd": -40,
+      "ft": 0,
+      "g": 1,
+      "g2": 1,
+      "ed": 1,
+      "hx": -100,
+      "hy": -340
+    },
+    "PRESS": {
+      "hip": [
+        0,
+        -196
+      ],
+      "ankle": [
+        250,
+        0
+      ],
+      "b": 0,
+      "hd": 0,
+      "ft": 0,
+      "g": 1,
+      "g2": 1,
+      "ed": -1,
+      "hx": 20,
+      "hy": -840
+    },
+    "ARCH_BAD": {
+      "hip": [
+        0,
+        -196
+      ],
+      "ankle": [
+        250,
+        0
+      ],
+      "b": -18,
+      "hd": -10,
+      "ft": 0,
+      "cv": -24,
+      "g": 1,
+      "g2": 1,
+      "ed": 1,
+      "hx": 60,
+      "hy": -790
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "GIMNASIO · CORE",
+      "head": [
+        "ABDOMINAL",
+        "CON PRESS"
+      ],
+      "vo": "Barbell Press Sit-up: abdominal con press de barra. Te incorporás con el abdomen y rematás con la barra arriba.",
+      "moves": [
+        {
+          "cut": "LIE",
+          "at": 0
+        },
+        {
+          "to": "SIT",
+          "at": 0.8,
+          "dur": 0.7
+        },
+        {
+          "to": "PRESS",
+          "at": 1.6,
+          "dur": 0.7
+        },
+        {
+          "to": "LIE",
+          "at": 2.7,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "AL PECHO"
+      ],
+      "sub": "Acostado en el banco",
+      "vo": "Acostate en el banco con la barra apoyada en el pecho, las rodillas flexionadas y los pies firmes en el piso.",
+      "moves": [
+        {
+          "cut": "LIE",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "SENTATE",
+        "CON EL ABDOMEN"
+      ],
+      "sub": "Sin tirar del cuello",
+      "vo": "Paso uno. Activá el abdomen y sentate con control, manteniendo la barra pegada al pecho. No tirés de la cabeza.",
+      "moves": [
+        {
+          "cut": "LIE",
+          "at": 0
+        },
+        {
+          "to": "SIT",
+          "at": 0.7,
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "PRESS",
+        "ARRIBA"
+      ],
+      "sub": "Ya sentado",
+      "vo": "Paso dos. Ya sentado, empujá la barra arriba de la cabeza hasta extender los brazos, con las costillas abajo.",
+      "moves": [
+        {
+          "cut": "SIT",
+          "at": 0
+        },
+        {
+          "to": "PRESS",
+          "at": 0.6,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 6.0,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "BAJÁ",
+        "Y RECOSTATE"
+      ],
+      "sub": "Control total",
+      "vo": "Paso tres. Bajá la barra al pecho y recostate despacio. Si arqueás la espalda para empujar, bajá el peso.",
+      "moves": [
+        {
+          "cut": "PRESS",
+          "at": 0
+        },
+        {
+          "to": "SIT",
+          "at": 0.6,
+          "dur": 0.7
+        },
+        {
+          "to": "ARCH_BAD",
+          "at": 2.4,
+          "dur": 0.7
+        },
+        {
+          "to": "SIT",
+          "at": 3.9,
+          "dur": 0.7
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            800
+          ],
+          "text": "COSTILLAS ABAJO",
+          "anchor": "middle",
+          "at": 2.6,
+          "out": 3.9
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Abdomen hace el sit-up",
+        "Barra pegada al pecho",
+        "Costillas abajo en el press",
+        "Barra liviana y controlada"
+      ],
+      "vo": "Claves: el abdomen hace el sit-up, la barra va pegada al pecho, costillas abajo en el press y siempre con un peso que controles.",
+      "moves": [
+        {
+          "cut": "SIT",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "8 REPS"
+      ],
+      "sub": "3 series",
+      "vo": "Ocho repeticiones, tres series. Subí y bajá sin rebotar, con la barra siempre controlada.",
+      "chips": [
+        {
+          "label": "8 reps",
+          "at": 0.6
+        },
+        {
+          "label": "sit-up + press",
+          "at": 1.2
+        },
+        {
+          "label": "3 series",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "SIT",
+              0.6
+            ],
+            [
+              "PRESS",
+              0.6
+            ],
+            [
+              "SIT",
+              0.6
+            ],
+            [
+              "LIE",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ]
+}

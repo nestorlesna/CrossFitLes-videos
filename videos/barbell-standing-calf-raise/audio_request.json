@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Standing Calf Raise",
+      "text": "Con la barra en la espalda, subí a la punta de los pies y bajá lento."
+    },
+    {
+      "id": "02",
+      "text": "Apoyá la barra en la espalda alta y separá los pies al ancho de la cadera, con los talones bien apoyados."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Subí los talones lo más alto posible, con las rodillas casi rectas. Apretá el gemelo arriba."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Bajá lento hasta que los talones toquen el piso y sentí el estiramiento completo del gemelo."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si doblás las rodillas y hacés medias repeticiones, el gemelo no llega ni a estirarse ni a contraerse."
+    },
+    {
+      "id": "06",
+      "text": "Claves: rodillas casi rectas, subida máxima, talones al piso, sin rebotes y barra firme."
+    },
+    {
+      "id": "07",
+      "text": "Cuatro series de quince a veinte, con un minuto de pausa. Si no llegás arriba, bajá el peso."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

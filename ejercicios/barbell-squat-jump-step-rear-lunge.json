@@ -1,0 +1,440 @@
+{
+  "slug": "barbell-squat-jump-step-rear-lunge",
+  "name": "Barbell Squat Jump Step Rear Lunge",
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Cuádriceps",
+    "Glúteos",
+    "Potencia"
+  ],
+  "descripcion": "Combinado con barra: sentadilla, salto a un cajón, zancada trasera con el pie de adelante arriba y vuelta. Es un ejercicio exigente que mezcla fuerza, potencia y control.",
+  "revisado": false,
+  "notas": "El GIF muestra: sentadilla, salto arriba de un cajón, zancada trasera con el pie delantero en el cajón y el trasero en el piso. El cajón se representa con el prop step.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 500,
+    "y": 1505,
+    "scale": 0.78
+  },
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "barbell",
+      "torso": [
+        -30,
+        6
+      ],
+      "r": 80
+    },
+    {
+      "type": "step",
+      "x": 260,
+      "y": 0,
+      "w": 300,
+      "h": 110
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "hip": [
+        0,
+        -470
+      ],
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174
+    },
+    "BOTTOM": {
+      "hip": [
+        -150,
+        -205
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 40,
+      "hd": 24,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174
+    },
+    "AIR": {
+      "hip": [
+        130,
+        -640
+      ],
+      "s": 0,
+      "t": 0,
+      "b": -2,
+      "hd": -2,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174,
+      "ft": -20,
+      "ft2": -20
+    },
+    "ON_STEP": {
+      "hip": [
+        260,
+        -580
+      ],
+      "ankle": [
+        300,
+        -110
+      ],
+      "ankle2": [
+        220,
+        -110
+      ],
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174,
+      "ft": 0,
+      "ft2": 0
+    },
+    "LUNGE": {
+      "hip": [
+        120,
+        -330
+      ],
+      "ankle": [
+        300,
+        -110
+      ],
+      "ankle2": [
+        -100,
+        0
+      ],
+      "b": 18,
+      "hd": 10,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174,
+      "ft": 0,
+      "ft2": -35
+    },
+    "LEAN_BAD": {
+      "hip": [
+        120,
+        -330
+      ],
+      "ankle": [
+        300,
+        -110
+      ],
+      "ankle2": [
+        -100,
+        0
+      ],
+      "b": 44,
+      "hd": 26,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174,
+      "ft": 0,
+      "ft2": -35
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.2,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "SQUAT · JUMP",
+        "STEP · LUNGE"
+      ],
+      "sub": "Combinado con barra",
+      "vo": "Barbell Squat Jump Step Rear Lunge: sentadilla, salto al cajón y zancada trasera con barra.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "BOTTOM",
+          "at": 0.6,
+          "dur": 0.5
+        },
+        {
+          "to": "AIR",
+          "at": 1.1,
+          "dur": 0.3
+        },
+        {
+          "to": "ON_STEP",
+          "at": 1.45,
+          "dur": 0.3
+        },
+        {
+          "to": "LUNGE",
+          "at": 1.9,
+          "dur": 0.5
+        },
+        {
+          "to": "ON_STEP",
+          "at": 2.45,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "EN LA ESPALDA"
+      ],
+      "sub": "Frente al cajón",
+      "vo": "De pie frente a un cajón firme, con la barra en la espalda alta y los pies al ancho de los hombros.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            760,
+            920
+          ],
+          "text": "CAJÓN FIRME",
+          "anchor": "start",
+          "at": 1.3
+        }
+      ]
+    },
+    {
+      "min": 5.5,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "SENTADILLA",
+        "Y SALTO"
+      ],
+      "sub": "Cargá y despegá",
+      "vo": "Paso uno. Hacé una sentadilla y saltá con fuerza hacia el cajón, manteniendo la barra estable.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "BOTTOM",
+          "at": 0.6,
+          "dur": 0.55
+        },
+        {
+          "to": "AIR",
+          "at": 1.2,
+          "dur": 0.35,
+          "ease": "power2.out"
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "SUBÍ",
+        "AL CAJÓN"
+      ],
+      "sub": "Aterrizá suave",
+      "vo": "Paso dos. Aterrizá arriba del cajón con los dos pies, rodillas flexionadas y el torso arriba.",
+      "moves": [
+        {
+          "cut": "AIR",
+          "at": 0
+        },
+        {
+          "to": "ON_STEP",
+          "at": 0.3,
+          "dur": 0.35
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            720,
+            780
+          ],
+          "text": "ATERRIZÁ SUAVE",
+          "anchor": "start",
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "ZANCADA",
+        "ATRÁS"
+      ],
+      "sub": "Pie trasero al piso",
+      "vo": "Paso tres. Desde el cajón, llevá un pie atrás y bajá en zancada, con el pie trasero en el piso y el delantero arriba.",
+      "moves": [
+        {
+          "cut": "ON_STEP",
+          "at": 0
+        },
+        {
+          "to": "LUNGE",
+          "at": 0.7,
+          "dur": 0.7
+        },
+        {
+          "to": "LEAN_BAD",
+          "at": 2.3,
+          "dur": 0.5
+        },
+        {
+          "to": "LUNGE",
+          "at": 3.2,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            720,
+            900
+          ],
+          "text": "TORSO ARRIBA",
+          "anchor": "start",
+          "at": 2.5,
+          "out": 3.2
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Cajón firme",
+        "Aterrizaje suave",
+        "Rodilla alineada",
+        "Torso arriba",
+        "Peso liviano"
+      ],
+      "vo": "Claves: cajón firme, aterrizaje suave, rodilla alineada, torso arriba y peso liviano.",
+      "moves": [
+        {
+          "cut": "ON_STEP",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "6 POR LADO"
+      ],
+      "sub": "3 series",
+      "vo": "Seis repeticiones por lado, tres series. Es un ejercicio exigente: priorizá la técnica y bajá el peso si hace falta.",
+      "chips": [
+        {
+          "label": "6 reps",
+          "at": 0.6
+        },
+        {
+          "label": "por lado",
+          "at": 1.2
+        },
+        {
+          "label": "3 series",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "BOTTOM",
+              0.6
+            ],
+            [
+              "AIR",
+              0.3
+            ],
+            [
+              "ON_STEP",
+              0.4
+            ],
+            [
+              "LUNGE",
+              0.6
+            ],
+            [
+              "ON_STEP",
+              0.4
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "LUNGE",
+    "grip": 1,
+    "zoom": 1.0,
+    "dy": 170
+  },
+  "youtube": {
+    "titulo": "Barbell Squat Jump Step Rear Lunge | Combinado explosivo con barra | Gimnasio",
+    "tags": [
+      "barbell squat jump step rear lunge",
+      "sentadilla salto zancada",
+      "combinado con barra",
+      "potencia",
+      "piernas",
+      "cuádriceps",
+      "glúteos",
+      "step",
+      "cajón",
+      "gimnasio"
+    ],
+    "descripcion": "BARBELL SQUAT JUMP STEP REAR LUNGE — combinado explosivo con barra\n\nUn ejercicio que encadena sentadilla, salto a un cajón y zancada trasera. Pide fuerza, potencia y mucha estabilidad. No es un ejercicio para improvisar con peso alto: primero dominá la técnica.\n\nPASO A PASO\n1. De pie frente a un cajón firme, con la barra en la espalda alta.\n2. Hacé una sentadilla y saltá con fuerza hacia el cajón.\n3. Aterrizá arriba con los dos pies y las rodillas flexionadas.\n4. Llevá un pie atrás y bajá en zancada, con el pie trasero en el piso.\n5. Volvé al cajón y repetí del otro lado.\n\nCLAVES DE TÉCNICA\n• Cajón firme y estable.\n• Aterrizaje suave, con las rodillas alineadas.\n• Torso arriba durante la zancada.\n• Peso liviano: la calidad manda.\n• Controlá el equilibrio antes de bajar.\n\nERRORES COMUNES\n• Saltar a un cajón inestable → usá una superficie firme.\n• Aterrizar con las rodillas hacia adentro → alineá rodillas y pies.\n• Inclinar el torso en la zancada → pecho arriba.\n• Buscar peso alto → priorizá la técnica y la potencia.\n\nQUÉ TRABAJA\nCuádriceps · Glúteos · Isquiotibiales · Core · Potencia\n\nCUÁNTO\n6 repeticiones por lado, 3 series. Usá una barra liviana y un cajón estable.\n\nANTES DE ARRANCAR\nEste video es educativo y no reemplaza la indicación de un profesional. Si tenés dolor de rodilla, cadera o espalda, consultá antes de empezar. Entrenás bajo tu propia responsabilidad.\n\n#Gimnasio #Piernas #Potencia #Sentadilla #Zancada #Barra"
+  },
+  "pronuncia": {
+    "Barbell": "Bárbel",
+    "Squat": "Escuat",
+    "Jump": "Yamp",
+    "Step": "Estep",
+    "Rear Lunge": "Riar Lany"
+  }
+}

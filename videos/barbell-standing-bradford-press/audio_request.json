@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Standing Bradford Press",
+      "text": "Pres al frente, bajada detrás de la nuca y vuelta al frente."
+    },
+    {
+      "id": "02",
+      "text": "De pie, con la barra al frente a la altura de los hombros y los codos abajo, el abdomen firme y la espalda neutra."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Presioná la barra arriba de la cabeza, extendiendo los brazos sin arquear la espalda."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Bajá la barra detrás de la nuca con control, manteniendo los codos altos y el torso quieto."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Volvé a presionar arriba y bajá la barra al frente. No arquees la lumbar para empujar."
+    },
+    {
+      "id": "06",
+      "text": "Claves: codos altos, barra cerca, sin arquear, core firme y rango controlado."
+    },
+    {
+      "id": "07",
+      "text": "Ocho repeticiones, tres series. Usá una barra liviana y priorizá el control detrás de la nuca."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

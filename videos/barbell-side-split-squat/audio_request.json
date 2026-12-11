@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Side Split Squat",
+      "text": "Sentadilla lateral con barra. Una pierna se flexiona, la otra se estira y la cadera baja hacia el costado."
+    },
+    {
+      "id": "02",
+      "text": "Parate con los pies bien abiertos, las puntas hacia afuera y la barra firme sobre la espalda."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Bajá la cadera hacia un lado flexionando esa rodilla, mientras la otra pierna se estira."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Empujá con el pie de la pierna flexionada y volvé al centro, con la barra estable."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Repetí del otro lado, con el mismo recorrido y el pecho arriba. Si el talón se despega, acortá la bajada."
+    },
+    {
+      "id": "06",
+      "text": "Claves: pies bien abiertos, una pierna se estira, pecho arriba y talón apoyado."
+    },
+    {
+      "id": "07",
+      "text": "Ocho repeticiones por lado, tres series. Bajá con control y cambiá de lado sin apurarte."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

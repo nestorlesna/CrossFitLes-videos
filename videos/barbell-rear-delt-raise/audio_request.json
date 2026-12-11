@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Rear Delt Raise",
+      "text": "Elevación posterior con barra. Deltoides de atrás y espalda alta, con poco peso."
+    },
+    {
+      "id": "02",
+      "text": "De pie, con la barra tomada por detrás de los muslos, las palmas hacia abajo y los codos apenas flexionados."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Abrí los brazos hacia los costados, casi rectos, hasta la altura de la cadera. Pensá en abrir, no en subir."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Arriba, juntá los omóplatos y mantené el torso quieto. El deltoides posterior hace el trabajo."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. No uses impulso del torso ni dobles mucho los codos: el torso se queda quieto y los brazos abren solos."
+    },
+    {
+      "id": "06",
+      "text": "Claves: torso quieto, codos casi rectos, abrís al costado hasta la cadera y siempre con poco peso."
+    },
+    {
+      "id": "07",
+      "text": "Doce repeticiones, tres series. Liviano y controlado: es deltoides posterior, no peso muerto."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

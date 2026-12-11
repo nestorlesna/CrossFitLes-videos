@@ -1,0 +1,332 @@
+{
+  "slug": "barbell-standing-ab-rollerout",
+  "name": "Barbell Standing Ab Rollerout",
+  "category": "GIMNASIO · ABDOMINALES",
+  "tags": [
+    "Core",
+    "Abdominales",
+    "Estabilidad"
+  ],
+  "descripcion": "De pie, con las manos en la barra apoyada en el piso, empujá la barra hacia adelante y extendé el cuerpo hasta una plancha. Volvé con el abdomen y mantené la lumbar sin arquear.",
+  "revisado": false,
+  "notas": "El GIF muestra una bisagra de pie con las manos en la barra, luego el cuerpo se extiende a plancha y vuelve. La barra rueda hacia adelante; los pies quedan fijos.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 360,
+    "y": 1500,
+    "scale": 0.72
+  },
+  "initialPose": "HINGE",
+  "props": [
+    {
+      "type": "barbell",
+      "r": 68
+    }
+  ],
+  "poses": {
+    "HINGE": {
+      "hip": [
+        20,
+        -330
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 95,
+      "hd": 40,
+      "g": 1,
+      "g2": 1,
+      "hx": 300,
+      "hy": 0,
+      "ed": 1,
+      "ft": 0
+    },
+    "PLANK": {
+      "hip": [
+        441.6,
+        -222.8
+      ],
+      "ankle": [
+        0,
+        -62
+      ],
+      "b": 70,
+      "hd": 74,
+      "g": 1,
+      "g2": 1,
+      "hx": 705,
+      "hy": 15,
+      "ed": 1,
+      "ft": 55,
+      "ft2": 55
+    },
+    "SAG_BAD": {
+      "hip": [
+        470,
+        -190
+      ],
+      "ankle": [
+        0,
+        -62
+      ],
+      "b": 60,
+      "hd": 58,
+      "cv": -22,
+      "g": 1,
+      "g2": 1,
+      "hx": 705,
+      "hy": 15,
+      "ed": 1,
+      "ft": 55,
+      "ft2": 55
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.0,
+      "badge": "GIMNASIO · ABDOMINALES",
+      "head": [
+        "STANDING",
+        "AB ROLLEROUT"
+      ],
+      "sub": "Barra en el piso",
+      "vo": "Barbell Standing Ab Rollerout: desde de pie, empujá la barra al piso y extendé el cuerpo a plancha.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0
+        },
+        {
+          "to": "PLANK",
+          "at": 0.8,
+          "dur": 0.8
+        },
+        {
+          "to": "HINGE",
+          "at": 2.0,
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BISAGRA",
+        "MANOS EN LA BARRA"
+      ],
+      "sub": "Rodillas blandas",
+      "vo": "De pie, con los pies firmes, llevá las manos a la barra apoyada en el piso y flexioná las rodillas y la cadera.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            760,
+            980
+          ],
+          "text": "ABDOMEN ACTIVO",
+          "anchor": "start",
+          "at": 1.3
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "RODÁ",
+        "ADELANTE"
+      ],
+      "sub": "Barra al frente",
+      "vo": "Paso uno. Empujá la barra hacia adelante y dejá que el cuerpo se extienda, sin perder el abdomen firme.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0
+        },
+        {
+          "to": "PLANK",
+          "at": 0.7,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            860,
+            900
+          ],
+          "to": [
+            1020,
+            900
+          ],
+          "at": 1.1,
+          "dur": 0.6
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "SOSTENÉ",
+        "LA PLANCHA"
+      ],
+      "sub": "Sin arquear",
+      "vo": "Paso dos. Mantené la plancha con el abdomen apretado y la lumbar sin arquear. La cadera no se hunde.",
+      "moves": [
+        {
+          "cut": "PLANK",
+          "at": 0
+        },
+        {
+          "to": "SAG_BAD",
+          "at": 1.0,
+          "dur": 0.6
+        },
+        {
+          "to": "PLANK",
+          "at": 2.0,
+          "dur": 0.6
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            760,
+            920
+          ],
+          "text": "SIN ARQUEAR",
+          "anchor": "start",
+          "at": 1.1,
+          "out": 2.0
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "VOLVÉ",
+        "CON EL ABDOMEN"
+      ],
+      "sub": "Barra cerca",
+      "vo": "Paso tres. Volvé a la posición inicial tirando con el abdomen y llevando la barra hacia los pies.",
+      "moves": [
+        {
+          "cut": "PLANK",
+          "at": 0
+        },
+        {
+          "to": "HINGE",
+          "at": 0.6,
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Abdomen firme",
+        "Lumbar neutra",
+        "Cadera estable",
+        "Sin impulso",
+        "Barra controlada"
+      ],
+      "vo": "Claves: abdomen firme, lumbar neutra, cadera estable, sin impulso y barra controlada.",
+      "moves": [
+        {
+          "cut": "PLANK",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.4,
+      "badge": "A ENTRENAR",
+      "head": [
+        "8 REPS"
+      ],
+      "sub": "3 series",
+      "vo": "Ocho repeticiones, tres series. Si la lumbar se arquea, acortá el recorrido y volvé más cerca.",
+      "chips": [
+        {
+          "label": "8 reps",
+          "at": 0.6
+        },
+        {
+          "label": "3 series",
+          "at": 1.2
+        },
+        {
+          "label": "Core firme",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "PLANK",
+              0.9
+            ],
+            [
+              "HINGE",
+              0.9
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "PLANK",
+    "grip": 1,
+    "zoom": 1.0,
+    "dy": 140
+  },
+  "youtube": {
+    "titulo": "Barbell Standing Ab Rollerout | Rollerout de pie con barra para core | Gimnasio",
+    "tags": [
+      "barbell standing ab rollerout",
+      "ab rollerout",
+      "rollerout de pie",
+      "abdominales",
+      "core",
+      "barra",
+      "estabilidad",
+      "lumbar",
+      "gimnasio",
+      "técnica"
+    ],
+    "descripcion": "BARBELL STANDING AB ROLLEROUT — rollerout de pie con barra\n\nUn ejercicio de core que exige control total de la lumbar. La barra rueda hacia adelante mientras el cuerpo se extiende; si el abdomen no sostiene, la espalda baja se arquea.\n\nPASO A PASO\n1. De pie, con los pies firmes, llevá las manos a la barra apoyada en el piso.\n2. Empujá la barra hacia adelante y extendé el cuerpo.\n3. Llegá a una plancha con el abdomen firme y la lumbar neutra.\n4. Sostené sin hundir la cadera.\n5. Volvé tirando con el abdomen y repetí.\n\nCLAVES DE TÉCNICA\n• Abdomen firme en todo el recorrido.\n• Lumbar neutra, sin arquearse.\n• Cadera estable, sin hundirse.\n• Movimiento controlado, sin impulso.\n• La barra se mueve con las manos.\n\nERRORES COMUNES\n• Arquear la lumbar → acortá el recorrido.\n• Hundir la cadera → apretá glúteos y abdomen.\n• Ir demasiado lejos → priorizá el control.\n• Usar impulso → volvé con el abdomen.\n\nQUÉ TRABAJA\nRecto abdominal · Oblicuos · Core profundo · Hombros\n\nCUÁNTO\n8 repeticiones, 3 series. Empezá con poco recorrido y aumentá a medida que controlás la lumbar.\n\nANTES DE ARRANCAR\nEste video es educativo y no reemplaza la indicación de un profesional. Si tenés dolor lumbar, una lesión o una condición médica, consultá antes de empezar. Entrenás bajo tu propia responsabilidad.\n\n#Gimnasio #Core #Abdominales #Barra #Tecnica"
+  },
+  "pronuncia": {
+    "Barbell": "Bárbel",
+    "Standing": "Estandin",
+    "Ab Rollerout": "Ab Rolaut",
+    "Rollerout": "Rolaut"
+  }
+}

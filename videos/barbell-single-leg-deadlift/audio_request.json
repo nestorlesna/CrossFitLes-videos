@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Single Leg Deadlift",
+      "text": "Peso muerto a una pierna. Glúteo e isquio de la pierna de apoyo, con la otra pierna extendida atrás."
+    },
+    {
+      "id": "02",
+      "text": "Parate sobre una pierna con la barra en las manos y la otra pierna apenas despegada del piso. La cadera queda alta."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Llevá la cadera atrás y bajá la barra pegada a la pierna, mientras la pierna libre se extiende atrás."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Seguí bajando hasta sentir el estiramiento en el isquio, con la espalda neutra y la barra cerca de la pierna."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Subí apretando el glúteo y volvé a la posición inicial. No redondees la espalda ni gires la cadera."
+    },
+    {
+      "id": "06",
+      "text": "Claves: cadera atrás, barra pegada a la pierna, espalda neutra y cadera sin girar."
+    },
+    {
+      "id": "07",
+      "text": "Ocho repeticiones por pierna, tres series. Si perdés el equilibrio, apoyá la punta del pie libre o bajá el peso."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

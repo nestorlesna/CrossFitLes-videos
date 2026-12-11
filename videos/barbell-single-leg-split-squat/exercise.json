@@ -1,0 +1,389 @@
+{
+  "slug": "barbell-single-leg-split-squat",
+  "name": "Barbell Single Leg Split Squat",
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Cuádriceps",
+    "Glúteos",
+    "Unilateral"
+  ],
+  "descripcion": "Sentadilla a una pierna con barra y el pie de atrás elevado en un banco: bajás con el peso sobre la pierna de adelante hasta que el muslo quede paralelo y subís empujando con el talón.",
+  "revisado": false,
+  "notas": "El GIF muestra el pie trasero elevado en un banco, barra en la espalda alta. La pierna de atrás solo acompaña; la de adelante hace el trabajo.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 500,
+    "y": 1500,
+    "scale": 0.85
+  },
+  "initialPose": "TOP",
+  "props": [
+    {
+      "type": "bench",
+      "x0": -440,
+      "x1": -140,
+      "h": 190
+    },
+    {
+      "type": "barbell",
+      "torso": [
+        -34,
+        18
+      ],
+      "r": 80
+    }
+  ],
+  "poses": {
+    "TOP": {
+      "hip": [
+        -6,
+        -452
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "s2": 84.39,
+      "t2": 3.61,
+      "ft2": -40,
+      "b": 3,
+      "hd": 0,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174
+    },
+    "HALF": {
+      "hip": [
+        -40,
+        -360
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "s2": 107.67,
+      "t2": -2.18,
+      "ft2": -40,
+      "b": 18,
+      "hd": 8,
+      "g": 0,
+      "ua": -14,
+      "fa": 178,
+      "ua2": -10,
+      "fa2": 174
+    },
+    "BOTTOM": {
+      "hip": [
+        -70,
+        -300
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "s2": 124.36,
+      "t2": -2.36,
+      "ft2": -40,
+      "b": 30,
+      "hd": 16,
+      "g": 0,
+      "ua": -20,
+      "fa": 178,
+      "ua2": -16,
+      "fa2": 174
+    },
+    "LEAN_BAD": {
+      "hip": [
+        -70,
+        -300
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "s2": 124.36,
+      "t2": -2.36,
+      "ft2": -40,
+      "b": 46,
+      "hd": 30,
+      "g": 0,
+      "ua": -24,
+      "fa": 178,
+      "ua2": -20,
+      "fa2": 174
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "SPLIT SQUAT",
+        "A UNA PIERNA"
+      ],
+      "sub": "Pie de atrás elevado",
+      "vo": "Barbell Single Leg Split Squat: sentadilla a una pierna con barra y el pie de atrás elevado en un banco.",
+      "moves": [
+        {
+          "cut": "TOP",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 0.8,
+          "dur": 0.6
+        },
+        {
+          "to": "BOTTOM",
+          "at": 1.5,
+          "dur": 0.6
+        },
+        {
+          "to": "TOP",
+          "at": 2.6,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "PIE",
+        "ELEVADO"
+      ],
+      "sub": "Barra en la espalda alta",
+      "vo": "Parate con la barra sobre la espalda alta y el pie de atrás apoyado en el banco. El peso queda sobre la pierna de adelante.",
+      "moves": [
+        {
+          "cut": "TOP",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            700,
+            1300
+          ],
+          "text": "PESO ADELANTE",
+          "anchor": "start",
+          "at": 1.3
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "BAJÁ",
+        "CON CONTROL"
+      ],
+      "sub": "Rodilla adelante, cadera atrás",
+      "vo": "Paso uno. Bajá con control: la rodilla de adelante va hacia adelante y la cadera atrás, con el pecho arriba.",
+      "moves": [
+        {
+          "cut": "TOP",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 0.7,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            650,
+            1220
+          ],
+          "to": [
+            650,
+            1420
+          ],
+          "at": 1.2,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "HASTA",
+        "PARALELO"
+      ],
+      "sub": "Talón de adelante apoyado",
+      "vo": "Paso dos. Seguí bajando hasta que el muslo de adelante quede paralelo al piso, con el talón bien apoyado.",
+      "moves": [
+        {
+          "cut": "HALF",
+          "at": 0
+        },
+        {
+          "to": "BOTTOM",
+          "at": 0.6,
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "min": 6.0,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "SUBÍ",
+        "Y CAMBIÁ"
+      ],
+      "sub": "Empujá con el talón",
+      "vo": "Paso tres. Empujá con el talón de adelante y subí sin tirar el torso adelante. Si el pecho se cae, bajá el peso y cambiá de pierna.",
+      "moves": [
+        {
+          "cut": "BOTTOM",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 0.5,
+          "dur": 0.7
+        },
+        {
+          "to": "TOP",
+          "at": 1.3,
+          "dur": 0.7
+        },
+        {
+          "to": "LEAN_BAD",
+          "at": 3.2,
+          "dur": 0.7
+        },
+        {
+          "to": "TOP",
+          "at": 4.7,
+          "dur": 0.7
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            800
+          ],
+          "text": "PECHO ARRIBA",
+          "anchor": "middle",
+          "at": 3.4,
+          "out": 4.7
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Pecho arriba, espalda firme",
+        "Rodilla en línea con el pie",
+        "Talón de adelante apoyado",
+        "Subí empujando el talón"
+      ],
+      "vo": "Claves: pecho arriba, rodilla en línea con el pie, talón apoyado y subís empujando el talón.",
+      "moves": [
+        {
+          "cut": "TOP",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "8 POR PIERNA"
+      ],
+      "sub": "3 series",
+      "vo": "Ocho repeticiones por pierna, tres series. Bajá profundo y subí sin rebotar.",
+      "chips": [
+        {
+          "label": "8 reps",
+          "at": 0.6
+        },
+        {
+          "label": "cada pierna",
+          "at": 1.2
+        },
+        {
+          "label": "3 series",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "HALF",
+              0.7
+            ],
+            [
+              "BOTTOM",
+              0.7
+            ],
+            [
+              "HALF",
+              0.6
+            ],
+            [
+              "TOP",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "BOTTOM",
+    "grip": 0,
+    "zoom": 1.08,
+    "dy": 150
+  },
+  "youtube": {
+    "titulo": "Barbell Single Leg Split Squat 🔥 Sentadilla a una pierna con barra | Gimnasio",
+    "tags": [
+      "barbell single leg split squat",
+      "single leg split squat",
+      "sentadilla a una pierna",
+      "split squat",
+      "bulgarian split squat",
+      "cuadriceps",
+      "gluteos",
+      "piernas",
+      "unilateral",
+      "barra",
+      "gimnasio"
+    ],
+    "descripcion": "🔥 BARBELL SINGLE LEG SPLIT SQUAT (sentadilla a una pierna con barra) — cuádriceps y glúteos\n\nUna pierna hace el trabajo y la otra solo acompaña. Con el pie de atrás elevado, el recorrido es más profundo y el glúteo de la pierna de adelante trabaja al máximo. 💪\n\n📋 PASO A PASO\n1️⃣ Parate con la barra en la espalda alta y el pie de atrás elevado en un banco.\n2️⃣ Bajá con control: rodilla de adelante hacia adelante y cadera atrás.\n3️⃣ Llegá hasta que el muslo de adelante quede paralelo al piso.\n4️⃣ Empujá con el talón de adelante para volver arriba.\n5️⃣ Terminá las repeticiones y cambiá de pierna.\n\n✅ CLAVES DE TÉCNICA\n• Pecho arriba, espalda firme\n• Rodilla en línea con el pie\n• Talón de adelante apoyado\n• Subí empujando el talón\n\n❌ ERRORES COMUNES\n• Torso se cae adelante → pecho arriba.\n• Rodilla se va hacia adentro → rodilla en línea con el pie.\n• Talón se despega → talón apoyado.\n\n🎯 QUÉ TRABAJA\nCuádriceps · Glúteo mayor · Isquiotibiales · Gemelos\n\n⏱️ CUÁNTO\n8 repeticiones por pierna, 3 series. Con control, sin rebotar abajo.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #SplitSquat #Piernas #Gluteos #Cuadriceps #Barra #Unilateral"
+  },
+  "pronuncia": {
+    "Barbell": "Bárbel",
+    "Single Leg Split Squat": "Singol Leg Split Escuat",
+    "Split Squat": "Split Escuat",
+    "Squat": "Escuat",
+    "Single": "Singol"
+  }
+}

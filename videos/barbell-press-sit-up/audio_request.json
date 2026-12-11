@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Press Sit-up",
+      "text": "Abdominal con press de barra. Te incorporás con el abdomen y rematás con la barra arriba."
+    },
+    {
+      "id": "02",
+      "text": "Acostate en el banco con la barra apoyada en el pecho, las rodillas flexionadas y los pies firmes en el piso."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Activá el abdomen y sentate con control, manteniendo la barra pegada al pecho. No tirés de la cabeza."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Ya sentado, empujá la barra arriba de la cabeza hasta extender los brazos, con las costillas abajo."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Bajá la barra al pecho y recostate despacio. Si arqueás la espalda para empujar, bajá el peso."
+    },
+    {
+      "id": "06",
+      "text": "Claves: el abdomen hace el sit-up, la barra va pegada al pecho, costillas abajo en el press y siempre con un peso que controles."
+    },
+    {
+      "id": "07",
+      "text": "Ocho repeticiones, tres series. Subí y bajá sin rebotar, con la barra siempre controlada."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

@@ -1,0 +1,347 @@
+{
+  "slug": "barbell-rack-pull",
+  "name": "Barbell Rack Pull",
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Glúteos",
+    "Isquiotibiales",
+    "Piernas"
+  ],
+  "descripcion": "Peso muerto desde rack: la barra arranca apoyada en los topes a la altura de la rodilla. Con el core firme, extendés cadera y rodillas hasta pararte y apretás los glúteos arriba. Volvés controlado al mismo punto.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Peso Muerto desde Rack | Gimnasio",
+    "tags": [
+      "barbell rack pull",
+      "rack pull",
+      "peso muerto desde rack",
+      "peso muerto parcial",
+      "glúteos",
+      "isquiotibiales",
+      "espalda baja",
+      "barra",
+      "gimnasio",
+      "fuerza"
+    ],
+    "descripcion": "🔥 BARBELL RACK PULL (peso muerto desde rack) — glúteos, isquios y espalda alta\n\n¿Querés trabajar la parte alta del peso muerto con más carga? El rack pull arranca desde los topes a la altura de la rodilla y te deja cargar más sin el desgaste del piso. 💪\n\n🛠️ CÓMO ARMARLO\n1️⃣ Barra en el rack a la altura de la rodilla.\n2️⃣ Pies al ancho de la cadera.\n3️⃣ Agarre pronado, manos al ancho de los hombros.\n\n📋 PASO A PASO\n1️⃣ Flexioná cadera y rodillas y agarrá la barra con la espalda recta.\n2️⃣ Activá el core y empujá el piso.\n3️⃣ Extendé cadera y rodillas hasta pararte y apretá los glúteos arriba.\n4️⃣ Bajá controlado al mismo punto y repetí.\n\n❌ ERRORES COMUNES\n• Espalda redondeada → pecho arriba y espalda neutra.\n• Tirón con la espalda → empujá el piso.\n• Hiperextender arriba → glúteo apretado, sin tirarte atrás.\n\n💡 TIPS DEL PROFE\n• Barra pegada a las piernas.\n• Cadera y hombros suben juntos.\n• Bajá controlando, sin soltar.\n\n🎯 QUÉ TRABAJA\nGlúteo mayor · Isquiotibiales · Erectores espinales · Dorsal ancho\n\n⏱️ CUÁNTO\n5 repeticiones, 4 series. Es un parcial de fuerza: priorizá la técnica.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #RackPull #PesoMuerto #Gluteos #Espalda #Barra #Fuerza"
+  },
+  "miniatura": {
+    "pose": "LOCK",
+    "grip": 0,
+    "zoom": 1.1,
+    "dy": 140
+  },
+  "initialPose": "START",
+  "rig": {
+    "x": 540,
+    "y": 1503,
+    "scale": 0.85
+  },
+  "props": [
+    {
+      "type": "smith",
+      "x": 70,
+      "top": -900,
+      "gap": 300,
+      "stops": -262,
+      "track": "hands",
+      "r": 72
+    }
+  ],
+  "poses": {
+    "START": {
+      "ankle": [
+        60,
+        0
+      ],
+      "ankle2": [
+        -20,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "g": 1,
+      "hx": 70,
+      "hip": [
+        -110,
+        -300
+      ],
+      "b": 52,
+      "hd": -4,
+      "hy": -262
+    },
+    "ABOVE": {
+      "ankle": [
+        60,
+        0
+      ],
+      "ankle2": [
+        -20,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "g": 1,
+      "hx": 70,
+      "hip": [
+        -80,
+        -390
+      ],
+      "b": 34,
+      "hd": -2,
+      "hy": -400
+    },
+    "LOCK": {
+      "ankle": [
+        60,
+        0
+      ],
+      "ankle2": [
+        -20,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "g": 1,
+      "hx": 70,
+      "hip": [
+        0,
+        -455
+      ],
+      "b": 8,
+      "hd": 0,
+      "hy": -412
+    },
+    "ROUND_BAD": {
+      "ankle": [
+        60,
+        0
+      ],
+      "ankle2": [
+        -20,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "g": 1,
+      "hx": 70,
+      "hip": [
+        -110,
+        -300
+      ],
+      "b": 56,
+      "hd": 38,
+      "hy": -262
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "PESO MUERTO",
+        "DESDE RACK"
+      ],
+      "vo": "Barbell Rack Pull: peso muerto desde rack. La barra arranca a la altura de la rodilla y subís con la cadena posterior.",
+      "moves": [
+        {
+          "cut": "START",
+          "at": 0
+        },
+        {
+          "to": "ABOVE",
+          "at": 0.8,
+          "dur": 0.6
+        },
+        {
+          "to": "LOCK",
+          "at": 1.6,
+          "dur": 0.6
+        },
+        {
+          "to": "START",
+          "at": 2.6,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "EN LOS TOPES"
+      ],
+      "sub": "A la altura de la rodilla",
+      "vo": "Parate frente a la barra apoyada en los topes a la altura de la rodilla. Pies al ancho de la cadera y agarre pronado al ancho de los hombros.",
+      "moves": [
+        {
+          "cut": "START",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "AGARRÁ",
+        "Y BRACEÁ"
+      ],
+      "sub": "Espalda recta",
+      "vo": "Paso uno. Flexioná cadera y rodillas, agarrá la barra con la espalda recta y activá el core antes de tirar.",
+      "moves": [
+        {
+          "cut": "START",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "EMPUJÁ",
+        "EL PISO"
+      ],
+      "sub": "Cadera y hombros juntos",
+      "vo": "Paso dos. Empujá el piso y subí con la cadera y los hombros juntos, con la barra pegada a las piernas.",
+      "moves": [
+        {
+          "cut": "START",
+          "at": 0
+        },
+        {
+          "to": "ABOVE",
+          "at": 0.6,
+          "dur": 0.8
+        },
+        {
+          "to": "LOCK",
+          "at": 1.4,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 6.0,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "BLOQUEÁ",
+        "Y BAJÁ"
+      ],
+      "sub": "Sin redondear la espalda",
+      "vo": "Paso tres. Arriba, apretá los glúteos sin tirarte atrás y bajá controlado al mismo punto. Si la espalda se redondea, bajá el peso.",
+      "moves": [
+        {
+          "cut": "LOCK",
+          "at": 0
+        },
+        {
+          "to": "START",
+          "at": 0.5,
+          "dur": 0.9
+        },
+        {
+          "to": "ROUND_BAD",
+          "at": 2.4,
+          "dur": 0.7
+        },
+        {
+          "to": "START",
+          "at": 3.9,
+          "dur": 0.7
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            800
+          ],
+          "text": "ESPALDA NEUTRA",
+          "anchor": "middle",
+          "at": 2.6,
+          "out": 3.9
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Barra pegada a las piernas",
+        "Espalda neutra, pecho alto",
+        "Cadera y hombros juntos",
+        "Bloqueá con glúteo, sin tirarte atrás"
+      ],
+      "vo": "Claves: barra pegada a las piernas, espalda neutra, cadera y hombros juntos y bloqueás con glúteo.",
+      "moves": [
+        {
+          "cut": "LOCK",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "5 REPS"
+      ],
+      "sub": "4 series",
+      "vo": "Cinco repeticiones, cuatro series. Cada una arranca desde los topes y baja controlada.",
+      "chips": [
+        {
+          "label": "5 reps",
+          "at": 0.6
+        },
+        {
+          "label": "desde topes",
+          "at": 1.2
+        },
+        {
+          "label": "4 series",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "ABOVE",
+              0.6
+            ],
+            [
+              "LOCK",
+              0.6
+            ],
+            [
+              "ABOVE",
+              0.6
+            ],
+            [
+              "START",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ]
+}
