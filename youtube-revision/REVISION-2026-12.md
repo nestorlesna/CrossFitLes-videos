@@ -1,0 +1,265 @@
+# Revisión de miniaturas, «para niños» e IA en YouTube (dic 2026)
+
+Inventario de Studio (10-dic-2026, 23 h): **1075 videos** (591 públicos, 483 programados, 1 privado); **332 sin miniatura propia** (`mq2.jpg`). Restricciones: «—» en los 1075 (ninguno marcado como contenido para niños).
+
+Archivos: `inv.json` (inventario), `pend.json` (los 329 sin miniatura con slug y PNG), `thr.json` (resultado por ID: `s` guardado, `ia` si/fix, `k` no-para-niños ok/fix).
+
+**Procesados con miniatura guardada:** 99 de 329. Faltan 230.
+
+## Sesiones
+
+- 10/11-dic (noche, hasta 00:29): 59 cortos (55 normales + 4 de máquinas). Se cortó por el reinicio del equipo; no había quedado registrado en los CSV.
+- 11-dic (mañana): 2 cortos de máquinas + 38 largos del dataset. Tope «Límite de miniaturas» en el 100.º (`barbell-revers-wrist-curl-v-2`). Retomar ~24 h después.
+- 19 de esos cortos figuraban `si` en `cortos-subidos.csv` pero en Studio tenían la miniatura automática; ahora sí la tienen.
+- IA / niños: en los 99 procesados, 8 cortos tenían IA sin marcar (corregidos a «Sí»); «no es para niños» ya estaba en todos. Los 230 largos que faltan se subieron con IA = Sí y «no es para niños» (flujo S1); los 38 largos del mismo lote revisados hoy estaban todos bien.
+
+## Duplicados: decisiones del 2026-12-11
+
+- `3PQEuBrQgUg` «Barbell Low Hang Power Clean», programado 23-dic-2026, duplicado de `CdUD5-goqRs`: **se deja repetido en YouTube a propósito, no se borra.**
+- `DbId9-hKhv0` «Cable Hammer Curl», privado, subido 27-nov-2026 (duplicado de cable-hammer-curl-with-rope `Nx3NVIEH_cM`): **eliminado de YouTube.**
+- `U6jA2xfkCQs` «Sandbag Carry», corto público del 21-nov (5 visualizaciones), duplicado del registrado `__Ujy19CiG0`: **eliminado de YouTube**; queda un solo corto.
+- Versiones viejas públicas (oct-2026) de largos que también están programados en el Plan 3: **se dejan por ahora.** air-squat `m9bpMsuR_I8` (nuevo `wrrzVdeg-gg`), band-triceps-pushdown `7zH0SOBkaYc` (`BZjBmmVRBo0`), barbell-bicep-curl `Fh-C00-UTZ0` (`j5JVCK5ZHLc`), barbell-muscle-snatch `2PvHgCThWaI` (`-W4jZF6RaKs`), alternating-single-arm-dumbbell-power-snatch `M9Q_h-473fc` (`0ptLGV-TJko`), barbell-back-squat `1Gnk3JDDs3A` (`vj7DlD_4GkU`), wall-ball-shot `739bkdUhh5w` (`s2dOfmMQ2iU`).
+
+## Corregidos (IA marcada en «Sí» o «no es para niños»)
+
+- alternating-single-arm-dumbbell-power-snatch (corto) `9jHg9G-wvss`: IA=fix, niños=ok
+- burpee-broad-jump (corto) `pvfMzvthV9U`: IA=fix, niños=ok
+- burpee-over-the-bar (corto) `9sWYCx2Q4vE`: IA=fix, niños=ok
+- cat-cow (corto) `C4K6VDLwO0g`: IA=fix, niños=ok
+- kettlebell-farmer-carry (corto) `G-OWtWukGBk`: IA=fix, niños=ok
+- shuttle-run (corto) `sKjlsoE2ETQ`: IA=fix, niños=ok
+- wall-ball-shot (corto) `m-q8jlR4lhw`: IA=fix, niños=ok
+- yoga-push-up (corto) `IhGQBMmrN-Q`: IA=fix, niños=ok
+
+## Pendientes de miniatura
+
+- barbell-revers-wrist-curl-v-2 (largo) `ppck5rfUqeA` limit
+- barbell-reverse-curl (largo) `6nfljemUFp4` 
+- barbell-reverse-grip-bent-over-row (largo) `BpNMKeUQqR0` 
+- barbell-reverse-wrist-curl (largo) `W9BBCCnEmLg` 
+- barbell-rollerout (largo) `QABWNIFosOQ` 
+- barbell-side-bent-v-2 (largo) `AstT5zzm7vM` 
+- barbell-side-split-squat (largo) `bM55sslu63U` 
+- barbell-side-split-squat-v-2 (largo) `QVKcGtNPu3s` 
+- barbell-single-leg-deadlift (largo) `cWCBIKUHKC4` 
+- barbell-single-leg-split-squat (largo) `oVhClaBUG2Y` 
+- cable-bar-lateral-pulldown (largo) `0fjqISOiOdw` 
+- cable-cross-over-lateral-pulldown (largo) `6ZpLDzl13f8` 
+- cable-cross-over-revers-fly (largo) `LAfEw_VhRWg` 
+- cable-cross-over-variation (largo) `IONpnjd7-Gs` 
+- cable-decline-fly (largo) `h20p20Mjgik` 
+- cable-decline-one-arm-press (largo) `I7mS00JW3LI` 
+- cable-decline-seated-wide-grip-row (largo) `40QL6qACNIw` 
+- cable-floor-seated-wide-grip-row (largo) `m0GlKf9bF8w` 
+- cable-incline-fly (largo) `hhx0a4wmp60` 
+- cable-incline-fly-on-stability-ball (largo) `IqVdbyMKUA0` 
+- cable-lateral-pulldown-with-rope-attachment (largo) `OnF6rGUUszI` 
+- cable-lateral-pulldown-with-v-bar (largo) `FStzuSLe_yo` 
+- cable-low-fly (largo) `0sA5VdSb3eA` 
+- cable-lying-fly (largo) `9Io5tTbgS4s` 
+- cable-middle-fly (largo) `qzA2mMHPOAc` 
+- cable-one-arm-decline-chest-fly (largo) `eqUoY6k3Dv4` 
+- cable-one-arm-fly-on-exercise-ball (largo) `kRR7dnH9b4k` 
+- cable-one-arm-incline-fly-on-exercise-ball (largo) `bVML7_F46IU` 
+- cable-one-arm-preacher-curl (largo) `haX9FycsM0Y` 
+- cable-one-arm-press-on-exercise-ball (largo) `lHQxBX23YqI` 
+- cable-one-arm-pulldown (largo) `7wodQ6CLAKQ` 
+- cable-one-arm-reverse-preacher-curl (largo) `nJDFT-Vyv9k` 
+- cable-one-arm-tricep-pushdown (largo) `hqcJHAhBwXs` 
+- cable-overhead-curl (largo) `JRm0PAzcerI` 
+- cable-overhead-curl-on-exercise-ball (largo) `QN4_hHErFe8` 
+- cable-palm-rotational-row (largo) `nutp3u3bjnU` 
+- cable-preacher-curl (largo) `JS5efK6wUYM` 
+- cable-press-on-exercise-ball (largo) `Wj8cTSwMbxI` 
+- cable-pulldown-bicep-curl (largo) `ahcp7bmqJCE` 
+- cable-pulldown-pro-lat-bar (largo) `5yEHVlxmEB8` 
+- cable-pushdown-straight-arm-v-2 (largo) `kNif_jUx8kk` 
+- cable-pushdown-with-rope-attachment (largo) `3mw5Mv8CtWc` 
+- cable-rear-delt-row-stirrups (largo) `CIEQUp4AQ6E` 
+- cable-rear-delt-row-with-rope (largo) `zNamxP_4otI` 
+- cable-rear-drive (largo) `FoKICJf0LpI` 
+- cable-rear-pulldown (largo) `A7xU_QSu0ls` 
+- cable-reverse-crunch (largo) `JOhJp_9Z1YU` 
+- cable-reverse-curl (largo) `kJFpWKrNL9E` 
+- cable-reverse-grip-pushdown (largo) `XHdpCLAJrfM` 
+- cable-reverse-grip-straight-back-seated-high-row (largo) `O2aKtzjghu8` 
+- cable-reverse-grip-triceps-pushdown-sz-bar-with-arm-blaster (largo) `s9iJ8VZeaDM` 
+- cable-reverse-one-arm-curl (largo) `4pzD0IKcjBA` 
+- cable-reverse-preacher-curl (largo) `pvDeRl5cZOM` 
+- cable-reverse-wrist-curl (largo) `xOMHqIJQaD4` 
+- cable-rope-crossover-seated-row (largo) `BJbMZZInDuE` 
+- cable-rope-elevated-seated-row (largo) `C7v9T7dg-q0` 
+- cable-rope-extension-incline-bench-row (largo) `fTqW0x34gb8` 
+- cable-rope-hammer-preacher-curl (largo) `spEWJj6bAN4` 
+- cable-rope-incline-tricep-extension (largo) `S9BbjbcKcSA` 
+- cable-rope-lying-on-floor-tricep-extension (largo) `SNA6_IGang0` 
+- cable-rope-one-arm-hammer-preacher-curl (largo) `g6PgrOwAK4o` 
+- cable-rope-seated-row (largo) `kT0ltahrbzA` 
+- cable-russian-twists-on-stability-ball (largo) `cksDPS9l8CY` 
+- cable-seated-chest-press (largo) `CHR2DGtOPf0` 
+- cable-seated-crunch (largo) `Bb51BOiDivg` 
+- cable-seated-curl (largo) `B0KAl_P-bLI` 
+- cable-seated-high-row-v-bar (largo) `Tgtis-rNx6w` 
+- cable-seated-one-arm-alternate-row (largo) `Xu6v6oeDsTM` 
+- cable-seated-overhead-curl (largo) `qD43_xGEo-4` 
+- cable-seated-rear-lateral-raise (largo) `oe9aRL6W9UA` 
+- cable-seated-shoulder-internal-rotation (largo) `tRPSu01Pg38` 
+- cable-seated-twist (largo) `xfQVP9ul0aI` 
+- cable-seated-wide-grip-row (largo) `gDIWPIKjFP8` 
+- cable-shoulder-press (largo) `pHtqlrZgvSY` 
+- cable-shrug (largo) `GapGbIiPDAg` 
+- cable-side-bend (largo) `QfK8qY9asRg` 
+- cable-side-bend-crunch-bosu-ball (largo) `OIJixBu8_AE` 
+- cable-side-crunch (largo) `WC5XY53tW-U` 
+- cable-squat-row-with-rope-attachment (largo) `wr8yI3-0dkM` 
+- cable-squatting-curl (largo) `aC9LAph4XFY` 
+- cable-standing-back-wrist-curl (largo) `1WG8ZQh19Uw` 
+- cable-standing-calf-raise (largo) `YDijcscHBLs` 
+- cable-standing-cross-over-high-reverse-fly (largo) `z_l_f6BW50g` 
+- cable-standing-crunch (largo) `iUY9Wu9_JbI` 
+- cable-standing-crunch-with-rope-attachment (largo) `7yze2Yuqo2w` 
+- cable-standing-fly (largo) `JmI6PiiLNpc` 
+- cable-standing-hip-extension (largo) `jWpdBoOSpEI` 
+- cable-standing-inner-curl (largo) `8AAALaH_WdY` 
+- cable-standing-lift (largo) `nZe0zZNbnps` 
+- cable-standing-one-arm-triceps-extension (largo) `yhFmI2VSTQk` 
+- cable-standing-one-leg-calf-raise (largo) `9CPe_9fluQU` 
+- cable-standing-pulldown-with-rope (largo) `ud3vter5MvU` 
+- cable-standing-rear-delt-row-with-rope (largo) `ezrIqzXf53s` 
+- cable-standing-reverse-grip-one-arm-overhead-tricep-extension (largo) `RVG3RufRD-0` 
+- cable-standing-row-v-bar (largo) `5zeHZd9tsPc` 
+- cable-standing-shoulder-external-rotation (largo) `zLU_llMWndc` 
+- cable-standing-twist-row-v-bar (largo) `FOh2IMO7INQ` 
+- cable-standing-up-straight-crossovers (largo) `s31Bw2cORkE` 
+- cable-straight-arm-pulldown (largo) `91sXK1ZI2AY` 
+- cable-straight-arm-pulldown-with-rope (largo) `Xl-DpgndMAU` 
+- cable-straight-back-seated-row (largo) `fA-79TiUcvo` 
+- cable-supine-reverse-fly (largo) `4NUfGky3gQc` 
+- cable-thibaudeau-kayak-row (largo) `Do9ecmzr36o` 
+- cable-triceps-pushdown-v-bar (largo) `t-gPJOSXbfY` 
+- cable-triceps-pushdown-v-bar-with-arm-blaster (largo) `-1yT4TMRB9c` 
+- cable-tuck-reverse-crunch (largo) `QFKT2XDKHeU` 
+- cable-twist (largo) `kXkJlLZSILo` 
+- cable-twist-up-down (largo) `9aj4NLQKqeM` 
+- cable-twisting-pull (largo) `nh1rvBlli8c` 
+- cable-two-arm-curl-on-incline-bench (largo) `aqAHdffHDNk` 
+- cable-two-arm-tricep-kickback (largo) `yEucjvYVU3g` 
+- cable-underhand-pulldown (largo) `rFEg3lc-BXg` 
+- cable-upper-chest-crossovers (largo) `usvmBQy2Of4` 
+- cable-upper-row (largo) `je5p-rRvhf4` 
+- cable-upright-row (largo) `MTbDUmNUvAw` 
+- cable-wide-grip-rear-pulldown-behind-neck (largo) `w9unNpn50GQ` 
+- cable-wrist-curl (largo) `m-X4cMLoeqc` 
+- cycle-cross-trainer (largo) `4XNeLyTuQQk` 
+- hack-calf-raise (largo) `jd3SvkcUtH8` 
+- hack-one-leg-calf-raise (largo) `YUltrUj21mU` 
+- hands-bike (largo) `zfY5Jg9ayoQ` 
+- lever-alternate-leg-press (largo) `2wKndx0flsw` 
+- lever-alternating-narrow-grip-seated-row (largo) `J4U1KTw-Qwc` 
+- lever-assisted-chin-up (largo) `THBrrRLqok4` 
+- lever-back-extension (largo) `qsblH5Ye_pA` 
+- lever-bent-over-row-with-v-bar (largo) `h1_RciNZUTc` 
+- lever-bicep-curl (largo) `Pv3Lp_1WW5g` 
+- lever-calf-press (largo) `TizGV5HAaf0` 
+- lever-deadlift (largo) `aPVOZdzazss` 
+- lever-decline-chest-press (largo) `UqzR_9wbk_4` 
+- lever-donkey-calf-raise (largo) `h34XNmiEViU` 
+- lever-front-pulldown (largo) `AnIt3U3xJuA` 
+- lever-gripless-shrug (largo) `6IpeYCQKXlw` 
+- lever-gripless-shrug-v-2 (largo) `wRGk18eU4mo` 
+- lever-gripper-hands (largo) `5zzy8zmc4mQ` 
+- lever-hammer-grip-preacher-curl (largo) `I4EqbxnBmmw` 
+- lever-high-row (largo) `7eJe89JtFl4` 
+- lever-hip-extension-v-2 (largo) `9PWRAkZUxVc` 
+- lever-horizontal-one-leg-press (largo) `HIp4oDYXeHw` 
+- lever-incline-chest-press (largo) `esJq085g8ZI` 
+- lever-kneeling-leg-curl (largo) `PhBleda6IBY` 
+- lever-kneeling-twist (largo) `d1rl9U4y-JU` 
+- lever-lying-two-one-leg-curl (largo) `ty_L173W0GU` 
+- lever-military-press (largo) `bUVKLbSS4JU` 
+- lever-narrow-grip-seated-row (largo) `ajxjsR6KP8I` 
+- lever-one-arm-lateral-high-row (largo) `mDe8XqWRi2Y` 
+- lever-one-arm-lateral-wide-pulldown (largo) `zRm60VWzsZI` 
+- lever-one-arm-shoulder-press (largo) `pGcWyVN8N80` 
+- lever-overhand-triceps-dip (largo) `ztBegNl9jdU` 
+- lever-preacher-curl-v-2 (largo) `b0-UmluWjOk` 
+- lever-pullover (largo) `MVGViFGFuT8` 
+- lever-reverse-grip-lateral-pulldown (largo) `pddIW2AA-4E` 
+- lever-reverse-grip-preacher-curl (largo) `KxMBb-zQ_ug` 
+- lever-reverse-grip-vertical-row (largo) `7W2TtW5DgRc` 
+- lever-reverse-hyperextension (largo) `JQN1uWtwVrE` 
+- lever-reverse-t-bar-row (largo) `982ULw1U1K4` 
+- lever-rotary-calf (largo) `kSTthgEBFU4` 
+- lever-seated-calf-press (largo) `UBEWQ0hjY_8` 
+- lever-seated-crunch-chest-pad (largo) `yPZm4ebD9yY` 
+- lever-seated-good-morning (largo) `XN6nnXdlEEs` 
+- lever-seated-leg-raise-crunch (largo) `gzpNEtwvzu8` 
+- lever-seated-reverse-fly (largo) `B7Vy6WXKGUQ` 
+- lever-seated-reverse-fly-parallel-grip (largo) `F5gGRb4ov_A` 
+- lever-seated-row (largo) `JD8lNr0mPBk` 
+- lever-seated-squat-calf-raise-on-leg-press-machine (largo) `D1fndN69YvM` 
+- lever-shoulder-press-v-2 (largo) `j1884CDT5dM` 
+- lever-shoulder-press-v-3 (largo) `UXWz7hU3t5U` 
+- lever-shrug (largo) `crFLnd7Rb0A` 
+- lever-standing-chest-press (largo) `l_7Z5n6IBhI` 
+- lever-t-bar-reverse-grip-row (largo) `1ay49YRQNzo` 
+- lever-t-bar-row (largo) `WicweXXnJxY` 
+- lever-triceps-extension (largo) `cVEeZJBmuIQ` 
+- lever-unilateral-row (largo) `TNamrFWsSGo` 
+- machine-inner-chest-press (largo) `1TKRZZAv_Ps` 
+- reverse-grip-machine-lat-pulldown (largo) `s6W9Sqlgguw` 
+- sled-45-calf-press (largo) `SslMKHa4kC4` 
+- sled-45-degrees-one-leg-press (largo) `lMVHybr-9ms` 
+- sled-45-leg-wide-press (largo) `CLkNtCh0evw` 
+- sled-calf-press-on-leg-press (largo) `KOkcgbU0dzU` 
+- sled-closer-hack-squat (largo) `gYwElnfwrkg` 
+- sled-forward-angled-calf-raise (largo) `qEgALB2E7SE` 
+- sled-hack-squat (largo) `bnZbVaxcz9Q` 
+- sled-lying-calf-press (largo) `_paMHOA-csI` 
+- sled-lying-squat (largo) `N9wGfKuhA-M` 
+- sled-one-leg-calf-press-on-leg-press (largo) `HXCUEV2rjNE` 
+- smith-back-shrug (largo) `SoLfkjQ314c` 
+- smith-behind-neck-press (largo) `BBQqunMxSIU` 
+- smith-bent-knee-good-morning (largo) `jTHqaB3W868` 
+- smith-bent-over-row (largo) `meXlPlPCfKY` 
+- smith-chair-squat (largo) `NsFJ1h0R9IA` 
+- smith-close-grip-bench-press (largo) `S4NUHyUYhvA` 
+- smith-deadlift (largo) `hbIV8SHQSWg` 
+- smith-decline-bench-press (largo) `KDFe6Wwl4QE` 
+- smith-decline-reverse-grip-press (largo) `adwcwX7TDF0` 
+- smith-front-squat-clean-grip (largo) `WqmXvlImt9Q` 
+- smith-full-squat (largo) `f9tMsrnIx6A` 
+- smith-hack-squat (largo) `xiUqiokRXho` 
+- smith-hip-raise (largo) `cEFRjnmFYvk` 
+- smith-incline-bench-press (largo) `JiyaVgS06Q0` 
+- smith-incline-reverse-grip-press (largo) `H3dh85TdgOA` 
+- smith-incline-shoulder-raises (largo) `FRUENSZ5IcM` 
+- smith-leg-press (largo) `etRU7D3CWx8` 
+- smith-low-bar-squat (largo) `KTEOx9_F2rw` 
+- smith-machine-bicep-curl (largo) `zJseOr8EpYM` 
+- smith-machine-decline-close-grip-bench-press (largo) `AAzXcrmZvYY` 
+- smith-machine-incline-tricep-extension (largo) `kWQA3tk2x7E` 
+- smith-machine-reverse-decline-close-grip-bench-press (largo) `5651WQxgftc` 
+- smith-narrow-row (largo) `U157u4WYsvM` 
+- smith-one-arm-row (largo) `xBuY6XeTxtE` 
+- smith-one-leg-floor-calf-raise (largo) `n7PkAPKD5MA` 
+- smith-rear-delt-row (largo) `r-o6Rm10ch0` 
+- smith-reverse-calf-raises (largo) `LZOb6_0sEoU` 
+- smith-reverse-grip-bent-over-row (largo) `namPu7sioQc` 
+- smith-reverse-grip-press (largo) `rDdkb5iqvTY` 
+- smith-seated-one-leg-calf-raise (largo) `2sAbpNJc8o0` 
+- smith-seated-wrist-curl (largo) `8PpBzud6B7Q` 
+- smith-shoulder-press (largo) `dJp9RSzKF-Q` 
+- smith-shrug (largo) `cf9jTXLkg_s` 
+- smith-single-leg-split-squat (largo) `WNfBpPFSO4w` 
+- smith-sprint-lunge (largo) `-wavJNns3L8` 
+- smith-standing-back-wrist-curl (largo) `ibgopW5d9Bk` 
+- smith-standing-behind-head-military-press (largo) `_N4UC7AS9BM` 
+- smith-standing-leg-calf-raise (largo) `q7s8MaPrAyM` 
+- smith-standing-military-press (largo) `_f_K5mq6TDk` 
+- smith-sumo-squat (largo) `BDmbfbfJHRY` 
+- smith-toe-raise (largo) `hXR2m9re9iI` 
+- smith-upright-row (largo) `FQEXEtTRRYs` 
+- smith-wide-grip-bench-press (largo) `iFxObmcRW3U` 
+- smith-wide-grip-decline-bench-press (largo) `bfi7ZoczM_c` 
+- twin-handle-parallel-grip-lat-pulldown (largo) `sNOowjK7Juo` 

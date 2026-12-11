@@ -246,6 +246,7 @@ Horario Uruguay: 08:00 · 11:00 · 14:00 · 17:00 · 20:00. Subidos por Studio c
 | 2026-12-22 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | overhead-squat | 7lQqU1ufOC4 | programado |
 | 2026-12-23 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | kettlebell-front-squat | aGKFBjthVyQ | programado |
 | 2026-12-23 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | barbell-low-hang-power-clean | CdUD5-goqRs | programado |
+| 2026-12-23 | — | Duplicado (se deja a propósito, decisión 2026-12-11) | barbell-low-hang-power-clean | 3PQEuBrQgUg | programado — repetido, NO borrar |
 | 2026-12-23 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | bird-dog-hold | 0A9B5YJsui8 | programado |
 | 2026-12-23 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | negative-push-up | mFvOkjQx_0E | programado |
 | 2026-12-24 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | single-arm-dumbbell-push-press | 8xhGm2VUqp0 | programado |
@@ -374,6 +375,7 @@ Horario Uruguay: 08:00 · 11:00 · 14:00 · 17:00 · 20:00. Subidos por Studio c
 | 2027-01-22 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-front-shoulder-raise | PPQqxlTgYsc | programado |
 | 2027-01-22 | 20:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-high-pulley-overhead-tricep-extension | c_GLhTyvAsc | programado |
 | 2027-01-22 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-hammer-curl-with-rope | Nx3NVIEH_cM | programado |
+| — | — | Duplicado privado | cable-hammer-curl-with-rope | DbId9-hKhv0 | eliminado 2026-12-11 (vale Nx3NVIEH_cM) |
 | 2027-01-23 | 08:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-high-row-kneeling | FT7gYw7tNy0 | programado |
 | 2027-01-23 | 12:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-hip-adduction | mIfCzhRwVsA | programado |
 | 2027-01-23 | 16:00 | Plan 3 (4/día, sin miniatura propia aún) | cable-incline-bench-press | i9hfqXQO6sY | programado |

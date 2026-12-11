@@ -281,6 +281,20 @@ Aplica **siempre**: al subir un corto y también al subir un video largo (el que
 
 ---
 
+## 6 decies. Revisión de miniaturas, «para niños» e IA en todo el canal (2026-12-10/11)
+
+Detalle, inventario y resultados en `youtube-revision/` (`REVISION-2026-12.md`).
+- Inventario de Studio: 1075 videos; 332 con miniatura automática (`mq2.jpg`). Ninguno marcado como contenido para niños (Restricciones «—» en todos).
+- Cargadas 99 miniaturas (todos los cortos + 38 largos del dataset) hasta el «Límite de miniaturas». Quedan los largos `no` de `largos-miniatura-pendiente.csv`.
+- IA: 8 cortos sin marcar → «Sí». «No es para niños»: correcto en todos los revisados.
+- Método: iframe `/video/<ID>/edit` + `DataTransfer` a `input#file-loader` + `#save`, con chequeo de `VIDEO_MADE_FOR_KIDS_NOT_MFK` y `VIDEO_HAS_ALTERED_CONTENT_YES`; progreso en `localStorage.THR`. **No cerrar la pestaña vieja en el mismo `browser_batch` que abre la nueva** (se pierde el grupo y la pestaña sigue sola en segundo plano, lenta).
+
+**Duplicados (decisiones del 2026-12-11):**
+- `barbell-low-hang-power-clean`: el duplicado programado `3PQEuBrQgUg` **se deja** repetido en YouTube a propósito (no borrar). El registrado sigue siendo `CdUD5-goqRs`.
+- `cable-hammer-curl-with-rope`: duplicado privado `DbId9-hKhv0` **eliminado**; vale `Nx3NVIEH_cM`.
+- `sandbag-carry`: corto duplicado `U6jA2xfkCQs` **eliminado**; queda solo `__Ujy19CiG0` (los dos enlazaban al largo `z2gWVwfJYvY`).
+- 7 largos públicos viejos de octubre que también están programados en versión nueva (air-squat, band-triceps-pushdown, barbell-bicep-curl, barbell-muscle-snatch, alternating-single-arm-dumbbell-power-snatch, barbell-back-squat, wall-ball-shot): **se dejan por ahora**.
+
 ## 7. Problemas comunes
 
 | Mensaje | Qué hacer |
