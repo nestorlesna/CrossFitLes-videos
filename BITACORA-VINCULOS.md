@@ -5,7 +5,7 @@ el **link en la descripción** y el campo **Vídeo relacionado** de YouTube Stud
 **Contenido alterado por IA:** todos los videos de esta bitácora (cortos y largos) tienen marcado «Sí» en *Uso de IA* de YouTube Studio. Revisión del 2026-11-16: 149 videos anteriores corregidos y los de ese día ya salen marcados (los videos nuevos lo marcan al subirse).
 Datos en `vinculos.csv` (lo escribe `node plantilla/vincular.mjs`; no editar a mano).
 
-**Corto → largo:** 115 · **Largo → corto:** 147 · Filas: 683
+**Corto → largo:** 115 · **Largo → corto:** 147 · Filas: 703
 
 | Ejercicio | Largo (Daniela) | Corto | Corto apunta al largo | Largo apunta al corto | Fecha | Nota |
 |---|---|---|---|---|---|---|
@@ -126,7 +126,27 @@ Datos en `vinculos.csv` (lo escribe `node plantilla/vincular.mjs`; no editar a m
 | barbell-side-split-squat-v-2 | [QVKcGtNPu3s](https://youtu.be/QVKcGtNPu3s) | — | pendiente | pendiente | 2026-12-10 | Largo programado 2027-04-06 |
 | barbell-single-leg-deadlift | [cWCBIKUHKC4](https://youtu.be/cWCBIKUHKC4) | — | pendiente | pendiente | 2026-12-10 | Largo programado 2027-04-06 |
 | barbell-single-leg-split-squat | [oVhClaBUG2Y](https://youtu.be/oVhClaBUG2Y) | — | pendiente | pendiente | 2026-12-10 | Largo programado 2027-04-09 |
+| barbell-sitted-alternate-leg-raise | [dkdQm9cSolc](https://youtu.be/dkdQm9cSolc) | — | pendiente | pendiente | 2026-12-12 | Largo programado 2027-04-11 |
+| barbell-skier | [3AbWiqJ850M](https://youtu.be/3AbWiqJ850M) | — | pendiente | pendiente | 2026-12-12 | Largo programado 2027-04-11 |
+| barbell-speed-squat | [_JeT5J5DLhY](https://youtu.be/_JeT5J5DLhY) | — | pendiente | pendiente | 2026-12-12 | Largo programado 2027-04-10 |
+| barbell-split-squat-v-2 | [KqxZVDgc4tc](https://youtu.be/KqxZVDgc4tc) | — | pendiente | pendiente | 2026-12-12 | Largo programado 2027-04-15 |
 | barbell-squat-clean | [9Lgxnt4cthQ](https://youtu.be/9Lgxnt4cthQ) | [O2dOfJQVvhI](https://youtu.be/O2dOfJQVvhI) | ✅ | ✅ | 2026-11-17 |  |
+| barbell-squat-jump-step-rear-lunge | [grHOjxDQCm8](https://youtu.be/grHOjxDQCm8) | — | pendiente | pendiente | 2026-12-12 | Largo programado 2027-04-11 |
+| barbell-squat-on-knees | [hmF9mF4CpDM](https://youtu.be/hmF9mF4CpDM) | — | pendiente | pendiente | 2026-12-12 | Largo programado 2027-04-10 |
+| barbell-standing-ab-rollerout | [UGa5fBie-NQ](https://youtu.be/UGa5fBie-NQ) | — | pendiente | pendiente | 2026-12-12 | Largo programado 2027-04-12 |
+| barbell-standing-back-wrist-curl | [SrZuhoIF6XA](https://youtu.be/SrZuhoIF6XA) | — | pendiente | pendiente | 2026-12-12 | Largo programado 2027-04-12 |
+| barbell-standing-bradford-press | [GQveF_7Ldy8](https://youtu.be/GQveF_7Ldy8) | — | pendiente | pendiente | 2026-12-12 | Largo programado 2027-04-13 |
+| barbell-standing-calf-raise | [bRfItV0i0dg](https://youtu.be/bRfItV0i0dg) | — | pendiente | pendiente | 2026-12-12 | Largo programado 2027-04-13 |
+| barbell-standing-close-grip-curl | [owH-an-zomA](https://youtu.be/owH-an-zomA) | — | pendiente | pendiente | 2026-12-12 | Largo programado 2027-04-15 |
+| barbell-standing-close-grip-military-press | [usqbTPAN3dw](https://youtu.be/usqbTPAN3dw) | — | pendiente | pendiente | 2026-12-12 | Largo programado 2027-04-12 |
+| barbell-standing-concentration-curl | [RB1cz2MFzMI](https://youtu.be/RB1cz2MFzMI) | — | pendiente | pendiente | 2026-12-12 | Largo programado 2027-04-13 |
+| barbell-standing-front-raise-over-head | [gW56Gjo2G-8](https://youtu.be/gW56Gjo2G-8) | — | pendiente | pendiente | 2026-12-12 | Largo programado 2027-04-11 |
+| barbell-standing-overhead-triceps-extension | [jPcrFfEuE_g](https://youtu.be/jPcrFfEuE_g) | — | pendiente | pendiente | 2026-12-12 | Largo programado 2027-04-14 |
+| barbell-standing-rocking-leg-calf-raise | [W53yV4PbND0](https://youtu.be/W53yV4PbND0) | — | pendiente | pendiente | 2026-12-12 | Largo programado 2027-04-13 |
+| barbell-standing-twist | [zejbJDTn33w](https://youtu.be/zejbJDTn33w) | — | pendiente | pendiente | 2026-12-12 | Largo programado 2027-04-14 |
+| barbell-standing-wide-grip-biceps-curl | [jikGFVwVyAQ](https://youtu.be/jikGFVwVyAQ) | — | pendiente | pendiente | 2026-12-12 | Largo programado 2027-04-14 |
+| barbell-standing-wide-grip-curl | [3pSQntLyzlg](https://youtu.be/3pSQntLyzlg) | — | pendiente | pendiente | 2026-12-12 | Largo programado 2027-04-12 |
+| barbell-standing-wide-military-press | [cLrdTmU1PXA](https://youtu.be/cLrdTmU1PXA) | — | pendiente | pendiente | 2026-12-12 | Largo programado 2027-04-14 |
 | barbell-stiff-leg-deadlift | [ClgoeHMbrwc](https://youtu.be/ClgoeHMbrwc) | [Crln6_n_0XA](https://youtu.be/Crln6_n_0XA) | pendiente | pendiente | 2026-11-18 | ID del largo completado 2026-12-11 (Largo programado 2027-01-17) |
 | barbell-strict-press | [zmHwRe6D7MA](https://youtu.be/zmHwRe6D7MA) | [X2POTyd-bX0](https://youtu.be/X2POTyd-bX0) | pendiente | pendiente | 2026-11-18 | ID del largo completado 2026-12-11 (Largo programado 2026-12-21) |
 | barbell-sumo-deadlift-high-pull | [quQpCQDcmu0](https://youtu.be/quQpCQDcmu0) | [Whxg74rTC-c](https://youtu.be/Whxg74rTC-c) | ✅ | ✅ | 2026-11-17 |  |
@@ -538,7 +558,7 @@ Datos en `vinculos.csv` (lo escribe `node plantilla/vincular.mjs`; no editar a m
 | running | [zDi_f_UMKPI](https://youtu.be/zDi_f_UMKPI) | [fgxHzg3KtVU](https://youtu.be/fgxHzg3KtVU) | ✅ | ✅ | 2026-11-06 | Cortos y largos vinculados (descripción + vídeo relacionado) |
 | russian-twist | [SMf_etzcFYY](https://youtu.be/SMf_etzcFYY) | [U-P0U1SoQRU](https://youtu.be/U-P0U1SoQRU) | ✅ | ✅ | 2026-11-07 | largo programado |
 | sally-up-sally-down | [s-i4cZDMPkU](https://youtu.be/s-i4cZDMPkU) | [LWxVLgnImts](https://youtu.be/LWxVLgnImts) | pendiente | pendiente | 2026-11-21 | ID del largo completado 2026-12-11 (Largo programado 2027-01-18) |
-| sandbag-carry | [z2gWVwfJYvY](https://youtu.be/z2gWVwfJYvY) | [__Ujy19CiG0](https://youtu.be/__Ujy19CiG0) | pendiente | pendiente | 2026-12-11 | Corto duplicado U6jA2xfkCQs (21-nov-2026, no registrado) ELIMINADO de YouTube 2026-12-11; queda solo el corto __Ujy19CiG0 |
+| sandbag-carry | [z2gWVwfJYvY](https://youtu.be/z2gWVwfJYvY) | [__Ujy19CiG0](https://youtu.be/__Ujy19CiG0) | pendiente | pendiente | 2026-12-11 | Corto duplicado U6jA2xfkCQs (21-nov-2026, no registrado) ELIMINADO de YouTube 2026-12-11 |
 | sandbag-walking-lunges | [tmUPvXQoPy4](https://youtu.be/tmUPvXQoPy4) | [7t_GtCkxrO8](https://youtu.be/7t_GtCkxrO8) | pendiente | pendiente | 2026-11-21 |  |
 | scapular-plank-hold | [NCep7j1DUGE](https://youtu.be/NCep7j1DUGE) | [esXNbVpEW0I](https://youtu.be/esXNbVpEW0I) | pendiente | pendiente | 2026-11-21 | ID del largo completado 2026-12-11 (Largo programado 2027-01-08) |
 | scapular-push-up | [8aTVRhRq-q0](https://youtu.be/8aTVRhRq-q0) | [ePh7xz0Nlos](https://youtu.be/ePh7xz0Nlos) | pendiente | ✅ | 2026-11-09 | Largo publicado (nota actualizada 2026-12-11) |
