@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Floor Fly (With Barbell)",
+      "text": "Floor Fly con barra: apertura acostado en el piso. Pecho y hombros, sin buscar rango de mÃ¡s."
+    },
+    {
+      "id": "02",
+      "text": "Acostate boca arriba, rodillas flexionadas y pies planos. SostenÃ© la barra con agarre amplio sobre el pecho."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. BajÃ¡ la barra hacia los costados con los codos apenas flexionados, hasta sentir el pecho."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. JuntÃ¡ los brazos y llevÃ¡ la barra arriba del pecho, apretando el pecho."
+    },
+    {
+      "id": "05",
+      "text": "AsÃ­ no. Si doblÃ¡s mucho los codos, la apertura se convierte en un press y perdÃ©s la tensiÃ³n."
+    },
+    {
+      "id": "06",
+      "text": "Claves: codos casi rectos, hombros atrÃ¡s, pecho arriba y bajada controlada."
+    },
+    {
+      "id": "07",
+      "text": "Diez repeticiones, tres series. Si el hombro molesta, achicÃ¡ el rango."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

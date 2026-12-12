@@ -1,0 +1,291 @@
+{
+  "slug": "landmine-lateral-raise",
+  "name": "Landmine Lateral Raise",
+  "category": "GIMNASIO · HOMBROS",
+  "tags": [
+    "Hombros",
+    "Deltoides",
+    "Core"
+  ],
+  "descripcion": "Con la barra anclada al piso, elevá la punta hacia el costado hasta la altura del hombro, con el codo casi recto. Bajá controlado y mantené el core firme.",
+  "revisado": false,
+  "notas": "Lote D38 · formato corto · barra anclada al piso",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 520,
+    "y": 1505,
+    "scale": 0.8
+  },
+  "initialPose": "DOWN",
+  "props": [
+    {
+      "type": "tbarrow",
+      "pivot": [
+        -560,
+        8
+      ],
+      "radius": 70,
+      "plateFrac": 0.88
+    }
+  ],
+  "poses": {
+    "DOWN": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 1,
+      "ua": 6,
+      "fa": 4,
+      "ua2": 4,
+      "fa2": 2
+    },
+    "SIDE": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 1,
+      "ua": 90,
+      "fa": 0,
+      "ua2": 80,
+      "fa2": 2
+    },
+    "HIGH": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 1,
+      "ua": 150,
+      "fa": 0,
+      "ua2": 110,
+      "fa2": 0
+    },
+    "LEAN_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": -12,
+      "hd": -4,
+      "cv": -18,
+      "g": 1,
+      "ua": 90,
+      "fa": 0,
+      "ua2": 80,
+      "fa2": 2
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "GIMNASIO · HOMBROS",
+      "head": [
+        "LANDMINE",
+        "LATERAL RAISE"
+      ],
+      "vo": "Landmine Lateral Raise: elevación lateral con barra anclada. Hombros fuertes y core estable.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "SIDE",
+              0.7
+            ],
+            [
+              "DOWN",
+              0.7
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 5.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "ANCLADA"
+      ],
+      "sub": "Una mano en la punta",
+      "vo": "Parate con la barra anclada al piso, una mano en la punta y los pies firmes.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "SUBÍ",
+        "DE COSTADO"
+      ],
+      "sub": "Hasta el hombro",
+      "vo": "Paso uno. Elevá la barra hacia el costado hasta la altura del hombro, con el codo casi recto.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "SIDE",
+          "at": 0.6,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "BAJÁ",
+        "CONTROLADO"
+      ],
+      "sub": "Sin irte adelante",
+      "vo": "Paso dos. Bajá la barra despacio, sin dejar que el hombro se vaya adelante.",
+      "moves": [
+        {
+          "cut": "SIDE",
+          "at": 0
+        },
+        {
+          "to": "DOWN",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "ASÍ NO",
+        "INCLINARSE"
+      ],
+      "sub": "El impulso trabaja",
+      "vo": "Así no. Si te inclinás para subir la barra, el impulso hace el trabajo. Core firme.",
+      "moves": [
+        {
+          "cut": "SIDE",
+          "at": 0
+        },
+        {
+          "to": "LEAN_BAD",
+          "at": 0.6,
+          "dur": 0.7
+        },
+        {
+          "to": "SIDE",
+          "at": 2.4,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7.4,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Codo casi recto",
+        "Hombro abajo",
+        "Core firme",
+        "Bajada lenta"
+      ],
+      "vo": "Claves: codo casi recto, hombro abajo, core firme y bajada lenta.",
+      "moves": [
+        {
+          "cut": "SIDE",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.4,
+      "badge": "A ENTRENAR",
+      "head": [
+        "10 POR BRAZO"
+      ],
+      "sub": "3 series",
+      "chips": [
+        {
+          "label": "10 por brazo",
+          "at": 0.4
+        },
+        {
+          "label": "3 series",
+          "at": 2
+        }
+      ],
+      "vo": "Diez repeticiones por brazo, tres series. Cambiá de lado con el mismo control.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "SIDE",
+              0.6
+            ],
+            [
+              "HIGH",
+              0.4
+            ],
+            [
+              "SIDE",
+              0.5
+            ],
+            [
+              "DOWN",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "SIDE",
+    "grip": 0,
+    "zoom": 1.05,
+    "dy": 80
+  },
+  "youtube": {
+    "titulo": "Landmine Lateral Raise — elevación lateral con barra anclada | Gimnasio",
+    "tags": [
+      "landmine lateral raise",
+      "gimnasio",
+      "landminelateralraise",
+      "hombros",
+      "deltoides",
+      "musculacion",
+      "entrenamiento",
+      "gimnasio",
+      "musculación",
+      "entrenamiento",
+      "técnica",
+      "barra"
+    ],
+    "descripcion": "🎬 LANDMINE LATERAL RAISE — elevación lateral con barra anclada\n\n¿Querés trabajar el hombro con una trayectoria distinta? El landmine lateral raise suma control y core. Este ejercicio es para vos. 💪\n\n📝 PASO A PASO\n1️⃣ Parate con la barra anclada al piso y una mano en la punta.\n2️⃣ Activá el core y mantené el hombro abajo.\n3️⃣ Elevá la barra hacia el costado hasta la altura del hombro.\n4️⃣ Bajá despacio, sin irte adelante.\n5️⃣ Cambiá de brazo al terminar la serie.\n\n✅ CLAVES DE TÉCNICA\n✔️ Codo casi recto\n✔️ Hombro abajo\n✔️ Core firme\n✔️ Bajada lenta\n\n💪 QUÉ TRABAJA\nDeltoides medio · Deltoides anterior · Core · Agarre\n\n⏱️ CUÁNTO\n10 repeticiones por brazo, 3 series.\n\n❤️ Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de entrenamiento.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #LandmineLateralRaise #Hombros #Deltoides #Musculacion #Entrenamiento"
+  }
+}

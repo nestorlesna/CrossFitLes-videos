@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Finger Curls",
+      "text": "Curl de dedos con barra. Antebrazos y agarre fuerte."
+    },
+    {
+      "id": "02",
+      "text": "Sentate con los antebrazos apoyados en los muslos y la barra en agarre supino, muñecas afuera."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Dejá que la barra ruede hacia las puntas de los dedos, sin mover las muñecas."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Cerrá los dedos y enrollá la barra hacia la palma, apretando fuerte."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Abrí los dedos despacio y dejá que la barra ruede de nuevo, con control."
+    },
+    {
+      "id": "06",
+      "text": "Claves: antebrazos apoyados, muñecas quietas, dedos fuertes y bajada lenta."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de quince repeticiones con peso liviano. Un minuto de pausa."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

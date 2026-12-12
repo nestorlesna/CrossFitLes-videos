@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Kneeling Jump Squat",
+      "text": "De rodillas, saltÃ¡ explosivo con la barra en la espalda y aterrizÃ¡ suave."
+    },
+    {
+      "id": "02",
+      "text": "ArrancÃ¡ de rodillas, pies al ancho de la cadera y la barra apoyada en la espalda alta."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. LlevÃ¡ la cadera atrÃ¡s y cargÃ¡ los glÃºteos, sin redondear la espalda."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. ExtendÃ© caderas y rodillas de golpe y despegÃ¡ del piso."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. AterrizÃ¡ con las rodillas blandas, absorbÃ© el impacto y volvÃ© a la posiciÃ³n."
+    },
+    {
+      "id": "06",
+      "text": "Claves: barra firme, cadera atrÃ¡s, salto explosivo y aterrizaje suave."
+    },
+    {
+      "id": "07",
+      "text": "Cinco repeticiones, tres series. Peso liviano y calidad antes que altura."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

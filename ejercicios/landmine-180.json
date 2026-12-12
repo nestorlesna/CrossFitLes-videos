@@ -1,0 +1,300 @@
+{
+  "slug": "landmine-180",
+  "name": "Landmine 180",
+  "category": "GIMNASIO · CORE",
+  "tags": [
+    "Core",
+    "Oblicuos",
+    "Hombros"
+  ],
+  "descripcion": "Con la barra anclada al piso, girá el torso y llevá la barra de una cadera al hombro opuesto, alternando lados. Caderas estables y core firme.",
+  "revisado": false,
+  "notas": "Lote D38 · formato corto · barra anclada al piso",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 520,
+    "y": 1505,
+    "scale": 0.8
+  },
+  "initialPose": "LOW",
+  "props": [
+    {
+      "type": "tbarrow",
+      "pivot": [
+        -560,
+        8
+      ],
+      "radius": 74,
+      "plateFrac": 0.88
+    }
+  ],
+  "poses": {
+    "LOW": {
+      "s": 0,
+      "t": 0,
+      "b": 10,
+      "hd": 6,
+      "g": 1,
+      "ua": 30,
+      "fa": 10,
+      "ua2": 8,
+      "fa2": 4
+    },
+    "MID": {
+      "s": 0,
+      "t": 0,
+      "b": 18,
+      "hd": 10,
+      "g": 1,
+      "ua": 75,
+      "fa": 6,
+      "ua2": 40,
+      "fa2": 6
+    },
+    "HIGH": {
+      "s": 0,
+      "t": 0,
+      "b": 28,
+      "hd": 16,
+      "g": 1,
+      "ua": 150,
+      "fa": 2,
+      "ua2": 80,
+      "fa2": 4
+    },
+    "TWIST_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": 44,
+      "hd": 34,
+      "g": 1,
+      "ua": 120,
+      "fa": 40,
+      "ua2": 30,
+      "fa2": 20
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "GIMNASIO · CORE",
+      "head": [
+        "LANDMINE",
+        "180"
+      ],
+      "vo": "Landmine 180: giro de core con la barra anclada al piso. Potencia y control.",
+      "moves": [
+        {
+          "cut": "LOW",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "HIGH",
+              0.6
+            ],
+            [
+              "LOW",
+              0.6
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 5.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "ANCLADA"
+      ],
+      "sub": "Dos manos al frente",
+      "vo": "Sostené la barra con las dos manos frente al pecho y flexioná apenas las rodillas.",
+      "moves": [
+        {
+          "cut": "LOW",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "BAJÁ",
+        "A UN LADO"
+      ],
+      "sub": "Torso rota",
+      "vo": "Paso uno. Rotá el torso y llevá la barra hacia la cadera, con los brazos extendidos.",
+      "moves": [
+        {
+          "cut": "LOW",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.5,
+          "dur": 0.5
+        },
+        {
+          "to": "HIGH",
+          "at": 1.2,
+          "dur": 0.6
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "GIRÁ",
+        "AL OTRO LADO"
+      ],
+      "sub": "Diagonal",
+      "vo": "Paso dos. Invertí el giro y llevá la barra en diagonal hacia el hombro opuesto.",
+      "moves": [
+        {
+          "cut": "HIGH",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.5,
+          "dur": 0.5
+        },
+        {
+          "to": "LOW",
+          "at": 1.2,
+          "dur": 0.6
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "CORE",
+        "FIRME"
+      ],
+      "sub": "Caderas estables",
+      "vo": "Paso tres. Mantené el core firme y las caderas estables; el movimiento sale del torso.",
+      "moves": [
+        {
+          "cut": "LOW",
+          "at": 0
+        },
+        {
+          "to": "TWIST_BAD",
+          "at": 0.6,
+          "dur": 0.7
+        },
+        {
+          "to": "LOW",
+          "at": 2.6,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7.4,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Barra pegada",
+        "Giro controlado",
+        "Caderas estables",
+        "Core firme"
+      ],
+      "vo": "Claves: barra pegada, giro controlado, caderas estables y core firme.",
+      "moves": [
+        {
+          "cut": "LOW",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.4,
+      "badge": "A ENTRENAR",
+      "head": [
+        "10 GIROS"
+      ],
+      "sub": "3 series",
+      "chips": [
+        {
+          "label": "10 giros",
+          "at": 0.4
+        },
+        {
+          "label": "3 series",
+          "at": 2
+        }
+      ],
+      "vo": "Diez giros alternados, tres series. Sin tirar de la lumbar.",
+      "moves": [
+        {
+          "cut": "LOW",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MID",
+              0.4
+            ],
+            [
+              "HIGH",
+              0.5
+            ],
+            [
+              "MID",
+              0.4
+            ],
+            [
+              "LOW",
+              0.5
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "HIGH",
+    "grip": 0,
+    "zoom": 1.02,
+    "dy": 80
+  },
+  "youtube": {
+    "titulo": "Landmine 180 — giro de core con barra anclada | Gimnasio",
+    "tags": [
+      "landmine 180",
+      "gimnasio",
+      "landmine180",
+      "core",
+      "oblicuos",
+      "musculacion",
+      "entrenamiento",
+      "gimnasio",
+      "musculación",
+      "entrenamiento",
+      "técnica",
+      "barra"
+    ],
+    "descripcion": "🎬 LANDMINE 180 — giro de core con barra anclada\n\n¿Querés potencia de core sin cargar la lumbar? El landmine 180 te obliga a girar con control y caderas estables. Este ejercicio es para vos. 💪\n\n📝 PASO A PASO\n1️⃣ Sostené la barra anclada con las dos manos.\n2️⃣ Flexioná apenas las rodillas y activá el core.\n3️⃣ Rotá el torso y llevá la barra a una cadera.\n4️⃣ Invertí el giro y subí en diagonal al hombro opuesto.\n5️⃣ Alterná lados sin mover las caderas.\n\n✅ CLAVES DE TÉCNICA\n✔️ Barra pegada\n✔️ Giro controlado\n✔️ Caderas estables\n✔️ Core firme\n\n💪 QUÉ TRABAJA\nOblicuos · Recto abdominal · Hombros · Core\n\n⏱️ CUÁNTO\n10 giros alternados, 3 series. Sin tirar de la lumbar.\n\n❤️ Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de entrenamiento.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Landmine180 #Core #Oblicuos #Musculacion #Entrenamiento"
+  }
+}

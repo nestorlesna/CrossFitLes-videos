@@ -1,0 +1,319 @@
+{
+  "slug": "lever-one-arm-bent-over-row",
+  "name": "Lever One Arm Bent Over Row",
+  "category": "GIMNASIO Â· ESPALDA",
+  "tags": [
+    "Espalda alta",
+    "Dorsal",
+    "BÃ­ceps"
+  ],
+  "descripcion": "Remo inclinado a un brazo con barra: inclinate desde la cadera con la espalda recta, tirÃ¡ la barra al pecho con el codo atrÃ¡s y cambiÃ¡ de brazo.",
+  "revisado": false,
+  "notas": "Lote D38 Â· formato corto Â· base barbell-one-arm-bent-over-row",
+  "music": true,
+  "musicVolume": 0.18,
+  "youtube": {
+    "titulo": "Lever One Arm Bent Over Row â€” remo inclinado a un brazo | Gimnasio",
+    "tags": [
+      "lever one arm bent over row",
+      "gimnasio",
+      "leveronearmrow",
+      "espalda",
+      "dorsal",
+      "musculacion",
+      "entrenamiento",
+      "gimnasio",
+      "musculaciÃ³n",
+      "entrenamiento",
+      "tÃ©cnica",
+      "barra"
+    ],
+    "descripcion": "ðŸŽ¬ LEVER ONE ARM BENT OVER ROW â€” remo inclinado a un brazo\n\nÂ¿QuerÃ©s trabajar la espalda de a un lado y corregir diferencias? El lever one arm bent over row es directo y honesto. Este ejercicio es para vos. ðŸ’ª\n\nðŸ“ PASO A PASO\n1ï¸âƒ£ HacÃ© bisagra de cadera con la espalda recta.\n2ï¸âƒ£ ApoyÃ¡ una mano en la barra o en un soporte.\n3ï¸âƒ£ TirÃ¡ la barra al pecho con el codo atrÃ¡s.\n4ï¸âƒ£ JuntÃ¡ el omÃ³plato sin mover el tronco.\n5ï¸âƒ£ BajÃ¡ controlado y cambiÃ¡ de brazo.\n\nâœ… CLAVES DE TÃ‰CNICA\nâœ”ï¸ Espalda recta\nâœ”ï¸ Codo atrÃ¡s\nâœ”ï¸ Tronco quieto\nâœ”ï¸ CambiÃ¡ de brazo\n\nðŸ’ª QUÃ‰ TRABAJA\nDorsal ancho Â· Romboides Â· BÃ­ceps Â· Espalda alta\n\nâ±ï¸ CUÃNTO\n8 repeticiones por brazo, 4 series.\n\nâ¤ï¸ Si te sirviÃ³, dejÃ¡ tu like, guardalo y compartilo con tu compaÃ±ero de entrenamiento.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #LeverOneArmRow #Espalda #Dorsal #Musculacion #Entrenamiento"
+  },
+  "miniatura": {
+    "pose": "ROW",
+    "grip": 0,
+    "zoom": 1.08,
+    "dy": 140
+  },
+  "initialPose": "HINGE",
+  "rig": {
+    "x": 470,
+    "y": 1500,
+    "scale": 0.8
+  },
+  "props": [
+    {
+      "type": "barbell",
+      "r": 92
+    }
+  ],
+  "poses": {
+    "HINGE": {
+      "hip": [
+        -150,
+        -300
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 62,
+      "hd": 48,
+      "g": 0,
+      "ua": 12,
+      "fa": 10,
+      "g2": 1,
+      "ed2": 1,
+      "hx2": 30,
+      "hy2": -95
+    },
+    "ROW": {
+      "hip": [
+        -150,
+        -300
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 62,
+      "hd": 48,
+      "g": 0,
+      "ua": 12,
+      "fa": 10,
+      "g2": 1,
+      "ed2": -1,
+      "hx2": 150,
+      "hy2": -250
+    },
+    "SWING_BAD": {
+      "hip": [
+        -150,
+        -300
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 40,
+      "hd": 30,
+      "g": 0,
+      "ua": 12,
+      "fa": 10,
+      "g2": 1,
+      "ed2": 1,
+      "hx2": 60,
+      "hy2": -180
+    },
+    "BACK_BAD": {
+      "hip": [
+        -150,
+        -300
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 70,
+      "hd": 100,
+      "cv": 30,
+      "g": 0,
+      "ua": 12,
+      "fa": 10,
+      "g2": 1,
+      "ed2": 1,
+      "hx2": 30,
+      "hy2": -90
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "GIMNASIO Â· ESPALDA",
+      "head": [
+        "LEVER",
+        "ONE ARM ROW"
+      ],
+      "vo": "Lever One Arm Bent Over Row: remo a un brazo con barra. Espalda alta y control unilateral.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0
+        },
+        {
+          "to": "ROW",
+          "at": 0.8,
+          "dur": 0.6
+        },
+        {
+          "to": "HINGE",
+          "at": 1.6,
+          "dur": 0.6
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "GIMNASIO Â· ESPALDA",
+      "head": [
+        "BISAGRA",
+        "A UN BRAZO"
+      ],
+      "sub": "Espalda recta",
+      "vo": "HacÃ© bisagra de cadera con la espalda recta y una mano en la barra.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "1",
+      "badge": "GIMNASIO Â· ESPALDA",
+      "head": [
+        "TIRÃ",
+        "AL PECHO"
+      ],
+      "sub": "Codo atrÃ¡s",
+      "vo": "Paso uno. TirÃ¡ la barra hacia el pecho, llevando el codo atrÃ¡s y juntando el omÃ³plato.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0
+        },
+        {
+          "to": "ROW",
+          "at": 0.7,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.8,
+      "numeral": "2",
+      "badge": "GIMNASIO Â· ESPALDA",
+      "head": [
+        "BAJÃ",
+        "CONTROLADO"
+      ],
+      "sub": "EstirÃ¡ el brazo",
+      "vo": "Paso dos. BajÃ¡ la barra controlado hasta estirar el brazo, manteniendo la espalda recta.",
+      "moves": [
+        {
+          "cut": "ROW",
+          "at": 0
+        },
+        {
+          "to": "HINGE",
+          "at": 0.6,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 6,
+      "numeral": "3",
+      "badge": "GIMNASIO Â· ESPALDA",
+      "head": [
+        "CAMBIÃ",
+        "DE BRAZO"
+      ],
+      "sub": "Mismo control",
+      "vo": "Paso tres. TerminÃ¡ las repeticiones y cambiÃ¡ de brazo, con el mismo control y la espalda recta.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0
+        },
+        {
+          "to": "SWING_BAD",
+          "at": 0.7,
+          "dur": 0.8
+        },
+        {
+          "to": "HINGE",
+          "at": 2.6,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            760
+          ],
+          "text": "ASÍ NO: TIRÓN",
+          "anchor": "middle",
+          "at": 1.4,
+          "out": 2.8
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8,
+      "badge": "CLAVES",
+      "head": [
+        "TÃ‰CNICA"
+      ],
+      "keys": [
+        "Espalda recta",
+        "Codo atrÃ¡s",
+        "Tronco quieto",
+        "CambiÃ¡ de brazo"
+      ],
+      "vo": "Claves: espalda recta, codo atrÃ¡s, tronco quieto y cambiÃ¡ de brazo.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "8 POR BRAZO"
+      ],
+      "sub": "4 series",
+      "vo": "Ocho repeticiones por brazo, cuatro series. Si el tronco se levanta, bajÃ¡ el peso.",
+      "chips": [
+        {
+          "label": "8 reps",
+          "at": 0.6
+        },
+        {
+          "label": "cada brazo",
+          "at": 1.2
+        },
+        {
+          "label": "4 series",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "ROW",
+              0.7
+            ],
+            [
+              "HINGE",
+              0.7
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ]
+}

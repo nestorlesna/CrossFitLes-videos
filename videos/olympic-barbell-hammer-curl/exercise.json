@@ -1,0 +1,422 @@
+{
+  "slug": "olympic-barbell-hammer-curl",
+  "name": "Olympic Barbell Hammer Curl",
+  "category": "GIMNASIO Â· BRAZOS",
+  "tags": [
+    "BÃ­ceps",
+    "Antebrazos",
+    "Agarre"
+  ],
+  "descripcion": "Curl con barra en agarre neutro: subÃ­ con los codos quietos al costado, apretÃ¡ arriba y bajÃ¡ lento. Trabaja bÃ­ceps y antebrazos sin balanceo.",
+  "revisado": false,
+  "notas": "Lote D39 Â· formato corto Â· base barbell-curl",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1507.5,
+    "scale": 0.72
+  },
+  "shadow": false,
+  "initialPose": "DOWN",
+  "props": [
+    {
+      "type": "barbell",
+      "r": 84
+    }
+  ],
+  "poses": {
+    "DOWN": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 2,
+      "fa": 0,
+      "ua2": 2,
+      "fa2": 0
+    },
+    "MID": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 2,
+      "fa": 70,
+      "ua2": 2,
+      "fa2": 68
+    },
+    "CURL": {
+      "s": 0,
+      "t": 0,
+      "b": 1,
+      "hd": 1,
+      "g": 0,
+      "ua": 2,
+      "fa": 172,
+      "ua2": 2,
+      "fa2": 170
+    },
+    "SWING_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": -20,
+      "hd": -14,
+      "g": 0,
+      "ua": 2,
+      "fa": 58,
+      "ua2": 2,
+      "fa2": 56
+    },
+    "ELBOW_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 44,
+      "fa": 118,
+      "ua2": 46,
+      "fa2": 116
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.2,
+      "badge": "GIMNASIO Â· BRAZOS",
+      "head": [
+        "HAMMER",
+        "CURL"
+      ],
+      "sub": "Los dos brazos juntos",
+      "vo": "Olympic Barbell Hammer Curl: curl neutro con barra. BÃ­ceps y antebrazos, sin balanceo.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MID",
+              1
+            ],
+            [
+              "CURL",
+              1.3
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 5,
+      "badge": "GIMNASIO Â· BRAZOS",
+      "head": [
+        "BARRA",
+        "ABAJO"
+      ],
+      "sub": "Agarre neutro",
+      "vo": "De pie con la barra en agarre neutro, codos pegados al costado y muÃ±ecas firmes.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            474,
+            1091
+          ],
+          "r": 44,
+          "at": 0.8
+        },
+        {
+          "type": "ring",
+          "pos": [
+            478,
+            1206
+          ],
+          "r": 40,
+          "at": 2
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "CODO QUIETO",
+          "anchor": "start",
+          "at": 1
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "GIMNASIO Â· BRAZOS",
+      "head": [
+        "SUBÃ",
+        "LA BARRA"
+      ],
+      "sub": "Codos quietos",
+      "vo": "Paso uno. SubÃ­ la barra con los codos quietos, manteniendo el agarre neutro.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.5,
+          "dur": 0.6
+        },
+        {
+          "to": "CURL",
+          "at": 1.1,
+          "dur": 0.7
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            478,
+            1206
+          ],
+          "to": [
+            584,
+            1127
+          ],
+          "at": 0.8,
+          "dur": 1,
+          "bend": [
+            40,
+            -20
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "SUBÍ PAREJO",
+          "anchor": "start",
+          "at": 1
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "GIMNASIO Â· BRAZOS",
+      "head": [
+        "APRETÃ",
+        "ARRIBA"
+      ],
+      "sub": "Bajada lenta",
+      "vo": "Paso dos. ApretÃ¡ arriba un segundo y bajÃ¡ lento hasta estirar los brazos.",
+      "moves": [
+        {
+          "cut": "CURL",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.5,
+          "dur": 0.7
+        },
+        {
+          "to": "DOWN",
+          "at": 1.3,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            584,
+            1127
+          ],
+          "to": [
+            478,
+            1206
+          ],
+          "at": 0.8,
+          "dur": 1,
+          "bend": [
+            -40,
+            20
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "BAJÁ LENTO",
+          "anchor": "start",
+          "at": 1
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "GIMNASIO Â· BRAZOS",
+      "head": [
+        "ASÃ NO",
+        "BALANCEO"
+      ],
+      "sub": "El impulso trabaja",
+      "vo": "AsÃ­ no. Si te tirÃ¡s atrÃ¡s para subir, el impulso hace el trabajo y el bÃ­ceps pierde tensiÃ³n.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "SWING_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            780
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            401,
+            980
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8,
+      "badge": "CLAVES",
+      "head": [
+        "TÃ‰CNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Codos quietos",
+        "Agarre neutro",
+        "Sin balanceo",
+        "Bajada lenta"
+      ],
+      "vo": "Claves: codos quietos, agarre neutro, sin balanceo y bajada lenta.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MID",
+              1
+            ],
+            [
+              "CURL",
+              1.3
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 8-12"
+      ],
+      "sub": "Un minuto",
+      "vo": "Tres series de ocho a doce repeticiones, con un minuto de pausa.",
+      "chips": [
+        {
+          "label": "1 · SUBÍ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MID",
+              1
+            ],
+            [
+              "CURL",
+              1.3
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "CURL",
+    "grip": 0,
+    "zoom": 1.08,
+    "dy": 100
+  },
+  "youtube": {
+    "titulo": "Olympic Barbell Hammer Curl â€” curl neutro con barra | Gimnasio",
+    "tags": [
+      "olympic barbell hammer curl",
+      "gimnasio",
+      "hammercurl",
+      "biceps",
+      "antebrazos",
+      "musculacion",
+      "entrenamiento",
+      "gimnasio",
+      "musculaciÃ³n",
+      "entrenamiento",
+      "tÃ©cnica",
+      "barra"
+    ],
+    "descripcion": "ðŸŽ¬ OLYMPIC BARBELL HAMMER CURL â€” curl neutro con barra\n\nÂ¿QuerÃ©s sumar antebrazo al trabajo de bÃ­ceps? El hammer curl con barra olÃ­mpica pide agarre neutro y cero balanceo. Este ejercicio es para vos. ðŸ’ª\n\nðŸ“ PASO A PASO\n1ï¸âƒ£ De pie con la barra en agarre neutro y los codos pegados.\n2ï¸âƒ£ SubÃ­ la barra doblando los codos, sin mover los hombros.\n3ï¸âƒ£ MantenÃ© las muÃ±ecas firmes y el agarre neutro.\n4ï¸âƒ£ ApretÃ¡ arriba un segundo y bajÃ¡ lento.\n5ï¸âƒ£ RepetÃ­ sin balancear el tronco.\n\nâœ… CLAVES DE TÃ‰CNICA\nâœ”ï¸ Codos quietos\nâœ”ï¸ Agarre neutro\nâœ”ï¸ Sin balanceo\nâœ”ï¸ Bajada lenta\n\nðŸ’ª QUÃ‰ TRABAJA\nBÃ­ceps braquial Â· Braquiorradial Â· Antebrazos\n\nâ±ï¸ CUÃNTO\n3 series de 8 a 12 repeticiones. Un minuto de pausa.\n\nâ¤ï¸ Si te sirviÃ³, dejÃ¡ tu like, guardalo y compartilo con tu compaÃ±ero de entrenamiento.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #HammerCurl #Biceps #Antebrazos #Musculacion #Entrenamiento"
+  }
+}

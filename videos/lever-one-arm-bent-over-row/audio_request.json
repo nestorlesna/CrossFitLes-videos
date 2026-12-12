@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Lever One Arm Bent Over Row",
+      "text": "Remo a un brazo con barra. Espalda alta y control unilateral."
+    },
+    {
+      "id": "02",
+      "text": "HacÃ© bisagra de cadera con la espalda recta y una mano en la barra."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. TirÃ¡ la barra hacia el pecho, llevando el codo atrÃ¡s y juntando el omÃ³plato."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. BajÃ¡ la barra controlado hasta estirar el brazo, manteniendo la espalda recta."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. TerminÃ¡ las repeticiones y cambiÃ¡ de brazo, con el mismo control y la espalda recta."
+    },
+    {
+      "id": "06",
+      "text": "Claves: espalda recta, codo atrÃ¡s, tronco quieto y cambiÃ¡ de brazo."
+    },
+    {
+      "id": "07",
+      "text": "Ocho repeticiones por brazo, cuatro series. Si el tronco se levanta, bajÃ¡ el peso."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

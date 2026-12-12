@@ -1,0 +1,356 @@
+{
+  "slug": "finger-curls",
+  "name": "Finger Curls",
+  "category": "GIMNASIO · ANTEBRAZOS",
+  "tags": [
+    "Antebrazos",
+    "Agarre",
+    "Dedos"
+  ],
+  "descripcion": "Curl de dedos sentado con barra: apoyá los antebrazos en los muslos, dejá rodar la barra a las puntas de los dedos y cerrala con fuerza; soltá lento.",
+  "revisado": false,
+  "notas": "Lote D38 · formato corto · base barbell-wrist-curl",
+  "music": true,
+  "musicVolume": 0.18,
+  "fingers": true,
+  "rig": {
+    "x": 480,
+    "y": 1504.8,
+    "scale": 0.8
+  },
+  "initialPose": "DOWN",
+  "props": [
+    {
+      "type": "bench",
+      "x0": -260,
+      "x1": 180,
+      "h": 284
+    },
+    {
+      "type": "barbell",
+      "r": 34,
+      "at": "fingers"
+    }
+  ],
+  "poses": {
+    "DOWN": {
+      "hip": [
+        -40,
+        -250
+      ],
+      "ankle": [
+        215,
+        0
+      ],
+      "ankle2": [
+        205,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 40,
+      "hd": 28,
+      "g": 1,
+      "hx": 160,
+      "hy": -250,
+      "ed": 1,
+      "wr": 0,
+      "wr2": 0
+    },
+    "UP": {
+      "hip": [
+        -40,
+        -250
+      ],
+      "ankle": [
+        215,
+        0
+      ],
+      "ankle2": [
+        205,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 40,
+      "hd": 28,
+      "g": 1,
+      "hx": 160,
+      "hy": -250,
+      "ed": 1,
+      "wr": 22,
+      "wr2": 22
+    },
+    "HALF_BAD": {
+      "hip": [
+        -40,
+        -250
+      ],
+      "ankle": [
+        215,
+        0
+      ],
+      "ankle2": [
+        205,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 40,
+      "hd": 28,
+      "g": 1,
+      "hx": 160,
+      "hy": -250,
+      "ed": 1,
+      "wr": 10,
+      "wr2": 10
+    },
+    "FOREARM_BAD": {
+      "hip": [
+        -40,
+        -250
+      ],
+      "ankle": [
+        215,
+        0
+      ],
+      "ankle2": [
+        205,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 28,
+      "hd": 18,
+      "g": 1,
+      "hx": 160,
+      "hy": -315,
+      "ed": 1,
+      "wr": 4,
+      "wr2": 4
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "GIMNASIO · ANTEBRAZOS",
+      "head": [
+        "FINGER",
+        "CURLS"
+      ],
+      "vo": "Finger Curls: curl de dedos con barra. Antebrazos y agarre fuerte.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              0.8
+            ],
+            [
+              "DOWN",
+              0.8
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 5.2,
+      "badge": "GIMNASIO · ANTEBRAZOS",
+      "head": [
+        "ANTEBRAZOS",
+        "APOYADOS"
+      ],
+      "sub": "Muñecas afuera",
+      "vo": "Sentate con los antebrazos apoyados en los muslos y la barra en agarre supino, muñecas afuera.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "1",
+      "badge": "GIMNASIO · ANTEBRAZOS",
+      "head": [
+        "DEDOS",
+        "AFLOJÁ"
+      ],
+      "sub": "La barra rueda",
+      "vo": "Paso uno. Dejá que la barra ruede hacia las puntas de los dedos, sin mover las muñecas.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "UP",
+          "at": 0.6,
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "GIMNASIO · ANTEBRAZOS",
+      "head": [
+        "CERRÁ",
+        "LOS DEDOS"
+      ],
+      "sub": "Apretá fuerte",
+      "vo": "Paso dos. Cerrá los dedos y enrollá la barra hacia la palma, apretando fuerte.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "to": "HALF_BAD",
+          "at": 0.6,
+          "dur": 0.5
+        },
+        {
+          "to": "UP",
+          "at": 1.4,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "3",
+      "badge": "GIMNASIO · ANTEBRAZOS",
+      "head": [
+        "BAJÁ",
+        "LENTO"
+      ],
+      "sub": "Sin soltar",
+      "vo": "Paso tres. Abrí los dedos despacio y dejá que la barra ruede de nuevo, con control.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "to": "DOWN",
+          "at": 0.6,
+          "dur": 1
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.72,
+      "keys": [
+        "Antebrazos apoyados",
+        "Muñecas quietas",
+        "Dedos fuertes",
+        "Bajada lenta"
+      ],
+      "vo": "Claves: antebrazos apoyados, muñecas quietas, dedos fuertes y bajada lenta.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0.1
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              0.8
+            ],
+            [
+              "DOWN",
+              0.8
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 15"
+      ],
+      "sub": "Peso liviano",
+      "vo": "Tres series de quince repeticiones con peso liviano. Un minuto de pausa.",
+      "chips": [
+        {
+          "label": "1 · SUBÍ",
+          "at": 0.5
+        },
+        {
+          "label": "2 · PAUSA",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ",
+          "at": 1.7
+        }
+      ],
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              0.8
+            ],
+            [
+              "DOWN",
+              0.8
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "UP",
+    "grip": 1,
+    "zoom": 1.1,
+    "dy": 60
+  },
+  "youtube": {
+    "titulo": "Finger Curls — curl de dedos con barra | Gimnasio",
+    "tags": [
+      "finger curls",
+      "gimnasio",
+      "fingercurls",
+      "antebrazos",
+      "agarre",
+      "musculacion",
+      "entrenamiento",
+      "gimnasio",
+      "musculación",
+      "entrenamiento",
+      "técnica",
+      "barra"
+    ],
+    "descripcion": "🎬 FINGER CURLS — curl de dedos con barra\n\n¿Se te escapa la barra en el peso muerto? Los finger curls entrenan el agarre de una forma simple y directa. Este ejercicio es para vos. 💪\n\n📝 PASO A PASO\n1️⃣ Sentate con los pies firmes y los antebrazos apoyados.\n2️⃣ Sostené la barra con agarre supino y muñecas afuera.\n3️⃣ Dejá que la barra ruede hacia las puntas de los dedos.\n4️⃣ Cerrá los dedos y enrollá la barra hacia la palma.\n5️⃣ Abrí los dedos despacio y repetí.\n\n✅ CLAVES DE TÉCNICA\n✔️ Antebrazos apoyados\n✔️ Muñecas quietas\n✔️ Dedos fuertes\n✔️ Bajada lenta\n\n💪 QUÉ TRABAJA\nFlexores de los dedos · Antebrazos · Agarre\n\n⏱️ CUÁNTO\n3 series de 15 repeticiones con peso liviano. Un minuto de pausa.\n\n❤️ Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de entrenamiento.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #FingerCurls #Antebrazos #Agarre #Musculacion #Entrenamiento"
+  }
+}

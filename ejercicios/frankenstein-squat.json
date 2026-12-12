@@ -1,0 +1,432 @@
+{
+  "slug": "frankenstein-squat",
+  "name": "Frankenstein Squat",
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "barbell",
+      "r": 72
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 90,
+      "fa": 2,
+      "ua2": 92,
+      "fa2": 0
+    },
+    "BRACE": {
+      "s": 0,
+      "t": 0,
+      "b": 2,
+      "hd": -4,
+      "g": 0,
+      "ua": 90,
+      "fa": 2,
+      "ua2": 92,
+      "fa2": 0
+    },
+    "HALF": {
+      "s": 20,
+      "t": -52,
+      "b": 12,
+      "hd": 4,
+      "g": 0,
+      "ua": 90,
+      "fa": 2,
+      "ua2": 92,
+      "fa2": 0
+    },
+    "BOTTOM": {
+      "s": 40,
+      "t": -112,
+      "b": 20,
+      "hd": 8,
+      "g": 0,
+      "ua": 90,
+      "fa": 2,
+      "ua2": 92,
+      "fa2": 0
+    },
+    "ELBOWS_DOWN": {
+      "s": 34,
+      "t": -100,
+      "b": 42,
+      "hd": 30,
+      "g": 0,
+      "ua": 62,
+      "fa": 58,
+      "ua2": 64,
+      "fa2": 54
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "FRANKENSTEIN",
+        "SQUAT"
+      ],
+      "vo": "Frankenstein Squat: sentadilla con la barra adelante y los brazos rectos. Torso vertical y core firme.",
+      "moves": [
+        {
+          "to": "HALF",
+          "at": 1,
+          "dur": 0.8
+        },
+        {
+          "to": "BOTTOM",
+          "at": 1.8,
+          "dur": 0.7
+        },
+        {
+          "to": "HALF",
+          "at": 2.9,
+          "dur": 0.6
+        },
+        {
+          "to": "STAND",
+          "at": 3.5,
+          "dur": 0.6
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "BARRA",
+        "ADELANTE"
+      ],
+      "sub": "Brazos rectos",
+      "vo": "Sostené la barra adelante con los brazos rectos, los pies al ancho de los hombros y el abdomen firme.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            700,
+            800
+          ],
+          "text": "BRAZOS RECTOS",
+          "anchor": "start",
+          "at": 1.4
+        },
+        {
+          "type": "label",
+          "pos": [
+            700,
+            920
+          ],
+          "text": "PECHO ALTO",
+          "anchor": "start",
+          "at": 2.6
+        }
+      ]
+    },
+    {
+      "min": 5.2,
+      "numeral": "1",
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "INSPIRÁ",
+        "Y BRACEÁ"
+      ],
+      "sub": "Abdomen firme",
+      "vo": "Paso uno. Inspirá, braceá el abdomen y mantené el pecho alto antes de bajar.",
+      "moves": [
+        {
+          "to": "BRACE",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": {
+            "j": "BRACE.H",
+            "dx": 20,
+            "dy": -120
+          },
+          "r": 64,
+          "at": 1.2
+        },
+        {
+          "type": "label",
+          "pos": {
+            "j": "BRACE.H",
+            "dx": 110,
+            "dy": -110
+          },
+          "text": "ABDOMEN FIRME",
+          "anchor": "start",
+          "at": 1.6
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "BAJÁ",
+        "CONTROLADO"
+      ],
+      "sub": "Cadera atrás",
+      "vo": "Paso dos. Bajá con la cadera atrás y las rodillas afuera, sin perder el pecho.",
+      "moves": [
+        {
+          "to": "HALF",
+          "at": 0.5,
+          "dur": 1.2
+        },
+        {
+          "to": "BOTTOM",
+          "at": 1.7,
+          "dur": 1
+        }
+      ],
+      "overlays": [
+        {
+          "type": "line",
+          "from": {
+            "j": "BOTTOM.H",
+            "dx": 0,
+            "dy": 0
+          },
+          "to": {
+            "j": "BOTTOM.N",
+            "dx": 0,
+            "dy": -60
+          },
+          "color": "ink",
+          "width": 6,
+          "at": 2.6
+        },
+        {
+          "type": "label",
+          "pos": [
+            370,
+            1230
+          ],
+          "text": "TORSO VERTICAL",
+          "anchor": "end",
+          "at": 2.9
+        }
+      ]
+    },
+    {
+      "min": 6,
+      "numeral": "3",
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "ASÍ NO",
+        "CODO DOBLADO"
+      ],
+      "sub": "La barra se va",
+      "vo": "Así no. Si doblás los codos o dejás caer el pecho, la barra se va adelante y perdés fuerza.",
+      "moves": [
+        {
+          "to": "BOTTOM",
+          "at": 0.2,
+          "dur": 0.5
+        },
+        {
+          "to": "ELBOWS_DOWN",
+          "at": 1.6,
+          "dur": 0.8
+        },
+        {
+          "to": "BOTTOM",
+          "at": 3.6,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            780,
+            1150
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 2,
+          "out": 3.5
+        },
+        {
+          "type": "label",
+          "pos": [
+            780,
+            1150
+          ],
+          "text": "ASÍ SÍ",
+          "anchor": "middle",
+          "at": 4
+        }
+      ]
+    },
+    {
+      "min": 5.2,
+      "numeral": "4",
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "SUBÍ",
+        "EMPUJANDO"
+      ],
+      "sub": "Talones al piso",
+      "vo": "Paso tres. Subí empujando el piso con los talones y extendé la cadera con control.",
+      "moves": [
+        {
+          "to": "HALF",
+          "at": 0.5,
+          "dur": 0.9
+        },
+        {
+          "to": "STAND",
+          "at": 1.4,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            760,
+            1300
+          ],
+          "to": [
+            760,
+            960
+          ],
+          "at": 0.5,
+          "dur": 1.2
+        },
+        {
+          "type": "label",
+          "pos": [
+            800,
+            900
+          ],
+          "text": "CODOS GUÍAN",
+          "anchor": "middle",
+          "at": 1.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7.5,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "keys": [
+        "Brazos rectos",
+        "Pecho alto",
+        "Rodillas afuera",
+        "Torso vertical"
+      ],
+      "vo": "Claves: brazos rectos, pecho alto, rodillas afuera y torso vertical.",
+      "moves": [
+        {
+          "to": "BOTTOM",
+          "at": 0.3,
+          "dur": 1
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "6 REPS"
+      ],
+      "sub": "3 series",
+      "vo": "Seis repeticiones, tres series. Si la barra se va adelante, bajá el peso.",
+      "chips": [
+        {
+          "label": "1 · BRACEÁ",
+          "at": 0.5
+        },
+        {
+          "label": "2 · BAJÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · SUBÍ",
+          "at": 2.4
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "BRACE",
+              0.6
+            ],
+            [
+              "BOTTOM",
+              1.3
+            ],
+            [
+              "STAND",
+              1.1
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "music": true,
+  "musicVolume": 0.18,
+  "revisado": false,
+  "notas": "Lote D38 · formato corto · base barbell-front-squat",
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Piernas",
+    "Core",
+    "Espalda"
+  ],
+  "descripcion": "Sentadilla con la barra adelante y los brazos rectos: mantené el pecho alto, bajá con la cadera atrás y subí empujando el piso sin dejar que la barra se vaya.",
+  "miniatura": {
+    "pose": "BOTTOM",
+    "grip": 1,
+    "zoom": 1.05,
+    "dy": 120
+  },
+  "youtube": {
+    "titulo": "Frankenstein Squat — sentadilla con brazos rectos | Gimnasio",
+    "tags": [
+      "frankenstein squat",
+      "gimnasio",
+      "frankensteinsquat",
+      "piernas",
+      "core",
+      "musculacion",
+      "entrenamiento",
+      "gimnasio",
+      "musculación",
+      "entrenamiento",
+      "técnica",
+      "barra"
+    ],
+    "descripcion": "🎬 FRANKENSTEIN SQUAT — sentadilla con brazos rectos\n\n¿Querés una sentadilla que te obligue a mantener el torso vertical? El Frankenstein squat con la barra adelante no perdona. Este ejercicio es para vos. 💪\n\n📝 PASO A PASO\n1️⃣ Sostené la barra adelante con los brazos rectos.\n2️⃣ Pies al ancho de los hombros y abdomen firme.\n3️⃣ Bajá con la cadera atrás y las rodillas afuera.\n4️⃣ Mantené el pecho alto y la barra pegada.\n5️⃣ Subí empujando el piso con los talones.\n\n✅ CLAVES DE TÉCNICA\n✔️ Brazos rectos\n✔️ Pecho alto\n✔️ Rodillas afuera\n✔️ Torso vertical\n\n💪 QUÉ TRABAJA\nCuádriceps · Glúteos · Core · Espalda alta\n\n⏱️ CUÁNTO\n6 repeticiones, 3 series. Si la barra se va adelante, bajá el peso.\n\n❤️ Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de entrenamiento.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #FrankensteinSquat #Piernas #Core #Musculacion #Entrenamiento"
+  }
+}
