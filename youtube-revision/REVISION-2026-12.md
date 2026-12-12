@@ -4,7 +4,7 @@ Inventario de Studio (10-dic-2026, 23 h): **1075 videos** (591 públicos, 483 pr
 
 Archivos: `inv.json` (inventario), `pend.json` (los 329 sin miniatura con slug y PNG), `thr.json` (resultado por ID: `s` guardado, `ia` si/fix, `k` no-para-niños ok/fix).
 
-**Procesados con miniatura guardada:** 100 de 329. Faltan 229.
+**Procesados con miniatura guardada:** 200 de 329. Faltan 129.
 
 ## Corregidos (IA marcada en «Sí» o «no es para niños»)
 
@@ -19,106 +19,6 @@ Archivos: `inv.json` (inventario), `pend.json` (los 329 sin miniatura con slug y
 
 ## Pendientes de miniatura
 
-- barbell-reverse-curl (largo) `6nfljemUFp4` limit
-- barbell-reverse-grip-bent-over-row (largo) `BpNMKeUQqR0` 
-- barbell-reverse-wrist-curl (largo) `W9BBCCnEmLg` 
-- barbell-rollerout (largo) `QABWNIFosOQ` 
-- barbell-side-bent-v-2 (largo) `AstT5zzm7vM` 
-- barbell-side-split-squat (largo) `bM55sslu63U` 
-- barbell-side-split-squat-v-2 (largo) `QVKcGtNPu3s` 
-- barbell-single-leg-deadlift (largo) `cWCBIKUHKC4` 
-- barbell-single-leg-split-squat (largo) `oVhClaBUG2Y` 
-- cable-bar-lateral-pulldown (largo) `0fjqISOiOdw` 
-- cable-cross-over-lateral-pulldown (largo) `6ZpLDzl13f8` 
-- cable-cross-over-revers-fly (largo) `LAfEw_VhRWg` 
-- cable-cross-over-variation (largo) `IONpnjd7-Gs` 
-- cable-decline-fly (largo) `h20p20Mjgik` 
-- cable-decline-one-arm-press (largo) `I7mS00JW3LI` 
-- cable-decline-seated-wide-grip-row (largo) `40QL6qACNIw` 
-- cable-floor-seated-wide-grip-row (largo) `m0GlKf9bF8w` 
-- cable-incline-fly (largo) `hhx0a4wmp60` 
-- cable-incline-fly-on-stability-ball (largo) `IqVdbyMKUA0` 
-- cable-lateral-pulldown-with-rope-attachment (largo) `OnF6rGUUszI` 
-- cable-lateral-pulldown-with-v-bar (largo) `FStzuSLe_yo` 
-- cable-low-fly (largo) `0sA5VdSb3eA` 
-- cable-lying-fly (largo) `9Io5tTbgS4s` 
-- cable-middle-fly (largo) `qzA2mMHPOAc` 
-- cable-one-arm-decline-chest-fly (largo) `eqUoY6k3Dv4` 
-- cable-one-arm-fly-on-exercise-ball (largo) `kRR7dnH9b4k` 
-- cable-one-arm-incline-fly-on-exercise-ball (largo) `bVML7_F46IU` 
-- cable-one-arm-preacher-curl (largo) `haX9FycsM0Y` 
-- cable-one-arm-press-on-exercise-ball (largo) `lHQxBX23YqI` 
-- cable-one-arm-pulldown (largo) `7wodQ6CLAKQ` 
-- cable-one-arm-reverse-preacher-curl (largo) `nJDFT-Vyv9k` 
-- cable-one-arm-tricep-pushdown (largo) `hqcJHAhBwXs` 
-- cable-overhead-curl (largo) `JRm0PAzcerI` 
-- cable-overhead-curl-on-exercise-ball (largo) `QN4_hHErFe8` 
-- cable-palm-rotational-row (largo) `nutp3u3bjnU` 
-- cable-preacher-curl (largo) `JS5efK6wUYM` 
-- cable-press-on-exercise-ball (largo) `Wj8cTSwMbxI` 
-- cable-pulldown-bicep-curl (largo) `ahcp7bmqJCE` 
-- cable-pulldown-pro-lat-bar (largo) `5yEHVlxmEB8` 
-- cable-pushdown-straight-arm-v-2 (largo) `kNif_jUx8kk` 
-- cable-pushdown-with-rope-attachment (largo) `3mw5Mv8CtWc` 
-- cable-rear-delt-row-stirrups (largo) `CIEQUp4AQ6E` 
-- cable-rear-delt-row-with-rope (largo) `zNamxP_4otI` 
-- cable-rear-drive (largo) `FoKICJf0LpI` 
-- cable-rear-pulldown (largo) `A7xU_QSu0ls` 
-- cable-reverse-crunch (largo) `JOhJp_9Z1YU` 
-- cable-reverse-curl (largo) `kJFpWKrNL9E` 
-- cable-reverse-grip-pushdown (largo) `XHdpCLAJrfM` 
-- cable-reverse-grip-straight-back-seated-high-row (largo) `O2aKtzjghu8` 
-- cable-reverse-grip-triceps-pushdown-sz-bar-with-arm-blaster (largo) `s9iJ8VZeaDM` 
-- cable-reverse-one-arm-curl (largo) `4pzD0IKcjBA` 
-- cable-reverse-preacher-curl (largo) `pvDeRl5cZOM` 
-- cable-reverse-wrist-curl (largo) `xOMHqIJQaD4` 
-- cable-rope-crossover-seated-row (largo) `BJbMZZInDuE` 
-- cable-rope-elevated-seated-row (largo) `C7v9T7dg-q0` 
-- cable-rope-extension-incline-bench-row (largo) `fTqW0x34gb8` 
-- cable-rope-hammer-preacher-curl (largo) `spEWJj6bAN4` 
-- cable-rope-incline-tricep-extension (largo) `S9BbjbcKcSA` 
-- cable-rope-lying-on-floor-tricep-extension (largo) `SNA6_IGang0` 
-- cable-rope-one-arm-hammer-preacher-curl (largo) `g6PgrOwAK4o` 
-- cable-rope-seated-row (largo) `kT0ltahrbzA` 
-- cable-russian-twists-on-stability-ball (largo) `cksDPS9l8CY` 
-- cable-seated-chest-press (largo) `CHR2DGtOPf0` 
-- cable-seated-crunch (largo) `Bb51BOiDivg` 
-- cable-seated-curl (largo) `B0KAl_P-bLI` 
-- cable-seated-high-row-v-bar (largo) `Tgtis-rNx6w` 
-- cable-seated-one-arm-alternate-row (largo) `Xu6v6oeDsTM` 
-- cable-seated-overhead-curl (largo) `qD43_xGEo-4` 
-- cable-seated-rear-lateral-raise (largo) `oe9aRL6W9UA` 
-- cable-seated-shoulder-internal-rotation (largo) `tRPSu01Pg38` 
-- cable-seated-twist (largo) `xfQVP9ul0aI` 
-- cable-seated-wide-grip-row (largo) `gDIWPIKjFP8` 
-- cable-shoulder-press (largo) `pHtqlrZgvSY` 
-- cable-shrug (largo) `GapGbIiPDAg` 
-- cable-side-bend (largo) `QfK8qY9asRg` 
-- cable-side-bend-crunch-bosu-ball (largo) `OIJixBu8_AE` 
-- cable-side-crunch (largo) `WC5XY53tW-U` 
-- cable-squat-row-with-rope-attachment (largo) `wr8yI3-0dkM` 
-- cable-squatting-curl (largo) `aC9LAph4XFY` 
-- cable-standing-back-wrist-curl (largo) `1WG8ZQh19Uw` 
-- cable-standing-calf-raise (largo) `YDijcscHBLs` 
-- cable-standing-cross-over-high-reverse-fly (largo) `z_l_f6BW50g` 
-- cable-standing-crunch (largo) `iUY9Wu9_JbI` 
-- cable-standing-crunch-with-rope-attachment (largo) `7yze2Yuqo2w` 
-- cable-standing-fly (largo) `JmI6PiiLNpc` 
-- cable-standing-hip-extension (largo) `jWpdBoOSpEI` 
-- cable-standing-inner-curl (largo) `8AAALaH_WdY` 
-- cable-standing-lift (largo) `nZe0zZNbnps` 
-- cable-standing-one-arm-triceps-extension (largo) `yhFmI2VSTQk` 
-- cable-standing-one-leg-calf-raise (largo) `9CPe_9fluQU` 
-- cable-standing-pulldown-with-rope (largo) `ud3vter5MvU` 
-- cable-standing-rear-delt-row-with-rope (largo) `ezrIqzXf53s` 
-- cable-standing-reverse-grip-one-arm-overhead-tricep-extension (largo) `RVG3RufRD-0` 
-- cable-standing-row-v-bar (largo) `5zeHZd9tsPc` 
-- cable-standing-shoulder-external-rotation (largo) `zLU_llMWndc` 
-- cable-standing-twist-row-v-bar (largo) `FOh2IMO7INQ` 
-- cable-standing-up-straight-crossovers (largo) `s31Bw2cORkE` 
-- cable-straight-arm-pulldown (largo) `91sXK1ZI2AY` 
-- cable-straight-arm-pulldown-with-rope (largo) `Xl-DpgndMAU` 
-- cable-straight-back-seated-row (largo) `fA-79TiUcvo` 
 - cable-supine-reverse-fly (largo) `4NUfGky3gQc` 
 - cable-thibaudeau-kayak-row (largo) `Do9ecmzr36o` 
 - cable-triceps-pushdown-v-bar (largo) `t-gPJOSXbfY` 
