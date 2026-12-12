@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "9e80b4d2-4b37-42d0-ab78-3fdded3dd233",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "6afc709bb8af650dd3f97e57d384e96baaf664c3bee8fa31b17727389912e382",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\9e80b4d2-4b37-42d0-ab78-3fdded3dd233\\blobs\\6a\\6afc709bb8af650dd3f97e57d384e96baaf664c3bee8fa31b17727389912e382"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\9e80b4d2-4b37-42d0-ab78-3fdded3dd233\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "bbe0cee62bd958bc83a190bf34c6b33707222099d10b1543337b1737dd7d9e10",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\9e80b4d2-4b37-42d0-ab78-3fdded3dd233\\blobs\\bb\\bbe0cee62bd958bc83a190bf34c6b33707222099d10b1543337b1737dd7d9e10"
+    },
+    "meta.json": {
+      "hash": "1307cbc95f9f113e5409c81e588dbfd9278920b9e010d01b664e36e5fe6bd4e4",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\9e80b4d2-4b37-42d0-ab78-3fdded3dd233\\blobs\\13\\1307cbc95f9f113e5409c81e588dbfd9278920b9e010d01b664e36e5fe6bd4e4"
+    },
+    "package.json": {
+      "hash": "ef22d086aeaae4e3d61744cfab6786b5f9e2b3b98ec4f0117fac3fcb42f5b6ad",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\9e80b4d2-4b37-42d0-ab78-3fdded3dd233\\blobs\\ef\\ef22d086aeaae4e3d61744cfab6786b5f9e2b3b98ec4f0117fac3fcb42f5b6ad"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "766b1d47-37a7-4fde-baf1-f90592c6a197",
+      "completedAt": 1797002230363,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\sled-45-degrees-one-leg-press\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

@@ -1,0 +1,295 @@
+{
+  "slug": "barbell-upright-row-v-2",
+  "name": "Barbell Upright Row v. 2",
+  "category": "CROSSFIT · HOMBROS",
+  "tags": [
+    "Hombros",
+    "Trapecio",
+    "Espalda"
+  ],
+  "descripcion": "Ponte de pie con los pies separados a la altura de los hombros y sujeta una barra con agarre prono, manos un poco más separadas que el ancho de los hombros. Deja que la barra cuelgue frente a los muslos, con los brazos completamente extendidos. Manteniendo la espalda recta, exhala y levanta la barra en línea recta hacia la barbilla, guiando el movimiento con los codos. Haz una pausa breve en la parte más alta, luego inhala y baja lentamente la barra de vuelta a la posición inicial. Repite el número de repeticiones deseado.",
+  "revisado": false,
+  "notas": "Lote D37 · formato corto · parecido a barbell-upright-row",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 490,
+    "y": 1502,
+    "scale": 0.88
+  },
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "barbell",
+      "torso": [
+        60,
+        30
+      ],
+      "r": 72,
+      "blend": true
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "hip": [
+        0,
+        -470
+      ],
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 1,
+      "g2": 1,
+      "hx": 20,
+      "hy": -430,
+      "hx2": 20,
+      "hy2": -430,
+      "ed": 1,
+      "bf": 0
+    },
+    "PULL": {
+      "hip": [
+        0,
+        -470
+      ],
+      "s": 0,
+      "t": 0,
+      "b": -2,
+      "hd": 2,
+      "g": 1,
+      "g2": 1,
+      "hx": 100,
+      "hy": -660,
+      "hx2": 120,
+      "hy2": -610,
+      "ed": -1,
+      "bf": 0
+    },
+    "SHRUG_BAD": {
+      "hip": [
+        0,
+        -470
+      ],
+      "s": 0,
+      "t": 0,
+      "b": 6,
+      "hd": 8,
+      "g": 1,
+      "g2": 1,
+      "hx": 100,
+      "hy": -660,
+      "hx2": 120,
+      "hy2": -610,
+      "ed": -1,
+      "bf": 0
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "CROSSFIT · HOMBROS",
+      "head": [
+        "UPRIGHT ROW",
+        "V. 2"
+      ],
+      "vo": "Barbell Upright Row v. 2: remo alto al mentón con los codos guiando. Hombros y trapecio.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "STAND",
+              0.7
+            ],
+            [
+              "PULL",
+              0.8
+            ],
+            [
+              "STAND",
+              0.7
+            ]
+          ],
+          "at": 0.2,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 5.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "DE PIE",
+        "BARRA FRENTE"
+      ],
+      "sub": "Agarre prono",
+      "vo": "De pie, barra frente a los muslos, agarre prono un poco más ancho que los hombros.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "TIRÁ",
+        "AL MENTÓN"
+      ],
+      "sub": "Codos guían",
+      "vo": "Paso uno. Tirá la barra hacia el mentón llevando los codos arriba y afuera.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "PULL",
+          "at": 0.8,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "CODOS",
+        "ARRIBA"
+      ],
+      "sub": "Sin encogerte",
+      "vo": "Paso dos. Subí en línea recta, sin encoger los hombros ni usar la cadera.",
+      "moves": [
+        {
+          "cut": "PULL",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "BAJÁ",
+        "CONTROLADO"
+      ],
+      "sub": "Barra cerca",
+      "vo": "Paso tres. Bajá controlado hasta estirar los brazos, manteniendo la barra cerca.",
+      "moves": [
+        {
+          "cut": "PULL",
+          "at": 0
+        },
+        {
+          "to": "STAND",
+          "at": 0.7,
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.72,
+      "keys": [
+        "Codos guían",
+        "Barra al mentón",
+        "Sin encogerte",
+        "Sin impulso de cadera"
+      ],
+      "vo": "Claves: codos guían, barra al mentón, sin encogerte y sin impulso de cadera.",
+      "moves": [
+        {
+          "cut": "PULL",
+          "at": 0.2
+        },
+        {
+          "seq": [
+            [
+              "PULL",
+              0.8
+            ],
+            [
+              "STAND",
+              0.8
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "10 REPS"
+      ],
+      "sub": "Barra liviana",
+      "vo": "Diez repeticiones con barra liviana. Subí y bajá controlado, sin balancear.",
+      "chips": [
+        {
+          "label": "1 · TIRÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · CODOS",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "PULL",
+              0.8
+            ],
+            [
+              "STAND",
+              0.8
+            ]
+          ],
+          "at": 0.3,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "PULL",
+    "grip": 1,
+    "zoom": 1.1,
+    "dy": 190
+  },
+  "youtube": {
+    "titulo": "Barbell Upright Row v. 2 💪 Remo al mentón alto | CrossFit",
+    "tags": [
+      "barbell upright row",
+      "upright row",
+      "remo al mentón",
+      "hombros",
+      "trapecio",
+      "deltoides",
+      "crossfit",
+      "fuerza",
+      "accesorio"
+    ],
+    "descripcion": "🔥 BARBELL UPRIGHT ROW V. 2 — Remo alto al mentón con barra\n\n¿Querés sumar trabajo de hombros y trapecio? Esta variante lleva la barra más alto y exige codos activos. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Barra frente a los muslos y agarre prono.\n2️⃣ Tirá la barra hacia el mentón con los codos arriba.\n3️⃣ Subí en línea recta, sin encoger los hombros.\n4️⃣ Bajá controlado manteniendo la barra cerca.\n\n✅ CLAVES DE TÉCNICA\n• Codos guían\n• Barra al mentón\n• Sin encogerte\n• Sin impulso de cadera\n\n🎯 QUÉ TRABAJA\nDeltoides · Trapecios · Bíceps\n\n⏱️ CUÁNTO\n10 repeticiones con barra liviana. Accesorio de hombros.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #UprightRow #Hombros #Trapecio #Fuerza"
+  },
+  "nombreEnVoz": "Barbell Upright Row version two"
+}

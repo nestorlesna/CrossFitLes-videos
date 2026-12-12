@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "33ebbd58-397a-48f8-adde-70663bb92ae2",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\33ebbd58-397a-48f8-adde-70663bb92ae2\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\33ebbd58-397a-48f8-adde-70663bb92ae2\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "0df8e7f00906fdaafb32eb62e6929cb267ea103343b771135b8de85e562f67e1",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\33ebbd58-397a-48f8-adde-70663bb92ae2\\blobs\\0d\\0df8e7f00906fdaafb32eb62e6929cb267ea103343b771135b8de85e562f67e1"
+    },
+    "meta.json": {
+      "hash": "30032fd823333bd56ede24819a6c376ad8052a353e12efc60e4325ae787199c9",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\33ebbd58-397a-48f8-adde-70663bb92ae2\\blobs\\30\\30032fd823333bd56ede24819a6c376ad8052a353e12efc60e4325ae787199c9"
+    },
+    "package.json": {
+      "hash": "c4148dd172522cd78e19c39b21132939e395c0edab9eb2e424668125c1588ba1",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\33ebbd58-397a-48f8-adde-70663bb92ae2\\blobs\\c4\\c4148dd172522cd78e19c39b21132939e395c0edab9eb2e424668125c1588ba1"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "b48ad5ce-a77c-4578-9127-991bbe79097c",
+      "completedAt": 1797010498080,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\cable-standing-lift\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

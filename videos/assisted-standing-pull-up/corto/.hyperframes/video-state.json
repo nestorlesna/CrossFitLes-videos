@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "3a1ed380-dce6-40b1-ae2c-5238012b4c37",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "0c87bd0d12702d140c61ad33b594c5791d5de1e0df87268a512abeea8efcc584",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\3a1ed380-dce6-40b1-ae2c-5238012b4c37\\blobs\\0c\\0c87bd0d12702d140c61ad33b594c5791d5de1e0df87268a512abeea8efcc584"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\3a1ed380-dce6-40b1-ae2c-5238012b4c37\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "5ce9e83ce3f9f7d24265a22d5faa2a8414bcfdac082cd9b97b2575e1af4082cf",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\3a1ed380-dce6-40b1-ae2c-5238012b4c37\\blobs\\5c\\5ce9e83ce3f9f7d24265a22d5faa2a8414bcfdac082cd9b97b2575e1af4082cf"
+    },
+    "meta.json": {
+      "hash": "8875feffae3d1fc3913b975753bb439ab3b15d9a7a891b6e9321eca66b492a6c",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\3a1ed380-dce6-40b1-ae2c-5238012b4c37\\blobs\\88\\8875feffae3d1fc3913b975753bb439ab3b15d9a7a891b6e9321eca66b492a6c"
+    },
+    "package.json": {
+      "hash": "eb0c8e70056f9cfa465ccc5cc668daf170efb9d69810d6935e40aac30ffca40e",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\3a1ed380-dce6-40b1-ae2c-5238012b4c37\\blobs\\eb\\eb0c8e70056f9cfa465ccc5cc668daf170efb9d69810d6935e40aac30ffca40e"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "c5ca5300-d1a3-48b4-9094-6833f39a8114",
+      "completedAt": 1796994948899,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\assisted-standing-pull-up\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

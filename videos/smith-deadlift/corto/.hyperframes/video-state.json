@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "66ae1899-52fe-43ef-80aa-247889fe14ee",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "54608cc0aa4c3e1332acc5bfca86b5d820057e7fab47b698db17f67ef563a3e9",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\66ae1899-52fe-43ef-80aa-247889fe14ee\\blobs\\54\\54608cc0aa4c3e1332acc5bfca86b5d820057e7fab47b698db17f67ef563a3e9"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\66ae1899-52fe-43ef-80aa-247889fe14ee\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "5c9abb70bafb9a2945a3696090545607516bfacd57ce79b39cfa88ee74eff3f6",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\66ae1899-52fe-43ef-80aa-247889fe14ee\\blobs\\5c\\5c9abb70bafb9a2945a3696090545607516bfacd57ce79b39cfa88ee74eff3f6"
+    },
+    "meta.json": {
+      "hash": "c4630e4a77788559a9c2f10dbee71b49cf30f166ff773bc714cff90c500aaf2a",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\66ae1899-52fe-43ef-80aa-247889fe14ee\\blobs\\c4\\c4630e4a77788559a9c2f10dbee71b49cf30f166ff773bc714cff90c500aaf2a"
+    },
+    "package.json": {
+      "hash": "23dcd9c1aba92dcdfba2bcad576680727240ba0cea1f9af339bcf4d52b0387d3",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\66ae1899-52fe-43ef-80aa-247889fe14ee\\blobs\\23\\23dcd9c1aba92dcdfba2bcad576680727240ba0cea1f9af339bcf4d52b0387d3"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "f35fe52e-b658-4bda-b343-5d3802451922",
+      "completedAt": 1797003024206,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\smith-deadlift\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

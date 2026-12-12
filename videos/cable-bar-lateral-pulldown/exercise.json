@@ -10,7 +10,7 @@
   ],
   "descripcion": "Jalón lateral con barra: sentado en el banco y con agarre prono ancho, tirás la barra al pecho juntando los omóplatos y volvés lento.",
   "revisado": false,
-  "notas": "",
+  "notas": "El dataset lista `latpulldown`, pero el GIF muestra columna de polea alta + banco plano: se usó `cable` + `bench`.",
   "music": true,
   "musicVolume": 0.18,
   "rig": {

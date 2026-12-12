@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "bcd069d0-9a29-4617-9f76-353103d31f93",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "b6664855e11bd166db94395166e9da8eaac82899d72d6d6495f78006b82dfb42",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bcd069d0-9a29-4617-9f76-353103d31f93\\blobs\\b6\\b6664855e11bd166db94395166e9da8eaac82899d72d6d6495f78006b82dfb42"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bcd069d0-9a29-4617-9f76-353103d31f93\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "7f15035b612d837ff03e7c50c05192b257c3325d8520524194ae805cb29a5459",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bcd069d0-9a29-4617-9f76-353103d31f93\\blobs\\7f\\7f15035b612d837ff03e7c50c05192b257c3325d8520524194ae805cb29a5459"
+    },
+    "meta.json": {
+      "hash": "82fac38d3e5099398617d2d1086eb43b6772bbd1f47b324b9a2277ca80bb182f",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bcd069d0-9a29-4617-9f76-353103d31f93\\blobs\\82\\82fac38d3e5099398617d2d1086eb43b6772bbd1f47b324b9a2277ca80bb182f"
+    },
+    "package.json": {
+      "hash": "0ffeaba136aaec56fc78fd007cba957af9bb3b3f28a947cbbb02e293e73dcfac",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bcd069d0-9a29-4617-9f76-353103d31f93\\blobs\\0f\\0ffeaba136aaec56fc78fd007cba957af9bb3b3f28a947cbbb02e293e73dcfac"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "addcc23e-196a-407d-aa38-098a69741498",
+      "completedAt": 1797017838069,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\barbell-standing-calf-raise\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

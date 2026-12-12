@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "c9815c64-779d-4b47-95c9-85b874cbb49e",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\c9815c64-779d-4b47-95c9-85b874cbb49e\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\c9815c64-779d-4b47-95c9-85b874cbb49e\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "ccd39786985209b0322cfaa474376b6cea817a973c85cec25cc78907868e1559",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\c9815c64-779d-4b47-95c9-85b874cbb49e\\blobs\\cc\\ccd39786985209b0322cfaa474376b6cea817a973c85cec25cc78907868e1559"
+    },
+    "meta.json": {
+      "hash": "5fe486ae12b7e12467b2cbf548adca8c66f974ae59404d0f40a307b5c06dad8b",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\c9815c64-779d-4b47-95c9-85b874cbb49e\\blobs\\5f\\5fe486ae12b7e12467b2cbf548adca8c66f974ae59404d0f40a307b5c06dad8b"
+    },
+    "package.json": {
+      "hash": "372c3d3167e79a8a8a3cd923b0e76797575dde36ccf404e5d580fdd061510e30",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\c9815c64-779d-4b47-95c9-85b874cbb49e\\blobs\\37\\372c3d3167e79a8a8a3cd923b0e76797575dde36ccf404e5d580fdd061510e30"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "fb81c1e4-6a0f-47cc-853f-56bf18f30c5e",
+      "completedAt": 1797006370960,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\cable-hip-adduction\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

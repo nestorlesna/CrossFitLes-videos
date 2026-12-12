@@ -1,0 +1,354 @@
+{
+  "slug": "barbell-wrist-curl",
+  "name": "Barbell Wrist Curl",
+  "category": "GIMNASIO · ANTEBRAZOS",
+  "tags": [
+    "Antebrazos",
+    "Muñecas",
+    "Agarre"
+  ],
+  "descripcion": "Siéntate en un banco con los pies planos en el suelo y los antebrazos apoyados sobre los muslos, sujetando una barra con agarre supino. Deja que la barra ruede hacia las puntas de los dedos, manteniendo las muñecas rectas. Enrolla lentamente la barra hacia los antebrazos flexionando las muñecas. Haz una pausa breve en la parte alta y luego baja lentamente la barra de vuelta a la posición inicial. Repite el número de repeticiones deseado.",
+  "revisado": false,
+  "notas": "Lote D37 · formato corto · base barbell-wrist-curl",
+  "music": true,
+  "musicVolume": 0.18,
+  "fingers": true,
+  "rig": {
+    "x": 480,
+    "y": 1504.8,
+    "scale": 0.8
+  },
+  "initialPose": "DOWN",
+  "props": [
+    {
+      "type": "bench",
+      "x0": -260,
+      "x1": 180,
+      "h": 284
+    },
+    {
+      "type": "barbell",
+      "r": 40,
+      "at": "fingers"
+    }
+  ],
+  "poses": {
+    "DOWN": {
+      "hip": [
+        -40,
+        -250
+      ],
+      "ankle": [
+        215,
+        0
+      ],
+      "ankle2": [
+        205,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 40,
+      "hd": 28,
+      "g": 1,
+      "hx": 160,
+      "hy": -250,
+      "ed": 1,
+      "wr": 0,
+      "wr2": 0
+    },
+    "UP": {
+      "hip": [
+        -40,
+        -250
+      ],
+      "ankle": [
+        215,
+        0
+      ],
+      "ankle2": [
+        205,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 40,
+      "hd": 28,
+      "g": 1,
+      "hx": 160,
+      "hy": -250,
+      "ed": 1,
+      "wr": 58,
+      "wr2": 58
+    },
+    "HALF_BAD": {
+      "hip": [
+        -40,
+        -250
+      ],
+      "ankle": [
+        215,
+        0
+      ],
+      "ankle2": [
+        205,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 40,
+      "hd": 28,
+      "g": 1,
+      "hx": 160,
+      "hy": -250,
+      "ed": 1,
+      "wr": 29,
+      "wr2": 29
+    },
+    "FOREARM_BAD": {
+      "hip": [
+        -40,
+        -250
+      ],
+      "ankle": [
+        215,
+        0
+      ],
+      "ankle2": [
+        205,
+        0
+      ],
+      "ft": 0,
+      "ft2": 0,
+      "b": 28,
+      "hd": 18,
+      "g": 1,
+      "hx": 160,
+      "hy": -315,
+      "ed": 1,
+      "wr": 18,
+      "wr2": 18
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "GIMNASIO · ANTEBRAZOS",
+      "head": [
+        "WRIST CURL",
+        "SENTADO"
+      ],
+      "vo": "Barbell Wrist Curl: curl de muñeca sentado con los antebrazos apoyados. Antebrazos fuertes.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              0.8
+            ],
+            [
+              "DOWN",
+              0.8
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 5.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "ANTEBRAZOS",
+        "APOYADOS"
+      ],
+      "sub": "Muñecas afuera",
+      "vo": "Sentate con los pies firmes y los antebrazos apoyados en los muslos, muñecas afuera.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "FLEXIONÁ",
+        "MUÑECAS"
+      ],
+      "sub": "Solo la muñeca",
+      "vo": "Paso uno. Dejá que la barra ruede a los dedos y enrollala flexionando las muñecas.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "UP",
+          "at": 0.6,
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "PAUSA",
+        "ARRIBA"
+      ],
+      "sub": "Brazos quietos",
+      "vo": "Paso dos. Hacé una pausa arriba, sin levantar los antebrazos de los muslos.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "to": "HALF_BAD",
+          "at": 0.6,
+          "dur": 0.5
+        },
+        {
+          "to": "UP",
+          "at": 1.4,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "BAJÁ",
+        "LENTO"
+      ],
+      "sub": "Recorrido completo",
+      "vo": "Paso tres. Bajá despacio hasta estirar las muñecas; no sueltes la barra.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "to": "DOWN",
+          "at": 0.6,
+          "dur": 1
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.72,
+      "keys": [
+        "Antebrazos apoyados",
+        "Muñecas afuera",
+        "Recorrido completo",
+        "Bajada lenta"
+      ],
+      "vo": "Claves: antebrazos apoyados, muñecas afuera, recorrido completo y bajada lenta.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0.1
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              0.8
+            ],
+            [
+              "DOWN",
+              0.8
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 15-20"
+      ],
+      "sub": "Peso liviano",
+      "vo": "Tres series de quince a veinte repeticiones con peso liviano. Un minuto de pausa.",
+      "chips": [
+        {
+          "label": "1 · SUBÍ",
+          "at": 0.5
+        },
+        {
+          "label": "2 · PAUSA",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ",
+          "at": 1.7
+        }
+      ],
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              0.8
+            ],
+            [
+              "DOWN",
+              0.8
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "UP",
+    "grip": 1,
+    "zoom": 1.08,
+    "dy": 60
+  },
+  "youtube": {
+    "titulo": "Barbell Wrist Curl 💪 Curl de muñeca sentado | Antebrazos",
+    "tags": [
+      "barbell wrist curl",
+      "wrist curl",
+      "curl de muñeca",
+      "antebrazos",
+      "muñecas",
+      "agarre",
+      "gimnasio",
+      "fuerza",
+      "accesorio",
+      "brazos"
+    ],
+    "descripcion": "🔥 BARBELL WRIST CURL — Curl de muñeca sentado con barra\n\n¿Querés antebrazos más fuertes y un agarre firme? El wrist curl aísla la muñeca sin mover el brazo. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Sentate con los antebrazos apoyados en los muslos.\n2️⃣ Dejá que la barra ruede hacia los dedos.\n3️⃣ Flexioná las muñecas y enrollá la barra.\n4️⃣ Pausá arriba sin levantar los antebrazos.\n5️⃣ Bajá despacio hasta estirar las muñecas.\n\n✅ CLAVES DE TÉCNICA\n• Antebrazos apoyados\n• Muñecas afuera\n• Recorrido completo\n• Bajada lenta\n\n🎯 QUÉ TRABAJA\nFlexores de muñeca · Antebrazos · Agarre\n\n⏱️ CUÁNTO\n3 series de 15 a 20 repeticiones. Peso liviano y un minuto de pausa.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #WristCurl #Antebrazos #Agarre #Fuerza"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "655ae5fd-95f9-40d6-b7cc-323e4d65fd45",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "c1bb32f428965549041997f909ed4612b99f0cc6af254d158d5998faafc4b6fd",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\655ae5fd-95f9-40d6-b7cc-323e4d65fd45\\blobs\\c1\\c1bb32f428965549041997f909ed4612b99f0cc6af254d158d5998faafc4b6fd"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\655ae5fd-95f9-40d6-b7cc-323e4d65fd45\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "3966f8ac13f6d522be553e7193a781c4c1d6f1a10dac8226a76b96f6d3f407ff",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\655ae5fd-95f9-40d6-b7cc-323e4d65fd45\\blobs\\39\\3966f8ac13f6d522be553e7193a781c4c1d6f1a10dac8226a76b96f6d3f407ff"
+    },
+    "meta.json": {
+      "hash": "1420ba53a8b6be3235baf561c041c43a1fefb7209261ba16f3de11529f32ea1c",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\655ae5fd-95f9-40d6-b7cc-323e4d65fd45\\blobs\\14\\1420ba53a8b6be3235baf561c041c43a1fefb7209261ba16f3de11529f32ea1c"
+    },
+    "package.json": {
+      "hash": "289084268cd91d660911f916bdb8679b2a45371c0c0bee4020b03074e9a5b97c",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\655ae5fd-95f9-40d6-b7cc-323e4d65fd45\\blobs\\28\\289084268cd91d660911f916bdb8679b2a45371c0c0bee4020b03074e9a5b97c"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "8afdac25-2e14-4604-9f53-929d08cfd0c3",
+      "completedAt": 1797014581427,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\barbell-biceps-curl-with-arm-blaster\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

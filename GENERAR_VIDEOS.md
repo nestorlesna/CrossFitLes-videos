@@ -392,6 +392,7 @@ Reglas aprendidas (las que más fallan en el check):
 | Ancho de pies | `"stance": true` + `stanceLabel` | `air-squat` |
 | Torsión acostado | `topview { angle, at, dur, back, label }` + clave `lr` | `supine-spinal-twist` |
 | Rotación sentado con balón | `topview mode twist` + balón `depth`/`pz` | `russian-twist` |
+| Giro de pie con barra | `topview mode stw` | `barbell-standing-twist` |
 | Hombros / brazos (de frente) | `topview mode front` (`plates: true` con discos) | `cuban-press`, `arm-circles` |
 | Inclinación lateral / rotación en pared | `topview mode lean` / `rot` | `wall-lat-stretch`, `wall-shoulder-stretch` |
 | Rotación externa con banda | `topview mode er` + clave `fl` | `band-external-rotation` |

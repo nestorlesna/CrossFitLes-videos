@@ -1,0 +1,305 @@
+{
+  "slug": "barbell-wide-squat",
+  "name": "Barbell Wide Squat",
+  "category": "CROSSFIT · FUERZA",
+  "tags": [
+    "Piernas",
+    "Glúteos",
+    "Cuádriceps"
+  ],
+  "descripcion": "Ponte de pie con los pies más separados que el ancho de los hombros, con las puntas de los pies ligeramente hacia afuera. Sujeta la barra sobre la parte superior de la espalda, apoyándola en los trapecios o los deltoides posteriores. Activa el core y mantén el pecho elevado mientras bajas el cuerpo hacia una sentadilla, empujando las caderas hacia atrás y flexionando las rodillas. Baja hasta que los muslos queden paralelos al suelo, o tan abajo como puedas hacerlo cómodamente. Haz una pausa por un momento en la parte inferior, luego empuja con los talones para regresar a la posición inicial. Repite el número de repeticiones deseado.",
+  "revisado": false,
+  "notas": "Lote D37 · formato corto · parecido a barbell-back-squat",
+  "music": true,
+  "musicVolume": 0.18,
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "barbell",
+      "torso": [
+        -34,
+        18
+      ],
+      "r": 80
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174
+    },
+    "BRACE": {
+      "s": 0,
+      "t": 0,
+      "b": 2,
+      "hd": -4,
+      "g": 0,
+      "ua": -14,
+      "fa": 178,
+      "ua2": -10,
+      "fa2": 174
+    },
+    "HALF": {
+      "s": 20,
+      "t": -50,
+      "b": 22,
+      "hd": 12,
+      "g": 0,
+      "ua": -36,
+      "fa": 178,
+      "ua2": -32,
+      "fa2": 174
+    },
+    "BOTTOM": {
+      "s": 36,
+      "t": -102,
+      "b": 38,
+      "hd": 22,
+      "g": 0,
+      "ua": -54,
+      "fa": 178,
+      "ua2": -50,
+      "fa2": 174
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "CROSSFIT · FUERZA",
+      "head": [
+        "BARBELL",
+        "WIDE SQUAT"
+      ],
+      "vo": "Barbell Wide Squat: sentadilla con stance ancho y barra en la espalda. Glúteos y cuádriceps.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "HALF",
+              0.5
+            ],
+            [
+              "BOTTOM",
+              0.5
+            ],
+            [
+              "HALF",
+              0.5
+            ],
+            [
+              "STAND",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 5.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "STANCE",
+        "ANCHO"
+      ],
+      "sub": "Puntas afuera",
+      "vo": "Pies más anchos que los hombros, puntas afuera y barra apoyada en el trapecio.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ],
+      "stance": true,
+      "stanceLabel": "PIES ANCHOS"
+    },
+    {
+      "min": 5.6,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "BAJÁ",
+        "CON CONTROL"
+      ],
+      "sub": "Cadera atrás",
+      "vo": "Paso uno. Activá el core y bajá con la cadera atrás, flexionando las rodillas.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 0.6,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "MUSLOS",
+        "PARALELOS"
+      ],
+      "sub": "Pecho arriba",
+      "vo": "Paso dos. Bajá hasta que los muslos queden paralelos, con el pecho arriba.",
+      "moves": [
+        {
+          "cut": "HALF",
+          "at": 0
+        },
+        {
+          "to": "BOTTOM",
+          "at": 0.6,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "EMPUJÁ",
+        "TALONES"
+      ],
+      "sub": "Subí completo",
+      "vo": "Paso tres. Empujá con los talones y subí extendiendo cadera y rodillas.",
+      "moves": [
+        {
+          "cut": "BOTTOM",
+          "at": 0
+        },
+        {
+          "to": "HALF",
+          "at": 0.6,
+          "dur": 0.7
+        },
+        {
+          "to": "STAND",
+          "at": 1.3,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.72,
+      "keys": [
+        "Stance ancho",
+        "Puntas afuera",
+        "Pecho arriba",
+        "Rodillas alineadas"
+      ],
+      "vo": "Claves: stance ancho, puntas afuera, pecho arriba y rodillas alineadas.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0.1
+        },
+        {
+          "seq": [
+            [
+              "HALF",
+              0.5
+            ],
+            [
+              "BOTTOM",
+              0.5
+            ],
+            [
+              "STAND",
+              0.6
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "10 REPS"
+      ],
+      "sub": "Barra moderada",
+      "vo": "Diez repeticiones con barra moderada. Bajá con control y subí fuerte.",
+      "chips": [
+        {
+          "label": "1 · BAJÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · PARALELA",
+          "at": 1.1
+        },
+        {
+          "label": "3 · SUBÍ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "HALF",
+              0.5
+            ],
+            [
+              "BOTTOM",
+              0.5
+            ],
+            [
+              "STAND",
+              0.6
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "pronuncia": {
+    "stance": "estans"
+  },
+  "miniatura": {
+    "pose": "BOTTOM",
+    "grip": 0,
+    "zoom": 1.2
+  },
+  "youtube": {
+    "titulo": "Barbell Wide Squat 🏋️ Sentadilla con stance ancho | CrossFit",
+    "tags": [
+      "barbell wide squat",
+      "wide squat",
+      "sentadilla ancha",
+      "sentadilla con barra",
+      "stance ancho",
+      "glúteos",
+      "cuádriceps",
+      "crossfit",
+      "fuerza",
+      "piernas"
+    ],
+    "descripcion": "🔥 BARBELL WIDE SQUAT — Sentadilla con stance ancho y barra\n\n¿Querés más glúteo y otra posición de sentadilla? El wide squat abre los pies y cambia el ángulo de trabajo. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Pies más anchos que los hombros y puntas afuera.\n2️⃣ Barra apoyada en el trapecio.\n3️⃣ Bajá con la cadera atrás y las rodillas flexionadas.\n4️⃣ Llegá a muslos paralelos con el pecho arriba.\n5️⃣ Empujá con los talones para subir.\n\n✅ CLAVES DE TÉCNICA\n• Stance ancho\n• Puntas afuera\n• Pecho arriba\n• Rodillas alineadas\n\n🎯 QUÉ TRABAJA\nGlúteos · Cuádriceps · Isquiotibiales · Gemelos\n\n⏱️ CUÁNTO\n10 repeticiones con barra moderada. Fuerza o WOD.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #WideSquat #Sentadilla #Gluteos #Fuerza"
+  }
+}

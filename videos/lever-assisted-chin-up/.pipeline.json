@@ -1,12 +1,17 @@
 {
-    "vozEn":  "kokoro:af_heart",
-    "voz":  true,
-    "composicion":  true,
-    "duracion":  105.198,
-    "check":  true,
-    "miniatura":  true,
-    "renderizado":  "2026-11-08",
-    "renderHash":  "56db076f79d3",
-    "archivo":  "lever-assisted-chin-up.mp4",
-    "renderVozEn":  "kokoro:af_heart"
+  "vozEn": "kokoro:af_heart",
+  "voz": true,
+  "composicion": true,
+  "duracion": 105.198,
+  "check": true,
+  "miniatura": true,
+  "renderizado": "2026-11-08",
+  "renderHash": "56db076f79d3",
+  "archivo": "lever-assisted-chin-up.mp4",
+  "renderVozEn": "kokoro:af_heart",
+  "corto": "lever-assisted-chin-up.corto.mp4",
+  "cortoHash": "56db076f79d3",
+  "cortoFecha": "2026-12-11",
+  "cortoReps": 3,
+  "cortoDuracion": 10.3
 }

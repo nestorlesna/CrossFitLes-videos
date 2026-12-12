@@ -1,0 +1,347 @@
+{
+  "slug": "barbell-stiff-leg-good-morning",
+  "name": "Barbell Stiff Leg Good Morning",
+  "category": "CROSSFIT · FUERZA",
+  "tags": [
+    "Isquios",
+    "Glúteos",
+    "Espalda"
+  ],
+  "descripcion": "Ponte de pie con los pies separados a la altura de los hombros y las rodillas ligeramente flexionadas. Sujeta la barra sobre la parte superior de la espalda, apoyándola en los trapecios. Manteniendo la espalda recta, inclínate hacia adelante desde las caderas, empujando los glúteos hacia atrás. Baja el torso hasta que quede paralelo al suelo, sintiendo un estiramiento en los isquiotibiales. Activa los glúteos y los isquiotibiales para volver a la posición inicial. Repite el número de repeticiones deseado.",
+  "revisado": false,
+  "notas": "Lote D37 · formato corto · parecido a barbell-good-morning",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1500,
+    "scale": 0.8
+  },
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "barbell",
+      "torso": [
+        -34,
+        18
+      ],
+      "r": 80
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174
+    },
+    "SOFT": {
+      "s": 3,
+      "t": -6,
+      "b": 1,
+      "hd": 0,
+      "g": 0,
+      "ua": -14,
+      "fa": 178,
+      "ua2": -10,
+      "fa2": 174
+    },
+    "HINGE": {
+      "hip": [
+        -230,
+        -430
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 80,
+      "hd": 64,
+      "g": 0,
+      "ua": -86,
+      "fa": 178,
+      "ua2": -82,
+      "fa2": 174
+    },
+    "BAD_ROUND": {
+      "hip": [
+        -230,
+        -430
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 68,
+      "hd": 100,
+      "cv": 34,
+      "g": 0,
+      "ua": -80,
+      "fa": 178,
+      "ua2": -76,
+      "fa2": 174
+    },
+    "SQUAT_BAD": {
+      "hip": [
+        -60,
+        -360
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 30,
+      "hd": 18,
+      "g": 0,
+      "ua": -42,
+      "fa": 178,
+      "ua2": -38,
+      "fa2": 174
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "CROSSFIT · FUERZA",
+      "head": [
+        "STIFF LEG",
+        "GOOD MORNING"
+      ],
+      "vo": "Barbell Stiff Leg Good Morning: bisagra de cadera con piernas casi rectas. Isquios y glúteos.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "HINGE",
+              1.4
+            ],
+            [
+              "STAND",
+              1.2
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 5.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA EN",
+        "EL TRAPECIO"
+      ],
+      "sub": "Piernas casi rectas",
+      "vo": "Barra en el trapecio, pies al ancho de los hombros y rodillas apenas flexionadas.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "1",
+      "badge": "PASO 1 / 4",
+      "head": [
+        "CADERA",
+        "ATRÁS"
+      ],
+      "sub": "Bisagra, no sentadilla",
+      "vo": "Paso uno. Llevá la cadera atrás con las piernas casi rectas; el movimiento sale de la cadera.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "SOFT",
+          "at": 0.6,
+          "dur": 0.6
+        },
+        {
+          "to": "HINGE",
+          "at": 1.4,
+          "dur": 1.3
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 4",
+      "head": [
+        "ESPALDA",
+        "NEUTRA"
+      ],
+      "sub": "Hasta casi el paralelo",
+      "vo": "Paso dos. Bajá hasta quedar paralelo al piso, con la espalda recta y el isquio en tensión.",
+      "moves": [
+        {
+          "cut": "SOFT",
+          "at": 0
+        },
+        {
+          "to": "HINGE",
+          "at": 0.6,
+          "dur": 1.2
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "3",
+      "badge": "PASO 3 / 4",
+      "head": [
+        "ASÍ NO"
+      ],
+      "sub": "Redondear la espalda",
+      "vo": "Paso tres. Si redondeás la espalda, achicá el rango. El peso va a los isquios, no a la lumbar.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0
+        },
+        {
+          "to": "BAD_ROUND",
+          "at": 0.6,
+          "dur": 0.6
+        },
+        {
+          "to": "HINGE",
+          "at": 2.6,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "4",
+      "badge": "PASO 4 / 4",
+      "head": [
+        "VOLVÉ",
+        "APRETANDO"
+      ],
+      "sub": "Cadera adelante",
+      "vo": "Paso cuatro. Volvé empujando la cadera adelante y apretando los glúteos, sin arquear.",
+      "moves": [
+        {
+          "cut": "HINGE",
+          "at": 0
+        },
+        {
+          "to": "SOFT",
+          "at": 0.6,
+          "dur": 0.9
+        },
+        {
+          "to": "STAND",
+          "at": 1.5,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.72,
+      "keys": [
+        "Piernas casi rectas",
+        "Cadera atrás",
+        "Espalda neutra",
+        "Peso liviano"
+      ],
+      "vo": "Claves: piernas casi rectas, cadera atrás, espalda neutra y peso liviano de movilidad.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "HINGE",
+              1.4
+            ],
+            [
+              "STAND",
+              1.2
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "8 REPS"
+      ],
+      "sub": "Barra liviana",
+      "vo": "Ocho repeticiones lentas con barra liviana. Antes de peso muerto o como activación.",
+      "chips": [
+        {
+          "label": "1 · CADERA",
+          "at": 0.5
+        },
+        {
+          "label": "2 · BAJÁ",
+          "at": 1.3
+        },
+        {
+          "label": "3 · VOLVÉ",
+          "at": 1.9
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "HINGE",
+              1.4
+            ],
+            [
+              "STAND",
+              1.2
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "HINGE",
+    "grip": 0,
+    "zoom": 1.15,
+    "dy": 90
+  },
+  "youtube": {
+    "titulo": "Barbell Stiff Leg Good Morning 🏋️ Bisagra con piernas rectas | CrossFit",
+    "tags": [
+      "barbell stiff leg good morning",
+      "stiff leg good morning",
+      "good morning con barra",
+      "bisagra de cadera",
+      "isquiotibiales",
+      "glúteos",
+      "espalda baja",
+      "crossfit",
+      "fuerza",
+      "activación"
+    ],
+    "descripcion": "🔥 BARBELL STIFF LEG GOOD MORNING — Bisagra de cadera con piernas casi rectas\n\n¿Querés activar isquios y glúteos sin sentadilla? El stiff leg good morning te enseña a moverte desde la cadera. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Barra en el trapecio y pies al ancho de los hombros.\n2️⃣ Llevá la cadera atrás con las piernas casi rectas.\n3️⃣ Bajá hasta casi el paralelo con la espalda neutra.\n4️⃣ Si redondeás la espalda, achicá el rango.\n5️⃣ Volvé apretando glúteos, sin arquear la lumbar.\n\n✅ CLAVES DE TÉCNICA\n• Piernas casi rectas\n• Cadera atrás\n• Espalda neutra\n• Peso liviano de movilidad\n\n🎯 QUÉ TRABAJA\nIsquiotibiales · Glúteo mayor · Erectores espinales · Core\n\n⏱️ CUÁNTO\n8 repeticiones lentas con barra liviana. Entrada en calor o activación.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #GoodMorning #Isquios #Gluteos #Fuerza"
+  }
+}

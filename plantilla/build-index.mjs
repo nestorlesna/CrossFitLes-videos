@@ -116,7 +116,10 @@ export function cortoMoves(hook, initialPose) {
   const D = Math.max(0.5, ...ms.map(end));
   const first = ms.find((m) => m.cut || m.to), last = [...ms].reverse().find((m) => m.to || m.cut);
   const startPose = first?.cut || initialPose, endPose = last?.to || last?.cut;
-  const reset = endPose !== startPose && !first?.cut; // la cadena no vuelve a la pose inicial y no empieza con corte: volver con un `to`
+  // Si la cadena no vuelve a la pose inicial, se agrega un regreso suave antes de cada repetición.
+  // Funciona también cuando la cadena empieza con `cut` (los hooks del dataset suelen hacerlo): así no
+  // se repite el fundido del `cut` en cada vuelta.
+  const reset = endPose !== startPose;
   const R = reset ? 0.4 : 0, C = D + CORTO_GAP + R;
   const n = pickReps(0, C);
   const out = [];
@@ -124,7 +127,8 @@ export function cortoMoves(hook, initialPose) {
     const off = +(r * C).toFixed(3);
     if (r > 0 && reset) out.push({ to: startPose, at: +(off - R).toFixed(3), dur: 0.3 });
     ms.forEach((m) => {
-      if (r > 0 && m.cut && endPose === startPose) return; // la rep anterior ya terminó en la pose inicial: sin corte
+      // La rep anterior ya terminó en la pose inicial o el reset dejó la pose lista: no repetir el cut inicial.
+      if (r > 0 && m.cut && (endPose === startPose || (reset && m.at === 0))) return;
       out.push({ ...m, at: +(m.at + off).toFixed(3) });
     });
   }
@@ -434,6 +438,30 @@ export function buildIndex(projectDir, { thumb = false, corto = false } = {}) {
               <rect x="60" y="78" width="132" height="14" rx="7" fill="#2E323B"/>
             </g>
             <text x="126" y="292" text-anchor="middle" font-family="Inter" font-weight="800" font-size="22" fill="#1A1A1A">${esc(f.topview.label || "ROTÁ EL TORSO")}</text>
+          </svg>
+        </div>
+      </div>`);
+    else if (f.topview?.mode === "stw")
+      // Vista de arriba del giro de pie: pies y cadera fijos; hombros, brazos y barra giran de lado a lado.
+      extras.push(`<div id="fx-${f.id}" class="clip" data-start="${f.start}" data-duration="${f.dur}" data-track-index="4">
+        <div id="topcard-${f.id}" class="feetcard topcard"><div class="lbl">VISTA DE ARRIBA</div>
+          <svg viewBox="0 0 252 300">
+            <line x1="14" y1="264" x2="238" y2="264" stroke="#D9D2C5" stroke-width="6" stroke-linecap="round"/>
+            <line x1="126" y1="150" x2="126" y2="252" stroke="#3F3F9A" stroke-width="22" stroke-linecap="round"/>
+            <rect x="90" y="248" width="30" height="22" rx="9" fill="#3B3FA3"/>
+            <rect x="132" y="248" width="30" height="22" rx="9" fill="#3B3FA3"/>
+            <circle cx="126" cy="150" r="9" fill="#31317E"/>
+            <g id="tvlegs-${f.id}">
+              <line x1="54" y1="140" x2="198" y2="140" stroke="#2E323B" stroke-width="11" stroke-linecap="round"/>
+              <circle cx="46" cy="140" r="14" fill="#7C7F86" stroke="#5E6168" stroke-width="3"/>
+              <circle cx="206" cy="140" r="14" fill="#7C7F86" stroke="#5E6168" stroke-width="3"/>
+              <rect x="80" y="118" width="92" height="42" rx="20" fill="#2FB3A6"/>
+              <line x1="96" y1="128" x2="70" y2="140" stroke="#E8B383" stroke-width="14" stroke-linecap="round"/>
+              <line x1="156" y1="128" x2="182" y2="140" stroke="#D29A68" stroke-width="14" stroke-linecap="round"/>
+              <circle cx="126" cy="106" r="21" fill="#6B3B1F"/>
+              <path d="M110 100 C 110 82 142 82 142 100 C 134 92 118 92 110 100 Z" fill="#2E2E33"/>
+            </g>
+            <text x="126" y="294" text-anchor="middle" font-family="Inter" font-weight="800" font-size="20" fill="#1A1A1A">${esc(f.topview.label || "GIRA EL TRONCO")}</text>
           </svg>
         </div>
       </div>`);

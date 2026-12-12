@@ -36,12 +36,12 @@ Parámetros: los de `GENERAR_VIDEOS.md` §0 (`CANTIDAD`, `PREFIJO`, `EJERCICIOS`
 
 | Archivo | Qué es | ¿Se edita? |
 |---|---|---|
-| `C:\DATOS\DESARROLLOS\React\CrossFitLes\BKP\exercises-dataset-main` | dataset externo: `data/exercises.json` (1324 ejercicios), `videos/<id>-<media>.gif` (animación), `images/` (miniatura 180×180) | **no** |
-| `ejercicios/dataset.csv` | los ejercicios del dataset que **faltan** (1230), en orden de producción | **no a mano**: lo regenera el script |
+| `BKP\exercises-dataset-main` (en el repo) | dataset externo: `data/exercises.json` (1324 ejercicios), `videos/<id>-<media>.gif` (animación), `images/` (miniatura 180×180) | **no** |
+| `ejercicios/dataset.csv` | los ejercicios del dataset que **faltan** (1220), en orden de producción | **no a mano**: lo regenera el script |
 | `ejercicios/dataset-equivalencias.csv` | ejercicios del dataset que **ya tenemos** con otro nombre (`id;clave;motivo`) | sí, a mano |
 | `plantilla/dataset-import.mjs` | arma `dataset.csv` (compara con `ejercicios.csv` y `maquinas.csv`, saca repetidos pov/male/female) | — |
 
-- Regenerar la lista: `node plantilla/dataset-import.mjs` y después `node plantilla/make-exercise.mjs --checklist`.
+- Regenerar la lista: `node plantilla/dataset-import.mjs "BKP/exercises-dataset-main"` (la ruta por defecto del script quedó vieja) y después `node plantilla/make-exercise.mjs --checklist`.
   Las claves no cambian al regenerar (son el slug del nombre del dataset), así que las fichas hechas no se pierden.
 - **Si al hacer una ficha descubrís que el ejercicio ya existe** con otro nombre (la columna Notas dice «parecido a
   …» como pista): no hagas el video; agregá la línea `"<id_dataset>";"<clave existente>";"<motivo>"` a
@@ -170,6 +170,10 @@ Sugerencia de arranque (lo decide el usuario): un **piloto** con 2 filas de form
 Igual que `GENERAR_VIDEOS.md` §5.5–5.7 (o `GENERAR_VIDEOS_MAQUINAS.md` §10 para formato máquina):
 `node plantilla/make-exercise.mjs <clave>` → contact sheet → `--render` → `--checklist`. La fila pasa sola de ⬜ a ✅
 en la sección 📚 del CHECKLIST.
+
+Una vez que la fila tiene **Render ✅**, generá el **corto** con `GENERAR_VIDEOS_CORTOS.md` (sección **Dataset**):
+`node plantilla/make-exercise.mjs <clave> --corto` → `salida/<clave>.corto.mp4`; el largo no se toca y el corto usa el
+`hook` de la ficha.
 
 Reporte final: lo de `GENERAR_VIDEOS.md` §9 más
 - `nombre_es` elegido para cada ejercicio,

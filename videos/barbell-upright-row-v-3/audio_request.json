@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Upright Row version three",
+      "text": "Remo al pecho con el core activo y la espalda recta. Sin impulso."
+    },
+    {
+      "id": "02",
+      "text": "De pie, barra frente a los muslos, agarre prono un poco más ancho que los hombros."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Activá el core y tirá la barra hasta el pecho, con los codos altos."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Mantené la espalda recta y no encogás los hombros al llegar arriba."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Bajá lento y controlado; no balancees el torso para completar la repetición."
+    },
+    {
+      "id": "06",
+      "text": "Claves: core activo, espalda recta, codos altos y sin impulso de cadera."
+    },
+    {
+      "id": "07",
+      "text": "Doce repeticiones con barra liviana. La técnica manda: si balanceás, bajá el peso."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

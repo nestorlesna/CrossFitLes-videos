@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Wrist Curl",
+      "text": "Curl de muñeca sentado con los antebrazos apoyados. Antebrazos fuertes."
+    },
+    {
+      "id": "02",
+      "text": "Sentate con los pies firmes y los antebrazos apoyados en los muslos, muñecas afuera."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Dejá que la barra ruede a los dedos y enrollala flexionando las muñecas."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Hacé una pausa arriba, sin levantar los antebrazos de los muslos."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Bajá despacio hasta estirar las muñecas; no sueltes la barra."
+    },
+    {
+      "id": "06",
+      "text": "Claves: antebrazos apoyados, muñecas afuera, recorrido completo y bajada lenta."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de quince a veinte repeticiones con peso liviano. Un minuto de pausa."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

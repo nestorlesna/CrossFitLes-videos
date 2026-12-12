@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Standing Wide Military Press",
+      "text": "Press militar con agarre ancho: las manos más abiertas que los hombros y los codos cerca del cuerpo."
+    },
+    {
+      "id": "02",
+      "text": "De pie, con la barra apoyada en los hombros y las manos más abiertas que el ancho de los hombros."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Empujá la barra sobre la cabeza sin flexionar las piernas. Los codos viajan cerca del cuerpo."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Bajá la barra controlada hasta los hombros y repetí sin rebotar. La barra vuelve al mismo lugar."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si arqueás la espalda para empujar, la lumbar se lleva todo y la barra se va adelante."
+    },
+    {
+      "id": "06",
+      "text": "Claves: manos afuera, codos cerca, sin impulso de piernas y abdomen firme."
+    },
+    {
+      "id": "07",
+      "text": "Cuatro series de seis a ocho con un minuto y medio de pausa. Peso que puedas empujar sin arquear."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

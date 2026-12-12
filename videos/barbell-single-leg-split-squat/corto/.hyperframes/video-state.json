@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "555545bf-59c5-47c7-b220-6314af1acc67",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "1525a5ec1262fd986949ffac1d20594a07330ce93a3132bf33ee17f1a7fc340f",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\555545bf-59c5-47c7-b220-6314af1acc67\\blobs\\15\\1525a5ec1262fd986949ffac1d20594a07330ce93a3132bf33ee17f1a7fc340f"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\555545bf-59c5-47c7-b220-6314af1acc67\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "6f08de7b2087ee0b6c41e1670d874419f45fd52cbe1d65c7980a83dd6f08ad8e",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\555545bf-59c5-47c7-b220-6314af1acc67\\blobs\\6f\\6f08de7b2087ee0b6c41e1670d874419f45fd52cbe1d65c7980a83dd6f08ad8e"
+    },
+    "meta.json": {
+      "hash": "6cba4073ea412acfec224f89157a301a29129e0ee0023d63903df77d12a0b0eb",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\555545bf-59c5-47c7-b220-6314af1acc67\\blobs\\6c\\6cba4073ea412acfec224f89157a301a29129e0ee0023d63903df77d12a0b0eb"
+    },
+    "package.json": {
+      "hash": "2ef2b9a8e68de01fbc0a04d915e29d41f1a82d45e07af5c827c11a547b5c2238",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\555545bf-59c5-47c7-b220-6314af1acc67\\blobs\\2e\\2ef2b9a8e68de01fbc0a04d915e29d41f1a82d45e07af5c827c11a547b5c2238"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "68b36134-1e76-410d-9b2c-72597a5ab68a",
+      "completedAt": 1797017157572,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\barbell-single-leg-split-squat\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

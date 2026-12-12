@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Wrist Curl version two",
+      "text": "Curl de muñeca sentado, palmas arriba y antebrazos en los muslos."
+    },
+    {
+      "id": "02",
+      "text": "Sentate con las rodillas flexionadas, la barra en agarre supino y las muñecas afuera."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Flexioná las muñecas hacia arriba, llevando la barra hacia los antebrazos."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Pausá arriba sin mover los brazos; solo se mueven las muñecas."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Bajá lento hasta estirar del todo y repetí con el mismo recorrido."
+    },
+    {
+      "id": "06",
+      "text": "Claves: antebrazos apoyados, muñecas afuera, recorrido completo y bajada lenta."
+    },
+    {
+      "id": "07",
+      "text": "Cuatro series de doce a quince repeticiones. Peso liviano y recorrido completo."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

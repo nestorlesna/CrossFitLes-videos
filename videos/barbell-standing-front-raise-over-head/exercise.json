@@ -1,0 +1,408 @@
+{
+  "slug": "barbell-standing-front-raise-over-head",
+  "name": "Barbell Standing Front Raise Over Head",
+  "maquina": true,
+  "category": "GIMNASIO · HOMBROS",
+  "tags": [
+    "Deltoides",
+    "Tríceps",
+    "Espalda alta"
+  ],
+  "descripcion": "De pie, con la barra frente a los muslos y las palmas hacia abajo, subí la barra al frente con los brazos estirados y seguí por encima de la cabeza. El tronco queda firme, sin balanceo, y los codos apenas flexionados. Bajá lento por el mismo camino.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1507.5,
+    "scale": 0.72
+  },
+  "shadow": false,
+  "initialPose": "DOWN",
+  "props": [
+    {
+      "type": "barbell",
+      "r": 84
+    }
+  ],
+  "poses": {
+    "DOWN": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 10,
+      "fa": 2,
+      "ua2": 10,
+      "fa2": 2
+    },
+    "MID": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 80,
+      "fa": 4,
+      "ua2": 82,
+      "fa2": 4
+    },
+    "TOP": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 2,
+      "g": 0,
+      "ua": 160,
+      "fa": 4,
+      "ua2": 162,
+      "fa2": 4
+    },
+    "SWING_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": -16,
+      "hd": -10,
+      "g": 0,
+      "ua": 40,
+      "fa": 2,
+      "ua2": 42,
+      "fa2": 2
+    },
+    "ELBOW_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 120,
+      "fa": 40,
+      "ua2": 122,
+      "fa2": 40
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.4,
+      "badge": "GIMNASIO · HOMBROS",
+      "head": [
+        "ELEVACIÓN",
+        "SOBRE LA CABEZA"
+      ],
+      "sub": "Brazos estirados",
+      "vo": "Elevación frontal con barra: subí al frente con los brazos estirados y seguí por encima de la cabeza.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.9,
+          "dur": 0.6
+        },
+        {
+          "to": "TOP",
+          "at": 1.6,
+          "dur": 0.7
+        },
+        {
+          "to": "DOWN",
+          "at": 3.0,
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "min": 5.0,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA EN",
+        "LOS MUSLOS"
+      ],
+      "sub": "Brazos estirados",
+      "vo": "De pie, con la barra frente a los muslos y las palmas hacia abajo. Los brazos quedan estirados y el torso firme.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            515,
+            1202
+          ],
+          "r": 42,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "BRAZOS ESTIRADOS",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "SUBÍ AL",
+        "FRENTE"
+      ],
+      "sub": "Hasta los hombros",
+      "vo": "Paso uno. Subí la barra al frente con los brazos estirados hasta la altura de los hombros. No balancees el tronco.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.6,
+          "dur": 0.7
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            515,
+            1202
+          ],
+          "to": [
+            707,
+            1001
+          ],
+          "at": 0.8,
+          "dur": 1.1,
+          "bend": [
+            30,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "HASTA LOS HOMBROS",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "SEGUÍ",
+        "ARRIBA"
+      ],
+      "sub": "Sin doblar los codos",
+      "vo": "Paso dos. Seguí por encima de la cabeza sin doblar los codos. Bajá lento por el mismo camino.",
+      "moves": [
+        {
+          "cut": "MID",
+          "at": 0
+        },
+        {
+          "to": "TOP",
+          "at": 0.6,
+          "dur": 0.8
+        },
+        {
+          "to": "MID",
+          "at": 2.2,
+          "dur": 0.7
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            707,
+            1001
+          ],
+          "to": [
+            544,
+            740
+          ],
+          "at": 0.8,
+          "dur": 1.0,
+          "bend": [
+            30,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "ARRIBA SIN DOBLAR",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "ASÍ NO",
+      "head": [
+        "BALANCEAR",
+        "EL TRONCO"
+      ],
+      "sub": "El hombro trabaja solo",
+      "vo": "Así no. Si te tirás atrás para subir, el hombro pierde tensión y la espalda se carga.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "SWING_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            780
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            571,
+            1156
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Brazos estirados",
+        "Subida al frente",
+        "Por encima de la cabeza",
+        "Tronco quieto"
+      ],
+      "vo": "Claves: brazos estirados, subida al frente, por encima de la cabeza y tronco quieto.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "TOP",
+              0.8
+            ],
+            [
+              "DOWN",
+              0.9
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.0,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 10-12"
+      ],
+      "sub": "Deltoides anterior",
+      "vo": "Tres series de diez a doce con un minuto de pausa. Peso liviano: acá manda la técnica.",
+      "chips": [
+        {
+          "label": "1 · SUBÍ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · ARRIBA",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "TOP",
+              0.8
+            ],
+            [
+              "DOWN",
+              0.9
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "TOP",
+    "grip": 0,
+    "zoom": 1.1,
+    "dy": 170
+  },
+  "youtube": {
+    "titulo": "Elevación Frontal por Encima de la Cabeza | Gimnasio",
+    "tags": [
+      "barbell front raise over head",
+      "elevación frontal sobre la cabeza",
+      "elevación frontal",
+      "hombros",
+      "deltoides anterior",
+      "barra",
+      "gimnasio",
+      "musculación",
+      "hombro",
+      "brazos"
+    ],
+    "descripcion": "🔥 BARBELL STANDING FRONT RAISE OVER HEAD (elevación frontal por encima de la cabeza) — brazos estirados, subida al frente y tronco quieto\n\n¿Querés más rango para el hombro? La elevación frontal completa te lleva la barra por encima de la cabeza sin balanceo. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Pies al ancho de la cadera y rodillas apenas flexionadas.\n2️⃣ Barra en agarre prono, palmas hacia abajo.\n3️⃣ Elegí un peso liviano: el rango largo pide control, no carga.\n\n📋 PASO A PASO\n1️⃣ De pie, con la barra frente a los muslos y los brazos estirados.\n2️⃣ Subí la barra al frente hasta la altura de los hombros.\n3️⃣ Seguí por encima de la cabeza sin doblar los codos.\n4️⃣ Bajá lento por el mismo camino.\n\n❌ ERRORES COMUNES\n• Balancear el tronco → tronco quieto y abdomen firme.\n• Doblar los codos → brazos estirados.\n• Cortar el rango → subí hasta arriba y bajá completo.\n\n💡 TIPS DEL PROFE\n• Brazos estirados.\n• Subida al frente.\n• Por encima de la cabeza.\n• Tronco quieto.\n\n🎯 QUÉ TRABAJA\nDeltoides · Tríceps · Espalda alta\n\n⏱️ CUÁNTO\n3 series de 10-12 repeticiones, con 1 minuto de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #ElevacionFrontal #Hombros #Deltoides #Barra #Musculacion #Entrenamiento"
+  }
+}

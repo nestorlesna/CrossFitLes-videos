@@ -1,0 +1,423 @@
+{
+  "slug": "barbell-standing-overhead-triceps-extension",
+  "name": "Barbell Standing Overhead Triceps Extension",
+  "maquina": true,
+  "category": "GIMNASIO · BRAZOS",
+  "tags": [
+    "Tríceps",
+    "Hombros"
+  ],
+  "descripcion": "De pie, con la barra sobre la cabeza y las manos al ancho de los hombros, bajá la barra detrás de la nuca flexionando los codos. Los brazos superiores quedan cerca de la cabeza y quietos, y el tronco no se arquea. Estirá los brazos para volver arriba.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1507.5,
+    "scale": 0.72
+  },
+  "shadow": false,
+  "initialPose": "ESTIRA",
+  "props": [
+    {
+      "type": "barbell",
+      "r": 84
+    }
+  ],
+  "poses": {
+    "ESTIRA": {
+      "s": 0,
+      "t": 0,
+      "b": 4,
+      "hd": 2,
+      "g": 0,
+      "ua": 166,
+      "fa": 8,
+      "ua2": 166,
+      "fa2": 8
+    },
+    "MEDIO": {
+      "s": 0,
+      "t": 0,
+      "b": 4,
+      "hd": 2,
+      "g": 0,
+      "ua": 166,
+      "fa": 62,
+      "ua2": 166,
+      "fa2": 62
+    },
+    "FLEX": {
+      "s": 0,
+      "t": 0,
+      "b": 4,
+      "hd": 2,
+      "g": 0,
+      "ua": 166,
+      "fa": 118,
+      "ua2": 166,
+      "fa2": 118
+    },
+    "CODO_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": 4,
+      "hd": 2,
+      "g": 0,
+      "ua": 122,
+      "fa": 62,
+      "ua2": 122,
+      "fa2": 62
+    },
+    "ESPALDA_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": -16,
+      "hd": -8,
+      "g": 0,
+      "ua": 166,
+      "fa": 8,
+      "ua2": 166,
+      "fa2": 8
+    },
+    "RANGO_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": 4,
+      "hd": 2,
+      "g": 0,
+      "ua": 140,
+      "fa": 20,
+      "ua2": 140,
+      "fa2": 20
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.4,
+      "badge": "GIMNASIO · BRAZOS",
+      "head": [
+        "EXTENSIÓN",
+        "SOBRE LA CABEZA"
+      ],
+      "sub": "Codos quietos",
+      "vo": "Extensión de tríceps con barra sobre la cabeza: los codos quietos y la barra baja detrás de la nuca.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.9,
+          "dur": 0.6
+        },
+        {
+          "to": "FLEX",
+          "at": 1.7,
+          "dur": 0.7
+        },
+        {
+          "to": "ESTIRA",
+          "at": 3.2,
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "min": 5.0,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "ARRIBA"
+      ],
+      "sub": "Brazos estirados",
+      "vo": "De pie, con la barra sobre la cabeza y las manos al ancho de los hombros. Los brazos quedan estirados y el torso firme.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            526,
+            733
+          ],
+          "r": 42,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "BRAZOS ESTIRADOS",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "BAJÁ",
+        "DETRÁS"
+      ],
+      "sub": "Codo cerca de la cabeza",
+      "vo": "Paso uno. Bajá la barra detrás de la nuca flexionando los codos. Los brazos superiores quedan cerca de la cabeza.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.6,
+          "dur": 0.7
+        },
+        {
+          "to": "FLEX",
+          "at": 1.3,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            526,
+            733
+          ],
+          "to": [
+            402,
+            876
+          ],
+          "at": 0.8,
+          "dur": 1.2,
+          "bend": [
+            40,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "CODO CERCA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "ESTIRÁ",
+        "ARRIBA"
+      ],
+      "sub": "Sin arquear",
+      "vo": "Paso dos. Estirá los brazos para volver arriba sin mover los codos. El torso no se arquea.",
+      "moves": [
+        {
+          "cut": "FLEX",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.6,
+          "dur": 0.7
+        },
+        {
+          "to": "ESTIRA",
+          "at": 1.4,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            402,
+            876
+          ],
+          "to": [
+            526,
+            733
+          ],
+          "at": 0.8,
+          "dur": 1.1,
+          "bend": [
+            -40,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "SIN ARQUEAR",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "ASÍ NO",
+      "head": [
+        "ABRIR LOS",
+        "CODOS"
+      ],
+      "sub": "Codos apuntan arriba",
+      "vo": "Así no. Si abrís los codos hacia los costados, el tríceps pierde tensión y el hombro trabaja de más.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "to": "CODO_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            800,
+            700
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            589,
+            902
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Codos cerca",
+        "Barra detrás",
+        "Torso firme",
+        "Rango completo"
+      ],
+      "vo": "Claves: codos cerca, barra detrás de la nuca, torso firme y rango completo.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "FLEX",
+              0.8
+            ],
+            [
+              "ESTIRA",
+              0.9
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.0,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 10-12"
+      ],
+      "sub": "Tríceps",
+      "vo": "Tres series de diez a doce con un minuto de pausa. Elegí un peso que puedas controlar detrás de la cabeza.",
+      "chips": [
+        {
+          "label": "1 · BAJÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · ESTIRÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · REPETÍ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "FLEX",
+              0.8
+            ],
+            [
+              "ESTIRA",
+              0.9
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "FLEX",
+    "grip": 0,
+    "zoom": 1.05,
+    "dy": 100
+  },
+  "youtube": {
+    "titulo": "Extensión de Tríceps sobre la Cabeza | Gimnasio",
+    "tags": [
+      "barbell overhead triceps extension",
+      "extensión de tríceps",
+      "tríceps sobre la cabeza",
+      "tríceps",
+      "brazos",
+      "barra",
+      "gimnasio",
+      "musculación",
+      "extensión de pie",
+      "antebrazos"
+    ],
+    "descripcion": "🔥 BARBELL STANDING OVERHEAD TRICEPS EXTENSION (extensión de tríceps con barra sobre la cabeza) — codos cerca, barra detrás y torso firme\n\n¿Querés tríceps con estiramiento? La extensión sobre la cabeza trabaja el rango largo sin cargar el codo. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Pies al ancho de la cadera y abdomen firme.\n2️⃣ Barra sobre la cabeza, manos al ancho de los hombros.\n3️⃣ Elegí un peso que puedas controlar detrás de la nuca.\n\n📋 PASO A PASO\n1️⃣ De pie, con la barra sobre la cabeza y los brazos estirados.\n2️⃣ Bajá la barra detrás de la nuca flexionando los codos.\n3️⃣ Mantené los brazos superiores cerca de la cabeza y quietos.\n4️⃣ Estirá los brazos para volver arriba sin arquear.\n\n❌ ERRORES COMUNES\n• Abrir los codos → codos apuntan arriba y cerca.\n• Arquear la espalda → abdomen firme y costillas abajo.\n• Cortar el rango → bajá hasta sentir el estiramiento.\n\n💡 TIPS DEL PROFE\n• Codos cerca.\n• Barra detrás.\n• Torso firme.\n• Rango completo.\n\n🎯 QUÉ TRABAJA\nTríceps · Hombros\n\n⏱️ CUÁNTO\n3 series de 10-12 repeticiones, con 1 minuto de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Triceps #ExtensionDeTriceps #Brazos #Barra #Musculacion #Entrenamiento"
+  }
+}

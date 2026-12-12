@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "1f648ef0-e495-45b0-9fb9-3a294ea8aaf2",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "13fbe93753b6b20e1ba9692072c6567c748d19862d0a96dc164cfc79e1075805",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\1f648ef0-e495-45b0-9fb9-3a294ea8aaf2\\blobs\\13\\13fbe93753b6b20e1ba9692072c6567c748d19862d0a96dc164cfc79e1075805"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\1f648ef0-e495-45b0-9fb9-3a294ea8aaf2\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "945a1fa0f4e1eb021eb572a9d21d64e287d1ed2313852818db6b974c3a81de03",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\1f648ef0-e495-45b0-9fb9-3a294ea8aaf2\\blobs\\94\\945a1fa0f4e1eb021eb572a9d21d64e287d1ed2313852818db6b974c3a81de03"
+    },
+    "meta.json": {
+      "hash": "842ce0d345e2fb609041f1902f1ec49b732d8cf86bdf034dc69d7ff5c0b04e12",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\1f648ef0-e495-45b0-9fb9-3a294ea8aaf2\\blobs\\84\\842ce0d345e2fb609041f1902f1ec49b732d8cf86bdf034dc69d7ff5c0b04e12"
+    },
+    "package.json": {
+      "hash": "484743028aa7472d222e58c05e47dd44e07157dc5610dabd4a8cd5ae99b3f291",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\1f648ef0-e495-45b0-9fb9-3a294ea8aaf2\\blobs\\48\\484743028aa7472d222e58c05e47dd44e07157dc5610dabd4a8cd5ae99b3f291"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "00d03174-87c1-4f88-80ad-7d5b4b5ddfd2",
+      "completedAt": 1797002693102,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\smith-back-shrug\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

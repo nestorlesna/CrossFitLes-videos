@@ -3,6 +3,7 @@
 > **Para el modelo / agente que lee esto:** orden de trabajo para generar el **video corto** de un ejercicio que ya
 > tiene ficha (`ejercicios/<slug>.json`). No hay que escribir nada nuevo: el corto se arma solo desde la ficha.
 > Sirve para cualquier herramienta (Claude Code, opencode, Codex, Cursor…) y cualquier modelo.
+> Los ejercicios del **dataset** (`D*`) usan el mismo comando y flujo; ver **Dataset** más abajo.
 
 ## Qué es
 
@@ -15,7 +16,8 @@ Un video vertical 1080×1920 de ~8–16 s que **solo muestra cómo se hace el ej
 ## Cómo se genera
 
 ```bash
-export HF_PKG=hyperframes@0.9.8          # si npx no baja la última versión (ver BITACORA)
+export HF_PKG=hyperframes@0.9.8          # la que pinnea videos/<slug>/package.json (dataset viejos: 0.9.8/0.9.10, algunos 0.10.10; D316+: 0.8.171)
+# PowerShell: $env:HF_PKG='hyperframes@0.9.8'
 node plantilla/make-exercise.mjs <slug> --corto
 ```
 
@@ -56,6 +58,22 @@ El encabezado de cada tabla dice **Cortos: N**.
 2. Para cada uno: `node plantilla/make-exercise.mjs <slug> --corto` (2–3 a la vez como máximo; es liviano).
 3. Mirá el resultado: `ffmpeg -i salida/<archivo>.corto.mp4 -vf "fps=1/2,scale=300:-1,tile=7x1" -frames:v 1 hoja.png` y revisá que el título no se pise, que se vean las repeticiones completas y que el implemento acompañe.
 4. Regenerá el CHECKLIST y reportá en castellano rioplatense: lista de cortos (nombre, repeticiones, duración) y cualquier duda.
+
+## Dataset (D*)
+
+Los largos del dataset se arman con `GENERAR_VIDEOS_DATASET.md` y sus fichas ya traen el `hook`; el corto se genera igual:
+
+```bash
+$env:HF_PKG='hyperframes@0.9.8'   # la que pinnea videos/<slug>/package.json (dataset viejos: 0.9.8/0.9.10, algunos 0.10.10; D316+: 0.8.171); en bash: export HF_PKG=hyperframes@0.9.8
+node plantilla/make-exercise.mjs <slug> --corto
+```
+
+- **Alcance:** solo los que ya tienen su largo (`salida/<slug>.mp4` o en `salida/subidos/`). El corto sale siempre en `salida/<slug>.corto.mp4`, sin prefijo, aunque el largo esté en `subidos/`.
+- **Formato:** puede ser `maquina` (90–150 s) o `corto` (40–52 s); no cambia nada: el corto usa el `hook`, el badge y la música de la ficha. El proyecto del corto queda en `videos/<slug>/corto/`.
+- **Hooks que terminan en otra pose:** muchos hooks del dataset empiezan con un `cut` y terminan arriba/afuera (curl, gemelo, press…). El builder agrega un **regreso suave** a la pose inicial antes de cada repetición y omite el `cut` inicial en las repeticiones, así no hay fundido entre reps. No hace falta tocar la ficha ni re-renderizar el largo. Si aun así se ve mal, ajustá los `moves` del `hook` (eso también cambia el largo) y regenerá los dos.
+- **Topview:** los hooks con `topview` (`stw`, `ktw`, `twist`, `front`, etc.) salen en el corto; revisá que la tarjeta se lea y que el giro no tape el título.
+- **Títulos:** `node plantilla/corto-youtube.mjs --todos` usa el nombre del título del largo (la parte antes del emoji o `|`) para los slugs del dataset, en vez del `name` de la ficha; si el largo está en inglés, el corto también. Para el resto sigue usando el `name` de la ficha. Revisá igual el `.corto.youtube.txt` antes de subir.
+- **Tanda:** 10 cortos por pasada (2 a la vez como máximo), en orden del CHECKLIST y salteando los que no tengan largo renderizado.
 
 ## Reglas fijas
 

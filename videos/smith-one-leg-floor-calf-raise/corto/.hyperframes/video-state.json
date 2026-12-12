@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "e5dcca72-073d-4732-8634-e32682a62e49",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "3da01a417192e1e6e4130561d9a687c09329032e9961a3586e951e9498a8a6a8",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\e5dcca72-073d-4732-8634-e32682a62e49\\blobs\\3d\\3da01a417192e1e6e4130561d9a687c09329032e9961a3586e951e9498a8a6a8"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\e5dcca72-073d-4732-8634-e32682a62e49\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "2e4199160483e2c455d7b593fabf0edb914a767589202577e78715283aaa4112",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\e5dcca72-073d-4732-8634-e32682a62e49\\blobs\\2e\\2e4199160483e2c455d7b593fabf0edb914a767589202577e78715283aaa4112"
+    },
+    "meta.json": {
+      "hash": "b049d6f4c0db4551d8ce275a57e5ba4e80640ecbd75952e4007d063b29e120db",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\e5dcca72-073d-4732-8634-e32682a62e49\\blobs\\b0\\b049d6f4c0db4551d8ce275a57e5ba4e80640ecbd75952e4007d063b29e120db"
+    },
+    "package.json": {
+      "hash": "5c3006ca1c6542fb962ee07bbfa6780188b78df917eb72126ded727617756686",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\e5dcca72-073d-4732-8634-e32682a62e49\\blobs\\5c\\5c3006ca1c6542fb962ee07bbfa6780188b78df917eb72126ded727617756686"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "297ef708-8ae4-4ad2-86f1-a2374c6c2626",
+      "completedAt": 1797003606333,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\smith-one-leg-floor-calf-raise\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

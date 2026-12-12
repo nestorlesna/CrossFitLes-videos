@@ -1,12 +1,17 @@
 {
-    "vozEn":  "kokoro:af_heart",
-    "voz":  true,
-    "composicion":  true,
-    "duracion":  114.251,
-    "check":  true,
-    "miniatura":  true,
-    "renderizado":  "2026-11-08",
-    "renderHash":  "a9b7e195eb00",
-    "archivo":  "lever-seated-crunch-chest-pad.mp4",
-    "renderVozEn":  "kokoro:af_heart"
+  "vozEn": "kokoro:af_heart",
+  "voz": true,
+  "composicion": true,
+  "duracion": 114.251,
+  "check": true,
+  "miniatura": true,
+  "renderizado": "2026-11-08",
+  "renderHash": "a9b7e195eb00",
+  "archivo": "lever-seated-crunch-chest-pad.mp4",
+  "renderVozEn": "kokoro:af_heart",
+  "corto": "lever-seated-crunch-chest-pad.corto.mp4",
+  "cortoHash": "a9b7e195eb00",
+  "cortoFecha": "2026-12-11",
+  "cortoReps": 3,
+  "cortoDuracion": 11.5
 }

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "9969ad69-2513-435a-8281-fe97f65acc19",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "0c87bd0d12702d140c61ad33b594c5791d5de1e0df87268a512abeea8efcc584",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\9969ad69-2513-435a-8281-fe97f65acc19\\blobs\\0c\\0c87bd0d12702d140c61ad33b594c5791d5de1e0df87268a512abeea8efcc584"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\9969ad69-2513-435a-8281-fe97f65acc19\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "f7776e4b16bb619435596dd7c185ef3401e1cab70afdf68205c08b3a882b9978",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\9969ad69-2513-435a-8281-fe97f65acc19\\blobs\\f7\\f7776e4b16bb619435596dd7c185ef3401e1cab70afdf68205c08b3a882b9978"
+    },
+    "meta.json": {
+      "hash": "9461ecd48c0936eac3870c5737520e1ffed43bce4ef29a4e8cf5666a9426a120",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\9969ad69-2513-435a-8281-fe97f65acc19\\blobs\\94\\9461ecd48c0936eac3870c5737520e1ffed43bce4ef29a4e8cf5666a9426a120"
+    },
+    "package.json": {
+      "hash": "fd5dc32b930e8c8328060b198cd81b952c9aa4d9782f5ed227cc9353cd956a3f",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\9969ad69-2513-435a-8281-fe97f65acc19\\blobs\\fd\\fd5dc32b930e8c8328060b198cd81b952c9aa4d9782f5ed227cc9353cd956a3f"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "ea817dc7-0edf-4027-92bb-8e7323ffcd20",
+      "completedAt": 1796999405878,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\lever-preacher-curl-v-2\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

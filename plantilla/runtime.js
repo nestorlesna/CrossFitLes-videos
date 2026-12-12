@@ -107,7 +107,7 @@
   // ── PROPS (implements) — drawn in rig space; parts may follow joints every frame ──
   // rower: { type: "rower", seatY, railY, foot: [x, y], fly: [x, y] }  seat follows the hip, chain + handle follow the hands.
   // kettlebell: { type: "kettlebell", off: [dx, dy] }  handle at the near hand (+off), bell hangs below; drawn under the near arm.
-  // barbell: { type: "barbell", off: [dx, dy], r, torso: [fx, dy] }  plate (side view) on the near hand (+off), or with torso
+  // barbell: { type: "barbell", off: [dx, dy], r, torso: [fx, dy], at: "fingers" }  plate (side view) on the near hand (+off),
   //          fixed to the trunk (fx forward, dy down the torso from the shoulder: bar on the back / front rack); near plate over the body.
   // armblaster: { type: "armblaster", torso: [fx, dy] }  padded board over the chest strapped to the neck (fx forward, dy down from the shoulder).
   // wallball: { type: "wallball", off, wallX, target, r }  ball at the hands (+off) or free at (bx, by) when the pose has bf: 1;
@@ -1365,12 +1365,13 @@
       const farP = plate(propBack, true), nearP = plate(propFront, false);
       propUpdates.push((n, f, st) => {
         let c = { x: n.W.x + off[0], y: n.W.y + off[1] };
+        if (pr.at === "fingers") c = { x: n.F.x + off[0], y: n.F.y + off[1] };
         if (pr.torso) {
           const b = rad(st.b), [fx, dy] = pr.torso;
           const t = { x: n.S.x + Math.cos(b) * fx - Math.sin(b) * dy, y: n.S.y + Math.sin(b) * fx + Math.cos(b) * dy };
           c = pr.blend ? lerp(c, t, st.bf || 0) : t; // blend: bf 1 = en el rack (tronco), bf 0 = en las manos (thruster)
         }
-        const cf = pr.far && f ? f.W : c; // far: each plate follows its own hand (curl alternado)
+        const cf = pr.far && f ? (pr.at === "fingers" ? { x: f.F.x + off[0], y: f.F.y + off[1] } : { x: f.W.x + off[0], y: f.W.y + off[1] }) : c; // far: each plate follows its own hand (curl alternado)
         farP.setAttribute("transform", `translate(${f2(cf.x + FAR.dx * 1.6)},${f2(cf.y + FAR.dy * 1.6)})`);
         nearP.setAttribute("transform", `translate(${f2(c.x)},${f2(c.y)})`);
       });
@@ -2057,6 +2058,14 @@
       if (tv.mode === "ktw") {
         // Torsión arrodillado visto de arriba: tronco, hombros y barra giran de lado a lado.
         const g = `#tvlegs-${f.id}`, o = "126 162", at = tv.at ?? 0.8, reps = Math.max(1, Math.floor((f.dur - at - 0.6) / tv.dur));
+        tl.set(g, { rotation: -tv.angle, svgOrigin: o }, f.start);
+        tl.to(g, { rotation: tv.angle, svgOrigin: o, duration: tv.dur, ease: "sine.inOut", repeat: reps - 1, yoyo: true }, f.start + at);
+        tl.to(`#topcard-${f.id}`, { opacity: 0, duration: 0.3 }, f.start + f.dur - 0.35);
+        return;
+      }
+      if (tv.mode === "stw") {
+        // Giro de pie visto de arriba: pies y cadera fijos; hombros, brazos y barra giran de lado a lado.
+        const g = `#tvlegs-${f.id}`, o = "126 140", at = tv.at ?? 0.6, reps = Math.max(1, Math.floor((f.dur - at - 0.6) / tv.dur));
         tl.set(g, { rotation: -tv.angle, svgOrigin: o }, f.start);
         tl.to(g, { rotation: tv.angle, svgOrigin: o, duration: tv.dur, ease: "sine.inOut", repeat: reps - 1, yoyo: true }, f.start + at);
         tl.to(`#topcard-${f.id}`, { opacity: 0, duration: 0.3 }, f.start + f.dur - 0.35);

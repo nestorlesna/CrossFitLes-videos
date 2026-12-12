@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "d1f41a67-be38-498a-80bf-1355aea07e99",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "3da01a417192e1e6e4130561d9a687c09329032e9961a3586e951e9498a8a6a8",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\d1f41a67-be38-498a-80bf-1355aea07e99\\blobs\\3d\\3da01a417192e1e6e4130561d9a687c09329032e9961a3586e951e9498a8a6a8"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\d1f41a67-be38-498a-80bf-1355aea07e99\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "54519bcc712c348d1aaeda21d129b754ecaf1cb1966762677d56a12dc751432d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\d1f41a67-be38-498a-80bf-1355aea07e99\\blobs\\54\\54519bcc712c348d1aaeda21d129b754ecaf1cb1966762677d56a12dc751432d"
+    },
+    "meta.json": {
+      "hash": "f527759fd19660b31b0c1e8b7bc03fde2e4bc52c0e8953aa95354360a154d348",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\d1f41a67-be38-498a-80bf-1355aea07e99\\blobs\\f5\\f527759fd19660b31b0c1e8b7bc03fde2e4bc52c0e8953aa95354360a154d348"
+    },
+    "package.json": {
+      "hash": "d9d7ebd3bcadb350dd276201182c33de0a3b16519a930256caebabb4cbb3a936",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\d1f41a67-be38-498a-80bf-1355aea07e99\\blobs\\d9\\d9d7ebd3bcadb350dd276201182c33de0a3b16519a930256caebabb4cbb3a936"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "5994fbc9-b33f-40c8-84e2-a770d826bedd",
+      "completedAt": 1797003981649,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\smith-single-leg-split-squat\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

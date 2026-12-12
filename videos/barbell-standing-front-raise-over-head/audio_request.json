@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Standing Front Raise Over Head",
+      "text": "Elevación frontal con barra: subí al frente con los brazos estirados y seguí por encima de la cabeza."
+    },
+    {
+      "id": "02",
+      "text": "De pie, con la barra frente a los muslos y las palmas hacia abajo. Los brazos quedan estirados y el torso firme."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Subí la barra al frente con los brazos estirados hasta la altura de los hombros. No balancees el tronco."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Seguí por encima de la cabeza sin doblar los codos. Bajá lento por el mismo camino."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si te tirás atrás para subir, el hombro pierde tensión y la espalda se carga."
+    },
+    {
+      "id": "06",
+      "text": "Claves: brazos estirados, subida al frente, por encima de la cabeza y tronco quieto."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce con un minuto de pausa. Peso liviano: acá manda la técnica."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

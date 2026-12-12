@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "42da45ea-ecaf-424b-9d97-dd2b1b3ed9c4",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\42da45ea-ecaf-424b-9d97-dd2b1b3ed9c4\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\42da45ea-ecaf-424b-9d97-dd2b1b3ed9c4\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "e3c32949d77459e78a936ec149b4fdd568e4ff28acbca431b8318131d14c02c8",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\42da45ea-ecaf-424b-9d97-dd2b1b3ed9c4\\blobs\\e3\\e3c32949d77459e78a936ec149b4fdd568e4ff28acbca431b8318131d14c02c8"
+    },
+    "meta.json": {
+      "hash": "db7c8b836bce639acad018db944d786f9837418846bc41b22945636d281a557f",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\42da45ea-ecaf-424b-9d97-dd2b1b3ed9c4\\blobs\\db\\db7c8b836bce639acad018db944d786f9837418846bc41b22945636d281a557f"
+    },
+    "package.json": {
+      "hash": "9dfb910c8979652648c3336263e40783d1f05b75169f99dfdb27ba496860cbcd",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\42da45ea-ecaf-424b-9d97-dd2b1b3ed9c4\\blobs\\9d\\9dfb910c8979652648c3336263e40783d1f05b75169f99dfdb27ba496860cbcd"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "5b903787-8610-4c58-b201-e4e7791d6113",
+      "completedAt": 1797006147637,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\cable-hammer-curl-with-rope\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

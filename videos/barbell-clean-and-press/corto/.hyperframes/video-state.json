@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "b769cad8-31ea-4a75-8063-828f07051989",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "1fc4e11a4275b7d7b598fb29628778f81b7bd7316defc7cf628764a89b99fb68",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\b769cad8-31ea-4a75-8063-828f07051989\\blobs\\1f\\1fc4e11a4275b7d7b598fb29628778f81b7bd7316defc7cf628764a89b99fb68"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\b769cad8-31ea-4a75-8063-828f07051989\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "749eb2ec16ee08b7d39c4a2bbe45255ad1490486b2395e67ac088f7f2c3e7d6a",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\b769cad8-31ea-4a75-8063-828f07051989\\blobs\\74\\749eb2ec16ee08b7d39c4a2bbe45255ad1490486b2395e67ac088f7f2c3e7d6a"
+    },
+    "meta.json": {
+      "hash": "074873f31fbf24607bc2c047d3bc8843309d50b8a27d0ab105b22a82f59997e7",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\b769cad8-31ea-4a75-8063-828f07051989\\blobs\\07\\074873f31fbf24607bc2c047d3bc8843309d50b8a27d0ab105b22a82f59997e7"
+    },
+    "package.json": {
+      "hash": "25b722b6b5efd753ec31a5d470618b8cc7e389c59e90bf5b70bf9662d01aa952",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\b769cad8-31ea-4a75-8063-828f07051989\\blobs\\25\\25b722b6b5efd753ec31a5d470618b8cc7e389c59e90bf5b70bf9662d01aa952"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "8e431f42-0cb6-47e6-865e-a7362bdb6a89",
+      "completedAt": 1797014587393,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\barbell-clean-and-press\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

@@ -9,6 +9,9 @@ import { idLargo } from "./vincular.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SALIDA = join(ROOT, "salida");
+// Los cortos del dataset usan el nombre en castellano del título del largo (la ficha trae el nombre en inglés).
+const dsCsv = existsSync(join(ROOT, "ejercicios", "dataset.csv")) ? readFileSync(join(ROOT, "ejercicios", "dataset.csv"), "utf8").replace(/^\uFEFF/, "") : "";
+const datasetSlugs = new Set(dsCsv.split(/\r?\n/).slice(1).map((l) => (l.split(";")[0] || "").replace(/^"|"$/g, "")).filter(Boolean));
 
 function walk(d) {
   return readdirSync(d, { withFileTypes: true }).flatMap((e) => (e.isDirectory() ? walk(join(d, e.name)) : [join(d, e.name)]));
@@ -34,7 +37,8 @@ export function cortoYoutube(slug) {
   // nombre = lo que está antes del primer emoji / «·»; categoría = lo que sigue al último « | »
   const specP = join(ROOT, "ejercicios", `${slug}.json`);
   const nombreFicha = existsSync(specP) ? JSON.parse(readFileSync(specP, "utf8")).name : "";
-  const nombre = nombreFicha || titulo.split(/\s+(?=[^\p{L}\p{N}\s\-'’()/&,.+]| · | \| )/u)[0].replace(/\s*[·|].*$/, "").trim();
+  const nombreTitulo = titulo.split(/\s+(?=[^\p{L}\p{N}\s\-'’()/&,.+]| · | \| )/u)[0].replace(/\s*[·|].*$/, "").trim();
+  const nombre = datasetSlugs.has(slug) && nombreTitulo ? nombreTitulo : (nombreFicha || nombreTitulo);
   const cat = (titulo.match(/\|\s*([^|]+)$/) || [])[1]?.trim() || "";
   const trabaja = (desc.match(/QUÉ TRABAJA\s*\n(.+)/) || [])[1]?.trim() || "";
   const hashtags = (desc.match(/^(#\S+(?:\s+#\S+)*)\s*$/m) || [])[1] || "";

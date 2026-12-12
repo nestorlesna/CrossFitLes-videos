@@ -1,0 +1,45 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Sumo Deadlift",
+      "text": "Stance ancho, rodillas afuera y empuje con los talones. Glúteos y piernas."
+    },
+    {
+      "id": "02",
+      "text": "Pies más anchos que los hombros, puntas afuera y barra centrada en el piso."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Bajá con la espalda recta y el pecho arriba; tomá la barra con agarre prono."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Empujá el piso con los talones y subí extendiendo cadera y rodillas a la vez."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Arriba, apretá glúteos y mantené la barra pegada; bajá controlado."
+    },
+    {
+      "id": "06",
+      "text": "Paso cuatro. No redondees la espalda ni tires con los brazos: el torso se mantiene firme."
+    },
+    {
+      "id": "07",
+      "text": "Claves: estans ancho, rodillas afuera, pecho arriba y empuje con los talones."
+    },
+    {
+      "id": "08",
+      "text": "Cinco repeticiones con peso moderado. Si la espalda se redondea, bajá la carga."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

@@ -1,0 +1,335 @@
+{
+  "slug": "barbell-straight-leg-deadlift",
+  "name": "Barbell Straight Leg Deadlift",
+  "category": "CROSSFIT · FUERZA",
+  "tags": [
+    "Isquios",
+    "Glúteos",
+    "Espalda"
+  ],
+  "descripcion": "Ponte de pie con los pies separados a la altura de los hombros y los dedos de los pies apuntando hacia delante. Sujeta la barra con un agarre pronado, manos un poco más separadas que el ancho de los hombros. Flexiona las caderas y baja la barra hacia el suelo, manteniendo la espalda recta y las rodillas ligeramente flexionadas. Baja la barra hasta que sientas un estiramiento en los isquiotibiales. Activa los isquiotibiales y los glúteos para levantar la barra de vuelta a la posición inicial. Repite el número de repeticiones deseado.",
+  "revisado": false,
+  "notas": "Lote D37 · formato corto · parecido a barbell-stiff-leg-deadlift",
+  "music": true,
+  "musicVolume": 0.18,
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "barbell",
+      "r": 90
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "ua": 2,
+      "fa": 0,
+      "ua2": 2,
+      "fa2": 0
+    },
+    "HINGE": {
+      "hip": [
+        -170,
+        -455
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 44,
+      "hd": 30,
+      "ua": 3,
+      "fa": 0,
+      "ua2": 3,
+      "fa2": 0
+    },
+    "BOTTOM": {
+      "hip": [
+        -250,
+        -395
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 72,
+      "hd": 52,
+      "ua": 3,
+      "fa": 0,
+      "ua2": 3,
+      "fa2": 0
+    },
+    "KNEE_BAD": {
+      "hip": [
+        -190,
+        -350
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 44,
+      "hd": 28,
+      "ua": 3,
+      "fa": 0,
+      "ua2": 3,
+      "fa2": 0
+    },
+    "ROUND_BAD": {
+      "hip": [
+        -250,
+        -395
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 80,
+      "hd": 96,
+      "cv": 42,
+      "ua": 3,
+      "fa": 0,
+      "ua2": 3,
+      "fa2": 0
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "CROSSFIT · FUERZA",
+      "head": [
+        "STRAIGHT-LEG",
+        "DEADLIFT"
+      ],
+      "vo": "Barbell Straight Leg Deadlift: bajá la barra con las piernas casi rectas y la espalda neutra.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HINGE",
+          "at": 0.5,
+          "dur": 0.6
+        },
+        {
+          "to": "BOTTOM",
+          "at": 1.2,
+          "dur": 0.7
+        },
+        {
+          "to": "HINGE",
+          "at": 2.1,
+          "dur": 0.6
+        },
+        {
+          "to": "STAND",
+          "at": 2.9,
+          "dur": 0.6
+        }
+      ]
+    },
+    {
+      "min": 5.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA EN",
+        "LAS MANOS"
+      ],
+      "sub": "Agarre prono",
+      "vo": "De pie con la barra en las manos, agarre prono y pies al ancho de los hombros.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "CADERA",
+        "ATRÁS"
+      ],
+      "sub": "Barra pegada",
+      "vo": "Paso uno. Llevá la cadera atrás y bajá la barra pegada a las piernas, con la espalda recta.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HINGE",
+          "at": 0.6,
+          "dur": 0.7
+        },
+        {
+          "to": "BOTTOM",
+          "at": 1.5,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "FRENÁ",
+        "EN EL ISQUIO"
+      ],
+      "sub": "Sin redondear",
+      "vo": "Paso dos. Frená cuando el isquio tire; no busques el piso si la espalda se redondea.",
+      "moves": [
+        {
+          "cut": "BOTTOM",
+          "at": 0
+        },
+        {
+          "to": "STAND",
+          "at": 0.8,
+          "dur": 0.9
+        },
+        {
+          "to": "BOTTOM",
+          "at": 2.4,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "SUBÍ",
+        "APRETANDO"
+      ],
+      "sub": "Cadera y glúteo",
+      "vo": "Paso tres. Subí apretando glúteos e isquios, extendiendo la cadera, no la lumbar.",
+      "moves": [
+        {
+          "cut": "BOTTOM",
+          "at": 0
+        },
+        {
+          "to": "STAND",
+          "at": 0.8,
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.72,
+      "keys": [
+        "Piernas casi extendidas",
+        "Barra pegada",
+        "Espalda neutra",
+        "Bisagra de cadera"
+      ],
+      "vo": "Claves: piernas casi extendidas, barra pegada, espalda neutra y bisagra de cadera.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0.1
+        },
+        {
+          "seq": [
+            [
+              "HINGE",
+              0.6
+            ],
+            [
+              "BOTTOM",
+              0.5
+            ],
+            [
+              "STAND",
+              0.7
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "8 REPS"
+      ],
+      "sub": "3 series",
+      "vo": "Ocho repeticiones, tres series. Si la espalda se redondea, bajá el rango antes que el peso.",
+      "chips": [
+        {
+          "label": "1 · CADERA",
+          "at": 0.4
+        },
+        {
+          "label": "2 · BAJÁ",
+          "at": 0.9
+        },
+        {
+          "label": "3 · SUBÍ",
+          "at": 1.2
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "HINGE",
+              0.6
+            ],
+            [
+              "BOTTOM",
+              0.5
+            ],
+            [
+              "STAND",
+              0.7
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "BOTTOM",
+    "grip": 1,
+    "zoom": 1.15,
+    "dy": 90
+  },
+  "youtube": {
+    "titulo": "Barbell Straight Leg Deadlift 🎯 Peso muerto piernas rectas | CrossFit",
+    "tags": [
+      "barbell straight leg deadlift",
+      "straight leg deadlift",
+      "peso muerto piernas rectas",
+      "peso muerto rumano",
+      "isquiotibiales",
+      "glúteos",
+      "bisagra de cadera",
+      "crossfit",
+      "fuerza",
+      "cadena posterior"
+    ],
+    "descripcion": "🔥 BARBELL STRAIGHT LEG DEADLIFT — Peso muerto con piernas casi rectas\n\n¿Querés sentir los isquios y mejorar tu bisagra? El straight leg deadlift es simple, pero exige espalda neutra y control. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ De pie con la barra en las manos y agarre prono.\n2️⃣ Llevá la cadera atrás y bajá la barra pegada.\n3️⃣ Frená cuando el isquio tire.\n4️⃣ Subí apretando glúteos e isquios.\n5️⃣ No redondees la espalda para buscar el piso.\n\n✅ CLAVES DE TÉCNICA\n• Piernas casi extendidas\n• Barra pegada\n• Espalda neutra\n• Bisagra de cadera\n\n🎯 QUÉ TRABAJA\nIsquiotibiales · Glúteo mayor · Erectores espinales · Core\n\n⏱️ CUÁNTO\n8 repeticiones, 3 series. Si la espalda se redondea, bajá el rango antes que el peso.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #PesoMuerto #Isquios #Gluteos #Fuerza"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "0748d333-0308-44cc-bd7c-29c200cd0677",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "d48dda2dd6faf1ecd1c050b89b74872c4590b5c6c45cfeb6c3950de6d7a243fb",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0748d333-0308-44cc-bd7c-29c200cd0677\\blobs\\d4\\d48dda2dd6faf1ecd1c050b89b74872c4590b5c6c45cfeb6c3950de6d7a243fb"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0748d333-0308-44cc-bd7c-29c200cd0677\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "0d8f8ff153d207b18985fbb30744353200514710d62e4a0103e92caa4dcfb588",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0748d333-0308-44cc-bd7c-29c200cd0677\\blobs\\0d\\0d8f8ff153d207b18985fbb30744353200514710d62e4a0103e92caa4dcfb588"
+    },
+    "meta.json": {
+      "hash": "ba67047a96a3aebb440feb1344a854ccff6fd5162be1250ba4112b1b964c4640",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0748d333-0308-44cc-bd7c-29c200cd0677\\blobs\\ba\\ba67047a96a3aebb440feb1344a854ccff6fd5162be1250ba4112b1b964c4640"
+    },
+    "package.json": {
+      "hash": "6c0278a2e58c8eb409593e06e38df2f14de09279969d177b9768a50eb6b6725d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0748d333-0308-44cc-bd7c-29c200cd0677\\blobs\\6c\\6c0278a2e58c8eb409593e06e38df2f14de09279969d177b9768a50eb6b6725d"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "5b54a58e-5f81-44a7-91e5-6e1c1920c12a",
+      "completedAt": 1797015817478,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\barbell-one-arm-side-deadlift\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

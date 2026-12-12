@@ -1,0 +1,444 @@
+{
+  "slug": "barbell-standing-twist",
+  "name": "Barbell Standing Twist",
+  "maquina": true,
+  "category": "GIMNASIO · CORE",
+  "tags": [
+    "Abdominales",
+    "Oblicuos",
+    "Zona lumbar"
+  ],
+  "descripcion": "De pie, con la barra frente al pecho y las manos bien abiertas, girá el torso hacia un lado y después hacia el otro, manteniendo la cadera y las piernas estables. El movimiento sale del tronco, no de los brazos. Volvé al centro y alterná los lados.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1507.5,
+    "scale": 0.72
+  },
+  "shadow": false,
+  "initialPose": "CENTER",
+  "props": [
+    {
+      "type": "barbell",
+      "r": 84
+    }
+  ],
+  "poses": {
+    "CENTER": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 1,
+      "ed": 1,
+      "hx": 210,
+      "hy": -600,
+      "g2": 1,
+      "ed2": 1,
+      "hx2": 210,
+      "hy2": -600
+    },
+    "TWIST_R": {
+      "s": 0,
+      "t": 0,
+      "b": 6,
+      "hd": -4,
+      "g": 1,
+      "ed": 1,
+      "hx": 270,
+      "hy": -610,
+      "g2": 1,
+      "ed2": 1,
+      "hx2": 145,
+      "hy2": -600
+    },
+    "TWIST_L": {
+      "s": 0,
+      "t": 0,
+      "b": -6,
+      "hd": 4,
+      "g": 1,
+      "ed": 1,
+      "hx": 145,
+      "hy": -600,
+      "g2": 1,
+      "ed2": 1,
+      "hx2": 270,
+      "hy2": -610
+    },
+    "LEAN_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": 30,
+      "hd": 20,
+      "g": 1,
+      "ed": 1,
+      "hx": 250,
+      "hy": -520,
+      "g2": 1,
+      "ed2": 1,
+      "hx2": 250,
+      "hy2": -520
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.4,
+      "badge": "GIMNASIO · CORE",
+      "head": [
+        "GIRO DE PIE",
+        "CON BARRA"
+      ],
+      "sub": "Cadera fija",
+      "vo": "Giro de pie con barra: la barra frente al pecho, la cadera quieta y el torso que gira de lado a lado.",
+      "moves": [
+        {
+          "cut": "CENTER",
+          "at": 0
+        },
+        {
+          "to": "TWIST_R",
+          "at": 0.9,
+          "dur": 0.7
+        },
+        {
+          "to": "CENTER",
+          "at": 1.9,
+          "dur": 0.6
+        },
+        {
+          "to": "TWIST_L",
+          "at": 2.6,
+          "dur": 0.7
+        },
+        {
+          "to": "CENTER",
+          "at": 3.6,
+          "dur": 0.6
+        }
+      ],
+      "topview": {
+        "mode": "stw",
+        "angle": 32,
+        "dur": 1.0,
+        "at": 0.8,
+        "label": "GIRÁ EL TRONCO"
+      }
+    },
+    {
+      "min": 5.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA AL",
+        "PECHO"
+      ],
+      "sub": "Pies y cadera firmes",
+      "vo": "De pie, con la barra frente al pecho y las manos bien abiertas. Las piernas y la cadera quedan firmes.",
+      "moves": [
+        {
+          "cut": "CENTER",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            621,
+            1076
+          ],
+          "r": 42,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "CADERA FIJA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "GIRÁ A UN",
+        "LADO"
+      ],
+      "sub": "El tronco manda",
+      "vo": "Paso uno. Girá el torso hacia un lado manteniendo la cadera quieta. El movimiento sale del tronco, no de los brazos.",
+      "moves": [
+        {
+          "cut": "CENTER",
+          "at": 0
+        },
+        {
+          "to": "TWIST_R",
+          "at": 0.7,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            621,
+            1076
+          ],
+          "to": [
+            664,
+            1068
+          ],
+          "at": 0.8,
+          "dur": 1.0,
+          "bend": [
+            30,
+            -30
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "GIRÁ EL TRONCO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ],
+      "topview": {
+        "mode": "stw",
+        "angle": 32,
+        "dur": 1.0,
+        "at": 0.8,
+        "label": "GIRÁ EL TRONCO"
+      }
+    },
+    {
+      "min": 5.6,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "VOLVÉ Y",
+        "ALTERNÁ"
+      ],
+      "sub": "Pies quietos",
+      "vo": "Paso dos. Volvé al centro y girá hacia el otro lado, alternando sin mover los pies. Bajá la barra al terminar.",
+      "moves": [
+        {
+          "cut": "CENTER",
+          "at": 0
+        },
+        {
+          "to": "TWIST_L",
+          "at": 0.6,
+          "dur": 0.8
+        },
+        {
+          "to": "CENTER",
+          "at": 1.7,
+          "dur": 0.7
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            574,
+            1076
+          ],
+          "to": [
+            621,
+            1076
+          ],
+          "at": 0.8,
+          "dur": 1.0,
+          "bend": [
+            30,
+            30
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "PIES QUIETOS",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "ASÍ NO",
+      "head": [
+        "INCLINAR",
+        "EL TRONCO"
+      ],
+      "sub": "Girá, no te inclines",
+      "vo": "Así no. Si te inclinás adelante en vez de girar, la lumbar trabaja de más y el giro se pierde.",
+      "moves": [
+        {
+          "cut": "CENTER",
+          "at": 0
+        },
+        {
+          "to": "LEAN_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            780
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            579,
+            973
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Cadera fija",
+        "Giro del tronco",
+        "Brazos relajados",
+        "Sin inclinarse"
+      ],
+      "vo": "Claves: cadera fija, giro del tronco, brazos relajados y sin inclinarse.",
+      "moves": [
+        {
+          "cut": "CENTER",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "TWIST_R",
+              0.8
+            ],
+            [
+              "CENTER",
+              0.6
+            ],
+            [
+              "TWIST_L",
+              0.8
+            ],
+            [
+              "CENTER",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.0,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 10 POR LADO"
+      ],
+      "sub": "Oblicuos",
+      "vo": "Tres series de diez giros por lado, con un minuto de pausa. Peso liviano y movimiento controlado.",
+      "chips": [
+        {
+          "label": "1 · GIRÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · VOLVÉ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · ALTERNÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "CENTER",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "TWIST_R",
+              0.8
+            ],
+            [
+              "CENTER",
+              0.6
+            ],
+            [
+              "TWIST_L",
+              0.8
+            ],
+            [
+              "CENTER",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "CENTER",
+    "grip": 1,
+    "zoom": 1.1,
+    "dy": 170
+  },
+  "youtube": {
+    "titulo": "Giro de Pie con Barra | Gimnasio",
+    "tags": [
+      "barbell standing twist",
+      "giro de pie",
+      "giro con barra",
+      "oblicuos",
+      "core",
+      "abdominales",
+      "zona lumbar",
+      "barra",
+      "gimnasio",
+      "musculación"
+    ],
+    "descripcion": "🔥 BARBELL STANDING TWIST (giro de pie con barra) — barra al pecho, cadera fija y giro del tronco\n\n¿Querés trabajar los oblicuos de pie? El giro con barra necesita cadera quieta y un movimiento controlado. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Pies al ancho de la cadera y rodillas apenas flexionadas.\n2️⃣ Barra frente al pecho, manos bien abiertas.\n3️⃣ Elegí un peso liviano: acá manda el control del tronco.\n\n📋 PASO A PASO\n1️⃣ De pie, con la barra frente al pecho y las manos abiertas.\n2️⃣ Girá el torso hacia un lado manteniendo la cadera firme.\n3️⃣ Volvé al centro y girá hacia el otro lado.\n4️⃣ Alterná los lados sin mover los pies ni inclinarte.\n\n❌ ERRORES COMUNES\n• Inclinar el tronco → girá, no te inclines.\n• Mover la cadera o los pies → cadera y pies firmes.\n• Girar con los brazos → el movimiento sale del tronco.\n\n💡 TIPS DEL PROFE\n• Cadera fija.\n• Giro del tronco.\n• Brazos relajados.\n• Sin inclinarse.\n\n🎯 QUÉ TRABAJA\nAbdominales · Oblicuos · Zona lumbar\n\n⏱️ CUÁNTO\n3 series de 10 giros por lado, con 1 minuto de pausa. Nivel: principiante-intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Core #Oblicuos #GiroDePie #Barra #Musculacion #Entrenamiento"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "0a4b3f67-a272-441f-a8f0-6cf31178c61a",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "8e42b365de84f144dee0b72b21436b7f2cde5155952fa3006f3f35edad1ba051",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0a4b3f67-a272-441f-a8f0-6cf31178c61a\\blobs\\8e\\8e42b365de84f144dee0b72b21436b7f2cde5155952fa3006f3f35edad1ba051"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0a4b3f67-a272-441f-a8f0-6cf31178c61a\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "dd715812e76f48759ae3b40dd010bb676085b287d197b6e109650a6b1e33d2a6",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0a4b3f67-a272-441f-a8f0-6cf31178c61a\\blobs\\dd\\dd715812e76f48759ae3b40dd010bb676085b287d197b6e109650a6b1e33d2a6"
+    },
+    "meta.json": {
+      "hash": "296c9cb992249cde7dd73ad9471173bf7cfd8b2d181bdb1fb73be51c5c480cc0",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0a4b3f67-a272-441f-a8f0-6cf31178c61a\\blobs\\29\\296c9cb992249cde7dd73ad9471173bf7cfd8b2d181bdb1fb73be51c5c480cc0"
+    },
+    "package.json": {
+      "hash": "f89d1e61a8d543f2658a77ce6c69e2204f7c8dabfabb763bc23ed3d8705a1e4f",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0a4b3f67-a272-441f-a8f0-6cf31178c61a\\blobs\\f8\\f89d1e61a8d543f2658a77ce6c69e2204f7c8dabfabb763bc23ed3d8705a1e4f"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "8a1146e1-c1d2-48e8-a7ec-b9af6bfab821",
+      "completedAt": 1797015096154,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\barbell-full-zercher-squat\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

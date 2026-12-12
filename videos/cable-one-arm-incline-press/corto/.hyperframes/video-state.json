@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "8dc13c99-cc3d-4029-bc8a-79f039babd7d",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\8dc13c99-cc3d-4029-bc8a-79f039babd7d\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\8dc13c99-cc3d-4029-bc8a-79f039babd7d\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "4759251b8a4802687a153abe678777317e92cc8a86503fbacac19d24f55fbd3e",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\8dc13c99-cc3d-4029-bc8a-79f039babd7d\\blobs\\47\\4759251b8a4802687a153abe678777317e92cc8a86503fbacac19d24f55fbd3e"
+    },
+    "meta.json": {
+      "hash": "e8a2479735187fbfe4829280b282cdc00db8f916646ef15b69f8cdb24cf6008b",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\8dc13c99-cc3d-4029-bc8a-79f039babd7d\\blobs\\e8\\e8a2479735187fbfe4829280b282cdc00db8f916646ef15b69f8cdb24cf6008b"
+    },
+    "package.json": {
+      "hash": "008d9e3e5089be086a06c3c18e2d56d0ddfc3054b309f893ed530bd11322d04a",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\8dc13c99-cc3d-4029-bc8a-79f039babd7d\\blobs\\00\\008d9e3e5089be086a06c3c18e2d56d0ddfc3054b309f893ed530bd11322d04a"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "e1baf666-f91a-4369-b41e-e79517e77874",
+      "completedAt": 1797007365318,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\cable-one-arm-incline-press\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

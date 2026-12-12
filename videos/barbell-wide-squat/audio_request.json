@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Wide Squat",
+      "text": "Sentadilla con estans ancho y barra en la espalda. Glúteos y cuádriceps."
+    },
+    {
+      "id": "02",
+      "text": "Pies más anchos que los hombros, puntas afuera y barra apoyada en el trapecio."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Activá el core y bajá con la cadera atrás, flexionando las rodillas."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Bajá hasta que los muslos queden paralelos, con el pecho arriba."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Empujá con los talones y subí extendiendo cadera y rodillas."
+    },
+    {
+      "id": "06",
+      "text": "Claves: estans ancho, puntas afuera, pecho arriba y rodillas alineadas."
+    },
+    {
+      "id": "07",
+      "text": "Diez repeticiones con barra moderada. Bajá con control y subí fuerte."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

@@ -1,0 +1,565 @@
+{
+  "slug": "barbell-step-up",
+  "name": "Barbell Step-up",
+  "category": "CROSSFIT · FUERZA",
+  "tags": [
+    "Piernas",
+    "Glúteos",
+    "Control"
+  ],
+  "descripcion": "Ponte de pie frente a un banco o escalón con una barra apoyada en la parte superior de la espalda. Coloca un pie sobre el banco o escalón, asegurándote de que todo el pie esté en contacto con la superficie. Empuja con el talón y sube al banco o escalón, extendiendo completamente la cadera y la rodilla. Haz una pausa breve en la parte más alta, luego baja de vuelta a la posición inicial. Repite con la pierna contraria. Continúa alternando las piernas durante el número de repeticiones deseado.",
+  "revisado": false,
+  "notas": "Lote D37 · formato corto · parecido a box-step-up",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 600,
+    "y": 1511,
+    "scale": 0.66
+  },
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "box",
+      "x0": -200,
+      "x1": 200,
+      "h": 220
+    },
+    {
+      "type": "barbell",
+      "torso": [
+        -34,
+        18
+      ],
+      "r": 80
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "hip": [
+        -330,
+        -470
+      ],
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174
+    },
+    "STEP_N": {
+      "hip": [
+        -330,
+        -470
+      ],
+      "ankle": [
+        -120,
+        -222
+      ],
+      "ankle2": [
+        -330,
+        0
+      ],
+      "b": 4,
+      "hd": 2,
+      "ua": -16,
+      "fa": 178,
+      "ua2": -12,
+      "fa2": 174
+    },
+    "LEAN_N": {
+      "hip": [
+        -260,
+        -480
+      ],
+      "ankle": [
+        -120,
+        -222
+      ],
+      "ankle2": [
+        -330,
+        -20
+      ],
+      "b": 22,
+      "hd": 14,
+      "ft2": 30,
+      "ua": -34,
+      "fa": 178,
+      "ua2": -30,
+      "fa2": 174
+    },
+    "UP_N": {
+      "hip": [
+        -110,
+        -690
+      ],
+      "ankle": [
+        -120,
+        -222
+      ],
+      "ankle2": [
+        -210,
+        -260
+      ],
+      "b": 4,
+      "hd": 2,
+      "ft2": 20,
+      "ua": -16,
+      "fa": 178,
+      "ua2": -12,
+      "fa2": 174
+    },
+    "TOP": {
+      "hip": [
+        -80,
+        -692
+      ],
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174
+    },
+    "DOWN_F": {
+      "hip": [
+        -200,
+        -450
+      ],
+      "ankle": [
+        -120,
+        -222
+      ],
+      "ankle2": [
+        -310,
+        0
+      ],
+      "b": 8,
+      "hd": 4,
+      "ua": -20,
+      "fa": 178,
+      "ua2": -16,
+      "fa2": 174
+    },
+    "PUSH_BAD": {
+      "hip": [
+        -330,
+        -470
+      ],
+      "ankle": [
+        -120,
+        -222
+      ],
+      "ankle2": [
+        -330,
+        -40
+      ],
+      "b": 34,
+      "hd": 20,
+      "ft2": 40,
+      "ua": -46,
+      "fa": 178,
+      "ua2": -42,
+      "fa2": 174
+    },
+    "STEP_F": {
+      "hip": [
+        -330,
+        -470
+      ],
+      "ankle": [
+        -330,
+        0
+      ],
+      "ankle2": [
+        -120,
+        -222
+      ],
+      "b": 4,
+      "hd": 2,
+      "ua": -16,
+      "fa": 178,
+      "ua2": -12,
+      "fa2": 174
+    },
+    "LEAN_F": {
+      "hip": [
+        -260,
+        -480
+      ],
+      "ankle": [
+        -330,
+        -20
+      ],
+      "ankle2": [
+        -120,
+        -222
+      ],
+      "b": 22,
+      "hd": 14,
+      "ft": 30,
+      "ua": -34,
+      "fa": 178,
+      "ua2": -30,
+      "fa2": 174
+    },
+    "UP_F": {
+      "hip": [
+        -110,
+        -690
+      ],
+      "ankle": [
+        -210,
+        -260
+      ],
+      "ankle2": [
+        -120,
+        -222
+      ],
+      "b": 4,
+      "hd": 2,
+      "ft": 20,
+      "ua": -16,
+      "fa": 178,
+      "ua2": -12,
+      "fa2": 174
+    },
+    "DOWN_N": {
+      "hip": [
+        -200,
+        -450
+      ],
+      "ankle": [
+        -310,
+        0
+      ],
+      "ankle2": [
+        -120,
+        -222
+      ],
+      "b": 8,
+      "hd": 4,
+      "ua": -20,
+      "fa": 178,
+      "ua2": -16,
+      "fa2": 174
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "CROSSFIT · FUERZA",
+      "head": [
+        "BARBELL",
+        "STEP-UP"
+      ],
+      "vo": "Barbell Step-up: subí al cajón con la barra en la espalda. Piernas, glúteos y control en cada repetición.",
+      "moves": [
+        {
+          "to": "STEP_N",
+          "at": 0.4,
+          "dur": 0.5
+        },
+        {
+          "to": "LEAN_N",
+          "at": 0.9,
+          "dur": 0.35
+        },
+        {
+          "to": "UP_N",
+          "at": 1.25,
+          "dur": 0.45
+        },
+        {
+          "to": "TOP",
+          "at": 1.7,
+          "dur": 0.35
+        },
+        {
+          "to": "DOWN_F",
+          "at": 2.4,
+          "dur": 0.55
+        },
+        {
+          "to": "STAND",
+          "at": 2.95,
+          "dur": 0.5
+        }
+      ]
+    },
+    {
+      "min": 5.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "FRENTE",
+        "AL CAJÓN"
+      ],
+      "sub": "Barra en la espalda",
+      "vo": "Parate de frente al cajón con la barra apoyada en la espalda alta y los pies al ancho de la cadera.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "1",
+      "badge": "PASO 1 / 4",
+      "head": [
+        "PIE",
+        "COMPLETO"
+      ],
+      "sub": "Todo el pie arriba",
+      "vo": "Paso uno. Apoyá un pie completo arriba del cajón, no solo la punta.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "STEP_N",
+          "at": 0.6,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 4",
+      "head": [
+        "EMPUJÁ",
+        "CON EL TALÓN"
+      ],
+      "sub": "La pierna de arriba",
+      "vo": "Paso dos. Empujá con el talón y extendé la pierna de arriba. No te impulses con la de abajo.",
+      "moves": [
+        {
+          "cut": "STEP_N",
+          "at": 0
+        },
+        {
+          "to": "LEAN_N",
+          "at": 0.5,
+          "dur": 0.4
+        },
+        {
+          "to": "UP_N",
+          "at": 0.9,
+          "dur": 0.6
+        },
+        {
+          "to": "TOP",
+          "at": 1.5,
+          "dur": 0.4
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "3",
+      "badge": "PASO 3 / 4",
+      "head": [
+        "TORSO",
+        "ERGUIDO"
+      ],
+      "sub": "Arriba completo",
+      "vo": "Paso tres. Arriba, torso erguido y cadera extendida; la barra queda firme en la espalda.",
+      "moves": [
+        {
+          "cut": "UP_N",
+          "at": 0
+        },
+        {
+          "to": "TOP",
+          "at": 0.6,
+          "dur": 0.6
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "4",
+      "badge": "PASO 4 / 4",
+      "head": [
+        "BAJÁ",
+        "Y ALTERNÁ"
+      ],
+      "sub": "Primero la de atrás",
+      "vo": "Paso cuatro. Bajá controlado, primero la pierna de atrás, y alterná la pierna que lidera.",
+      "moves": [
+        {
+          "cut": "TOP",
+          "at": 0
+        },
+        {
+          "to": "DOWN_F",
+          "at": 0.5,
+          "dur": 0.7
+        },
+        {
+          "to": "STAND",
+          "at": 1.2,
+          "dur": 0.5
+        },
+        {
+          "to": "STEP_F",
+          "at": 2,
+          "dur": 0.5
+        },
+        {
+          "to": "LEAN_F",
+          "at": 2.5,
+          "dur": 0.35
+        },
+        {
+          "to": "UP_F",
+          "at": 2.85,
+          "dur": 0.45
+        },
+        {
+          "to": "TOP",
+          "at": 3.3,
+          "dur": 0.35
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.72,
+      "keys": [
+        "Pie completo en el cajón",
+        "Empujá con el talón",
+        "Torso erguido",
+        "Alterná la pierna líder"
+      ],
+      "vo": "Claves: pie completo en el cajón, empujá con el talón, torso erguido y barra firme en la espalda.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0.1
+        },
+        {
+          "to": "STEP_N",
+          "at": 0.6,
+          "dur": 0.5
+        },
+        {
+          "to": "LEAN_N",
+          "at": 1.1,
+          "dur": 0.35
+        },
+        {
+          "to": "UP_N",
+          "at": 1.45,
+          "dur": 0.45
+        },
+        {
+          "to": "TOP",
+          "at": 1.9,
+          "dur": 0.35
+        },
+        {
+          "to": "DOWN_F",
+          "at": 2.6,
+          "dur": 0.55
+        },
+        {
+          "to": "STAND",
+          "at": 3.15,
+          "dur": 0.5
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "6 REPS"
+      ],
+      "sub": "Alternando piernas",
+      "vo": "Seis repeticiones alternando piernas. Ideal para activar glúteos y piernas antes del WOD.",
+      "chips": [
+        {
+          "label": "1 · UNA PIERNA",
+          "at": 0.4
+        },
+        {
+          "label": "2 · LA OTRA",
+          "at": 3.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "STEP_N",
+              0.5
+            ],
+            [
+              "LEAN_N",
+              0.35
+            ],
+            [
+              "UP_N",
+              0.45
+            ],
+            [
+              "TOP",
+              0.35
+            ],
+            [
+              "DOWN_F",
+              0.55
+            ],
+            [
+              "STAND",
+              0.5
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "TOP",
+    "grip": 0,
+    "zoom": 1,
+    "dy": 160
+  },
+  "youtube": {
+    "titulo": "Barbell Step-up 📦 Subida al cajón con barra paso a paso | CrossFit",
+    "tags": [
+      "barbell step up",
+      "step up con barra",
+      "subida al cajón",
+      "box step up",
+      "glúteos",
+      "piernas",
+      "cuádriceps",
+      "crossfit",
+      "fuerza",
+      "activación"
+    ],
+    "descripcion": "🔥 BARBELL STEP-UP — Subí al cajón con la barra en la espalda\n\n¿Querés trabajar piernas y glúteos con carga y sin impacto? El step-up con barra suma equilibrio y control. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Parate de frente al cajón con la barra en la espalda alta.\n2️⃣ Apoyá un pie completo arriba del cajón.\n3️⃣ Empujá con el talón y extendé la pierna de arriba.\n4️⃣ Arriba, torso erguido y cadera extendida.\n5️⃣ Bajá controlado y alterná la pierna que lidera.\n\n✅ CLAVES DE TÉCNICA\n• Pie completo en el cajón\n• Empujá con el talón\n• Torso erguido\n• Alterná la pierna líder\n\n🎯 QUÉ TRABAJA\nCuádriceps · Glúteos · Isquiotibiales · Gemelos\n\n⏱️ CUÁNTO\n6 repeticiones alternando piernas. Entrada en calor, activación o WOD.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #StepUp #Piernas #Gluteos #Fuerza"
+  }
+}

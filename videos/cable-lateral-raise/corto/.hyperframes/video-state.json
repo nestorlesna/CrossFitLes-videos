@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "ccd958b3-fcce-4396-b6d2-717d7cc74928",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\ccd958b3-fcce-4396-b6d2-717d7cc74928\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\ccd958b3-fcce-4396-b6d2-717d7cc74928\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "193848ae375aa812b6d272dfe823953a3bc61964c52f0b1427030713c42d91fe",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\ccd958b3-fcce-4396-b6d2-717d7cc74928\\blobs\\19\\193848ae375aa812b6d272dfe823953a3bc61964c52f0b1427030713c42d91fe"
+    },
+    "meta.json": {
+      "hash": "44808e37bf7d62cae1fd79c56e188ad5e5b98953661f905f1d65a2b1e3143d75",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\ccd958b3-fcce-4396-b6d2-717d7cc74928\\blobs\\44\\44808e37bf7d62cae1fd79c56e188ad5e5b98953661f905f1d65a2b1e3143d75"
+    },
+    "package.json": {
+      "hash": "7428698f996c89a95b26b4acd0bc729a3ffc8e8377ace374f2caefcd16ffd999",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\ccd958b3-fcce-4396-b6d2-717d7cc74928\\blobs\\74\\7428698f996c89a95b26b4acd0bc729a3ffc8e8377ace374f2caefcd16ffd999"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "faf34541-badf-4c99-a826-eb53739a17b5",
+      "completedAt": 1797006976338,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\cable-lateral-raise\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

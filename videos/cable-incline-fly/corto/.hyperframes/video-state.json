@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "01d9c268-67e3-40cf-97c7-ab477481ddc1",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\01d9c268-67e3-40cf-97c7-ab477481ddc1\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\01d9c268-67e3-40cf-97c7-ab477481ddc1\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "c6813ae8fd540bf1407ae1cb66c67a5d7991bba34830f7e81da9b56936ae0e3f",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\01d9c268-67e3-40cf-97c7-ab477481ddc1\\blobs\\c6\\c6813ae8fd540bf1407ae1cb66c67a5d7991bba34830f7e81da9b56936ae0e3f"
+    },
+    "meta.json": {
+      "hash": "b374f1a64a50c7cb1190c630da68683bc49ac1b55acddbe820b1601afea93164",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\01d9c268-67e3-40cf-97c7-ab477481ddc1\\blobs\\b3\\b374f1a64a50c7cb1190c630da68683bc49ac1b55acddbe820b1601afea93164"
+    },
+    "package.json": {
+      "hash": "3f970401ae0611ec86bf5aff819c73c5609de62d8bbe928cc21d8d3d488d23ad",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\01d9c268-67e3-40cf-97c7-ab477481ddc1\\blobs\\3f\\3f970401ae0611ec86bf5aff819c73c5609de62d8bbe928cc21d8d3d488d23ad"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "df9b7e56-9ac6-451b-a68f-d6fffefc5e43",
+      "completedAt": 1797012010758,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\cable-incline-fly\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

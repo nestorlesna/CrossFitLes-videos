@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "a5a60438-436a-434e-af7d-7957bcfe4bb0",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "330ea4244c0fd3f6aacb2db0cfb523518453811019a9a9ee62940692828bf80f",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\a5a60438-436a-434e-af7d-7957bcfe4bb0\\blobs\\33\\330ea4244c0fd3f6aacb2db0cfb523518453811019a9a9ee62940692828bf80f"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\a5a60438-436a-434e-af7d-7957bcfe4bb0\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "9ab4842b7cbea20920299bc665aea28b122db220395be17a72c8a64c8262864e",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\a5a60438-436a-434e-af7d-7957bcfe4bb0\\blobs\\9a\\9ab4842b7cbea20920299bc665aea28b122db220395be17a72c8a64c8262864e"
+    },
+    "meta.json": {
+      "hash": "784c85d14c7cd8c53b5c98d46de4710ea21bd760d1cde323255d5ff1ed8789d6",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\a5a60438-436a-434e-af7d-7957bcfe4bb0\\blobs\\78\\784c85d14c7cd8c53b5c98d46de4710ea21bd760d1cde323255d5ff1ed8789d6"
+    },
+    "package.json": {
+      "hash": "59ddc1b19f5d25d0c34c687d232bef45e112300c090831fe1547a86e28ecc82c",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\a5a60438-436a-434e-af7d-7957bcfe4bb0\\blobs\\59\\59ddc1b19f5d25d0c34c687d232bef45e112300c090831fe1547a86e28ecc82c"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "386b881e-5963-485b-bea5-a2be0ab46d3e",
+      "completedAt": 1796998378368,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\lever-reverse-t-bar-row\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

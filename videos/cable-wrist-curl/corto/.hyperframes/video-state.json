@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "7b617339-f2ad-49e3-bff5-0fcbd2446cd5",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7b617339-f2ad-49e3-bff5-0fcbd2446cd5\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7b617339-f2ad-49e3-bff5-0fcbd2446cd5\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "0b17021e687aba8c351f405c5927a8f6403ec90710876a2482ffe3e62ff74ce0",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7b617339-f2ad-49e3-bff5-0fcbd2446cd5\\blobs\\0b\\0b17021e687aba8c351f405c5927a8f6403ec90710876a2482ffe3e62ff74ce0"
+    },
+    "meta.json": {
+      "hash": "5e615bf8f95281e1507beeb872efb35eef1e05121a75730c4233dd1d9d7b1c5e",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7b617339-f2ad-49e3-bff5-0fcbd2446cd5\\blobs\\5e\\5e615bf8f95281e1507beeb872efb35eef1e05121a75730c4233dd1d9d7b1c5e"
+    },
+    "package.json": {
+      "hash": "7c70897d9f1583667a770e433b83c2827b4315f345e2d5a0440d96aef0c41b58",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7b617339-f2ad-49e3-bff5-0fcbd2446cd5\\blobs\\7c\\7c70897d9f1583667a770e433b83c2827b4315f345e2d5a0440d96aef0c41b58"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "b049cd13-a83d-4ecd-9822-569e79d87d52",
+      "completedAt": 1797011759774,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\cable-wrist-curl\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

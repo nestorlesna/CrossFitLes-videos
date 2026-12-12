@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "a200dd67-fa12-46a4-9e04-a7a52a166d6c",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "c1bb32f428965549041997f909ed4612b99f0cc6af254d158d5998faafc4b6fd",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\a200dd67-fa12-46a4-9e04-a7a52a166d6c\\blobs\\c1\\c1bb32f428965549041997f909ed4612b99f0cc6af254d158d5998faafc4b6fd"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\a200dd67-fa12-46a4-9e04-a7a52a166d6c\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "b2bb82d41dd31afc275fd66f9f169a88b499b99c2c4b43a952757e55d4da2ad0",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\a200dd67-fa12-46a4-9e04-a7a52a166d6c\\blobs\\b2\\b2bb82d41dd31afc275fd66f9f169a88b499b99c2c4b43a952757e55d4da2ad0"
+    },
+    "meta.json": {
+      "hash": "df4aef7da56c8f15520753c0c53b4157b65492a73664f286b99f3577ad5678fc",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\a200dd67-fa12-46a4-9e04-a7a52a166d6c\\blobs\\df\\df4aef7da56c8f15520753c0c53b4157b65492a73664f286b99f3577ad5678fc"
+    },
+    "package.json": {
+      "hash": "4258a94019a6687d913acabb63cd19e05d90f9370ac70824a65903fd22779fb9",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\a200dd67-fa12-46a4-9e04-a7a52a166d6c\\blobs\\42\\4258a94019a6687d913acabb63cd19e05d90f9370ac70824a65903fd22779fb9"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "8489f7ea-2587-4f67-bf29-096d2e666490",
+      "completedAt": 1797003374542,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\smith-low-bar-squat\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "04a01362-30dd-4304-8abd-46e04c2d7dd2",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\04a01362-30dd-4304-8abd-46e04c2d7dd2\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\04a01362-30dd-4304-8abd-46e04c2d7dd2\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "e565a546f62c1e6ec4382ac2f244476276ef90be511249941b4f324783e2eb00",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\04a01362-30dd-4304-8abd-46e04c2d7dd2\\blobs\\e5\\e565a546f62c1e6ec4382ac2f244476276ef90be511249941b4f324783e2eb00"
+    },
+    "meta.json": {
+      "hash": "4823e1c552d08ccf7da1e330de3ba681a84c7c58e1adeb5e38aa6d061a714448",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\04a01362-30dd-4304-8abd-46e04c2d7dd2\\blobs\\48\\4823e1c552d08ccf7da1e330de3ba681a84c7c58e1adeb5e38aa6d061a714448"
+    },
+    "package.json": {
+      "hash": "e66ed1ce214c55dcd195137e71c362c98517b72acf29f24ee01829dd0af16e05",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\04a01362-30dd-4304-8abd-46e04c2d7dd2\\blobs\\e6\\e66ed1ce214c55dcd195137e71c362c98517b72acf29f24ee01829dd0af16e05"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "285fccac-0253-4119-a201-062888aa7d11",
+      "completedAt": 1797011496329,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\cable-two-arm-curl-on-incline-bench\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

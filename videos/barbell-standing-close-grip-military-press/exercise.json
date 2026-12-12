@@ -1,0 +1,415 @@
+{
+  "slug": "barbell-standing-close-grip-military-press",
+  "name": "Barbell Standing Close Grip Military Press",
+  "maquina": true,
+  "category": "GIMNASIO · HOMBROS",
+  "tags": [
+    "Deltoides",
+    "Tríceps",
+    "Espalda alta"
+  ],
+  "descripcion": "De pie, con la barra en agarre prono y las manos un poco más juntas que el ancho de los hombros, llevá la barra a los hombros y empujala sobre la cabeza hasta estirar los brazos. Los codos quedan cerca del cuerpo y el torso firme, sin usar las piernas. Bajá controlado hasta los hombros.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1501.4,
+    "scale": 0.9
+  },
+  "shadow": false,
+  "initialPose": "RACK",
+  "props": [
+    {
+      "type": "barbell",
+      "torso": [
+        60,
+        30
+      ],
+      "r": 72,
+      "blend": true
+    }
+  ],
+  "poses": {
+    "RACK": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "ua": 88,
+      "fa": 176,
+      "ua2": 92,
+      "fa2": 172,
+      "bf": 1
+    },
+    "PRESS": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": -6,
+      "ua": 140,
+      "fa": 20,
+      "ua2": 143,
+      "fa2": 18,
+      "bf": 0
+    },
+    "LOCK": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 4,
+      "ua": 178,
+      "fa": 2,
+      "ua2": 178,
+      "fa2": 2,
+      "bf": 0
+    },
+    "ARCH_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": -20,
+      "hd": -6,
+      "ua": 158,
+      "fa": 14,
+      "ua2": 158,
+      "fa2": 14,
+      "bf": 0
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.4,
+      "badge": "GIMNASIO · HOMBROS",
+      "head": [
+        "PRESS AGARRE",
+        "CERRADO"
+      ],
+      "sub": "Manos adentro",
+      "vo": "Press militar con agarre cerrado: las manos más juntas que los hombros y los codos cerca del cuerpo.",
+      "moves": [
+        {
+          "cut": "RACK",
+          "at": 0
+        },
+        {
+          "to": "PRESS",
+          "at": 0.9,
+          "dur": 0.7
+        },
+        {
+          "to": "LOCK",
+          "at": 1.6,
+          "dur": 0.7
+        },
+        {
+          "to": "RACK",
+          "at": 3.0,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.0,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA EN",
+        "LOS HOMBROS"
+      ],
+      "sub": "Manos adentro",
+      "vo": "De pie, con la barra apoyada en los hombros y las manos un poco más juntas que el ancho de los hombros.",
+      "moves": [
+        {
+          "cut": "RACK",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            481,
+            817
+          ],
+          "r": 42,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "MANOS ADENTRO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "EMPUJÁ",
+        "ARRIBA"
+      ],
+      "sub": "Sin usar las piernas",
+      "vo": "Paso uno. Empujá la barra sobre la cabeza sin flexionar las piernas. Los codos viajan cerca del cuerpo.",
+      "moves": [
+        {
+          "cut": "RACK",
+          "at": 0
+        },
+        {
+          "to": "PRESS",
+          "at": 0.6,
+          "dur": 0.7
+        },
+        {
+          "to": "LOCK",
+          "at": 1.3,
+          "dur": 0.7
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            481,
+            817
+          ],
+          "to": [
+            475,
+            528
+          ],
+          "at": 0.8,
+          "dur": 1.2,
+          "bend": [
+            30,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "SIN IMPULSO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "BAJÁ",
+        "AL RACK"
+      ],
+      "sub": "Controlá la bajada",
+      "vo": "Paso dos. Bajá la barra controlada hasta los hombros y repetí sin rebotar. La barra vuelve al mismo lugar.",
+      "moves": [
+        {
+          "cut": "LOCK",
+          "at": 0
+        },
+        {
+          "to": "PRESS",
+          "at": 0.6,
+          "dur": 0.7
+        },
+        {
+          "to": "RACK",
+          "at": 1.3,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            475,
+            528
+          ],
+          "to": [
+            481,
+            817
+          ],
+          "at": 0.8,
+          "dur": 1.1,
+          "bend": [
+            -30,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "BAJADA CONTROLADA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "ASÍ NO",
+      "head": [
+        "ARQUEAR",
+        "LA ESPALDA"
+      ],
+      "sub": "Abdomen firme",
+      "vo": "Así no. Si arqueás la espalda para empujar, la lumbar se lleva todo y la barra se va adelante.",
+      "moves": [
+        {
+          "cut": "LOCK",
+          "at": 0
+        },
+        {
+          "to": "ARCH_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            780
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            470,
+            1078
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Manos adentro",
+        "Codos cerca",
+        "Sin piernas",
+        "Abdomen firme"
+      ],
+      "vo": "Claves: manos adentro, codos cerca, sin impulso de piernas y abdomen firme.",
+      "moves": [
+        {
+          "cut": "RACK",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "PRESS",
+              0.7
+            ],
+            [
+              "LOCK",
+              0.7
+            ],
+            [
+              "RACK",
+              0.8
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.0,
+      "badge": "A ENTRENAR",
+      "head": [
+        "4 X 6-8"
+      ],
+      "sub": "Hombros y tríceps",
+      "vo": "Cuatro series de seis a ocho con un minuto y medio de pausa. Peso que puedas empujar sin arquear.",
+      "chips": [
+        {
+          "label": "1 · SUBÍ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · BLOQUEÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "RACK",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "PRESS",
+              0.7
+            ],
+            [
+              "LOCK",
+              0.7
+            ],
+            [
+              "RACK",
+              0.8
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "LOCK",
+    "grip": 0,
+    "zoom": 0.9,
+    "dy": 200
+  },
+  "youtube": {
+    "titulo": "Press Militar con Agarre Cerrado | Gimnasio",
+    "tags": [
+      "close grip military press",
+      "press militar agarre cerrado",
+      "press de hombros",
+      "hombros",
+      "deltoides",
+      "tríceps",
+      "barra",
+      "gimnasio",
+      "musculación",
+      "press de pie"
+    ],
+    "descripcion": "🔥 BARBELL STANDING CLOSE GRIP MILITARY PRESS (press militar con agarre cerrado) — manos adentro, codos cerca y sin usar las piernas\n\n¿El press te carga la lumbar? Con las manos adentro y los codos cerca, la barra sube más derecha. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Pies al ancho de la cadera y abdomen firme.\n2️⃣ Barra en agarre prono, manos un poco más juntas que los hombros.\n3️⃣ Elegí un peso que puedas empujar 6-8 veces sin arquear la espalda.\n\n📋 PASO A PASO\n1️⃣ De pie, con la barra apoyada en los hombros y las manos adentro.\n2️⃣ Empujá la barra sobre la cabeza sin usar las piernas.\n3️⃣ Bloqueá arriba con los codos cerca y el abdomen firme.\n4️⃣ Bajá controlado hasta los hombros y repetí.\n\n❌ ERRORES COMUNES\n• Arquear la espalda → abdomen firme y costillas abajo.\n• Usar las piernas → empuje solo de hombros y tríceps.\n• Abrir los codos → codos cerca del cuerpo.\n\n💡 TIPS DEL PROFE\n• Manos adentro.\n• Codos cerca.\n• Sin piernas.\n• Abdomen firme.\n\n🎯 QUÉ TRABAJA\nDeltoides · Tríceps · Espalda alta\n\n⏱️ CUÁNTO\n4 series de 6-8 repeticiones, con 1 minuto y medio de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #PressMilitar #Hombros #Deltoides #AgarreCerrado #Barra #Entrenamiento"
+  }
+}

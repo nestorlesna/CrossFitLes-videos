@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "0429e97d-f450-4c50-9ea8-8fb430964f3c",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "0c87bd0d12702d140c61ad33b594c5791d5de1e0df87268a512abeea8efcc584",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0429e97d-f450-4c50-9ea8-8fb430964f3c\\blobs\\0c\\0c87bd0d12702d140c61ad33b594c5791d5de1e0df87268a512abeea8efcc584"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0429e97d-f450-4c50-9ea8-8fb430964f3c\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "2ce81ac6ac47db765edaec0681bb33fcd177796d1f63ffab9721e710a9e8362a",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0429e97d-f450-4c50-9ea8-8fb430964f3c\\blobs\\2c\\2ce81ac6ac47db765edaec0681bb33fcd177796d1f63ffab9721e710a9e8362a"
+    },
+    "meta.json": {
+      "hash": "9af90fd35e801887948c6e7238fca9c33143dbc5ea1378ab2c707f33a11d5a50",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0429e97d-f450-4c50-9ea8-8fb430964f3c\\blobs\\9a\\9af90fd35e801887948c6e7238fca9c33143dbc5ea1378ab2c707f33a11d5a50"
+    },
+    "package.json": {
+      "hash": "dd5dc542a164bfe8f6b91211c8456128ec5ece202c96c583ac7543538048573d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0429e97d-f450-4c50-9ea8-8fb430964f3c\\blobs\\dd\\dd5dc542a164bfe8f6b91211c8456128ec5ece202c96c583ac7543538048573d"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "a74505f4-8eb5-487a-a3d7-a2a4aa12798f",
+      "completedAt": 1796999666944,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\assisted-triceps-dip-kneeling\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

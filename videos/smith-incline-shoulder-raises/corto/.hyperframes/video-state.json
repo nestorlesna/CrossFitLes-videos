@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "82ab6ae0-f581-44d8-8ba8-1bb0a4c331db",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\82ab6ae0-f581-44d8-8ba8-1bb0a4c331db\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\82ab6ae0-f581-44d8-8ba8-1bb0a4c331db\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "d817108bd97e3917987402eff204b770b26447a10938caeefe64e9ec548bf426",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\82ab6ae0-f581-44d8-8ba8-1bb0a4c331db\\blobs\\d8\\d817108bd97e3917987402eff204b770b26447a10938caeefe64e9ec548bf426"
+    },
+    "meta.json": {
+      "hash": "7efbfb97eec52d83284090c967af3f11d2dde1be7b99207e40d0d12b65df647c",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\82ab6ae0-f581-44d8-8ba8-1bb0a4c331db\\blobs\\7e\\7efbfb97eec52d83284090c967af3f11d2dde1be7b99207e40d0d12b65df647c"
+    },
+    "package.json": {
+      "hash": "a169c9545b7a7300940468a74a736ec211779c308b9603af0af206cd5ea92b7c",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\82ab6ae0-f581-44d8-8ba8-1bb0a4c331db\\blobs\\a1\\a169c9545b7a7300940468a74a736ec211779c308b9603af0af206cd5ea92b7c"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "fd4f2d79-f9a2-446f-87ac-b4d8179c6e4b",
+      "completedAt": 1797004811329,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\smith-incline-shoulder-raises\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

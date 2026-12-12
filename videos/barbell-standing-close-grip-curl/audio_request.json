@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Standing Close Grip Curl",
+      "text": "Curl con barra y agarre cerrado: las manos juntas al centro y los codos quietos al costado."
+    },
+    {
+      "id": "02",
+      "text": "De pie, con la barra en agarre supino y las manos juntas al centro. Los brazos quedan extendidos y el torso firme."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Subí la barra hasta el pecho con las manos juntas y los codos pegados al costado. Apretá el bíceps."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Bajá la barra lento hasta estirar los brazos, sin soltar el control. Las muñecas quedan firmes."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si te tirás atrás para subir la barra, el bíceps deja de trabajar y la espalda se carga."
+    },
+    {
+      "id": "06",
+      "text": "Claves: manos al centro, codos fijos, sin balanceo y bajada lenta y controlada."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce con un minuto de pausa. Si el peso te obliga a balancear, bajalo."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

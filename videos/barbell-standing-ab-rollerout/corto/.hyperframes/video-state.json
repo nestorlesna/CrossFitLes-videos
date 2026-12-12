@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "0e6899b9-301a-4783-bdbe-0dd2bdcdb52a",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "eef04f9b14219e7d6236ddba3f862e0dd0493deec69a44601c117801db8a5440",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0e6899b9-301a-4783-bdbe-0dd2bdcdb52a\\blobs\\ee\\eef04f9b14219e7d6236ddba3f862e0dd0493deec69a44601c117801db8a5440"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0e6899b9-301a-4783-bdbe-0dd2bdcdb52a\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "4ed19f80e44603b2804f7019837ce71a933882d58ec3d3a6e28ac40b4adc6632",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0e6899b9-301a-4783-bdbe-0dd2bdcdb52a\\blobs\\4e\\4ed19f80e44603b2804f7019837ce71a933882d58ec3d3a6e28ac40b4adc6632"
+    },
+    "meta.json": {
+      "hash": "b6997777dadfb364926aa9cbb350140ce49fba9133ad93e51e456d99d806031d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0e6899b9-301a-4783-bdbe-0dd2bdcdb52a\\blobs\\b6\\b6997777dadfb364926aa9cbb350140ce49fba9133ad93e51e456d99d806031d"
+    },
+    "package.json": {
+      "hash": "daae3206d61e8b484b44b357ba868662f5e1e463721466a525f68f13a933bd46",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0e6899b9-301a-4783-bdbe-0dd2bdcdb52a\\blobs\\da\\daae3206d61e8b484b44b357ba868662f5e1e463721466a525f68f13a933bd46"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "785663ad-58d6-42d1-89f8-e10a6510df91",
+      "completedAt": 1797017680452,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\barbell-standing-ab-rollerout\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

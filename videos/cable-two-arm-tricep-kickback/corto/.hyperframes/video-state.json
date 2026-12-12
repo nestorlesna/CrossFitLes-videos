@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "d826ca22-da31-4b3f-95c6-5489f361294d",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\d826ca22-da31-4b3f-95c6-5489f361294d\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\d826ca22-da31-4b3f-95c6-5489f361294d\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "d10a18b1792be29e48a167d54b30b3638d1cfa4bbe496251c40f3f60aa50fd85",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\d826ca22-da31-4b3f-95c6-5489f361294d\\blobs\\d1\\d10a18b1792be29e48a167d54b30b3638d1cfa4bbe496251c40f3f60aa50fd85"
+    },
+    "meta.json": {
+      "hash": "918b1410b4dd811348ce29808054646f3a252972d72c39778f348189735cb5f5",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\d826ca22-da31-4b3f-95c6-5489f361294d\\blobs\\91\\918b1410b4dd811348ce29808054646f3a252972d72c39778f348189735cb5f5"
+    },
+    "package.json": {
+      "hash": "9bf076ef328cf13206133f19d81dbd28eddc3f53c24f5a09a8ef97c8d765733d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\d826ca22-da31-4b3f-95c6-5489f361294d\\blobs\\9b\\9bf076ef328cf13206133f19d81dbd28eddc3f53c24f5a09a8ef97c8d765733d"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "9c691842-98cb-4ee4-88ee-211848e79250",
+      "completedAt": 1797011496236,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\cable-two-arm-tricep-kickback\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "d1a2c7d2-d120-4574-b565-740da5946503",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\d1a2c7d2-d120-4574-b565-740da5946503\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\d1a2c7d2-d120-4574-b565-740da5946503\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "2e732e1f523f3cf65563d52f0d441562fc370c07bc37799782247596dd15f26c",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\d1a2c7d2-d120-4574-b565-740da5946503\\blobs\\2e\\2e732e1f523f3cf65563d52f0d441562fc370c07bc37799782247596dd15f26c"
+    },
+    "meta.json": {
+      "hash": "3d99ce9d4bafa5b321be54544f6dd91333fb9163c14b24bac9789006b5628ac8",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\d1a2c7d2-d120-4574-b565-740da5946503\\blobs\\3d\\3d99ce9d4bafa5b321be54544f6dd91333fb9163c14b24bac9789006b5628ac8"
+    },
+    "package.json": {
+      "hash": "279cb2e430da42d1f69b591babbc9cdfa9e68defef259adbfaa2b1afc8227c20",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\d1a2c7d2-d120-4574-b565-740da5946503\\blobs\\27\\279cb2e430da42d1f69b591babbc9cdfa9e68defef259adbfaa2b1afc8227c20"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "09b2223b-f647-4cf6-8aff-becb46712677",
+      "completedAt": 1797010280691,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\cable-standing-crunch\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

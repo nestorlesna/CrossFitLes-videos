@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "20da2199-715d-44d0-bc3f-33039196a7be",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "40a1af9aee0da956f73d89e17aa0f3615f1bd9deadccd2471ff9fb29b5629884",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\20da2199-715d-44d0-bc3f-33039196a7be\\blobs\\40\\40a1af9aee0da956f73d89e17aa0f3615f1bd9deadccd2471ff9fb29b5629884"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\20da2199-715d-44d0-bc3f-33039196a7be\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "d29a2e830b4deaec09a9c9032974eb7bc6a5dd0e7c68b61b9795c25df8520314",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\20da2199-715d-44d0-bc3f-33039196a7be\\blobs\\d2\\d29a2e830b4deaec09a9c9032974eb7bc6a5dd0e7c68b61b9795c25df8520314"
+    },
+    "meta.json": {
+      "hash": "aca076d9e66f219d3ebb550d1ab3a0cbf533b20edcc787e6087bbaf63fe7fe85",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\20da2199-715d-44d0-bc3f-33039196a7be\\blobs\\ac\\aca076d9e66f219d3ebb550d1ab3a0cbf533b20edcc787e6087bbaf63fe7fe85"
+    },
+    "package.json": {
+      "hash": "02814f30b49163fcd70b3e4e42d761b6dc56ad612d988936ca832e72603532cb",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\20da2199-715d-44d0-bc3f-33039196a7be\\blobs\\02\\02814f30b49163fcd70b3e4e42d761b6dc56ad612d988936ca832e72603532cb"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "c2516830-c777-4584-bb74-4fea41d9d98d",
+      "completedAt": 1797018404625,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\barbell-standing-wide-grip-biceps-curl\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

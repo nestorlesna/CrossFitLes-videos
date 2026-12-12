@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "85e0e202-0009-4378-8001-b1993e429b2f",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\85e0e202-0009-4378-8001-b1993e429b2f\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\85e0e202-0009-4378-8001-b1993e429b2f\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "c4a658e9dfadc65a378a3cd542949972d454fbbd834f496101b9ec066221aab2",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\85e0e202-0009-4378-8001-b1993e429b2f\\blobs\\c4\\c4a658e9dfadc65a378a3cd542949972d454fbbd834f496101b9ec066221aab2"
+    },
+    "meta.json": {
+      "hash": "29b73a159b0e491101d20eb0acdaeba87298aca9b696cbfd534f40639adb3748",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\85e0e202-0009-4378-8001-b1993e429b2f\\blobs\\29\\29b73a159b0e491101d20eb0acdaeba87298aca9b696cbfd534f40639adb3748"
+    },
+    "package.json": {
+      "hash": "49b00921ff7b555635202c75040344c247920132c4230eaba71903109589a5fe",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\85e0e202-0009-4378-8001-b1993e429b2f\\blobs\\49\\49b00921ff7b555635202c75040344c247920132c4230eaba71903109589a5fe"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "2ae2be7c-44ee-4ef0-89a5-ff68e6d199d6",
+      "completedAt": 1797013544142,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\alternate-lateral-pulldown\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

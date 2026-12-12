@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Standing Wide Grip Biceps Curl",
+      "text": "Curl con barra y agarre ancho: las manos más abiertas que los hombros y los codos cerca del torso."
+    },
+    {
+      "id": "02",
+      "text": "De pie, con la barra en agarre supino y las manos más abiertas que los hombros. Los codos quedan cerca del torso."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Subí la barra hasta los hombros manteniendo los codos cerca del torso. Apretá el bíceps arriba."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Bajá lento hasta estirar del todo los brazos, sin balancear el tronco. Las muñecas quedan firmes."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si te tirás atrás para subir, el bíceps deja de trabajar y la espalda se carga."
+    },
+    {
+      "id": "06",
+      "text": "Claves: manos afuera, codos cerca, sin balanceo y bajada lenta y controlada."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce con un minuto de pausa. El agarre ancho pide menos peso."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

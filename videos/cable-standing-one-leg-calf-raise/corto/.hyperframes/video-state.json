@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "62fafb1f-52f9-41a2-9ba6-5233ca5968da",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\62fafb1f-52f9-41a2-9ba6-5233ca5968da\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\62fafb1f-52f9-41a2-9ba6-5233ca5968da\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "00c6f74cb6aaefd3e6b411fd4fb0a8ecfdf1219a0f640b14eb30acc43686b650",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\62fafb1f-52f9-41a2-9ba6-5233ca5968da\\blobs\\00\\00c6f74cb6aaefd3e6b411fd4fb0a8ecfdf1219a0f640b14eb30acc43686b650"
+    },
+    "meta.json": {
+      "hash": "af4b9ee47b1082dd42968a4c7f982a96252c27a4ae2aa30a4354af6a5dcf5bf3",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\62fafb1f-52f9-41a2-9ba6-5233ca5968da\\blobs\\af\\af4b9ee47b1082dd42968a4c7f982a96252c27a4ae2aa30a4354af6a5dcf5bf3"
+    },
+    "package.json": {
+      "hash": "4526750ff32db746d0ec8dba7d479c0ca686b0d487f762bb231187d36874e461",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\62fafb1f-52f9-41a2-9ba6-5233ca5968da\\blobs\\45\\4526750ff32db746d0ec8dba7d479c0ca686b0d487f762bb231187d36874e461"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "dc5701e5-a256-450d-8821-afb2c08a003f",
+      "completedAt": 1797010622505,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\cable-standing-one-leg-calf-raise\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

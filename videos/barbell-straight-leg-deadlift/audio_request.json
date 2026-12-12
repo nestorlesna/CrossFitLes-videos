@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Straight Leg Deadlift",
+      "text": "Bajá la barra con las piernas casi rectas y la espalda neutra."
+    },
+    {
+      "id": "02",
+      "text": "De pie con la barra en las manos, agarre prono y pies al ancho de los hombros."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Llevá la cadera atrás y bajá la barra pegada a las piernas, con la espalda recta."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Frená cuando el isquio tire; no busques el piso si la espalda se redondea."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Subí apretando glúteos e isquios, extendiendo la cadera, no la lumbar."
+    },
+    {
+      "id": "06",
+      "text": "Claves: piernas casi extendidas, barra pegada, espalda neutra y bisagra de cadera."
+    },
+    {
+      "id": "07",
+      "text": "Ocho repeticiones, tres series. Si la espalda se redondea, bajá el rango antes que el peso."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

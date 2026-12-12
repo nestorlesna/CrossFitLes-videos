@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Standing Wide Grip Curl",
+      "text": "Curl inverso con agarre ancho: las palmas hacia abajo, las manos afuera y los codos pegados al cuerpo."
+    },
+    {
+      "id": "02",
+      "text": "De pie, con la barra en agarre prono y las manos bien abiertas. Los brazos quedan extendidos y el torso firme."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Subí la barra hasta el pecho con los codos pegados al cuerpo. Las palmas miran hacia abajo."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Bajá lento hasta estirar los brazos y repetí sin balancear el tronco. El agarre prono cansa rápido."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si te tirás atrás para subir, el bíceps y el antebrazo dejan de trabajar y la espalda se carga."
+    },
+    {
+      "id": "06",
+      "text": "Claves: palmas abajo, codos pegados, muñecas firmes y bajada lenta y controlada."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de ocho a doce con un minuto de pausa. Usá un peso moderado: el agarre prono cansa rápido."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

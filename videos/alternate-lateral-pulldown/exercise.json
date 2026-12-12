@@ -10,7 +10,7 @@
   ],
   "descripcion": "Jalón lateral alternado: sentado en el banco, tirás una manija desde arriba hasta el pecho, un brazo por vez, y volvés lento.",
   "revisado": false,
-  "notas": "",
+  "notas": "El dataset lista `latpulldown`, pero el GIF muestra columna de polea alta + banco plano: se usó `cable` + `bench`.",
   "music": true,
   "musicVolume": 0.18,
   "rig": {

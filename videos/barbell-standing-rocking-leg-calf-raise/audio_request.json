@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Standing Rocking Leg Calf Raise",
+      "text": "Elevación de talones con balanceo: subí a la punta de los pies y dejá que el cuerpo se mueva apenas adelante."
+    },
+    {
+      "id": "02",
+      "text": "Apoyá la barra en la espalda alta y separá los pies al ancho de la cadera, con los talones bien apoyados."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Subí los talones lo más alto posible, con las rodillas casi rectas. Apretá el gemelo arriba."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Arriba, dejá que el cuerpo se balancee apenas adelante y bajá lento hasta el piso, sin rebotes."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si doblás las rodillas y hacés medias repeticiones, el gemelo no se estira ni se contrae del todo."
+    },
+    {
+      "id": "06",
+      "text": "Claves: rodillas casi rectas, subida máxima, balanceo suave y talones al piso."
+    },
+    {
+      "id": "07",
+      "text": "Cuatro series de quince a veinte con un minuto de pausa. Si no llegás arriba, bajá el peso."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "0d05fe00-9f14-47fc-a519-3d716db9480a",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0d05fe00-9f14-47fc-a519-3d716db9480a\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0d05fe00-9f14-47fc-a519-3d716db9480a\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "c2cbaa20ec843372f431af3efacc142474e0bc22d1c623eb8e3b7a36be9262ee",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0d05fe00-9f14-47fc-a519-3d716db9480a\\blobs\\c2\\c2cbaa20ec843372f431af3efacc142474e0bc22d1c623eb8e3b7a36be9262ee"
+    },
+    "meta.json": {
+      "hash": "d04102422f04ab194187b11ff2169884bfc5859a26059404de9b48b19a9dc075",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0d05fe00-9f14-47fc-a519-3d716db9480a\\blobs\\d0\\d04102422f04ab194187b11ff2169884bfc5859a26059404de9b48b19a9dc075"
+    },
+    "package.json": {
+      "hash": "c634b3a505dcf0ab0361a9d334b26d39fa17304242c7220720e873acc0af5fa9",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0d05fe00-9f14-47fc-a519-3d716db9480a\\blobs\\c6\\c634b3a505dcf0ab0361a9d334b26d39fa17304242c7220720e873acc0af5fa9"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "a657ad11-f423-452a-9c82-7684da130d1c",
+      "completedAt": 1797011370667,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\cable-twist-up-down\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

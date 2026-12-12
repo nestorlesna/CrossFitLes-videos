@@ -1,0 +1,428 @@
+{
+  "slug": "barbell-standing-wide-grip-curl",
+  "name": "Barbell Standing Wide Grip Curl",
+  "maquina": true,
+  "category": "GIMNASIO · BRAZOS",
+  "tags": [
+    "Bíceps",
+    "Antebrazos"
+  ],
+  "descripcion": "De pie, con la barra en agarre prono y las manos bien abiertas, subí la barra desde la cadera hasta el pecho con los codos pegados al cuerpo. Las palmas miran hacia abajo y las muñecas quedan firmes. Apretá arriba, bajá lento y no balancees el tronco.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1507.5,
+    "scale": 0.72
+  },
+  "shadow": false,
+  "initialPose": "DOWN",
+  "props": [
+    {
+      "type": "barbell",
+      "r": 84
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 4,
+      "fa": 4,
+      "ua2": 4,
+      "fa2": 4
+    },
+    "DOWN": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 2,
+      "fa": 0,
+      "ua2": 2,
+      "fa2": 0
+    },
+    "MID": {
+      "s": 0,
+      "t": 0,
+      "b": 1,
+      "hd": 1,
+      "g": 0,
+      "ua": 1,
+      "fa": 70,
+      "ua2": 1,
+      "fa2": 70
+    },
+    "CURL": {
+      "s": 0,
+      "t": 0,
+      "b": 2,
+      "hd": 2,
+      "g": 0,
+      "ua": 0,
+      "fa": 168,
+      "ua2": 0,
+      "fa2": 168
+    },
+    "SWING_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": -20,
+      "hd": -14,
+      "g": 0,
+      "ua": 0,
+      "fa": 40,
+      "ua2": 0,
+      "fa2": 40
+    },
+    "ELBOW_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 44,
+      "fa": 120,
+      "ua2": 44,
+      "fa2": 120
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.2,
+      "badge": "GIMNASIO · BRAZOS",
+      "head": [
+        "CURL INVERSO",
+        "AGARRE ANCHO"
+      ],
+      "sub": "Palmas abajo",
+      "vo": "Curl inverso con agarre ancho: las palmas hacia abajo, las manos afuera y los codos pegados al cuerpo.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.8,
+          "dur": 0.6
+        },
+        {
+          "to": "CURL",
+          "at": 1.5,
+          "dur": 0.7
+        },
+        {
+          "to": "DOWN",
+          "at": 2.6,
+          "dur": 0.8
+        },
+        {
+          "to": "CURL",
+          "at": 3.4,
+          "dur": 0.6
+        }
+      ]
+    },
+    {
+      "min": 5.0,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA EN",
+        "LA CADERA"
+      ],
+      "sub": "Palmas abajo",
+      "vo": "De pie, con la barra en agarre prono y las manos bien abiertas. Los brazos quedan extendidos y el torso firme.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            478,
+            1206
+          ],
+          "r": 42,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "PALMAS ABAJO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "SUBÍ AL",
+        "PECHO"
+      ],
+      "sub": "Muñecas firmes",
+      "vo": "Paso uno. Subí la barra hasta el pecho con los codos pegados al cuerpo. Las palmas miran hacia abajo.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.5,
+          "dur": 0.6
+        },
+        {
+          "to": "CURL",
+          "at": 1.1,
+          "dur": 0.7
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            478,
+            1206
+          ],
+          "to": [
+            501,
+            979
+          ],
+          "at": 0.8,
+          "dur": 1.2,
+          "bend": [
+            40,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "MUÑECAS FIRMES",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "BAJÁ",
+        "LENTO"
+      ],
+      "sub": "Sin balanceo",
+      "vo": "Paso dos. Bajá lento hasta estirar los brazos y repetí sin balancear el tronco. El agarre prono cansa rápido.",
+      "moves": [
+        {
+          "cut": "CURL",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.5,
+          "dur": 0.7
+        },
+        {
+          "to": "DOWN",
+          "at": 1.3,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            501,
+            979
+          ],
+          "to": [
+            478,
+            1206
+          ],
+          "at": 0.8,
+          "dur": 1.1,
+          "bend": [
+            -40,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "SIN BALANCEO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "ASÍ NO",
+      "head": [
+        "BALANCEAR",
+        "EL TRONCO"
+      ],
+      "sub": "El antebrazo trabaja solo",
+      "vo": "Así no. Si te tirás atrás para subir, el bíceps y el antebrazo dejan de trabajar y la espalda se carga.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "SWING_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            780
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            475,
+            1192
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Palmas abajo",
+        "Codos pegados",
+        "Muñecas firmes",
+        "Bajada lenta"
+      ],
+      "vo": "Claves: palmas abajo, codos pegados, muñecas firmes y bajada lenta y controlada.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "CURL",
+              0.8
+            ],
+            [
+              "DOWN",
+              0.9
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.0,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 8-12"
+      ],
+      "sub": "Bíceps y antebrazos",
+      "vo": "Tres series de ocho a doce con un minuto de pausa. Usá un peso moderado: el agarre prono cansa rápido.",
+      "chips": [
+        {
+          "label": "1 · SUBÍ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "CURL",
+              0.8
+            ],
+            [
+              "DOWN",
+              0.9
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "CURL",
+    "grip": 0,
+    "zoom": 1.1,
+    "dy": 150
+  },
+  "youtube": {
+    "titulo": "Curl Inverso con Agarre Ancho | Gimnasio",
+    "tags": [
+      "barbell wide grip reverse curl",
+      "curl inverso agarre ancho",
+      "curl inverso",
+      "curl con barra",
+      "antebrazos",
+      "bíceps",
+      "barra",
+      "gimnasio",
+      "musculación",
+      "brazos"
+    ],
+    "descripcion": "🔥 BARBELL STANDING WIDE GRIP CURL (curl inverso con agarre ancho) — palmas abajo, codos pegados y bajada lenta\n\n¿Querés antebrazos más fuertes? El curl inverso con agarre ancho suma trabajo al antebrazo y al bíceps. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Pies al ancho de la cadera y rodillas apenas flexionadas.\n2️⃣ Barra en agarre prono, manos bien abiertas.\n3️⃣ Elegí un peso moderado: el agarre prono cansa rápido.\n\n📋 PASO A PASO\n1️⃣ De pie, con la barra abajo y las palmas hacia abajo.\n2️⃣ Subí la barra hasta el pecho con los codos pegados.\n3️⃣ Apretá arriba y bajá lento hasta estirar los brazos.\n4️⃣ Mantené las muñecas firmes y el torso quieto.\n\n❌ ERRORES COMUNES\n• Balancear el tronco → torso firme y sin impulso.\n• Abrir los codos → codos pegados al cuerpo.\n• Soltar la bajada → bajá lento y controlá la barra.\n\n💡 TIPS DEL PROFE\n• Palmas abajo.\n• Codos pegados.\n• Muñecas firmes.\n• Bajada lenta.\n\n🎯 QUÉ TRABAJA\nBíceps · Antebrazos\n\n⏱️ CUÁNTO\n3 series de 8-12 repeticiones, con 1 minuto de pausa. Nivel: principiante-intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #CurlInverso #Antebrazos #Biceps #CurlConBarra #AgarreAncho #Entrenamiento"
+  }
+}

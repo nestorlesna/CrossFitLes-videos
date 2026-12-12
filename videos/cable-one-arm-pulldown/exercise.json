@@ -10,7 +10,7 @@
   ],
   "descripcion": "Jalón a una mano de pie: con el brazo extendido arriba, tirás la manija hacia el costado manteniendo el codo cerca y después cambiás de lado.",
   "revisado": false,
-  "notas": "",
+  "notas": "El dataset lista `latpulldown`, pero el GIF muestra columna de polea alta de pie: se usó `cable`.",
   "music": true,
   "musicVolume": 0.18,
   "rig": {

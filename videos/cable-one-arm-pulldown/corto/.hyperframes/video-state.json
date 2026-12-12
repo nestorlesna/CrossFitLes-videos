@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "2c14506a-181a-4732-8c45-a136e451a948",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\2c14506a-181a-4732-8c45-a136e451a948\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\2c14506a-181a-4732-8c45-a136e451a948\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "2ede94bd0ad661dd38c25bb65238e9c902308f97ce1cbda2c91ed12033715a73",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\2c14506a-181a-4732-8c45-a136e451a948\\blobs\\2e\\2ede94bd0ad661dd38c25bb65238e9c902308f97ce1cbda2c91ed12033715a73"
+    },
+    "meta.json": {
+      "hash": "990aca9d89370b238f70adaa52dd3359b0b1bfa190110a30e64628fbe067a3ad",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\2c14506a-181a-4732-8c45-a136e451a948\\blobs\\99\\990aca9d89370b238f70adaa52dd3359b0b1bfa190110a30e64628fbe067a3ad"
+    },
+    "package.json": {
+      "hash": "34eb1b57c4403715db2808205e9298b8f65ddc111941e6aa9c54383aa056b304",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\2c14506a-181a-4732-8c45-a136e451a948\\blobs\\34\\34eb1b57c4403715db2808205e9298b8f65ddc111941e6aa9c54383aa056b304"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "25154794-c1a4-4430-b897-d86de649dd30",
+      "completedAt": 1797013801029,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\cable-one-arm-pulldown\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

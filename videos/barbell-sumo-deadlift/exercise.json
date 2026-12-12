@@ -1,0 +1,365 @@
+{
+  "slug": "barbell-sumo-deadlift",
+  "name": "Barbell Sumo Deadlift",
+  "category": "CROSSFIT · FUERZA",
+  "tags": [
+    "Piernas",
+    "Glúteos",
+    "Espalda"
+  ],
+  "descripcion": "Ponte de pie con los pies más separados que el ancho de los hombros, con las puntas de los pies hacia afuera. Coloca una barra en el suelo frente a ti, centrada entre los pies. Flexiona las rodillas y baja las caderas, manteniendo la espalda recta y el pecho elevado, para sujetar la barra con agarre prono. Activa el core y empuja con los talones para levantar la barra del suelo, extendiendo las caderas y las rodillas simultáneamente. Al levantar, mantén el pecho elevado y la espalda recta, y empuja las caderas hacia adelante para activar completamente los glúteos. Haz una pausa breve en la parte más alta, luego baja lentamente la barra de vuelta a la posición inicial, manteniendo el control durante todo el movimiento. Repite el número de repeticiones deseado.",
+  "revisado": false,
+  "notas": "Lote D37 · formato corto · parecido a barbell-deadlift",
+  "music": true,
+  "musicVolume": 0.18,
+  "initialPose": "SETUP",
+  "props": [
+    {
+      "type": "barbell",
+      "r": 96
+    }
+  ],
+  "poses": {
+    "STAND_BAR": {
+      "g": 1,
+      "ed": 1,
+      "hx": 30,
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "hy": -424
+    },
+    "SETUP": {
+      "g": 1,
+      "ed": 1,
+      "hx": 10,
+      "hip": [
+        -120,
+        -270
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 54,
+      "hd": 40,
+      "hy": -62
+    },
+    "KNEE": {
+      "g": 1,
+      "ed": 1,
+      "hx": 10,
+      "s": 10,
+      "t": -50,
+      "b": 38,
+      "hd": 28,
+      "hy": -210
+    },
+    "THIGH": {
+      "g": 1,
+      "ed": 1,
+      "hx": 10,
+      "s": 0,
+      "t": -20,
+      "b": 22,
+      "hd": 14,
+      "hy": -380
+    },
+    "LOCK": {
+      "g": 1,
+      "ed": 1,
+      "hx": 30,
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "hy": -424
+    },
+    "BAD_HIP": {
+      "g": 1,
+      "ed": 1,
+      "hx": 10,
+      "s": 4,
+      "t": -12,
+      "b": 70,
+      "hd": 60,
+      "hy": -120
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "CROSSFIT · FUERZA",
+      "head": [
+        "BARBELL",
+        "SUMO DEADLIFT"
+      ],
+      "vo": "Barbell Sumo Deadlift: stance ancho, rodillas afuera y empuje con los talones. Glúteos y piernas.",
+      "moves": [
+        {
+          "cut": "STAND_BAR",
+          "at": 0
+        },
+        {
+          "to": "SETUP",
+          "at": 0.5,
+          "dur": 0.6
+        },
+        {
+          "to": "KNEE",
+          "at": 1.3,
+          "dur": 0.7
+        },
+        {
+          "to": "LOCK",
+          "at": 2.2,
+          "dur": 0.8
+        },
+        {
+          "to": "SETUP",
+          "at": 3.1,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "min": 5.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "STANCE",
+        "ANCHO"
+      ],
+      "sub": "Puntas afuera",
+      "vo": "Pies más anchos que los hombros, puntas afuera y barra centrada en el piso.",
+      "moves": [
+        {
+          "cut": "SETUP",
+          "at": 0
+        }
+      ],
+      "stance": true,
+      "stanceLabel": "PIES BIEN ANCHOS"
+    },
+    {
+      "min": 5.6,
+      "numeral": "1",
+      "badge": "PASO 1 / 4",
+      "head": [
+        "AGARRE",
+        "PRONO"
+      ],
+      "sub": "Barra centrada",
+      "vo": "Paso uno. Bajá con la espalda recta y el pecho arriba; tomá la barra con agarre prono.",
+      "moves": [
+        {
+          "cut": "SETUP",
+          "at": 0
+        },
+        {
+          "to": "KNEE",
+          "at": 0.6,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 4",
+      "head": [
+        "EMPUJÁ",
+        "EL PISO"
+      ],
+      "sub": "Talones y rodillas",
+      "vo": "Paso dos. Empujá el piso con los talones y subí extendiendo cadera y rodillas a la vez.",
+      "moves": [
+        {
+          "cut": "KNEE",
+          "at": 0
+        },
+        {
+          "to": "THIGH",
+          "at": 0.6,
+          "dur": 0.8
+        },
+        {
+          "to": "LOCK",
+          "at": 1.4,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "3",
+      "badge": "PASO 3 / 4",
+      "head": [
+        "BLOQUEÁ",
+        "ARRIBA"
+      ],
+      "sub": "Glúteo y barra pegada",
+      "vo": "Paso tres. Arriba, apretá glúteos y mantené la barra pegada; bajá controlado.",
+      "moves": [
+        {
+          "cut": "LOCK",
+          "at": 0
+        },
+        {
+          "to": "KNEE",
+          "at": 0.6,
+          "dur": 0.8
+        },
+        {
+          "to": "SETUP",
+          "at": 1.4,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "4",
+      "badge": "PASO 4 / 4",
+      "head": [
+        "ASÍ NO"
+      ],
+      "sub": "Redondear o tirar con brazos",
+      "vo": "Paso cuatro. No redondees la espalda ni tires con los brazos: el torso se mantiene firme.",
+      "moves": [
+        {
+          "cut": "SETUP",
+          "at": 0
+        },
+        {
+          "to": "BAD_HIP",
+          "at": 0.6,
+          "dur": 0.8
+        },
+        {
+          "to": "SETUP",
+          "at": 2.6,
+          "dur": 0.7
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.72,
+      "keys": [
+        "Stance ancho",
+        "Rodillas afuera",
+        "Pecho arriba",
+        "Empuje con talones"
+      ],
+      "vo": "Claves: stance ancho, rodillas afuera, pecho arriba y empuje con los talones.",
+      "moves": [
+        {
+          "cut": "SETUP",
+          "at": 0.1
+        },
+        {
+          "seq": [
+            [
+              "KNEE",
+              0.7
+            ],
+            [
+              "LOCK",
+              0.8
+            ],
+            [
+              "SETUP",
+              0.7
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "5 REPS"
+      ],
+      "sub": "Peso moderado",
+      "vo": "Cinco repeticiones con peso moderado. Si la espalda se redondea, bajá la carga.",
+      "chips": [
+        {
+          "label": "1 · AGARRÁ",
+          "at": 0.5
+        },
+        {
+          "label": "2 · EMPUJÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BLOQUEÁ",
+          "at": 1.7
+        }
+      ],
+      "moves": [
+        {
+          "seq": [
+            [
+              "SETUP",
+              0.6
+            ],
+            [
+              "KNEE",
+              0.6
+            ],
+            [
+              "LOCK",
+              0.7
+            ],
+            [
+              "KNEE",
+              0.6
+            ],
+            [
+              "SETUP",
+              0.6
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "pronuncia": {
+    "stance": "estans"
+  },
+  "miniatura": {
+    "pose": "SETUP",
+    "grip": 1,
+    "zoom": 1.15,
+    "dy": 90
+  },
+  "youtube": {
+    "titulo": "Barbell Sumo Deadlift 🔥 Peso muerto sumo paso a paso | CrossFit",
+    "tags": [
+      "barbell sumo deadlift",
+      "sumo deadlift",
+      "peso muerto sumo",
+      "peso muerto stance ancho",
+      "glúteos",
+      "isquiotibiales",
+      "cuádriceps",
+      "crossfit",
+      "fuerza",
+      "cadena posterior"
+    ],
+    "descripcion": "🔥 BARBELL SUMO DEADLIFT — Peso muerto con stance ancho\n\n¿Querés más glúteo y menos carga lumbar? El sumo deadlift abre las piernas y te pide empujar el piso. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Pies más anchos que los hombros y puntas afuera.\n2️⃣ Bajá con la espalda recta y el pecho arriba.\n3️⃣ Tomá la barra con agarre prono.\n4️⃣ Empujá el piso con los talones y extendé cadera y rodillas.\n5️⃣ Bloqueá arriba con glúteo y bajá controlado.\n\n✅ CLAVES DE TÉCNICA\n• Stance ancho\n• Rodillas afuera\n• Pecho arriba\n• Empuje con los talones\n\n🎯 QUÉ TRABAJA\nGlúteo mayor · Isquiotibiales · Cuádriceps · Erectores espinales\n\n⏱️ CUÁNTO\n5 repeticiones con peso moderado. Fuerza o WOD.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #SumoDeadlift #PesoMuerto #Gluteos #Fuerza"
+  }
+}

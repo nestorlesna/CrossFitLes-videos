@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "b7fb420c-3fb6-45ea-80d1-b701b84b1afc",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "eef04f9b14219e7d6236ddba3f862e0dd0493deec69a44601c117801db8a5440",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\b7fb420c-3fb6-45ea-80d1-b701b84b1afc\\blobs\\ee\\eef04f9b14219e7d6236ddba3f862e0dd0493deec69a44601c117801db8a5440"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\b7fb420c-3fb6-45ea-80d1-b701b84b1afc\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "f45e9b18e524a67d2116a5944f9117a4a61315dab164673aad41a3ad5156ca4a",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\b7fb420c-3fb6-45ea-80d1-b701b84b1afc\\blobs\\f4\\f45e9b18e524a67d2116a5944f9117a4a61315dab164673aad41a3ad5156ca4a"
+    },
+    "meta.json": {
+      "hash": "5e5cfeab30103c0ebb5c68503eecb1d4b99ea25e7aa9c2254e154c02108cea2b",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\b7fb420c-3fb6-45ea-80d1-b701b84b1afc\\blobs\\5e\\5e5cfeab30103c0ebb5c68503eecb1d4b99ea25e7aa9c2254e154c02108cea2b"
+    },
+    "package.json": {
+      "hash": "2f1fef07045980bdec2af03097721d0056376efc41f210777b4c32f8823e50bd",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\b7fb420c-3fb6-45ea-80d1-b701b84b1afc\\blobs\\2f\\2f1fef07045980bdec2af03097721d0056376efc41f210777b4c32f8823e50bd"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "09ed486d-0ac2-4840-850b-8f771d528585",
+      "completedAt": 1796997785088,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\lever-triceps-extension\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Standing Concentration Curl",
+      "text": "Curl concentrado de pie: el torso inclinado, una mano en el muslo y el codo bien quieto."
+    },
+    {
+      "id": "02",
+      "text": "Inclinate desde la cadera con la espalda recta, agarrá la barra con una mano y apoyá la otra en el muslo."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Con el brazo superior quieto, subí la barra hacia el hombro. El codo no se despega del costado."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Bajá la barra controlando hasta estirar el brazo y sentí el estiramiento del bíceps. Cambiá de brazo."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si subís el torso para ayudar, el bíceps trabaja menos y la espalda se carga."
+    },
+    {
+      "id": "06",
+      "text": "Claves: espalda recta, codo pegado, sin balanceo y bajada lenta y controlada."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce por brazo, con un minuto de pausa. El peso justo para no ayudar con el torso."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

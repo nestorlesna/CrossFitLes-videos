@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "7d61b9b1-cab9-4303-afdd-8e0d62cd82e1",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "54608cc0aa4c3e1332acc5bfca86b5d820057e7fab47b698db17f67ef563a3e9",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7d61b9b1-cab9-4303-afdd-8e0d62cd82e1\\blobs\\54\\54608cc0aa4c3e1332acc5bfca86b5d820057e7fab47b698db17f67ef563a3e9"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7d61b9b1-cab9-4303-afdd-8e0d62cd82e1\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "7bad14688deba2bd9c89957e9caf2f19e5237610dad8a8deb434453d4458a970",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7d61b9b1-cab9-4303-afdd-8e0d62cd82e1\\blobs\\7b\\7bad14688deba2bd9c89957e9caf2f19e5237610dad8a8deb434453d4458a970"
+    },
+    "meta.json": {
+      "hash": "e362acaab89c1d4a7fa71392c6fcbbcc49c1088bcf05e1d044f0387afd3119c4",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7d61b9b1-cab9-4303-afdd-8e0d62cd82e1\\blobs\\e3\\e362acaab89c1d4a7fa71392c6fcbbcc49c1088bcf05e1d044f0387afd3119c4"
+    },
+    "package.json": {
+      "hash": "5abfdf92bc59f6fcfdbc21447e2d7def40d88ba1f07a8b7245e91e8b9fcca917",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7d61b9b1-cab9-4303-afdd-8e0d62cd82e1\\blobs\\5a\\5abfdf92bc59f6fcfdbc21447e2d7def40d88ba1f07a8b7245e91e8b9fcca917"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "ace1222e-be0d-41bb-9f83-731c2340cf23",
+      "completedAt": 1796997379717,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\lever-gripper-hands\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

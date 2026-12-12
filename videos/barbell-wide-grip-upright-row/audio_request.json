@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Wide-grip Upright Row",
+      "text": "Remo al mentón con manos anchas. Hombros y trapecio."
+    },
+    {
+      "id": "02",
+      "text": "De pie, barra al frente y manos más separadas que los hombros."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Tirá la barra hacia el mentón con los codos arriba y las manos anchas."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. No encojas los hombros: el recorrido lo guían los codos, no la espalda."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Bajá despacio hasta estirar los brazos y mantené la barra cerca del cuerpo."
+    },
+    {
+      "id": "06",
+      "text": "Claves: manos anchas, codos arriba, sin encogerte y bajada controlada."
+    },
+    {
+      "id": "07",
+      "text": "Diez repeticiones con barra liviana. El agarre ancho acorta el rango: no fuerces."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

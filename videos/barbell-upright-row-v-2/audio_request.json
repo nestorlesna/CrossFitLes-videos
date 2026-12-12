@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Upright Row version two",
+      "text": "Remo alto al mentón con los codos guiando. Hombros y trapecio."
+    },
+    {
+      "id": "02",
+      "text": "De pie, barra frente a los muslos, agarre prono un poco más ancho que los hombros."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Tirá la barra hacia el mentón llevando los codos arriba y afuera."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Subí en línea recta, sin encoger los hombros ni usar la cadera."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Bajá controlado hasta estirar los brazos, manteniendo la barra cerca."
+    },
+    {
+      "id": "06",
+      "text": "Claves: codos guían, barra al mentón, sin encogerte y sin impulso de cadera."
+    },
+    {
+      "id": "07",
+      "text": "Diez repeticiones con barra liviana. Subí y bajá controlado, sin balancear."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

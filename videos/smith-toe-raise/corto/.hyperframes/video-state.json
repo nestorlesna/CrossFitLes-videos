@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "f1b7fd54-8a4f-41a0-913b-4f7b97c82b77",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "eaabe4c685cba3928aa270b182645ff09f069c8cc501540ac9e486863964ab96",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\f1b7fd54-8a4f-41a0-913b-4f7b97c82b77\\blobs\\ea\\eaabe4c685cba3928aa270b182645ff09f069c8cc501540ac9e486863964ab96"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\f1b7fd54-8a4f-41a0-913b-4f7b97c82b77\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "7060f4e727aa7c16e8b6e5434fbe62e06362997197b50a162d88e701c1e7ed07",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\f1b7fd54-8a4f-41a0-913b-4f7b97c82b77\\blobs\\70\\7060f4e727aa7c16e8b6e5434fbe62e06362997197b50a162d88e701c1e7ed07"
+    },
+    "meta.json": {
+      "hash": "14869926d9f694d5f01d9d85b5340a5851441f4e672462f4e0f33bda62db6f48",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\f1b7fd54-8a4f-41a0-913b-4f7b97c82b77\\blobs\\14\\14869926d9f694d5f01d9d85b5340a5851441f4e672462f4e0f33bda62db6f48"
+    },
+    "package.json": {
+      "hash": "7758661181a3b140f179be0d15067a856a3af2c1e92a3804bf757aca0d49bc4a",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\f1b7fd54-8a4f-41a0-913b-4f7b97c82b77\\blobs\\77\\7758661181a3b140f179be0d15067a856a3af2c1e92a3804bf757aca0d49bc4a"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "17bd6a51-b188-478f-9d65-49a4d17123dd",
+      "completedAt": 1797004427296,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\smith-toe-raise\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

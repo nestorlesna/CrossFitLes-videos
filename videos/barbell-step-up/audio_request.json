@@ -1,0 +1,45 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Step-up",
+      "text": "Subí al cajón con la barra en la espalda. Piernas, glúteos y control en cada repetición."
+    },
+    {
+      "id": "02",
+      "text": "Parate de frente al cajón con la barra apoyada en la espalda alta y los pies al ancho de la cadera."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Apoyá un pie completo arriba del cajón, no solo la punta."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Empujá con el talón y extendé la pierna de arriba. No te impulses con la de abajo."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Arriba, torso erguido y cadera extendida; la barra queda firme en la espalda."
+    },
+    {
+      "id": "06",
+      "text": "Paso cuatro. Bajá controlado, primero la pierna de atrás, y alterná la pierna que lidera."
+    },
+    {
+      "id": "07",
+      "text": "Claves: pie completo en el cajón, empujá con el talón, torso erguido y barra firme en la espalda."
+    },
+    {
+      "id": "08",
+      "text": "Seis repeticiones alternando piernas. Ideal para activar glúteos y piernas antes del WOD."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "79a7402a-ed3e-41c3-8765-0c6230aef1a6",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\79a7402a-ed3e-41c3-8765-0c6230aef1a6\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\79a7402a-ed3e-41c3-8765-0c6230aef1a6\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "9e6cd92cf8de5e8c93378fe87614738b13aa44bd6d8e41598b26600045b164b6",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\79a7402a-ed3e-41c3-8765-0c6230aef1a6\\blobs\\9e\\9e6cd92cf8de5e8c93378fe87614738b13aa44bd6d8e41598b26600045b164b6"
+    },
+    "meta.json": {
+      "hash": "7c10cc1dd69051c7ca795a529c77d86223bea53b1e74bf43bcfc3d6c56d38dd5",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\79a7402a-ed3e-41c3-8765-0c6230aef1a6\\blobs\\7c\\7c10cc1dd69051c7ca795a529c77d86223bea53b1e74bf43bcfc3d6c56d38dd5"
+    },
+    "package.json": {
+      "hash": "83d31df9c17e3b1200d1daae73ff6a98d64486de44d848b938932090f2a05863",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\79a7402a-ed3e-41c3-8765-0c6230aef1a6\\blobs\\83\\83d31df9c17e3b1200d1daae73ff6a98d64486de44d848b938932090f2a05863"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "f680d8d2-e8a8-4676-a813-aaffc3dbb778",
+      "completedAt": 1797011621464,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\cable-upper-row\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

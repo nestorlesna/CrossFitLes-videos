@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "61d204dd-cf12-4514-828f-763c27f5d697",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "0c87bd0d12702d140c61ad33b594c5791d5de1e0df87268a512abeea8efcc584",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\61d204dd-cf12-4514-828f-763c27f5d697\\blobs\\0c\\0c87bd0d12702d140c61ad33b594c5791d5de1e0df87268a512abeea8efcc584"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\61d204dd-cf12-4514-828f-763c27f5d697\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "4d15f4a15bf0c862764176d30cfafd68c1f117cabbea81c46d080d2f261c8513",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\61d204dd-cf12-4514-828f-763c27f5d697\\blobs\\4d\\4d15f4a15bf0c862764176d30cfafd68c1f117cabbea81c46d080d2f261c8513"
+    },
+    "meta.json": {
+      "hash": "37c83c0605ef5495cc748dc45a5767c93638f68bb5d7b9b9f0441c0793072bb1",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\61d204dd-cf12-4514-828f-763c27f5d697\\blobs\\37\\37c83c0605ef5495cc748dc45a5767c93638f68bb5d7b9b9f0441c0793072bb1"
+    },
+    "package.json": {
+      "hash": "d480193338221847609c452807f5460d9fe15f9c7351091f6693060c12d59618",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\61d204dd-cf12-4514-828f-763c27f5d697\\blobs\\d4\\d480193338221847609c452807f5460d9fe15f9c7351091f6693060c12d59618"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "e4f89ca8-3a23-4f4c-b2ec-fd615125811e",
+      "completedAt": 1796996410187,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\lever-standing-chest-press\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

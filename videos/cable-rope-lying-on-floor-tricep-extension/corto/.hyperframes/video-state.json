@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "e70c81ab-5f2c-47ba-ad29-531cae3568ab",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\e70c81ab-5f2c-47ba-ad29-531cae3568ab\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\e70c81ab-5f2c-47ba-ad29-531cae3568ab\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "e6c2a7ded10d0bb377f5823abb56b6578316980d6d936462f09573e5b9ec7e8b",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\e70c81ab-5f2c-47ba-ad29-531cae3568ab\\blobs\\e6\\e6c2a7ded10d0bb377f5823abb56b6578316980d6d936462f09573e5b9ec7e8b"
+    },
+    "meta.json": {
+      "hash": "073d3b565cf114410c6b369dfd201a8e88ceaf9d2efa0cfc4194d81fa26be8f3",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\e70c81ab-5f2c-47ba-ad29-531cae3568ab\\blobs\\07\\073d3b565cf114410c6b369dfd201a8e88ceaf9d2efa0cfc4194d81fa26be8f3"
+    },
+    "package.json": {
+      "hash": "91826b349e425bfd32146894d712453b3154412de1797d812b584ff0fe5102b0",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\e70c81ab-5f2c-47ba-ad29-531cae3568ab\\blobs\\91\\91826b349e425bfd32146894d712453b3154412de1797d812b584ff0fe5102b0"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "05462ca6-01b3-424c-8af0-096ead2e4299",
+      "completedAt": 1797009164567,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\cable-rope-lying-on-floor-tricep-extension\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

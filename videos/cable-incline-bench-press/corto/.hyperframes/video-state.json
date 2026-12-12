@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "cf0632ee-31cb-4b09-af5f-b76aae9e69a1",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\cf0632ee-31cb-4b09-af5f-b76aae9e69a1\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\cf0632ee-31cb-4b09-af5f-b76aae9e69a1\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "e9030005e842d4ad8d2a930bb585bf099fa2d61c747abe28ada992e8c0c85a20",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\cf0632ee-31cb-4b09-af5f-b76aae9e69a1\\blobs\\e9\\e9030005e842d4ad8d2a930bb585bf099fa2d61c747abe28ada992e8c0c85a20"
+    },
+    "meta.json": {
+      "hash": "925a57f9feed0c59c3b78111d3f67c5a3cca5616983fbb968f26febb820dad5d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\cf0632ee-31cb-4b09-af5f-b76aae9e69a1\\blobs\\92\\925a57f9feed0c59c3b78111d3f67c5a3cca5616983fbb968f26febb820dad5d"
+    },
+    "package.json": {
+      "hash": "4b169c26197b09db73f6ac7b90dd9c0da5aed4f521b3c56fd909e72adb0e199d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\cf0632ee-31cb-4b09-af5f-b76aae9e69a1\\blobs\\4b\\4b169c26197b09db73f6ac7b90dd9c0da5aed4f521b3c56fd909e72adb0e199d"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "3a94e237-5c77-40f8-87a8-fce6465eb042",
+      "completedAt": 1797006399566,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\cable-incline-bench-press\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

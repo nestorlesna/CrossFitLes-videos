@@ -1,0 +1,41 @@
+{
+  "provider": "piper",
+  "lang": "es",
+  "speed": 1,
+  "voice": "es_AR-daniela-high",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Standing Twist",
+      "text": "Giro de pie con barra: la barra frente al pecho, la cadera quieta y el torso que gira de lado a lado."
+    },
+    {
+      "id": "02",
+      "text": "De pie, con la barra frente al pecho y las manos bien abiertas. Las piernas y la cadera quedan firmes."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Girá el torso hacia un lado manteniendo la cadera quieta. El movimiento sale del tronco, no de los brazos."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Volvé al centro y girá hacia el otro lado, alternando sin mover los pies. Bajá la barra al terminar."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si te inclinás adelante en vez de girar, la lumbar trabaja de más y el giro se pierde."
+    },
+    {
+      "id": "06",
+      "text": "Claves: cadera fija, giro del tronco, brazos relajados y sin inclinarse."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez giros por lado, con un minuto de pausa. Peso liviano y movimiento controlado."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart"
+}

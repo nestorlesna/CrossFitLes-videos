@@ -1,0 +1,415 @@
+{
+  "slug": "barbell-standing-rocking-leg-calf-raise",
+  "name": "Barbell Standing Rocking Leg Calf Raise",
+  "maquina": true,
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Gemelos",
+    "Isquiotibiales",
+    "Cuádriceps"
+  ],
+  "descripcion": "De pie con la barra en la espalda alta, subí los talones lo más alto posible y dejá que el cuerpo se balancee apenas adelante, como una mecedora. Bajá lento hasta el piso y repetí sin rebotes. Las rodillas quedan casi rectas.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1507.5,
+    "scale": 0.72
+  },
+  "shadow": false,
+  "initialPose": "STRETCH",
+  "props": [
+    {
+      "type": "barbell",
+      "torso": [
+        -30,
+        16
+      ],
+      "r": 78
+    }
+  ],
+  "poses": {
+    "STRETCH": {
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174,
+      "s": 0,
+      "t": 0,
+      "ft": 0,
+      "ft2": 0
+    },
+    "UP": {
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174,
+      "s": 0,
+      "t": 0,
+      "rx": 0,
+      "ry": -44.6,
+      "ft": 32,
+      "ft2": 32
+    },
+    "ROCK": {
+      "b": 10,
+      "hd": 6,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174,
+      "s": 0,
+      "t": 0,
+      "rx": 0,
+      "ry": -44.6,
+      "ft": 36,
+      "ft2": 36
+    },
+    "HALF_BAD": {
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -8,
+      "fa2": 174,
+      "s": 18,
+      "t": -18,
+      "rx": 0,
+      "ry": -20,
+      "ft": 14,
+      "ft2": 14
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.2,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "TALONES",
+        "CON BALANCEO"
+      ],
+      "sub": "Como una mecedora",
+      "vo": "Elevación de talones con balanceo: subí a la punta de los pies y dejá que el cuerpo se mueva apenas adelante.",
+      "moves": [
+        {
+          "cut": "STRETCH",
+          "at": 0
+        },
+        {
+          "to": "UP",
+          "at": 0.9,
+          "dur": 0.7
+        },
+        {
+          "to": "ROCK",
+          "at": 1.7,
+          "dur": 0.5
+        },
+        {
+          "to": "STRETCH",
+          "at": 2.5,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.0,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA EN",
+        "LA ESPALDA"
+      ],
+      "sub": "Talones al piso",
+      "vo": "Apoyá la barra en la espalda alta y separá los pies al ancho de la cadera, con los talones bien apoyados.",
+      "moves": [
+        {
+          "cut": "STRETCH",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": [
+            470,
+            1508
+          ],
+          "r": 42,
+          "at": 0.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "TALONES AL PISO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "SUBÍ LOS",
+        "TALONES"
+      ],
+      "sub": "Rodillas casi rectas",
+      "vo": "Paso uno. Subí los talones lo más alto posible, con las rodillas casi rectas. Apretá el gemelo arriba.",
+      "moves": [
+        {
+          "cut": "STRETCH",
+          "at": 0
+        },
+        {
+          "to": "UP",
+          "at": 0.6,
+          "dur": 0.7
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            470,
+            1508
+          ],
+          "to": [
+            470,
+            1475
+          ],
+          "at": 0.8,
+          "dur": 1.0,
+          "bend": [
+            40,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "ARRIBA DEL TODO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "BALANCEÁ",
+        "ADELANTE"
+      ],
+      "sub": "Sin rebotes",
+      "vo": "Paso dos. Arriba, dejá que el cuerpo se balancee apenas adelante y bajá lento hasta el piso, sin rebotes.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "to": "ROCK",
+          "at": 0.5,
+          "dur": 0.5
+        },
+        {
+          "to": "STRETCH",
+          "at": 1.4,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "arrow",
+          "from": [
+            470,
+            1475
+          ],
+          "to": [
+            470,
+            1508
+          ],
+          "at": 0.8,
+          "dur": 1.1,
+          "bend": [
+            -40,
+            0
+          ]
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "SIN REBOTES",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "ASÍ NO",
+      "head": [
+        "DOBLAR",
+        "LAS RODILLAS"
+      ],
+      "sub": "Medias repeticiones",
+      "vo": "Así no. Si doblás las rodillas y hacés medias repeticiones, el gemelo no se estira ni se contrae del todo.",
+      "moves": [
+        {
+          "cut": "STRETCH",
+          "at": 0
+        },
+        {
+          "to": "HALF_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            780
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": [
+            521,
+            1336
+          ],
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 8.0,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Rodillas casi rectas",
+        "Subida máxima",
+        "Balanceo suave",
+        "Talones al piso"
+      ],
+      "vo": "Claves: rodillas casi rectas, subida máxima, balanceo suave y talones al piso.",
+      "moves": [
+        {
+          "cut": "STRETCH",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              0.8
+            ],
+            [
+              "STRETCH",
+              0.9
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.0,
+      "badge": "A ENTRENAR",
+      "head": [
+        "4 X 15-20"
+      ],
+      "sub": "Gemelos",
+      "vo": "Cuatro series de quince a veinte con un minuto de pausa. Si no llegás arriba, bajá el peso.",
+      "chips": [
+        {
+          "label": "1 · SUBÍ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "STRETCH",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              0.8
+            ],
+            [
+              "STRETCH",
+              0.9
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "UP",
+    "grip": 0,
+    "zoom": 1.1,
+    "dy": 200
+  },
+  "youtube": {
+    "titulo": "Elevación de Talones con Balanceo | Gimnasio",
+    "tags": [
+      "barbell standing rocking leg calf raise",
+      "elevación de talones",
+      "rocking calf raise",
+      "gemelos",
+      "pantorrillas",
+      "barra",
+      "gimnasio",
+      "musculación",
+      "piernas",
+      "talones"
+    ],
+    "descripcion": "🔥 BARBELL STANDING ROCKING LEG CALF RAISE (elevación de talones con balanceo) — talones arriba, balanceo suave y bajada al piso\n\n¿Tus gemelos no crecen? Probá el balanceo: subí a la punta y dejá que el cuerpo se mee. 💪\n\n🛠️ AJUSTE DE LA MÁQUINA\n1️⃣ Pies al ancho de la cadera y barra en la espalda alta.\n2️⃣ Talones bien apoyados y rodillas casi rectas.\n3️⃣ Elegí un peso que puedas subir 15-20 veces sin doblar las rodillas.\n\n📋 PASO A PASO\n1️⃣ Apoyá la barra en la espalda alta y separá los pies al ancho de la cadera.\n2️⃣ Subí los talones lo más alto posible con las rodillas casi rectas.\n3️⃣ Arriba, dejá que el cuerpo se balancee apenas adelante.\n4️⃣ Bajá lento hasta el piso y repetí sin rebotes.\n\n❌ ERRORES COMUNES\n• Doblar las rodillas → rodillas casi rectas.\n• Hacer medias repeticiones → subí y bajá completo.\n• Rebotar abajo → bajada lenta y controlada.\n\n💡 TIPS DEL PROFE\n• Rodillas casi rectas.\n• Subida máxima.\n• Balanceo suave.\n• Talones al piso.\n\n🎯 QUÉ TRABAJA\nGemelos · Isquiotibiales · Cuádriceps\n\n⏱️ CUÁNTO\n4 series de 15-20 repeticiones, con 1 minuto de pausa. Nivel: principiante.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con quien entrena con vos.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #Gemelos #Pantorrillas #ElevacionDeTalones #Barra #Piernas #Entrenamiento"
+  }
+}

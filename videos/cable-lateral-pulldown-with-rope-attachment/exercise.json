@@ -10,7 +10,7 @@
   ],
   "descripcion": "Jalón lateral con soga: sentado en el banco, tirás la soga al pecho abriendo los codos a los costados y juntando los omóplatos.",
   "revisado": false,
-  "notas": "",
+  "notas": "El dataset lista `latpulldown` y 'standing', pero el GIF muestra columna de polea alta + banco plano: se usó `cable` + `bench`, sentado.",
   "music": true,
   "musicVolume": 0.18,
   "rig": {

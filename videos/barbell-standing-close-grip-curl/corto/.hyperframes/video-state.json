@@ -1,0 +1,72 @@
+{
+  "version": 1,
+  "historyId": "e1b0f209-82a0-4f70-8d79-5a2dccb005e4",
+  "currentRevision": "0dae080e-c1cf-4e20-8759-20ad287855af",
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "40a1af9aee0da956f73d89e17aa0f3615f1bd9deadccd2471ff9fb29b5629884",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\e1b0f209-82a0-4f70-8d79-5a2dccb005e4\\blobs\\40\\40a1af9aee0da956f73d89e17aa0f3615f1bd9deadccd2471ff9fb29b5629884"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\e1b0f209-82a0-4f70-8d79-5a2dccb005e4\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "48a923f0bb0f7ec10cddc3b4e3d6c80fcff0b410bc34a0d83a3e57fc6293b629",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\e1b0f209-82a0-4f70-8d79-5a2dccb005e4\\blobs\\48\\48a923f0bb0f7ec10cddc3b4e3d6c80fcff0b410bc34a0d83a3e57fc6293b629"
+    },
+    "meta.json": {
+      "hash": "f01a529a49c10de9ec654013fa81bc71b7a718accbef2495fe1c38de82920790",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\e1b0f209-82a0-4f70-8d79-5a2dccb005e4\\blobs\\f0\\f01a529a49c10de9ec654013fa81bc71b7a718accbef2495fe1c38de82920790"
+    },
+    "package.json": {
+      "hash": "60129b19230875079ad3409539bd20497b67ec3aceb061340ae070957b96634f",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\e1b0f209-82a0-4f70-8d79-5a2dccb005e4\\blobs\\60\\60129b19230875079ad3409539bd20497b67ec3aceb061340ae070957b96634f"
+    }
+  },
+  "revisions": {
+    "0dae080e-c1cf-4e20-8759-20ad287855af": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796993563359,
+      "endedAt": 1796993563396,
+      "files": {
+        "assets/bgm/track-long.wav": {
+          "before": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\e1b0f209-82a0-4f70-8d79-5a2dccb005e4\\blobs\\a3\\a39d6d52075740ccb42648bf3afe9a96cd98ccc4e17dac39e0eaaad57a479d17",
+          "after": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\e1b0f209-82a0-4f70-8d79-5a2dccb005e4\\blobs\\40\\40a1af9aee0da956f73d89e17aa0f3615f1bd9deadccd2471ff9fb29b5629884"
+        },
+        "index.html": {
+          "before": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\e1b0f209-82a0-4f70-8d79-5a2dccb005e4\\blobs\\5b\\5b32ca6b4e9dccdd9aae41385378ec419b9f180a5982bfafe84eb59cd58c46c7",
+          "after": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\e1b0f209-82a0-4f70-8d79-5a2dccb005e4\\blobs\\48\\48a923f0bb0f7ec10cddc3b4e3d6c80fcff0b410bc34a0d83a3e57fc6293b629"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "bdf150cc-2b85-46d7-aa64-208b389b8c29",
+      "completedAt": 1796993599505,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\barbell-standing-close-grip-curl\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": "0dae080e-c1cf-4e20-8759-20ad287855af"
+    },
+    "retainedRevisions": [
+      "0dae080e-c1cf-4e20-8759-20ad287855af"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

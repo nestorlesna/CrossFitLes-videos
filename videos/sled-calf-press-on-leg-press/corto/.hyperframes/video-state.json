@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "0bc793a4-f8a5-4104-8082-ed493833f3c0",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "13fbe93753b6b20e1ba9692072c6567c748d19862d0a96dc164cfc79e1075805",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0bc793a4-f8a5-4104-8082-ed493833f3c0\\blobs\\13\\13fbe93753b6b20e1ba9692072c6567c748d19862d0a96dc164cfc79e1075805"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0bc793a4-f8a5-4104-8082-ed493833f3c0\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "0c316b868e6cfa342cc888041f5d989c914c6b52798bcf6fe1389da66b061dff",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0bc793a4-f8a5-4104-8082-ed493833f3c0\\blobs\\0c\\0c316b868e6cfa342cc888041f5d989c914c6b52798bcf6fe1389da66b061dff"
+    },
+    "meta.json": {
+      "hash": "d809c67f5b08c1ef9f331734ecc991a081add6177c6417a1f71db143484f1dc8",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0bc793a4-f8a5-4104-8082-ed493833f3c0\\blobs\\d8\\d809c67f5b08c1ef9f331734ecc991a081add6177c6417a1f71db143484f1dc8"
+    },
+    "package.json": {
+      "hash": "6318b25d01cb20ed1fb979c1963e979920fa12e80c21a429eab4cfa0acc91332",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0bc793a4-f8a5-4104-8082-ed493833f3c0\\blobs\\63\\6318b25d01cb20ed1fb979c1963e979920fa12e80c21a429eab4cfa0acc91332"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "008d5a22-dd23-427c-92b1-d74b33142dbf",
+      "completedAt": 1797002451665,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\sled-calf-press-on-leg-press\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

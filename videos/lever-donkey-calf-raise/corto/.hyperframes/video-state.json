@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "0ab001b3-4ccf-4132-bc8b-3330322bc6fb",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "ef3b9595b8c07891a2ce8cb50345a5076c7adbbecffe26722d2d2aa47e2c7dc1",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0ab001b3-4ccf-4132-bc8b-3330322bc6fb\\blobs\\ef\\ef3b9595b8c07891a2ce8cb50345a5076c7adbbecffe26722d2d2aa47e2c7dc1"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0ab001b3-4ccf-4132-bc8b-3330322bc6fb\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "5ec3dd2d78ef42552e912883fe8aced55707f66c9116425da000d0dbba7111a6",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0ab001b3-4ccf-4132-bc8b-3330322bc6fb\\blobs\\5e\\5ec3dd2d78ef42552e912883fe8aced55707f66c9116425da000d0dbba7111a6"
+    },
+    "meta.json": {
+      "hash": "268cb7160254251b3476842161387aebc7873eabfd12aa2f2cec9b088745b259",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0ab001b3-4ccf-4132-bc8b-3330322bc6fb\\blobs\\26\\268cb7160254251b3476842161387aebc7873eabfd12aa2f2cec9b088745b259"
+    },
+    "package.json": {
+      "hash": "97648aaed24191c392f1fea5ecdf79916a86971f636a2ece99f1080a16c37c61",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\0ab001b3-4ccf-4132-bc8b-3330322bc6fb\\blobs\\97\\97648aaed24191c392f1fea5ecdf79916a86971f636a2ece99f1080a16c37c61"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "e37821d3-3368-4ec4-bf82-42cd3907173c",
+      "completedAt": 1797001878283,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\lever-donkey-calf-raise\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

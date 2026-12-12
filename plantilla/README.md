@@ -165,6 +165,7 @@ del ejercicio (no la de pie). Se arma en `videos/<slug>/miniatura/` con `buildIn
 | `numeral` | número gigante decorativo ("1".."4") |
 | `stance: true` | tarjeta "vista de arriba" con los pies (`stanceLabel` cambia el texto) |
 | `topview` con `"mode": "twist"` | tarjeta "vista de arriba" sentado: hombros, brazos y balón giran de lado a lado (`angle`, `dur` por ida, `at`); russian twist |
+| `topview` con `"mode": "stw"` | tarjeta "vista de arriba" **de pie**: pies y cadera fijos; hombros, brazos y barra giran de lado a lado (`angle`, `dur` por ida, `at`); giro de pie con barra (ver `barbell-standing-twist`) |
 | `topview` con `"mode": "lean"` / `"rot"` | "vista de frente": el tronco con el brazo arriba se inclina hacia una pared (lat stretch); "vista de arriba": el cuerpo gira alrededor de la mano apoyada en la pared (hombro). `angle`, `at`, `dur`, `back` |
 | `topview` con `"mode": "front"` | tarjeta "vista de frente" cuyos brazos siguen solos la pose de perfil (altura de codo y mano de la vista lateral, el resto del largo hacia afuera). `plates: true` agrega discos en las manos. Para ejercicios de hombro (ver `cuban-press`) |
 | `topview` con `"mode": "fly"` | "vista de arriba" de aperturas: los brazos van del costado (abiertos) al frente (juntos) según la clave `al` de la pose (ángulo = acos(al)). `cable: true` dibuja los cables a las poleas. Ver `cable-crossover`, `pec-deck-fly` |

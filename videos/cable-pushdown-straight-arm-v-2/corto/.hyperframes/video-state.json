@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "8c18efb6-b7c2-4ae3-90fe-60c7ed57231e",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "330ea4244c0fd3f6aacb2db0cfb523518453811019a9a9ee62940692828bf80f",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\8c18efb6-b7c2-4ae3-90fe-60c7ed57231e\\blobs\\33\\330ea4244c0fd3f6aacb2db0cfb523518453811019a9a9ee62940692828bf80f"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\8c18efb6-b7c2-4ae3-90fe-60c7ed57231e\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "269920f108bc896f69a80e8a62e6747669d4e7681af2401a96d910531431c1d7",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\8c18efb6-b7c2-4ae3-90fe-60c7ed57231e\\blobs\\26\\269920f108bc896f69a80e8a62e6747669d4e7681af2401a96d910531431c1d7"
+    },
+    "meta.json": {
+      "hash": "e15a92a6fe59374c3d0545b26b31454f2caab2e79aca4bcbeb40f365f8111ef0",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\8c18efb6-b7c2-4ae3-90fe-60c7ed57231e\\blobs\\e1\\e15a92a6fe59374c3d0545b26b31454f2caab2e79aca4bcbeb40f365f8111ef0"
+    },
+    "package.json": {
+      "hash": "6f3b08bac0d6a173c1bf5d1363d7fc1d102bc29b8b1651fcbd0480d623e9cb14",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\8c18efb6-b7c2-4ae3-90fe-60c7ed57231e\\blobs\\6f\\6f3b08bac0d6a173c1bf5d1363d7fc1d102bc29b8b1651fcbd0480d623e9cb14"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "d2567d9d-c096-42e1-8ad6-be96227e14cc",
+      "completedAt": 1797008192928,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\cable-pushdown-straight-arm-v-2\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

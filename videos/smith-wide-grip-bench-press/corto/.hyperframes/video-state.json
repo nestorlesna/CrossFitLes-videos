@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "c4284cdc-fede-49d1-903b-9b64e37b3b0c",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\c4284cdc-fede-49d1-903b-9b64e37b3b0c\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\c4284cdc-fede-49d1-903b-9b64e37b3b0c\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "dac273954f4f9d4b6843b9111164f3c5cc6ac455e1d278e5a8103923e501a669",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\c4284cdc-fede-49d1-903b-9b64e37b3b0c\\blobs\\da\\dac273954f4f9d4b6843b9111164f3c5cc6ac455e1d278e5a8103923e501a669"
+    },
+    "meta.json": {
+      "hash": "318149802946aa23d14a537dbe253155c83ff71a946d282ef55b07540e917ef2",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\c4284cdc-fede-49d1-903b-9b64e37b3b0c\\blobs\\31\\318149802946aa23d14a537dbe253155c83ff71a946d282ef55b07540e917ef2"
+    },
+    "package.json": {
+      "hash": "63f61a9c75036494a37781443eb90ad02c54d2239e69762f0efa73ee751ce646",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\c4284cdc-fede-49d1-903b-9b64e37b3b0c\\blobs\\63\\63f61a9c75036494a37781443eb90ad02c54d2239e69762f0efa73ee751ce646"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "372da8a9-7012-48e6-a33a-35375f72ee40",
+      "completedAt": 1797005169804,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\smith-wide-grip-bench-press\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

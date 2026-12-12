@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "886abe34-55d5-4921-99c9-8e842b8e5812",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "6afc709bb8af650dd3f97e57d384e96baaf664c3bee8fa31b17727389912e382",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\886abe34-55d5-4921-99c9-8e842b8e5812\\blobs\\6a\\6afc709bb8af650dd3f97e57d384e96baaf664c3bee8fa31b17727389912e382"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\886abe34-55d5-4921-99c9-8e842b8e5812\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "5b37984220c82b6d2bdf802074b3b561873ef6f18668400d2b076366214ec532",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\886abe34-55d5-4921-99c9-8e842b8e5812\\blobs\\5b\\5b37984220c82b6d2bdf802074b3b561873ef6f18668400d2b076366214ec532"
+    },
+    "meta.json": {
+      "hash": "96308375bad9247c7187975ac085852a06604c52a286fff0d85d69fe0c641cf0",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\886abe34-55d5-4921-99c9-8e842b8e5812\\blobs\\96\\96308375bad9247c7187975ac085852a06604c52a286fff0d85d69fe0c641cf0"
+    },
+    "package.json": {
+      "hash": "4eb96a52f9e73bb9cade2a1e2dcb48cc6defb805169dac66438509369b69c69e",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\886abe34-55d5-4921-99c9-8e842b8e5812\\blobs\\4e\\4eb96a52f9e73bb9cade2a1e2dcb48cc6defb805169dac66438509369b69c69e"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "51414f7d-611b-4fbe-8812-0915952b3515",
+      "completedAt": 1797002221733,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\sled-hack-squat\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

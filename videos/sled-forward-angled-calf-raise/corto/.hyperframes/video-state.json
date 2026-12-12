@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "3148d598-df5e-44f8-bb28-938983dd43d5",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "13fbe93753b6b20e1ba9692072c6567c748d19862d0a96dc164cfc79e1075805",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\3148d598-df5e-44f8-bb28-938983dd43d5\\blobs\\13\\13fbe93753b6b20e1ba9692072c6567c748d19862d0a96dc164cfc79e1075805"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\3148d598-df5e-44f8-bb28-938983dd43d5\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "c7e6386d62c197d2a4c0e708d91293be55970f551d39233f570bba7ae57d0e81",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\3148d598-df5e-44f8-bb28-938983dd43d5\\blobs\\c7\\c7e6386d62c197d2a4c0e708d91293be55970f551d39233f570bba7ae57d0e81"
+    },
+    "meta.json": {
+      "hash": "355900356cd74772b367dd07d59a2c158a4a8de9f3869c9d357a1ad8627dca20",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\3148d598-df5e-44f8-bb28-938983dd43d5\\blobs\\35\\355900356cd74772b367dd07d59a2c158a4a8de9f3869c9d357a1ad8627dca20"
+    },
+    "package.json": {
+      "hash": "1ffc55c1c24e28a653b0400c9afc03816ef4b3887344a6dabd3e488def1af222",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\3148d598-df5e-44f8-bb28-938983dd43d5\\blobs\\1f\\1ffc55c1c24e28a653b0400c9afc03816ef4b3887344a6dabd3e488def1af222"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "50ea1601-4829-46f6-abea-052aca889092",
+      "completedAt": 1797002461182,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\sled-forward-angled-calf-raise\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

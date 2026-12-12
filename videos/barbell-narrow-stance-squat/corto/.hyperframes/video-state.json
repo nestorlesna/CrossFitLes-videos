@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "bedd726b-caa1-4862-aa64-459e620522d7",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "8e42b365de84f144dee0b72b21436b7f2cde5155952fa3006f3f35edad1ba051",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bedd726b-caa1-4862-aa64-459e620522d7\\blobs\\8e\\8e42b365de84f144dee0b72b21436b7f2cde5155952fa3006f3f35edad1ba051"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bedd726b-caa1-4862-aa64-459e620522d7\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "b97b15a0e18082cee82914fdde2981d0604b85f5d23606bc412be25b6de21871",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bedd726b-caa1-4862-aa64-459e620522d7\\blobs\\b9\\b97b15a0e18082cee82914fdde2981d0604b85f5d23606bc412be25b6de21871"
+    },
+    "meta.json": {
+      "hash": "c1be2983ab88c264364292ab18fb70afe52ad4e12c4719f36ecd325b29423180",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bedd726b-caa1-4862-aa64-459e620522d7\\blobs\\c1\\c1be2983ab88c264364292ab18fb70afe52ad4e12c4719f36ecd325b29423180"
+    },
+    "package.json": {
+      "hash": "a1edaa5f02610ec9ed15d5efcaea2eb058796699edb066ce695e2d6cd4a576c1",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bedd726b-caa1-4862-aa64-459e620522d7\\blobs\\a1\\a1edaa5f02610ec9ed15d5efcaea2eb058796699edb066ce695e2d6cd4a576c1"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "9cccaac2-5e2c-4466-8ff7-bf6c66bda281",
+      "completedAt": 1797015654016,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\barbell-narrow-stance-squat\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

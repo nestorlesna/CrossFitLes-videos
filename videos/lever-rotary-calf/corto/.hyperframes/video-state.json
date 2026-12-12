@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "00848cf8-6f6b-45ed-a930-5603d506be22",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "ef3b9595b8c07891a2ce8cb50345a5076c7adbbecffe26722d2d2aa47e2c7dc1",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\00848cf8-6f6b-45ed-a930-5603d506be22\\blobs\\ef\\ef3b9595b8c07891a2ce8cb50345a5076c7adbbecffe26722d2d2aa47e2c7dc1"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\00848cf8-6f6b-45ed-a930-5603d506be22\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "b85ffd808e8d8fdbcf7a7968f63bd95027fbc524204adaca44019c551411fc32",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\00848cf8-6f6b-45ed-a930-5603d506be22\\blobs\\b8\\b85ffd808e8d8fdbcf7a7968f63bd95027fbc524204adaca44019c551411fc32"
+    },
+    "meta.json": {
+      "hash": "ee687dd9b5df516fd693784a05e7f04c5e298f3aec9566a4ae9e98e8d190870c",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\00848cf8-6f6b-45ed-a930-5603d506be22\\blobs\\ee\\ee687dd9b5df516fd693784a05e7f04c5e298f3aec9566a4ae9e98e8d190870c"
+    },
+    "package.json": {
+      "hash": "2c64ac5351627c033a8001b9e74ddc230dbea30d756deee9e0635fcd3e04fc72",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\00848cf8-6f6b-45ed-a930-5603d506be22\\blobs\\2c\\2c64ac5351627c033a8001b9e74ddc230dbea30d756deee9e0635fcd3e04fc72"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "731c83dd-76a6-4898-82a7-f47dd829914b",
+      "completedAt": 1797001883771,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\lever-rotary-calf\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

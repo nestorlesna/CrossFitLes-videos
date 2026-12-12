@@ -10,7 +10,7 @@
   ],
   "descripcion": "Jalón al pecho con barra Pro: sentado en el banco y con agarre ancho, tirás la barra curva al pecho juntando los omóplatos y volvés lento.",
   "revisado": false,
-  "notas": "",
+  "notas": "El dataset lista `latpulldown`, pero el GIF muestra columna de polea alta + banco plano: se usó `cable` + `bench`.",
   "music": true,
   "musicVolume": 0.18,
   "rig": {

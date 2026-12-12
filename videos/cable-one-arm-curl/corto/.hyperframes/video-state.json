@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "7c740de8-9c31-4898-b8d0-ccd52c506f82",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7c740de8-9c31-4898-b8d0-ccd52c506f82\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7c740de8-9c31-4898-b8d0-ccd52c506f82\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "930c855da2d7b89a8a0112a0904c6b1deaa78c6aa2d6d63e27a71b85e6eb84aa",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7c740de8-9c31-4898-b8d0-ccd52c506f82\\blobs\\93\\930c855da2d7b89a8a0112a0904c6b1deaa78c6aa2d6d63e27a71b85e6eb84aa"
+    },
+    "meta.json": {
+      "hash": "a962edccff01069aa15869b19428d97aeb6490c414da03be41e524929202f512",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7c740de8-9c31-4898-b8d0-ccd52c506f82\\blobs\\a9\\a962edccff01069aa15869b19428d97aeb6490c414da03be41e524929202f512"
+    },
+    "package.json": {
+      "hash": "980086d5572dbb386719f307294b025d7ba323315f5d76d0e70eedf9493525b0",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\7c740de8-9c31-4898-b8d0-ccd52c506f82\\blobs\\98\\980086d5572dbb386719f307294b025d7ba323315f5d76d0e70eedf9493525b0"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "0eccd81f-05c4-457a-9815-2c1a3f6ba070",
+      "completedAt": 1797007339077,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\cable-one-arm-curl\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}
