@@ -458,3 +458,30 @@ Problemas encontrados al generar videos, cómo se resolvieron y qué conviene ha
 ## 2026-12-06 — Miniaturas de 26 largos cargadas en YouTube
 - Cargadas por iframe+DataTransfer (`SUBIR-A-YOUTUBE.md` §6 octies): las 26 que `informacion.html` marcaba sin miniatura. `largos-miniatura-pendiente.csv` pasa a 217 `si` / 139 `no`; `informacion.html` regenerado.
 - Incidentes: el Chrome estaba en el canal Criptoles (cambiar a FitLesUY con `channel_switcher`) y 12 cargas dieron `timeout` sin guardar al ir 2 en paralelo; se repitieron de a una y todas quedaron.
+
+## 2026-12-13 — Voz: Chatterbox clonando a Daniela + control con Whisper que rehace
+- Portado de VideosCripto (allá es el motor por defecto desde 2026-12-12), adaptado a este proyecto: `plantilla/voz.json`
+  (motor, semilla 1, exaggeration 0.5, cfg_weight 0.5, temperature 0.8, créditos), `voz.mjs`, `chatterbox-tts.py`,
+  `verificar-voz.mjs` + `tomas-voz.py` (faster-whisper `large-v3-turbo`), `verificacion.json`, `pronunciacion-chatterbox.json`.
+  `--motor piper|chatterbox` en `make-exercise` y `make-largo`. **El motor por defecto sigue siendo Piper** hasta que el profe
+  apruebe la prueba. venv propio en `plantilla/voces-chatterbox/.venv` (torch 2.6.0+cu124, no va a git).
+- Diferencias con VideosCripto: (1) la portada lleva el nombre en inglés con Kokoro: el motor deja el castellano en
+  `<id>.es.wav`, Whisper controla ese y `piper-tts.py --mezclar` arma `<id>.wav` (con los dos motores); (2) no hay mapa común
+  de pronunciación: `mapaChatterbox()` filtra el `pronuncia` de cada ficha (saca «re corrrido», «Rr…», ñ→«ni», tildes);
+  (3) números con los formatos de ejercicios (`3-1-3`, `8-12`, `90°`, `90/90`, `1:30`, `3x10`, `kg`, `cm`, femenino «una
+  serie»); (4) los largos pasan a caché por línea (`assets/voice/<hash>.wav`): solo se genera lo que cambió y los motores no
+  se pisan; los largos viejos con Piper reutilizan sus wav si el texto no cambió.
+- Los videos viejos con la voz reutilizada no pasan por Whisper (no se tocan) hasta que se regenere su voz.
+- Prueba con `tempo-push-up` (7 escenas): Whisper 7/7 a la primera, sin tomas. Voz ~1,5 min; duración 46,6 s con Piper →
+  50,8 s con Chatterbox (máx. 52). Whisper escribió «Arranca»/«baja» sin el acento del voseo: escuchar.
+  Comparación en `videos/_pruebas-voz/tempo-push-up-piper/` (`piper.mp4` / `chatterbox.mp4`; ahí también la voz y el meta
+  de Piper para volver atrás).
+- `npx hyperframes` sin versión pidió 0.10.42, que el registro todavía no sirve (ETARGET): usar `HF_PKG=hyperframes@<pin del
+  package.json del video>` (acá 0.8.209).
+- Reglas de redacción con Chatterbox (de VideosCripto): `GUIA-PRONUNCIACION-VOZ.md` §12. Si una frase falla en 2–3 pasadas,
+  reescribirla; ojo con frases staccato con voseo (las dijo en pasado), palabras fusionadas al inicio de frase y siglas
+  pegadas a un verbo; no empezar un aviso con «Nunca»/«Jamás».
+- **2026-12-14: aprobado.** El profe comparó `piper.mp4` / `chatterbox.mp4`: «se escucha mucho más nítido, se entiende
+  más». `plantilla/voz.json` → `"motor": "chatterbox"` para shorts y largos. Las reglas quedaron en `AGENTS.md` (raíz;
+  lo leen OpenCode, Codex, etc.) y `CLAUDE.md` (lo importa, para Claude Code). Los videos ya hechos con Piper siguen
+  igual hasta que se regenere su voz. `revoz-en.mjs` pasa a correr de a un video (una sola GPU).

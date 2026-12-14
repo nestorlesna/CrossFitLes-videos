@@ -1,0 +1,3 @@
+{
+  "_nota": "Solo para la VOZ cuando el motor es Chatterbox. Se suma al \"pronuncia\" de cada ficha (sin sus trucos propios de Piper) y gana sobre él: si la clave también está en la ficha, cambia su valor; si no, se aplica a palabras enteras. Clave = palabra exacta, valor = cómo escribirla. Cada entrada nueva la escucha el profe antes de publicar (make-exercise --pronunciacion <palabra> --motor chatterbox) y se anota en la BITACORA."
+}

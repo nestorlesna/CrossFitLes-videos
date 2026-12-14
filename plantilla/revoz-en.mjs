@@ -4,7 +4,7 @@
 //   node plantilla/revoz-en.mjs                 el próximo lote (10 videos)
 //   node plantilla/revoz-en.mjs --lotes=3       los próximos 3 lotes
 //   node plantilla/revoz-en.mjs --todos         todo lo pendiente
-//   node plantilla/revoz-en.mjs --paralelo=2    cuántos make-exercise a la vez (default 3; más hace fallar el navegador)
+//   node plantilla/revoz-en.mjs --paralelo=2    cuántos make-exercise a la vez (default 1 con Chatterbox: una sola GPU; 3 con Piper)
 //   node plantilla/revoz-en.mjs slug1 slug2     solo esos
 //
 // Cada video: voz nueva + index.html + check + miniatura + render, sin snapshots (la imagen no cambia).
@@ -19,6 +19,7 @@ const ROOT = resolve(HERE, "..");
 const args = process.argv.slice(2);
 const opt = (k, d) => Number((args.find((a) => a.startsWith(`--${k}=`)) || "").split("=")[1]) || d;
 const MAKE = join(HERE, "make-exercise.mjs");
+const PAR = opt("paralelo", JSON.parse(readFileSync(join(HERE, "voz.json"), "utf8")).motor === "chatterbox" ? 1 : 3);
 
 spawnSync("node", [MAKE, "--checklist"], { cwd: ROOT, stdio: "inherit" });
 const md = readFileSync(join(ROOT, "CHECKLIST.md"), "utf8");
@@ -35,7 +36,7 @@ if (!cola.length) {
   console.log("No hay videos pendientes de nombre en inglés.");
   process.exit(0);
 }
-console.log(`Re-render con nombre en inglés: ${cola.length} videos, de a ${opt("paralelo", 3)}`);
+console.log(`Re-render con nombre en inglés: ${cola.length} videos, de a ${PAR}`);
 
 const run = ({ slug, archivo }) => new Promise((ok) => {
   // Prefijo del archivo actual: "OC_slug.mp4" → --prefijo=OC
@@ -54,7 +55,7 @@ const run = ({ slug, archivo }) => new Promise((ok) => {
 
 const res = [];
 const worker = async () => { while (cola.length) res.push(await run(cola.shift())); };
-await Promise.all(Array.from({ length: opt("paralelo", 3) }, worker));
+await Promise.all(Array.from({ length: PAR }, worker));
 spawnSync("node", [MAKE, "--checklist"], { cwd: ROOT, stdio: "inherit" });
 const bad = res.filter((r) => !r.ok);
 console.log(`Listo: ${res.length - bad.length} bien${bad.length ? `, fallaron: ${bad.map((r) => r.slug).join(", ")}` : ""}`);

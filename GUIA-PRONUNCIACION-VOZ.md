@@ -232,3 +232,32 @@ Aprobadas por oído con la frase completa (`supinated-band-pull-apart`):
 | recorrido | `re corrrido` | La `rr` doble en medio de palabra no se oye si va pegada (`recorrido`, `rrecorrido`): separar `re` y poner `rrr` en la sílaba siguiente. |
 
 Regla general: si una `rr` interior no suena, **separar la sílaba anterior con un espacio** y escribir `rrr`. Para acentos raros, probar poner la tilde en la vocal débil (`í`). Las tandas de prueba están en `videos/_pruebas-voz/<slug>/`.
+
+---
+
+## 12. Chatterbox (Daniela clonada) y reglas de redacción
+
+Desde 2026-12-14 **Chatterbox** clonando el timbre de Daniela es el **motor por defecto** (`plantilla/voz.json`; Piper
+queda de respaldo con `--motor piper`; detalle en `plantilla/README.md` → Voz). Las secciones anteriores de esta guía
+son de Piper. Con Chatterbox cambia cómo se arregla la pronunciación:
+
+- **Los trucos de Piper no van.** Partir palabras (`re corrrido`, `del toi des`), reforzar la r (`Rr…`, `rrr`), escribir la ñ
+  como `ni` o poner tildes de apoyo: a Chatterbox le meten pausas. No hace falta borrarlos de las fichas: `mapaChatterbox()`
+  (`plantilla/voz.mjs`) los filtra solo y deja las grafías de palabras en inglés (`Ketelbel`, `uál bol`).
+- **Lo que necesite solo Chatterbox** va en `plantilla/pronunciacion-chatterbox.json` (gana sobre el `pronuncia` de la ficha).
+  Probar con `node plantilla/make-exercise.mjs --pronunciacion <palabra> --como "grafía"` y que **el profe
+  lo escuche** antes de publicar.
+- **Números:** en la ficha se escriben con cifras; la voz los dice en palabras (`numerosEnLetras()`), con los formatos de los
+  ejercicios (`3-1-3`, `8-12`, `90°`, `90/90`, `1:30`, `3x10`, `2,5 kg`, `%`). Las cifras pegadas a letras (`V3`, `Figure-4`)
+  necesitan una entrada de pronunciación.
+- **Whisper controla siempre** y rehace lo que no se entiende (hasta 6 tomas); lo que queda dudoso hay que escucharlo.
+
+Reglas de redacción aprendidas con Chatterbox (en VideosCripto; confirmarlas acá con cada ejercicio nuevo):
+
+1. **Si una frase falla en 2–3 pasadas, reescribirla con otras palabras.** Repetir tomas no alcanza.
+2. **Frases staccato con voseo:** «Congelás TRX. Recibís energía…» lo dijo en pasado («congelaste, recibiste»). Para
+   instrucciones paso a paso, si pasa, probar frases más armadas («Bajá en tres segundos y subí en uno») o la forma
+   impersonal («Se baja en tres segundos…»).
+3. **Fusiona palabras al inicio de frase** («En Tron la…» → «Entrá en la…») y **siglas pegadas a un verbo**: reordenar la
+   frase para que la sigla no quede al lado del verbo.
+4. **No empezar un aviso con «Nunca» o «Jamás»:** Whisper oyó «¿Qué más…?». Mejor «Evitá…», «No…».

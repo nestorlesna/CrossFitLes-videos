@@ -58,3 +58,12 @@ videos/*/corto/renders/
 
 # Ningún .mp4 se sube a GitHub, de ninguna carpeta
 **/*.mp4
+
+# Chatterbox (voz): el venv con torch+CUDA no va a git (ver plantilla/README.md, Voz). La referencia ref-daniela.wav sí.
+plantilla/voces-chatterbox/.venv/
+videos/_pronunciacion/
+__pycache__/
+# Intermedios del control de voz (Whisper/tomas) y de la caché de voz de los largos
+**/tomas_request.json
+**/tomas_meta.json
+**/tts_nuevas.json

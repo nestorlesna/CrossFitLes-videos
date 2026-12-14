@@ -7,7 +7,10 @@
 //   node plantilla/largo/make-largo.mjs <slug> --youtube    solo el .youtube.txt (usa los capítulos del último build)
 //   node plantilla/largo/make-largo.mjs --lista             regenera videos-largos/LISTA.md
 //
-// Flags: --force-tts · --no-check · --no-snapshot. Procedimiento completo: GENERAR_VIDEOS_LARGOS.md.
+// Flags: --force-tts · --no-check · --no-snapshot · --motor piper|chatterbox (por defecto el de plantilla/voz.json)
+//        --tomas N (tomas por oración que prueba Whisper; def. 6) · --no-whisper (solo para pruebas, nunca para publicar)
+// Siempre que se genera la voz, Whisper controla las líneas nuevas o cambiadas y rehace las que no se entienden.
+// Procedimiento completo: GENERAR_VIDEOS_LARGOS.md.
 import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
@@ -15,6 +18,8 @@ import { basename, dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { collectShots } from "../build-index.mjs";
 import { buildLargo, chaptersText, flatScenes } from "./build-largo.mjs";
+import { avisoDudas, duracionWav, informarDudas, verificarVoz } from "../verificar-voz.mjs";
+import { comandoTTS, configMotor, creditoVoz, motorVoz, oraciones, textoVoz } from "../voz.mjs";
 
 const HF = process.env.HF_PKG || "hyperframes";
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -23,7 +28,11 @@ const BASE = join(ROOT, "videos-largos");
 const SALIDA = join(BASE, "salida");
 const args = process.argv.slice(2);
 const has = (f) => args.includes(f);
-const slug = args.find((a) => !a.startsWith("--"));
+const CON_VALOR = ["--motor", "--tomas", "--poses"];
+const opt = (f) => { const i = args.indexOf(f); return i >= 0 ? args[i + 1] : null; };
+const slug = args.find((a, i) => !a.startsWith("--") && !CON_VALOR.includes(args[i - 1]));
+const MOTOR = motorVoz(args);
+const VOZ = configMotor(MOTOR);
 
 const sh = (cmd, cwd) => {
   console.log(`$ ${cmd}`);
@@ -46,26 +55,57 @@ function initProject(dir) {
   if (r.status !== 0) throw new Error("hyperframes init falló");
 }
 
-// Voz: Piper + Daniela (es_AR), una línea por escena (id CCSS). Solo se regenera si cambió el texto.
+// Voz: Daniela con Piper o Chatterbox (plantilla/voz.json, --motor), una línea por escena (id CCSS).
+// Caché por línea: el wav se llama assets/voice/<clave>.wav, con clave = hash(motor, voz, velocidad, texto que se lee), así
+// que solo se genera lo que cambió y las líneas de Chatterbox nunca pisan las de Piper (volver al otro motor reutiliza lo
+// que ya estaba). audio_engine_meta.json lleva cada escena (id CCSS) a su wav. Devuelve { ok, dudas, lineas }.
+const hash = (s) => createHash("sha1").update(s).digest("hex").slice(0, 14);
 function tts(dir, spec) {
   const { scenes } = flatScenes(spec);
-  const request = {
-    provider: "piper", lang: "es", speed: spec.voiceSpeed ?? 1.0, voice: spec.voice || "es_AR-daniela-high",
-    lines: scenes.filter((f) => f.vo).map((f) => {
-      let text = f.vo;
-      for (const [from, to] of Object.entries(spec.pronuncia || {})) text = text.split(from).join(to);
-      return f.voSpeed ? { id: f.id, text, speed: f.voSpeed } : { id: f.id, text };
-    }),
-    bgm: { mode: "none" },
-  };
+  const voice = join(dir, "assets", "voice");
+  mkdirSync(voice, { recursive: true });
+  const extra = MOTOR === "chatterbox" ? `|${VOZ.semilla}|${JSON.stringify(VOZ.opciones)}` : "";
+  const lineas = scenes.filter((f) => f.vo).map((f) => {
+    const text = textoVoz(f.vo, spec.pronuncia, MOTOR);
+    const speed = MOTOR === "piper" ? f.voSpeed || spec.voiceSpeed || 1.0 : 1.0;
+    return { scene: f.id, key: hash(`${MOTOR}|${VOZ.voice}|${speed}|${text}${extra}`), text, speed, vo: f.vo };
+  });
+  if (MOTOR === "chatterbox" && (spec.voiceSpeed ?? 1) !== 1) console.log(`  ⚠ voiceSpeed ${spec.voiceSpeed}: Chatterbox no tiene control de velocidad, se ignora`);
+  // Largos hechos antes de la caché por línea (wav por escena, assets/voice/CCSS.wav): se reutilizan si el texto no cambió.
   const reqPath = join(dir, "audio_request.json");
-  const next = JSON.stringify(request, null, 2);
-  if (existsSync(reqPath) && readFileSync(reqPath, "utf8") === next && existsSync(join(dir, "audio_engine_meta.json")) && !has("--force-tts")) {
-    console.log("· voz: sin cambios, se reutiliza");
-    return true;
+  const viejo = existsSync(reqPath) ? JSON.parse(readFileSync(reqPath, "utf8")) : null;
+  if (viejo && !viejo.cache && (viejo.provider || "piper") === MOTOR) {
+    const prev = Object.fromEntries(viejo.lines.map((l) => [l.id, l]));
+    for (const l of lineas) {
+      const o = prev[l.scene], src = join(voice, `${l.scene}.wav`), dst = join(voice, `${l.key}.wav`);
+      if (o && o.text === l.text && (o.speed || viejo.speed || 1) === l.speed && existsSync(src) && !existsSync(dst)) copyFileSync(src, dst);
+    }
   }
-  writeFileSync(reqPath, next);
-  return sh(`python "${join(HERE, "..", "piper-tts.py")}" audio_request.json audio_engine_meta.json`, dir).status === 0;
+  const faltan = [...new Map(lineas.filter((l) => has("--force-tts") || !existsSync(join(voice, `${l.key}.wav`))).map((l) => [l.key, l])).values()];
+  if (faltan.length) {
+    console.log(`· voz (${MOTOR}): ${faltan.length} de ${lineas.length} líneas nuevas`);
+    const req = { provider: MOTOR, lang: "es", speed: 1.0, voice: VOZ.voice, cache: true, lines: faltan.map((l) => ({ id: l.key, text: l.text, ...(l.speed !== 1 ? { speed: l.speed } : {}) })) };
+    writeFileSync(reqPath, JSON.stringify(req, null, 2));
+    if (sh(comandoTTS(MOTOR, "audio_request.json", "tts_nuevas.json"), dir).status !== 0) return { ok: false };
+  } else console.log(`· voz (${MOTOR}): sin cambios, se reutiliza`);
+  // Control con Whisper: escucha las líneas nuevas o cambiadas (recuerda lo verificado en verificacion-voz.json).
+  let dudas = null;
+  const ignorar = String(spec.name || "").split(/[\s:,.;()&+/-]+/).filter(Boolean);
+  const unicas = [...new Map(lineas.map((l) => [l.key, l])).values()];
+  const vlines = unicas.map((l) => ({
+    id: l.key, text: l.text, esperado: l.vo.replace(/\*\*/g, ""), ignorar, ...(l.speed !== 1 ? { speed: l.speed } : {}),
+    partes: oraciones(l.vo).map((o) => ({ text: textoVoz(o, spec.pronuncia, MOTOR), esperado: o })),
+  }));
+  // los largos viejos con la voz reutilizada (sin verificacion-voz.json) no se tocan
+  const controlar = !has("--no-whisper") && (faltan.length || existsSync(join(dir, "verificacion-voz.json")));
+  if (controlar) {
+    console.log(`· whisper: controlando ${vlines.length} líneas (solo escucha las nuevas o cambiadas)`);
+    dudas = informarDudas(dir, vlines, verificarVoz(dir, { lines: vlines, voz: VOZ, tomas: Number(opt("--tomas") || 6) }));
+  }
+  const voices = lineas.map((l) => ({ id: l.scene, path: `assets/voice/${l.key}.wav`, duration_s: duracionWav(join(voice, `${l.key}.wav`)), words: [] }));
+  writeFileSync(join(dir, "audio_engine_meta.json"), JSON.stringify({ tts_provider: MOTOR, voice_id: VOZ.voice, bgm: null, voices, sfx: [],
+    total_duration_s: +voices.reduce((a, v) => a + v.duration_s, 0).toFixed(3) }, null, 2));
+  return { ok: true, dudas, lineas: vlines, nueva: faltan.length > 0 };
 }
 
 // Miniatura de YouTube 1280×720: título grande + personaje en la pose de spec.miniatura.
@@ -90,7 +130,11 @@ function miniatura(dir, slug) {
 }
 
 const APP_BLOCK = "📲 App gratis FitLesUY: seguí las rutinas y monitoreá tus sesiones, pesos y récords. Compatible con Android → https://nestorlesna.github.io/CrossFitLes/ (ahí bajás el APK y ves cómo instalarla).";
-const VOICE_CREDIT = "🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.";
+// Crédito de la voz (CC BY-SA 4.0, obligatorio) según el motor con el que se generó la voz de ESE largo.
+const motorDelLargo = (dir) => {
+  const f = join(dir, "audio_engine_meta.json");
+  return existsSync(f) && JSON.parse(readFileSync(f, "utf8")).tts_provider === "chatterbox" ? "chatterbox" : "piper";
+};
 // videos-largos/salida/<slug>.youtube.txt: título, descripción con capítulos ({{CAPITULOS}}) y crédito de la voz, tags.
 function exportYoutube(dir, spec) {
   const yt = spec.youtube;
@@ -98,7 +142,7 @@ function exportYoutube(dir, spec) {
   if (!yt?.descripcion || !existsSync(capPath)) return false;
   const caps = chaptersText(JSON.parse(readFileSync(capPath, "utf8")));
   const lines = yt.descripcion.replace("{{CAPITULOS}}", caps).split("\n"), tags = lines.pop();
-  let desc = [...lines, VOICE_CREDIT, "", tags].join("\n");
+  let desc = [...lines, creditoVoz(motorDelLargo(dir)), "", tags].join("\n");
   mkdirSync(SALIDA, { recursive: true });
   writeFileSync(join(SALIDA, `${spec.slug}.youtube.txt`), ["TÍTULO", yt.titulo, "", "DESCRIPCIÓN", desc, "", "TAGS", (yt.tags || []).join(", "), ""].join("\n"));
   if (desc.length > 5000 || /[<>]/.test(desc)) console.log(`  ⚠ descripción: ${desc.length} caracteres${/[<>]/.test(desc) ? " y tiene < o >" : ""} (YouTube: ≤ 5000, sin < >)`);
@@ -153,7 +197,7 @@ function lista() {
     const stale = rendered && st.renderHash && st.renderHash !== contentHash(spec);
     const dur = rendered ? mp4Duration(mp4) : st.duracion;
     const fuente = spec.fuente?.url ? `[${spec.fuente.canal || "original"}](${spec.fuente.url})` : "—";
-    return `| ${spec.name} | \`${spec.slug}\` | ${fuente} | ${spec.capitulos.length} | ${ok(st.voz)} | ${st.check == null ? "⬜" : st.check ? "✅" : "❌"} | ${rendered ? (stale ? "⚠️ desactualizado" : "✅") : "⬜"} | ${ok(sal(".miniatura.png"))} | ${yt ? `[${yt.estado}](https://youtu.be/${yt.id})` : ok(sal(".youtube.txt"))} | ${dur ? `${Math.floor(dur / 60)}:${String(Math.round(dur % 60)).padStart(2, "0")}` : "—"} | ${ok(spec.revisado)} | ${st.renderizado || "—"} | ${spec.notas || ""} |`;
+    return `| ${spec.name} | \`${spec.slug}\` | ${fuente} | ${spec.capitulos.length} | ${ok(st.voz)} | ${st.check == null ? "⬜" : st.check ? "✅" : "❌"} | ${rendered ? (stale ? "⚠️ desactualizado" : "✅") : "⬜"} | ${ok(sal(".miniatura.png"))} | ${yt ? `[${yt.estado}](https://youtu.be/${yt.id})` : ok(sal(".youtube.txt"))} | ${dur ? `${Math.floor(dur / 60)}:${String(Math.round(dur % 60)).padStart(2, "0")}` : "—"} | ${ok(spec.revisado)} | ${st.renderizado || "—"} | ${st.vozDudas === "sin-whisper" ? "🎧 voz sin control de Whisper · " : st.vozDudas > 0 ? `🎧 voz: ${st.vozDudas} dudosas (voz-dudosas.txt) · ` : ""}${spec.notas || ""} |`;
   });
   writeFileSync(join(BASE, "LISTA.md"), `# Videos largos (16:9)
 
@@ -178,9 +222,12 @@ function main() {
   if (has("--miniatura")) { writeStatus(dir, { miniatura: miniatura(dir, slug) }); return lista(); }
   if (has("--youtube")) { exportYoutube(dir, spec); return lista(); }
 
-  const vozOk = tts(dir, spec);
-  writeStatus(dir, { voz: vozOk });
-  if (!vozOk) throw new Error("la generación de voz falló");
+  const t = tts(dir, spec);
+  writeStatus(dir, { voz: t.ok });
+  if (!t.ok) throw new Error("la generación de voz falló");
+  if (t.dudas) writeStatus(dir, { vozMotor: MOTOR, vozDudas: t.dudas.length });
+  else if (t.nueva) writeStatus(dir, { vozMotor: MOTOR, vozDudas: "sin-whisper" });
+  const aviso = t.dudas || t.nueva ? avisoDudas(t.dudas, t.lineas.length, `videos-largos/proyectos/${slug}/voz-dudosas.txt`) : "";
   const b = buildLargo(dir);
   console.log(`✓ index.html — ${b.chapters.length} capítulos, ${b.scenes.length} escenas, ${Math.floor(b.total / 60)}:${String(Math.round(b.total % 60)).padStart(2, "0")} (${b.total}s), voces ${b.voices}, música ${b.music ? "sí" : "no"}`);
   b.warnings.forEach((w) => console.log(`  ⚠ ${w}`));
@@ -203,6 +250,7 @@ function main() {
     console.log(`✓ videos-largos/salida/${slug}.mp4`);
   }
   lista();
+  if (aviso) console.log(`\n${aviso}`);
 }
 
 main();

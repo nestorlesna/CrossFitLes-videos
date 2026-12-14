@@ -189,6 +189,8 @@ Si cambia la fecha de un largo programado en Studio, actualizarla también en `p
 - No cambiar música, estilo visual ni tamaño de los videos. Los cortos no llevan voz ni subtítulos.
 - No renombrar a mano archivos de salida ni tocar `salida/subidos/`. **Los videos finales van sin prefijo** (`<slug>.mp4`): el 2026-11-23 se quitaron `OC_` y `OC_2_` de los 148 largos de normales/máquinas (queda el prefijo `` en los del Dataset en curso). Si una herramienta renderiza con `PREFIJO`, que lo quite al terminar o no lo use.
 - No hacer `git commit`/`git push` salvo que el dueño lo pida.
+- **Voz: Daniela clonada con Chatterbox** (motor por defecto desde 2026-12-14, aprobado por el dueño; no volver a Piper).
+  Reglas para todas las herramientas en `AGENTS.md` (Claude Code lo lee vía `CLAUDE.md`).
 - **Avisar siempre antes** de acciones irreversibles hacia afuera (publicar, borrar en YouTube, enviar mensajes); el borrado de un video se muestra (título + ID + estado) antes de confirmarlo.
 - Cuidado con rutas: en algunos documentos aparecen `C:\Users\nesto\…` y `…\DESARROLLOS\…` (typos); la real es `C:\DATOS\DESARROLLO\Hyperframes\VidesoEjercicios` y el usuario de Windows es `nestor`.
 

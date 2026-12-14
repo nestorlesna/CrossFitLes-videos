@@ -67,8 +67,8 @@ de CrossFit y anotalo en el reporte final; solo preguntá si es una duda real qu
 - Videos instructivos de ejercicios de CrossFit para alumnos de un box. Verticales **1080×1920**, ~40–52 s, en
   **español rioplatense con voseo** ("flexioná", "tomá", "bajá", "parate"), voz en off + subtítulo + música de fondo.
 - El personaje es un atleta SVG plano dibujado por `plantilla/runtime.js`, en **vista lateral mirando a la derecha**.
-- Motor de video: **HyperFrames** (CLI vía `npx --prefer-offline hyperframes`). Voz: **Piper** local con la voz
-  **Daniela es_AR** (`plantilla/piper-tts.py`), salvo el **nombre del ejercicio en la portada, que lo dice en inglés
+- Motor de video: **HyperFrames** (CLI vía `npx --prefer-offline hyperframes`). Voz: **Daniela es_AR clonada con
+  Chatterbox** (motor por defecto desde 2026-12-14, `plantilla/voz.json`; ver `AGENTS.md` y `plantilla/README.md` → Voz), salvo el **nombre del ejercicio en la portada, que lo dice en inglés
   la voz Kokoro "Heart"** (`af_heart`) y después sigue Daniela en castellano (ver 6.7). Música: `plantilla/musica/bgm-base.wav`.
   Todo es local y gratis.
 - **Un ejercicio = un archivo** `ejercicios/<slug>.json` (la "ficha"). Es lo único que se escribe a mano.
@@ -100,8 +100,9 @@ El README es la especificación exacta de cada campo; este archivo es el procedi
 ## 2. Reglas fijas (no negociables)
 
 1. Idioma: español rioplatense con voseo en voz, subtítulos, textos en pantalla y descripción de YouTube. Nada formal.
-2. No cambies la voz (Daniela + nombre en inglés con Kokoro `af_heart`), la música, el tamaño ni el estilo visual.
-   No propongas otras voces.
+2. No cambies la voz (Daniela con Chatterbox + nombre en inglés con Kokoro `af_heart`), la música, el tamaño ni el
+   estilo visual. No propongas otras voces ni vuelvas a Piper (`--motor piper` es solo respaldo, avisando).
+   La voz nueva la controla Whisper: si la consola dice «⚠ VOZ: …», avisale al usuario qué escuchar.
 3. No edites `videos/<slug>/index.html` ni `CHECKLIST.md` a mano: se regeneran. Los cambios van en la ficha JSON.
 4. No toques `salida/subidos/` ni muevas archivos de salida.
 5. **No hagas `git commit` ni `git push`** salvo que el usuario lo pida explícitamente.
@@ -120,7 +121,9 @@ Corré desde la raíz del proyecto (`VidesoEjercicios/`):
 
 ```bash
 node -v                                   # Node 20+ (probado con 24)
-python -c "import piper; print('ok')"     # si falla: python -m pip install piper-tts
+plantilla/voces-chatterbox/.venv/Scripts/python.exe -c "import torch, chatterbox; print(torch.cuda.is_available())"  # True; si falta el venv: plantilla/README.md → Voz
+python -c "import faster_whisper; print('ok')"   # control de voz con Whisper; si falla: python -m pip install faster-whisper
+python -c "import piper; print('ok')"     # Piper (respaldo y mezcla del nombre en inglés); si falla: python -m pip install piper-tts
 ffprobe -version                          # FFmpeg instalado (para duraciones)
 ls plantilla/voces-piper                  # deben estar es_AR-daniela-high.onnx y .onnx.json
 python -c "import kokoro_onnx; print('ok')"   # voz del nombre en inglés; si falla: python -m pip install kokoro-onnx

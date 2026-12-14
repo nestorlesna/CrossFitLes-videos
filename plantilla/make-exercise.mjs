@@ -7,14 +7,21 @@
 //   node plantilla/make-exercise.mjs <slug> --corto     video corto sin voz (2–3 repeticiones, música + título): salida/<archivo>.corto.mp4
 //   node plantilla/make-exercise.mjs <slug> --info     muestra la fila de ejercicios/ejercicios.csv, maquinas.csv o dataset.csv (datos para la ficha)
 //
+//   node plantilla/make-exercise.mjs --pronunciacion <palabra|slug> [--como "grafía"]  prueba de pronunciación → videos/_pronunciacion/
+//
 // Flags: --force-tts (regenera la voz aunque el texto no cambió) · --no-check · --no-snapshot
 //        --prefijo=OC (con --render: el video sale como salida/OC_<slug>.mp4; sin prefijo, salida/<slug>.mp4)
+//        --motor piper|chatterbox (motor de la voz; por defecto el de plantilla/voz.json)
+//        --tomas N (tomas por oración que Whisper prueba si algo no se entiende; def. 6)
+//        --no-whisper (sin control de voz: SOLO para pruebas, nunca para publicar)
 import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
 import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildIndex, collectShots } from "./build-index.mjs";
+import { avisoDudas, duracionWav, informarDudas, verificarVoz } from "./verificar-voz.mjs";
+import { comandoMezcla, comandoTTS, configMotor, creditoVoz, motorVoz, oraciones, textoVoz } from "./voz.mjs";
 // Paquete de HyperFrames para npx: HF_PKG=hyperframes@0.8.171 fija una versión (si el "latest" del registro todavía no se puede bajar).
 const HF = process.env.HF_PKG || "hyperframes";
 
@@ -23,7 +30,12 @@ const ROOT = resolve(HERE, "..");
 const ENGINE = join(ROOT, ".claude", "skills", "media-use", "audio", "scripts", "audio.mjs");
 const args = process.argv.slice(2);
 const has = (f) => args.includes(f);
-const slug = args.find((a) => !a.startsWith("--"));
+const CON_VALOR = ["--motor", "--tomas", "--pronunciacion", "--como"];
+const opt = (f) => { const i = args.indexOf(f); return i >= 0 ? args[i + 1] : (args.find((a) => a.startsWith(`${f}=`)) || "").slice(f.length + 1) || null; };
+const slug = args.find((a, i) => !a.startsWith("--") && !CON_VALOR.includes(args[i - 1]));
+// Motor de la voz de Daniela (plantilla/voz.json, voz.mjs): piper o chatterbox.
+const MOTOR = motorVoz(args);
+const VOZ = configMotor(MOTOR);
 // Prefijo opcional del .mp4 (lo pide el usuario según la herramienta que genera: OC_ = opencode, etc.).
 const PREFIJO = (args.find((a) => a.startsWith("--prefijo=")) || "").slice(10).replace(/[^A-Za-z0-9_-]/g, "").replace(/_+$/, ""); // guion bajo interno permitido (OC_2); el final lo agrega mp4Name
 const mp4Name = (s) => `${PREFIJO ? `${PREFIJO}_` : ""}${s}.mp4`;
@@ -111,7 +123,13 @@ const outPath = (file) => subidoPath(file) || join(ROOT, "salida", file);
 const rel = (f) => f.slice(ROOT.length + 1).replace(/\\/g, "/");
 
 const APP_BLOCK = "📲 App gratis FitLesUY: seguí las rutinas y monitoreá tus sesiones, pesos y récords. Compatible con Android → https://nestorlesna.github.io/CrossFitLes/ (ahí bajás el APK y ves cómo instalarla).";
-const VOICE_CREDIT = "🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0.";
+// Crédito según el motor con el que se generó la voz de ESE video (tts_provider de su audio_engine_meta.json), no el
+// motor por defecto. Daniela es CC BY-SA 4.0: el crédito es obligatorio (plantilla/voz.json → "credito").
+const motorDelVideo = (slug) => {
+  const f = join(ROOT, "videos", slug, "audio_engine_meta.json");
+  const p = existsSync(f) ? JSON.parse(readFileSync(f, "utf8")).tts_provider : null;
+  return p === "chatterbox" ? "chatterbox" : "piper";
+};
 const VOICE_CREDIT_EN = "🎙️ Nombre del ejercicio: voz Heart (Kokoro TTS, hexgrad/Kokoro-82M), licencia Apache 2.0.";
 // salida/<slug>.youtube.txt — título, descripción y tags listos para copiar en YouTube Studio.
 // conEn = el último render dice el nombre en inglés con Kokoro (.pipeline.json → renderVozEn): suma ese crédito.
@@ -119,11 +137,11 @@ function exportYoutube(spec, conEn = false) {
   const yt = spec.youtube;
   if (!yt?.descripcion) return false;
   mkdirSync(join(ROOT, "salida"), { recursive: true });
-  // La voz Daniela (Piper) es CC BY-SA 4.0: el crédito va antes de los hashtags (última línea de la descripción).
+  // La voz Daniela es CC BY-SA 4.0: el crédito (según el motor de ese video) va antes de los hashtags (última línea).
   let desc = yt.descripcion;
-  if ((spec.voiceProvider || "piper") === "piper" && !desc.includes("Voz:")) {
+  if (spec.voiceProvider !== "kokoro" && !desc.includes("Voz:")) {
     const lines = desc.split("\n"), tags = lines.pop();
-    desc = [...lines, VOICE_CREDIT, ...(conEn ? [VOICE_CREDIT_EN] : []), "", tags].join("\n");
+    desc = [...lines, creditoVoz(motorDelVideo(spec.slug)), ...(conEn ? [VOICE_CREDIT_EN] : []), "", tags].join("\n");
   }
   if (!desc.includes("nestorlesna.github.io")) { // la app FitLesUY va antes del aviso de salud (o, si no hay, antes de los hashtags)
     const i = desc.indexOf("⚠️");
@@ -175,7 +193,7 @@ ${frames.map((f, i) => `
 `).join("")}`);
   writeFileSync(join(dir, "SCRIPT.md"), `# SCRIPT — ${spec.slug}
 
-**Voice:** ${spec.voice || "es_AR-daniela-high"} (${spec.voiceProvider || "piper"}, español rioplatense)
+**Voice:** Daniela (${spec.voiceProvider === "kokoro" ? "kokoro" : MOTOR}, español rioplatense)
 **Voice direction:** Coach claro y motivador.
 
 ---
@@ -187,9 +205,8 @@ ${frames.map((f, i) => `
   return frames;
 }
 
-// Voz: Piper local con Daniela (es_AR) por defecto. "voiceProvider": "kokoro" en la ficha vuelve al motor anterior
-// (voces em_alex, em_santa, ef_dora).
-const PIPER_VOICE = "es_AR-daniela-high";
+// Voz: Daniela, con Piper o con Chatterbox (plantilla/voz.json, voz.mjs; --motor). "voiceProvider": "kokoro" en la ficha
+// vuelve al motor viejo (voces em_alex, em_santa, ef_dora).
 // Nombre en inglés (desde 2026-10-21): en la portada el nombre lo dice Kokoro "Heart" en inglés y el resto, Daniela.
 const EN_VOICE = "kokoro:af_heart";
 
@@ -197,28 +214,33 @@ const EN_VOICE = "kokoro:af_heart";
 // saca del texto de Daniela; si no, el nombre en inglés se dice antes del vo completo. "nombreEnVoz" (ficha) = cómo lo
 // dice la voz inglesa ("4-6 Breathing" → "Four six breathing"); "nombreEn": false lo apaga (nombres en castellano).
 function nombreEn(spec, vo) {
-  if (spec.nombreEn === false || (spec.voiceProvider || "piper") !== "piper") return null;
+  if (spec.nombreEn === false || spec.voiceProvider === "kokoro") return null;
   const en = spec.nombreEnVoz || spec.name;
   if (!vo.toLowerCase().startsWith(spec.name.toLowerCase())) return { en, es: vo };
   const es = vo.slice(spec.name.length).replace(/^[\s:,.;—-]+/, "");
   return { en, es: es.charAt(0).toUpperCase() + es.slice(1) };
 }
 
+// Devuelve { ok, nueva (se generó la voz ahora), lines (para Whisper), request }.
 function tts(dir, spec, frames) {
-  const provider = spec.voiceProvider || "piper";
+  const kokoro = spec.voiceProvider === "kokoro";
+  const provider = kokoro ? "kokoro" : MOTOR;
   const hook = Math.max(0, frames.findIndex((f) => f.kind === "hook"));
   let conEn = false;
+  const esperados = [];
   const request = {
     provider,
     lang: "es",
     speed: spec.voiceSpeed ?? 1.0,
-    voice: spec.voice || (provider === "piper" ? PIPER_VOICE : "em_alex"),
+    voice: spec.voice && kokoro ? spec.voice : kokoro ? "em_alex" : VOZ.voice,
     lines: frames.map((f, i) => {
       // "pronuncia" (ficha): reemplazos solo para la voz, el subtítulo queda con el texto real ("Burpee" → "Burpii").
-      // "voSpeed" (escena): velocidad propia de esa línea (ej. 0.88 para que el nombre en inglés se entienda).
+      // Con Chatterbox se filtran los trucos de Piper y los números pasan a palabras (textoVoz en voz.mjs).
+      // "voSpeed" (escena): velocidad propia de esa línea (Piper; Chatterbox no tiene control de velocidad).
       const sp = i === hook ? nombreEn(spec, f.vo) : null;
-      let text = sp ? sp.es : f.vo;
-      for (const [from, to] of Object.entries(spec.pronuncia || {})) text = text.split(from).join(to);
+      const es = sp ? sp.es : f.vo;
+      esperados.push(es);
+      const text = kokoro ? textoVoz(es, spec.pronuncia, "piper") : textoVoz(es, spec.pronuncia, MOTOR);
       // Con el nombre en inglés, el voSpeed de la portada (que era para el nombre) ya no se usa.
       if (sp) { conEn = true; return { id: f.id, en: sp.en, text }; }
       return f.voSpeed ? { id: f.id, text, speed: f.voSpeed } : { id: f.id, text };
@@ -226,20 +248,89 @@ function tts(dir, spec, frames) {
     bgm: { mode: "none" },
   };
   if (conEn) request.enVoice = EN_VOICE;
+  // con Chatterbox, la semilla y las opciones son parte del pedido: si cambian, la voz se regenera
+  if (MOTOR === "chatterbox" && !kokoro) request.chatterbox = { semilla: VOZ.semilla, opciones: VOZ.opciones };
   writeStatus(dir, { vozEn: conEn ? EN_VOICE : null });
+  if (MOTOR === "chatterbox" && (spec.voiceSpeed ?? 1) !== 1) console.log(`  ⚠ voiceSpeed ${spec.voiceSpeed}: Chatterbox no tiene control de velocidad, se ignora`);
+  // para Whisper: la portada con nombre en inglés se controla en <id>.es.wav (solo lo que dice Daniela)
+  const ignorar = [spec.name, spec.nombreEnVoz].filter(Boolean).join(" ").split(/[\s:,.;()&+/-]+/).filter(Boolean);
+  const lines = request.lines.map((l, i) => ({
+    id: l.en ? `${l.id}.es` : l.id,
+    text: l.text,
+    esperado: esperados[i].replace(/\*\*/g, ""),
+    partes: oraciones(esperados[i]).map((o) => ({ text: kokoro ? o : textoVoz(o, spec.pronuncia, MOTOR), esperado: o })),
+    ignorar,
+    ...(l.speed ? { speed: l.speed } : {}),
+  }));
   const reqPath = join(dir, "audio_request.json");
   const prev = existsSync(reqPath) ? readFileSync(reqPath, "utf8") : "";
   const next = JSON.stringify(request, null, 2);
   const metaOk = existsSync(join(dir, "audio_engine_meta.json"));
+  // los videos hechos antes del control con Whisper no tienen <id>.es.wav: se reutilizan tal cual
   if (prev === next && metaOk && !has("--force-tts")) {
     console.log("· voz: sin cambios, se reutiliza");
-    return true;
+    return { ok: true, nueva: false, lines, request };
   }
   writeFileSync(reqPath, next);
-  const r = provider === "piper"
-    ? sh(`python "${join(HERE, "piper-tts.py")}" audio_request.json audio_engine_meta.json`, dir)
-    : sh(`node "${ENGINE}" --request ./audio_request.json --hyperframes . --out ./audio_engine_meta.json --only tts`, dir);
-  return r.status === 0;
+  const r = kokoro
+    ? sh(`node "${ENGINE}" --request ./audio_request.json --hyperframes . --out ./audio_engine_meta.json --only tts`, dir)
+    : sh(comandoTTS(MOTOR), dir);
+  if (r.status !== 0) return { ok: false };
+  if (!kokoro && !conEn) return { ok: true, nueva: true, lines, request };
+  // portada: nombre en inglés (Kokoro) + castellano. Se vuelve a hacer después de Whisper si rehízo la portada.
+  return { ok: !conEn || kokoro || sh(comandoMezcla(), dir).status === 0, nueva: true, lines, request };
+}
+
+// Whisper escucha cada línea nueva o cambiada; si una palabra no se entiende rehace sus oraciones (hasta --tomas N).
+// Corre si la voz se generó ahora o si el video ya está bajo control (tiene verificacion-voz.json); los videos viejos con la
+// voz reutilizada no se tocan. Devuelve las dudosas (o null si no corrió).
+function controlarVoz(dir, spec, t) {
+  if (spec.voiceProvider === "kokoro") return null;
+  if (!t.nueva && !existsSync(join(dir, "verificacion-voz.json"))) return null;
+  if (t.lines.some((l) => l.id.endsWith(".es") && !existsSync(join(dir, "assets", "voice", `${l.id}.wav`)))) return null;
+  console.log(`· whisper: controlando ${t.lines.length} líneas (solo escucha las nuevas o cambiadas)`);
+  const res = verificarVoz(dir, { lines: t.lines, voz: VOZ, speed: spec.voiceSpeed ?? 1.0, tomas: Number(opt("--tomas") || 6) });
+  // si Whisper rehízo la portada, se vuelve a pegar el nombre en inglés
+  if (t.request.enVoice && sh(comandoMezcla(), dir).status !== 0) throw new Error("falló la mezcla del nombre en inglés");
+  // duraciones reales de los wav (las tomas nuevas duran distinto)
+  const metaPath = join(dir, "audio_engine_meta.json");
+  const meta = JSON.parse(readFileSync(metaPath, "utf8"));
+  meta.voices.forEach((v) => (v.duration_s = duracionWav(join(dir, v.path))));
+  meta.total_duration_s = +meta.voices.reduce((s, v) => s + v.duration_s, 0).toFixed(3);
+  writeFileSync(metaPath, JSON.stringify(meta, null, 2));
+  return informarDudas(dir, t.lines, res);
+}
+
+// Prueba de pronunciación: la frase con la palabra tal cual y con el ajuste, una después de la otra, con el motor elegido
+// → videos/_pronunciacion/<palabra>.wav y todas.wav (para escuchar y decidir).
+//   --pronunciacion <palabra> [--como "grafía"]   una palabra (grafía: --como, pronunciacion-chatterbox.json o ninguna)
+//   --pronunciacion <slug>                         todas las entradas de "pronuncia" de esa ficha
+function pronunciacion() {
+  const w0 = opt("--pronunciacion");
+  if (!w0) throw new Error('uso: --pronunciacion <palabra|slug> [--como "grafía"] [--motor chatterbox]');
+  const dir = join(ROOT, "videos", "_pronunciacion");
+  rmSync(dir, { recursive: true, force: true });
+  mkdirSync(dir, { recursive: true });
+  const fichaPath = join(ROOT, "ejercicios", `${w0}.json`);
+  const mapa = existsSync(fichaPath) ? JSON.parse(readFileSync(fichaPath, "utf8")).pronuncia || {} : opt("--como") ? { [w0]: opt("--como") } : {};
+  const words = existsSync(fichaPath) ? Object.keys(mapa).filter((k) => !k.startsWith("_")) : [w0];
+  const lines = words.flatMap((w, i) => [
+    { id: `${String(i).padStart(2, "0")}a`, text: textoVoz(`Tal cual: hoy hablamos de ${w}.`, {}, MOTOR) },
+    // "ajustada" es lo que de verdad lee el motor (con Chatterbox: sin los trucos de Piper y con pronunciacion-chatterbox.json)
+    { id: `${String(i).padStart(2, "0")}b`, text: `Ajustada: hoy hablamos de ${textoVoz(w, mapa, MOTOR)}.` },
+  ]);
+  writeFileSync(join(dir, "req.json"), JSON.stringify({ voice: VOZ.voice, speed: 1.0, lines }, null, 2));
+  if (sh(comandoTTS(MOTOR, "req.json", "meta.json"), dir).status !== 0) throw new Error(`${MOTOR} falló`);
+  const list = [];
+  words.forEach((w, i) => {
+    const n = String(i).padStart(2, "0"), out = `${w.replace(/[^\p{L}\p{N}]+/gu, "_")}.wav`;
+    spawnSync("ffmpeg", ["-y", "-loglevel", "error", "-i", `assets/voice/${n}a.wav`, "-i", `assets/voice/${n}b.wav`, "-filter_complex", "[0][1]concat=n=2:v=0:a=1", out], { cwd: dir });
+    list.push(`file '${out}'`);
+    console.log(`  ${w} → «${lines[i * 2 + 1].text}» · videos/_pronunciacion/${out}`);
+  });
+  writeFileSync(join(dir, "lista.txt"), list.join("\n") + "\n");
+  spawnSync("ffmpeg", ["-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", "lista.txt", "todas.wav"], { cwd: dir });
+  console.log(`✓ ${words.length} pruebas con ${MOTOR}: videos/_pronunciacion/todas.wav — escucharlas antes de usarlas en un video`);
 }
 
 // Miniatura de YouTube: la portada del video quieta, con el personaje en la pose de spec.miniatura.
@@ -262,6 +353,8 @@ function mp4Duration(file) {
   return r.status === 0 ? Number(r.stdout.trim()) : null;
 }
 
+// 🎧 en Notas: la voz tiene líneas que Whisper no entendió (videos/<slug>/voz-dudosas.txt) o se generó sin control.
+const vozNota = (st) => (st.vozDudas === "sin-whisper" ? "🎧 voz sin control de Whisper · " : st.vozDudas > 0 ? `🎧 voz: ${st.vozDudas} dudosa${st.vozDudas > 1 ? "s" : ""} (voz-dudosas.txt) · ` : "");
 export function checklist() {
   const csv = readCsv();
   const specs = Object.fromEntries(
@@ -338,7 +431,7 @@ export function checklist() {
       cortos++;
       corto = st.cortoHash === contentHash(spec) ? `[✅ ${mp4Duration(cOut)?.toFixed(1)} s](${rel(cOut)})` : "⚠️ desactualizado";
     }
-    return `| ${n} | ${name} | ${impl} | ✅ | ${ok(st.voz)} | ${ok(st.composicion)} | ${st.check == null ? "⬜" : st.check ? "✅" : "❌"} | ${rendered ? (stale ? "⚠️ desactualizado" : "✅") : "⬜"} | ${yt ? `[✅](${rel(outPath(`${slug}.youtube.txt`))})` : "⬜"} | ${existsSync(outPath(`${slug}.miniatura.png`)) ? `[✅](${rel(outPath(`${slug}.miniatura.png`))})` : "⬜"} | ${dur} | ${rendered ? `[${mp4}](${rel(out)})` : "—"} | ${en} | ${ok(spec.revisado)} | ${ok(subido)} | ${TT[slug] || "⬜"} | ${corto} | ${cortoSubido} | ${cortoMini} | ${cortoVinc} | ${st.renderizado || "—"} | ${spec.notas || ""} |`;
+    return `| ${n} | ${name} | ${impl} | ✅ | ${ok(st.voz)} | ${ok(st.composicion)} | ${st.check == null ? "⬜" : st.check ? "✅" : "❌"} | ${rendered ? (stale ? "⚠️ desactualizado" : "✅") : "⬜"} | ${yt ? `[✅](${rel(outPath(`${slug}.youtube.txt`))})` : "⬜"} | ${existsSync(outPath(`${slug}.miniatura.png`)) ? `[✅](${rel(outPath(`${slug}.miniatura.png`))})` : "⬜"} | ${dur} | ${rendered ? `[${mp4}](${rel(out)})` : "—"} | ${en} | ${ok(spec.revisado)} | ${ok(subido)} | ${TT[slug] || "⬜"} | ${corto} | ${cortoSubido} | ${cortoMini} | ${cortoVinc} | ${st.renderizado || "—"} | ${vozNota(st)}${spec.notas || ""} |`;
   };
   const rows = items.map(fila);
   const cf = { done, fichas, yts, subidos, cortos, next, total: items.length };
@@ -448,6 +541,7 @@ function main() {
     return checklist();
   }
   if (has("--corto")) return cortoVideo();
+  if (args.some((a) => a.startsWith("--pronunciacion"))) return pronunciacion();
   if (!slug) {
     console.error("uso: node plantilla/make-exercise.mjs <slug> [--render] | --checklist");
     process.exit(1);
@@ -465,13 +559,21 @@ function main() {
   copyFileSync(join(HERE, "frame.md"), join(dir, "frame.md"));
   const frames = writeDocs(dir, spec);
 
-  const vozOk = tts(dir, spec, frames);
-  writeStatus(dir, { voz: vozOk });
-  if (!vozOk) throw new Error("la generación de voz falló");
+  const t = tts(dir, spec, frames);
+  writeStatus(dir, { voz: t.ok });
+  if (!t.ok) throw new Error("la generación de voz falló");
+  const dudas = has("--no-whisper") ? null : controlarVoz(dir, spec, t);
+  const meta = JSON.parse(readFileSync(join(dir, "audio_engine_meta.json"), "utf8"));
+  if (dudas) writeStatus(dir, { vozMotor: meta.tts_provider, vozDudas: dudas.length });
+  else if (t.nueva) writeStatus(dir, { vozMotor: meta.tts_provider, vozDudas: has("--no-whisper") ? "sin-whisper" : null });
+  const aviso = dudas || has("--no-whisper") && t.nueva ? avisoDudas(dudas, t.lines.length, `videos/${slug}/voz-dudosas.txt`) : null;
 
   const b = buildIndex(dir);
   console.log(`✓ index.html — ${b.frames.length} escenas, ${b.total}s, voces ${b.voices}, música ${b.music ? "sí" : "no"}`);
   b.warnings.forEach((w) => console.log(`  ⚠ ${w}`));
+  // Chatterbox habla ~15 % más lento que Piper: avisar si el video pasa la duración de su formato
+  const maxDur = spec.maquina ? 150 : 52;
+  if (b.total > maxDur) console.log(`  ⚠ duración ${b.total}s: pasa el máximo de ${maxDur}s de su formato (${spec.maquina ? "máquina 90–150 s" : "40–52 s"}); acortar los vo`);
   writeStatus(dir, { composicion: true, duracion: b.total });
 
   if (!has("--no-check")) {
@@ -494,6 +596,7 @@ function main() {
     console.log(`✓ salida/${mp4Name(slug)}`);
   }
   checklist();
+  if (aviso) console.log(`\n${aviso}`);
 }
 
 main();

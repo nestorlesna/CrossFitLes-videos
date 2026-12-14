@@ -1,0 +1,16 @@
+{
+  "_nota": "Motor de voz de Daniela para los videos de ejercicios (make-exercise.mjs) y los largos (largo/make-largo.mjs). Se puede forzar en cada corrida con --motor piper|chatterbox. Ver plantilla/README.md, sección Voz.",
+  "motor": "chatterbox",
+  "piper": {
+    "voz": "es_AR-daniela-high",
+    "credito": "🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices), datos de Google OpenSLR 61, licencia CC BY-SA 4.0."
+  },
+  "chatterbox": {
+    "_nota": "Chatterbox multilingüe (Resemble AI, MIT) clonando el timbre de Daniela desde la referencia. python = venv propio con torch 2.6 + CUDA 12.4 (no versionado). semilla = primera generación reproducible; las tomas de Whisper usan otras.",
+    "python": "voces-chatterbox/.venv/Scripts/python.exe",
+    "referencia": "voces-chatterbox/ref-daniela.wav",
+    "semilla": 1,
+    "opciones": { "exaggeration": 0.5, "cfg_weight": 0.5, "temperature": 0.8 },
+    "credito": "🎙️ Voz: Daniela (Piper TTS, rhasspy/piper-voices, datos de Google OpenSLR 61, licencia CC BY-SA 4.0), recreada con Chatterbox de Resemble AI (licencia MIT)."
+  }
+}

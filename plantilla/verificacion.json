@@ -1,0 +1,15 @@
+{
+  "_nota": "Palabras que el control de voz con Whisper (plantilla/tomas-voz.py) NO marca como error: términos en inglés de gimnasio que Whisper escribe mal aunque suenen bien (o que la ficha escribe distinto de como se dicen). El nombre en inglés de cada ejercicio se ignora solo, en su video. No poner palabras en español. Igual hay que escucharlas.",
+  "ignorar": [
+    "clean", "barbell", "kettlebell", "kettlebells", "press", "dumbbell", "dumbbells", "squat", "squats", "deadlift", "rack", "row",
+    "crunch", "crunches", "hang", "romanian", "pull", "push", "wall", "rollout", "lunge", "lunges", "wheel", "raise", "snatch",
+    "stretch", "hollow", "hold", "power", "jerk", "box", "curl", "curls", "weighted", "calf", "plank", "burpee", "burpees", "band",
+    "overhead", "jump", "ball", "hip", "split", "walking", "muscle", "bench", "step", "bodyweight", "chest", "bug", "hamstring",
+    "shoulder", "rock", "banded", "ring", "rings", "reverse", "wrist", "sled", "alternating", "cluster", "thruster", "thrusters",
+    "carry", "sandbag", "shin", "spiderman", "mobility", "triceps", "good", "morning", "grip", "rollerout", "sumo", "handstand",
+    "goblet", "isometric", "swing", "swings", "scapular", "dislocates", "breathing", "air", "prone", "bicep", "pistol", "shuffle",
+    "drill", "couch", "doorway", "ghd", "kneeling", "flexor", "hanging", "dip", "dips", "march", "partner", "abmat", "tempo",
+    "pullover", "pulldown", "lever", "cable", "smith", "landmine", "zercher", "pendlay", "skier", "crossfit", "wod", "amrap", "emom",
+    "reps", "rep", "set", "sets", "superset", "toes", "knees", "deadbug", "pushup", "pullup", "chin", "kipping", "strict", "bar"
+  ]
+}

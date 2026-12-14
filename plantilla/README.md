@@ -63,6 +63,9 @@ musculos_principales, musculos_secundarios, como_se_usa, que_no_hacer, tips_prof
 | `node plantilla/make-exercise.mjs <slug> --miniatura` | solo regenera `salida/<slug>.miniatura.png` (rápido, sin voz ni render) |
 | `node plantilla/pose-lab.mjs <slug> [A,B]` | dibuja todas (o algunas) poses de la ficha en `videos/_poselab/<slug>/snapshots/contact-sheet.jpg` (se pueden correr varios a la vez) — **usarlo antes de escribir las escenas** |
 | `node plantilla/make-exercise.mjs <slug> --info` | muestra la fila del CSV de ese ejercicio |
+| `… <slug> --motor piper\|chatterbox` | motor de la voz para esa corrida (por defecto, `"motor"` de `plantilla/voz.json`; ver **Voz**) |
+| `… <slug> --tomas N` · `--no-whisper` | tomas por oración del control de Whisper (def. 6) · sin control (solo pruebas, nunca para publicar) |
+| `node plantilla/make-exercise.mjs --pronunciacion <palabra\|slug> [--como "grafía"] [--motor chatterbox]` | prueba de pronunciación tal cual / ajustada → `videos/_pronunciacion/` (para que la escuche el profe) |
 | `node plantilla/make-informacion.mjs` | regenera **`informacion.html`** (buscador visual de todos los videos; ver abajo) |
 | `npx hyperframes preview` (dentro de `videos/<slug>`) | revisar en el Studio |
 
@@ -95,7 +98,7 @@ Flujo recomendado: escribir la ficha → `make-exercise <slug>` → mirar el con
   "category": "CROSSFIT · MOVILIDAD",  // barra superior
   "tags": ["Cadera", "Isquiotibiales"], // chips de la portada
   "descripcion": "texto original del ejercicio",
-  // voz: Piper + Daniela (es_AR) por defecto, no hace falta ponerla. "voiceProvider": "kokoro" + "voice": "em_alex" = motor viejo
+  // voz: Daniela (Chatterbox, motor de plantilla/voz.json) por defecto, no hace falta ponerla. "voiceProvider": "kokoro" + "voice": "em_alex" = motor viejo
   "voiceSpeed": 1.0,
   "revisado": false, "notas": "",       // columnas del checklist
   "maquina": true,                      // solo videos de máquinas de gimnasio (lista ejercicios/maquinas.csv)
@@ -351,6 +354,67 @@ Puntos de partida para otras (ajustar con snapshots): sentadilla paralela `s 30,
 - Voz: ver sección **Voz** abajo.
 
 ## Voz
+
+La voz es siempre **Daniela**. Hay dos motores y se elige en `plantilla/voz.json` (`"motor"`); para una corrida suelta,
+`--motor piper` o `--motor chatterbox` en `make-exercise.mjs` o `largo/make-largo.mjs`. Código común: `plantilla/voz.mjs`.
+Los dos dejan el mismo wav (22050 Hz, mono) y el mismo `audio_engine_meta.json`, así que composición, subtítulos y tiempos
+no cambian. El crédito de la descripción (YouTube y TikTok) sale del motor con el que se generó **ese** video
+(`tts_provider` de su `audio_engine_meta.json`): es obligatorio, la voz de Daniela es CC BY-SA 4.0.
+
+### Chatterbox clonando a Daniela (motor por defecto desde 2026-12-14)
+
+Chatterbox multilingüe (Resemble AI, licencia MIT) genera la voz con el timbre de Daniela a partir de
+`plantilla/voces-chatterbox/ref-daniela.wav` (11 s de Piper, la misma referencia que VideosCripto, donde ya es el motor por
+defecto). El profe lo aprobó el 2026-12-14 (comparación con `tempo-push-up`): **es el motor de todos los videos
+nuevos**. `plantilla/chatterbox-tts.py`, con **su propio Python**: `plantilla/voces-chatterbox/.venv` (torch 2.6 + CUDA 12.4,
+GPU Quadro P3000; no va a git). No usar el python del sistema para Chatterbox.
+- **PC nueva:** `python -m venv plantilla/voces-chatterbox/.venv`, después con ese python:
+  `pip install torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124` y `pip install chatterbox-tts`.
+  La primera corrida baja el modelo de Hugging Face (~3 GB, queda en la caché del usuario).
+- **Valores** (`voz.json`, probados en VideosCripto): semilla 1, `exaggeration` 0.5, `cfg_weight` 0.5, `temperature` 0.8.
+- **Reproducible:** cada línea se genera con la semilla de `voz.json`; misma frase = mismo audio. Solo se regenera lo que
+  cambió. Las tomas nuevas de Whisper usan otras semillas.
+- **Frases largas:** más de ~220 caracteres se generan oración por oración y se unen con una pausa corta.
+- **Sin control de velocidad:** `voiceSpeed` y `voSpeed` se ignoran (avisa). Habla ~15 % más lento que Piper: si el video
+  pasa su duración máxima (52 s; máquinas 150 s) `make-exercise` avisa y hay que acortar los `vo`.
+- **Tiempo:** ~10–15 s por línea. Voz y render en segundo plano, de a uno por video; para procesos largos, PC despierta.
+- **Números en palabras, solo para la voz:** Chatterbox lee mal las cifras. `numerosEnLetras()` (`voz.mjs`) las pasa a
+  palabras al mandar el texto: «3 series de 12» → «tres series de doce», «2,5 kg» → «dos coma cinco kilos», «90°» →
+  «noventa grados», «8-12» → «ocho a doce», «3-1-3» → «tres, uno, tres», «90/90» → «noventa noventa», «1:30» → «un minuto
+  treinta», «3x10» → «tres por diez», «50 %» → «cincuenta por ciento», «1 serie» → «una serie». El subtítulo y la pantalla
+  siguen con la cifra. Las cifras pegadas a letras («V3», «Figure-4») no se tocan: van en `pronuncia`.
+- **Pronunciación:** usa el `pronuncia` de la ficha **sin los trucos propios de Piper** (palabras partidas como
+  «re corrrido», la r reforzada «Rr…», la ñ escrita «ni», entradas que solo cambian tildes): a Chatterbox le meten pausas.
+  Lo filtra `mapaChatterbox()`. Lo que necesite solo Chatterbox va en `plantilla/pronunciacion-chatterbox.json`, que gana.
+  Prueba: `node plantilla/make-exercise.mjs --pronunciacion <palabra> [--como "grafía"] --motor chatterbox` (o
+  `--pronunciacion <slug>` para todas las entradas de una ficha) → `videos/_pronunciacion/`. **El profe escucha cada
+  entrada nueva antes de publicar.**
+- **Nombre en inglés de la portada:** lo sigue diciendo Kokoro. El motor deja solo el castellano en
+  `assets/voice/<id>.es.wav` (Whisper controla ese) y `piper-tts.py --mezclar` (python del sistema) arma `<id>.wav`.
+- **Largos:** caché por línea (`assets/voice/<hash(motor, texto)>.wav`): solo se genera lo que cambió y las líneas de
+  Chatterbox no pisan las de Piper.
+- Mete una marca de agua inaudible (PerTh, de Resemble AI) en el audio.
+
+### Control de voz con Whisper (siempre que se genera la voz)
+
+`plantilla/verificar-voz.mjs` + `plantilla/tomas-voz.py` (faster-whisper `large-v3-turbo`, local, CPU), en
+`make-exercise` y `make-largo`:
+1. Escucha cada línea **nueva o cambiada** y la compara palabra por palabra con el texto de la ficha. Recuerda lo ya
+   verificado en `videos/<slug>/verificacion-voz.json` (mismo wav y mismo texto = no lo vuelve a escuchar).
+2. Antes de comparar pasa los números de los dos lados a palabras con la misma función: un número mal dicho es un error.
+   No cuentan como error: el voseo que Whisper pasa a «tú», las palabras cortas de enlace, el nombre del ejercicio y los
+   términos en inglés de `plantilla/verificacion.json` (esos hay que escucharlos igual).
+3. Si falta una palabra, rehace esa línea oración por oración: hasta 6 tomas (`--tomas N`), cada una con otra semilla, y
+   se queda con la mejor. **Nunca cambia una toma por otra peor.** El modelo de Chatterbox se carga una vez para todas.
+4. Con Chatterbox, si Whisper oye bastante más de lo que dice el texto marca «(audio de más)» (balbuceo) y lo rehace.
+5. Lo dudoso queda en `videos/<slug>/voz-dudosas.txt` (largos: `videos-largos/proyectos/<slug>/voz-dudosas.txt`), con
+   el texto y lo que se oyó, en las Notas del CHECKLIST / LISTA (🎧) y al final de la consola («⚠ VOZ: …»).
+6. `--no-whisper` solo para pruebas, **nunca para publicar**. Los videos viejos con la voz reutilizada no se controlan
+   (no se tocan) hasta que se regenere su voz.
+- Si una frase falla en 2–3 pasadas, **reescribirla** con otras palabras (ver `GUIA-PRONUNCIACION-VOZ.md` §12).
+- `plantilla/whisper-qa.py` sigue como informe manual (no rehace nada).
+
+### Piper (motor de siempre, respaldo con `--motor piper`)
 
 Desde 2026-10-12 la voz en off es **Piper** (local, gratis) con **Daniela, es_AR** (`plantilla/piper-tts.py`, llamado por `make-exercise`).
 - Instalar en una PC nueva: `python -m pip install piper-tts` y bajar el modelo (no está en git, 114 MB):

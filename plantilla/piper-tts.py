@@ -1,9 +1,12 @@
-# Voz en off con Piper (local, gratis). La llama make-exercise.mjs desde videos/<slug>/:
+# Voz en off con Piper (local, gratis). La llama make-exercise.mjs desde videos/<slug>/ (vía plantilla/voz.mjs):
 #   python plantilla/piper-tts.py audio_request.json audio_engine_meta.json
 # Lee { voice, speed, enVoice?, lines: [{id, text, speed?, en?}] } (speed de la línea pisa la general) y escribe
 # assets/voice/<id>.wav + el meta que usa build-index (mismo formato que el motor de Kokoro: voices[{id, path, duration_s, words}]).
-# Línea con "en": primero dice ese texto la voz inglesa (enVoice, ej. "kokoro:af_heart"), pausa corta con fundido y
-# después "text" con la voz principal (Daniela). El volumen del inglés se iguala al de Daniela para que el cambio no salte.
+# Línea con "en" (nombre en inglés de la portada): acá solo se genera el castellano, en assets/voice/<id>.es.wav, para que
+# Whisper controle lo que dice Daniela. Después, con cualquier motor (Piper o Chatterbox):
+#   python plantilla/piper-tts.py --mezclar audio_request.json audio_engine_meta.json
+# arma <id>.wav: primero el nombre con la voz inglesa (enVoice, ej. "kokoro:af_heart"), pausa corta con fundido y después
+# <id>.es.wav. El volumen del inglés se iguala al de Daniela para que el cambio no salte. Actualiza las duraciones del meta.
 # Modelos en plantilla/voces-piper/<voice>.onnx (+ .onnx.json). Daniela (es_AR): CC BY-SA 4.0, ver README.
 # Kokoro (Apache 2.0): kokoro-v1.0.onnx + voices-v1.0.bin en plantilla/voces-kokoro/ o en ~/.cache/hyperframes/tts/.
 import io, json, os, sys, wave
@@ -69,8 +72,7 @@ def rms(x):
     return float(np.sqrt(np.mean(v ** 2))) if len(v) else 1.0
 
 
-def mezcla(en_voice, en_text, es_voice, es_text, speed):
-    es = say(es_voice, es_text, speed)
+def mezcla(en_voice, en_text, es):
     en = trim(say(en_voice, en_text))
     en = en * (rms(es) / rms(en))
     n = min(int(SR * FADE), len(en) // 2)
@@ -80,23 +82,57 @@ def mezcla(en_voice, en_text, es_voice, es_text, speed):
     return np.concatenate([z(0.05), en, z(GAP), trim(es)])
 
 
-req_path, out_path = sys.argv[1], sys.argv[2]
-req = json.load(open(req_path, encoding="utf-8"))
-os.makedirs("assets/voice", exist_ok=True)
-voices, total = [], 0.0
-for line in req["lines"]:
-    path = f"assets/voice/{line['id']}.wav"
-    sp = line.get("speed") or req.get("speed") or 1.0
-    if line.get("en"):
-        x = mezcla(req.get("enVoice") or "kokoro:af_heart", line["en"], req["voice"], line["text"], sp)
-    else:
-        x = say(req["voice"], line["text"], sp)
+def leer_wav(path):
+    with wave.open(path, "rb") as w:
+        sr, data = w.getframerate(), w.readframes(w.getnframes())
+    return resample(np.frombuffer(data, np.int16).astype(np.float32) / 32768, sr)
+
+
+def escribir_wav(path, x):
     with wave.open(path, "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR)
         w.writeframes((np.clip(x, -1, 1) * 32767).astype(np.int16).tobytes())
-    dur = round(len(x) / SR, 3)
-    voices.append({"id": line["id"], "path": path, "duration_s": dur, "words": []})
-    total += dur
-    print(f"  {line['id']}: {dur:.2f} s")
-json.dump({"tts_provider": "piper", "voice_id": req["voice"], "enVoice": req.get("enVoice"), "bgm": None, "voices": voices,
-           "sfx": [], "total_duration_s": round(total, 3)}, open(out_path, "w", encoding="utf-8"), indent=2)
+    return round(len(x) / SR, 3)
+
+
+def guardar_meta(path, meta):
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        json.dump(meta, f, indent=2, ensure_ascii=False)
+
+
+def mezclar(req_path, out_path):
+    req = json.load(open(req_path, encoding="utf-8"))
+    meta = json.load(open(out_path, encoding="utf-8"))
+    dur = {}
+    for line in req["lines"]:
+        if line.get("en"):
+            es = leer_wav(f"assets/voice/{line['id']}.es.wav")
+            dur[line["id"]] = escribir_wav(f"assets/voice/{line['id']}.wav", mezcla(req.get("enVoice") or "kokoro:af_heart", line["en"], es))
+            print(f"  {line['id']}: nombre en inglés + castellano, {dur[line['id']]:.2f} s")
+    for v in meta["voices"]:
+        v["duration_s"] = dur.get(v["id"], v["duration_s"])
+    meta["total_duration_s"] = round(sum(v["duration_s"] for v in meta["voices"]), 3)
+    guardar_meta(out_path, meta)
+
+
+def sintetizar(req_path, out_path):
+    req = json.load(open(req_path, encoding="utf-8"))
+    os.makedirs("assets/voice", exist_ok=True)
+    voices, total = [], 0.0
+    for line in req["lines"]:
+        path = f"assets/voice/{line['id']}.wav"
+        sp = line.get("speed") or req.get("speed") or 1.0
+        x = say(req["voice"], line["text"], sp)
+        dur = escribir_wav(f"assets/voice/{line['id']}.es.wav" if line.get("en") else path, x)
+        voices.append({"id": line["id"], "path": path, "duration_s": dur, "words": []})
+        total += dur
+        print(f"  {line['id']}: {dur:.2f} s")
+    guardar_meta(out_path, {"tts_provider": "piper", "voice_id": req["voice"], "enVoice": req.get("enVoice"), "bgm": None, "voices": voices,
+                            "sfx": [], "total_duration_s": round(total, 3)})
+
+
+if __name__ == "__main__":
+    if sys.argv[1] == "--mezclar":
+        mezclar(sys.argv[2], sys.argv[3])
+    else:
+        sintetizar(sys.argv[1], sys.argv[2])

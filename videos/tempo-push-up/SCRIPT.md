@@ -1,6 +1,6 @@
 # SCRIPT — tempo-push-up
 
-**Voice:** es_AR-daniela-high (piper, español rioplatense)
+**Voice:** Daniela (chatterbox, español rioplatense)
 **Voice direction:** Coach claro y motivador.
 
 ---

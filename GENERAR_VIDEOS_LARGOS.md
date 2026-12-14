@@ -50,7 +50,7 @@ plantilla/largo/
    secuencia de ejercicios; el guion se escribe de cero, con nuestras palabras, y se le suman consejos propios.
 2. Idioma: rioplatense con voseo en voz, textos y descripción. **Sin adjetivos con género** referidos a quien mira
    ("quedate del lado de…", no "quedate inclinada").
-3. Voz Daniela (Piper), música `plantilla/musica/bgm-base.wav` en loop a 0,12. No cambiar voz ni estilo visual.
+3. Voz Daniela clonada con Chatterbox (motor por defecto desde 2026-12-14; ver `AGENTS.md`), música `plantilla/musica/bgm-base.wav` en loop a 0,12. No cambiar voz ni estilo visual.
 4. No editar `proyectos/<slug>/index.html` ni `LISTA.md` a mano. Los cambios van en la ficha.
 5. Ficha nueva con `"revisado": false`. Solo el usuario aprueba. No hacer commit salvo pedido.
 6. Un video no está terminado sin: ficha + voz + check + render + miniatura + youtube.txt.
@@ -178,7 +178,8 @@ tarjeta x 1500–1840, y 96–496; subtítulo y 906–1046. Nada de texto con y 
   siente, cómo hacerlo más fácil o más intenso).
 - Esperas: 15–20 s por lado alcanzan para un video de YouTube (el original suele tener 30 s+). La cuenta regresiva
   reemplaza al "cuatro, tres, dos, uno" hablado.
-- Escribí números con letras en la voz ("veinte segundos", "cuatro apoyos"): Daniela lee mejor.
+- Los números van con cifras ("20 segundos", "4 apoyos"): la voz los dice en palabras sola (`numerosEnLetras()`).
+  Los que ya están con letras también andan. Whisper controla cada línea nueva; las dudosas quedan con 🎧 en `LISTA.md`.
 
 ### 4.4 Tarjetas (`card`)
 
