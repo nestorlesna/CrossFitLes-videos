@@ -11,11 +11,24 @@ Reglas que no se negocian:
 
 ## Voz: Chatterbox clonando a Daniela (motor por defecto desde 2026-12-14)
 
-El dueño aprobó Chatterbox el 2026-12-14 («se escucha mucho más nítido, se entiende más»). Vale para **todas** las
-herramientas y para shorts (`plantilla/make-exercise.mjs`) y largos (`plantilla/largo/make-largo.mjs`).
+El dueño aprobó Chatterbox el 2026-12-14, probado en un short (`tempo-push-up`) y en un largo 16:9 («Chatterbox es
+mucho más nítido»). Vale para **todas** las herramientas y para shorts (`plantilla/make-exercise.mjs`) y largos
+(`plantilla/largo/make-largo.mjs`).
 
-- El motor sale de `plantilla/voz.json` → `"motor": "chatterbox"`. **No volver a Piper** ni proponer otras voces;
-  `--motor piper` existe solo como respaldo si Chatterbox no anda (y hay que avisarle al dueño).
+**Regla del dueño (2026-12-14): los videos nuevos van sí o sí con Chatterbox; lo ya generado queda como está.**
+- **Videos nuevos** (sin voz todavía): Chatterbox siempre. No usar `--motor piper` para un video nuevo.
+- **Videos ya generados** (los ~722 de `videos/` y los 2 largos, todos con Piper): **no se regeneran** para cambiarles
+  la voz, ni en tanda ni de a uno. Si hay que re-renderizar uno por otro motivo (imagen, texto de YouTube), el script
+  detecta su `audio_engine_meta.json` con Piper y **conserva esa voz solo** («· voz: este video ya tiene su voz con
+  Piper y la conserva»). No pasarle `--motor chatterbox` salvo que el dueño lo pida para ese video.
+- El motor sale de `plantilla/voz.json` → `"motor": "chatterbox"`. No proponer otras voces; `--motor piper` en un video
+  nuevo solo si Chatterbox no anda, y avisándole al dueño.
+
+**Cómo generar un video nuevo (shorts):** ficha `ejercicios/<slug>.json` como siempre (`GENERAR_VIDEOS.md`) →
+`nvidia-smi` (GPU libre) → `node plantilla/make-exercise.mjs <slug> --render` en segundo plano → leer el final de la
+consola: «✓ voz verificada con Whisper» o «⚠ VOZ: …» (en ese caso decirle al dueño qué línea escuchar, está en
+`videos/<slug>/voz-dudosas.txt`) y el aviso de duración si pasa de 52 s. Si `npx hyperframes` da ETARGET, repetir con
+`HF_PKG=hyperframes@<versión del package.json de un video reciente>`.
 - Chatterbox corre con **su propio Python**: `plantilla/voces-chatterbox/.venv/Scripts/python.exe` (torch 2.6 + CUDA,
   GPU Quadro P3000; no va a git). No usar el python del sistema para Chatterbox ni instalarle cosas a ese venv sin
   necesidad. Instalación en una PC nueva: `plantilla/README.md` → Voz.
@@ -35,6 +48,8 @@ herramientas y para shorts (`plantilla/make-exercise.mjs`) y largos (`plantilla/
   usa Chatterbox: antes de lanzar voz, `nvidia-smi`; si ya hay un `chatterbox-tts.py` de otro proyecto corriendo,
   esperar a que termine (las dos juntas llenan la memoria y van ~50 veces más lento).
 - El crédito de la voz en YouTube/TikTok (obligatorio, CC BY-SA 4.0) lo pone el script según el motor de **ese** video.
-- Los videos ya hechos con Piper **no se rehacen** por esto: conservan su voz y su crédito hasta que se regenere su voz.
+- Los videos ya hechos con Piper conservan su voz y su crédito de Piper (ver la regla de arriba).
+- `videos-largos/LISTA.md`: los links de YouTube de los largos salían de un registro de subidas que ya no existe
+  (`~/.claude/skills/youtube-upload/uploads_log.csv`); si `make-largo --lista` los borra, `git checkout` de la LISTA.
 - Si `npx hyperframes` falla con ETARGET (versión «latest» que el registro no sirve), renderizar con
   `HF_PKG=hyperframes@<versión del package.json del video>`.

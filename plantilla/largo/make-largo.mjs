@@ -31,7 +31,7 @@ const has = (f) => args.includes(f);
 const CON_VALOR = ["--motor", "--tomas", "--poses"];
 const opt = (f) => { const i = args.indexOf(f); return i >= 0 ? args[i + 1] : null; };
 const slug = args.find((a, i) => !a.startsWith("--") && !CON_VALOR.includes(args[i - 1]));
-const MOTOR = motorVoz(args);
+const MOTOR = motorVoz(args, slug ? join(BASE, "proyectos", slug) : null);
 const VOZ = configMotor(MOTOR);
 
 const sh = (cmd, cwd) => {
@@ -117,10 +117,6 @@ function miniatura(dir, slug) {
   collectShots(t.dir);
   const png = existsSync(shots) && readdirSync(shots).find((f) => f.endsWith(".png"));
   if (r.status !== 0 || !png) return false;
-  if (!desc.includes("nestorlesna.github.io")) { // la app FitLesUY va antes del aviso de salud (o, si no hay, antes de los hashtags)
-    const i = desc.indexOf("⚠️");
-    desc = i >= 0 ? `${desc.slice(0, i)}${APP_BLOCK}\n\n${desc.slice(i)}` : desc.replace(/\n([^\n]*)$/, `\n${APP_BLOCK}\n\n$1`);
-  }
   mkdirSync(SALIDA, { recursive: true });
   const out = join(SALIDA, `${slug}.miniatura.png`);
   const s = spawnSync("ffmpeg", ["-y", "-loglevel", "error", "-i", join(shots, png), "-vf", "scale=1280:720:flags=lanczos", out]);
@@ -143,6 +139,10 @@ function exportYoutube(dir, spec) {
   const caps = chaptersText(JSON.parse(readFileSync(capPath, "utf8")));
   const lines = yt.descripcion.replace("{{CAPITULOS}}", caps).split("\n"), tags = lines.pop();
   let desc = [...lines, creditoVoz(motorDelLargo(dir)), "", tags].join("\n");
+  if (!desc.includes("nestorlesna.github.io")) { // la app FitLesUY va antes del aviso de salud (o, si no hay, antes de los hashtags)
+    const i = desc.indexOf("⚠️");
+    desc = i >= 0 ? `${desc.slice(0, i)}${APP_BLOCK}\n\n${desc.slice(i)}` : desc.replace(/\n([^\n]*)$/, `\n${APP_BLOCK}\n\n$1`);
+  }
   mkdirSync(SALIDA, { recursive: true });
   writeFileSync(join(SALIDA, `${spec.slug}.youtube.txt`), ["TÍTULO", yt.titulo, "", "DESCRIPCIÓN", desc, "", "TAGS", (yt.tags || []).join(", "), ""].join("\n"));
   if (desc.length > 5000 || /[<>]/.test(desc)) console.log(`  ⚠ descripción: ${desc.length} caracteres${/[<>]/.test(desc) ? " y tiene < o >" : ""} (YouTube: ≤ 5000, sin < >)`);

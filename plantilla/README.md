@@ -358,7 +358,9 @@ Puntos de partida para otras (ajustar con snapshots): sentadilla paralela `s 30,
 La voz es siempre **Daniela**. Hay dos motores y se elige en `plantilla/voz.json` (`"motor"`); para una corrida suelta,
 `--motor piper` o `--motor chatterbox` en `make-exercise.mjs` o `largo/make-largo.mjs`. Código común: `plantilla/voz.mjs`.
 Los dos dejan el mismo wav (22050 Hz, mono) y el mismo `audio_engine_meta.json`, así que composición, subtítulos y tiempos
-no cambian. El crédito de la descripción (YouTube y TikTok) sale del motor con el que se generó **ese** video
+no cambian. **Un video que ya tiene su voz con Piper la conserva** aunque se vuelva a correr (`motorVoz()` mira su
+`audio_engine_meta.json`; decisión del profe, 2026-12-14: lo ya generado queda así, los nuevos van con Chatterbox);
+solo `--motor chatterbox` explícito lo cambia. El crédito de la descripción (YouTube y TikTok) sale del motor con el que se generó **ese** video
 (`tts_provider` de su `audio_engine_meta.json`): es obligatorio, la voz de Daniela es CC BY-SA 4.0.
 
 ### Chatterbox clonando a Daniela (motor por defecto desde 2026-12-14)

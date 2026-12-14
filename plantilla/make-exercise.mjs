@@ -34,7 +34,7 @@ const CON_VALOR = ["--motor", "--tomas", "--pronunciacion", "--como"];
 const opt = (f) => { const i = args.indexOf(f); return i >= 0 ? args[i + 1] : (args.find((a) => a.startsWith(`${f}=`)) || "").slice(f.length + 1) || null; };
 const slug = args.find((a, i) => !a.startsWith("--") && !CON_VALOR.includes(args[i - 1]));
 // Motor de la voz de Daniela (plantilla/voz.json, voz.mjs): piper o chatterbox.
-const MOTOR = motorVoz(args);
+const MOTOR = motorVoz(args, slug && !has("--pronunciacion") ? join(ROOT, "videos", slug) : null);
 const VOZ = configMotor(MOTOR);
 // Prefijo opcional del .mp4 (lo pide el usuario según la herramienta que genera: OC_ = opencode, etc.).
 const PREFIJO = (args.find((a) => a.startsWith("--prefijo=")) || "").slice(10).replace(/[^A-Za-z0-9_-]/g, "").replace(/_+$/, ""); // guion bajo interno permitido (OC_2); el final lo agrega mp4Name

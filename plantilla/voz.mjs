@@ -1,11 +1,13 @@
 // Motor de voz compartido por los videos de ejercicios (make-exercise.mjs) y los largos (largo/make-largo.mjs).
 // El motor sale de plantilla/voz.json ("motor") y se puede forzar con --motor piper|chatterbox.
+// Excepción: un video que ya tiene su voz hecha con Piper la conserva (decisión del dueño, 2026-12-14: lo ya generado
+// queda así; Chatterbox es para los videos nuevos). Solo `--motor chatterbox` explícito lo cambia.
 // Los dos motores usan el mismo pedido { voice, speed, enVoice?, lines: [{id, text, en?}] } → assets/voice/<id>.wav
 // (22050 Hz, mono, 16 bits) y el mismo meta (audio_engine_meta.json), así que build-index, build-largo y Whisper no cambian.
 // Línea con "en" (portada con el nombre en inglés): el motor deja solo el castellano en assets/voice/<id>.es.wav; después
 // `piper-tts.py --mezclar` le pega adelante el nombre en inglés (Kokoro) y escribe <id>.wav. Así Whisper controla solo
 // lo que dice Daniela.
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { dirname, isAbsolute, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -13,10 +15,20 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const CFG = JSON.parse(readFileSync(join(HERE, "voz.json"), "utf8"));
 const abs = (p) => (isAbsolute(p) ? p : join(HERE, p));
 
-export function motorVoz(argv = process.argv.slice(2)) {
+// dir: carpeta del proyecto del video (si existe). Si su audio_engine_meta.json dice piper, sigue con piper.
+export function motorVoz(argv = process.argv.slice(2), dir = null) {
   const i = argv.indexOf("--motor");
   const eq = argv.find((a) => a.startsWith("--motor="));
-  const motor = eq ? eq.slice(8) : i >= 0 ? argv[i + 1] : CFG.motor;
+  let motor = eq ? eq.slice(8) : i >= 0 ? argv[i + 1] : null;
+  if (!motor && dir && existsSync(join(dir, "audio_engine_meta.json"))) {
+    try {
+      if (JSON.parse(readFileSync(join(dir, "audio_engine_meta.json"), "utf8")).tts_provider === "piper") {
+        console.log("· voz: este video ya tiene su voz con Piper y la conserva (para pasarlo a Chatterbox: --motor chatterbox)");
+        motor = "piper";
+      }
+    } catch { /* meta ilegible: motor por defecto */ }
+  }
+  motor ||= CFG.motor;
   if (!["piper", "chatterbox"].includes(motor)) throw new Error(`motor de voz desconocido: ${motor} (piper | chatterbox)`);
   return motor;
 }

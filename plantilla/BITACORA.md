@@ -485,3 +485,17 @@ Problemas encontrados al generar videos, cómo se resolvieron y qué conviene ha
   más». `plantilla/voz.json` → `"motor": "chatterbox"` para shorts y largos. Las reglas quedaron en `AGENTS.md` (raíz;
   lo leen OpenCode, Codex, etc.) y `CLAUDE.md` (lo importa, para Claude Code). Los videos ya hechos con Piper siguen
   igual hasta que se regenere su voz. `revoz-en.mjs` pasa a correr de a un video (una sola GPU).
+- **2026-12-14: prueba de largo** (`prueba-chatterbox-largo` = 4 capítulos de `flexibilidad-cuerpo-completo`): 8 líneas,
+  Whisper 8/8, voz 53,2 s contra 50,5 s de Piper (+5 %); el video quedó en 1:37 contra 1:36 (los `min` de las escenas
+  absorben la diferencia). La caché por línea anduvo: al cortar la primera corrida quedaron 2 líneas hechas y no se
+  regeneraron. Comparación en `videos/_pruebas-voz/largo/` (`piper-4cap.mp4` / `chatterbox-4cap.mp4`).
+  Con otro Chatterbox en la GPU (VideosCripto) iba ~50 veces más lento: mirar `nvidia-smi` antes (regla en `AGENTS.md`).
+- Error viejo arreglado en `make-largo.mjs` (desde 2026-11-05): el bloque de la app FitLesUY estaba dentro de `miniatura()`
+  (`desc is not defined`, cortaba el build antes del render); pasó a `exportYoutube()`, donde siempre debió ir.
+- **2026-12-14: aprobado también para largos** («Chatterbox es mucho más nítido»). Decisión del profe: **los videos ya
+  generados quedan como están** (no se regeneran por la voz) y **los nuevos van sí o sí con Chatterbox**. Para que nadie
+  le cambie la voz a uno viejo sin querer, `motorVoz()` conserva Piper si el `audio_engine_meta.json` del video ya dice
+  piper (722 videos + 2 largos); solo `--motor chatterbox` explícito lo cambia. Registrado en `AGENTS.md` (lo lee
+  OpenCode) con el paso a paso de un video nuevo. Prueba del largo borrada.
+- `make-largo --lista` borra los links de YouTube de la LISTA: los sacaba de `~/.claude/skills/youtube-upload/uploads_log.csv`,
+  que ya no existe. Por ahora, `git checkout videos-largos/LISTA.md` después de regenerarla.
