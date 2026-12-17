@@ -68,3 +68,11 @@ Archivos: `inv.json` (inventario), `pend.json` (los 329 sin miniatura con slug y
 - barbell-standing-twist (largo) `zejbJDTn33w` 
 - barbell-standing-close-grip-curl (largo) `owH-an-zomA` 
 - barbell-split-squat-v-2 (largo) `KqxZVDgc4tc` 
+
+## 2026-12-16
+- Auditoría de cortos: inventario de Shorts (`inv-shorts-1216.json`, 1189 filas), lista «Videos cortos de ejercicios»
+  (`plids.json`) y detalle por video (`chk-res.json`, `chk-res2.json`). Corregido: 2 borradores registrados como
+  públicos (publicados), 3 cortos fuera de la lista (agregados). Borrador duplicado `84yVlr1bLdY` borrado con OK del dueño.
+- 102 cortos nuevos (`rc2.json`) y el largo `standing-behind-neck-press`. Miniaturas: 98 (`thl6.json` / `thr6.json`);
+  quedan 54 cortos sin miniatura.
+- Funciones de Studio guardadas en `studio-cortos.js`.

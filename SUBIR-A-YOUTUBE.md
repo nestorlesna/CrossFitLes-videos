@@ -380,3 +380,61 @@ Largos del dataset (barbell-*, cable-*, hands-bike, alternate-lateral-pulldown�
 
 **2026-12-14:** **100 miniaturas más** de largos del dataset (tope tras 100: el 101.º, `lever-seated-good-morning`, dio «Límite de miniaturas»). Lista armada desde las filas `no` de `largos-miniatura-pendiente.csv` (149: los 129 de la revisión + los 20 del 12-dic) → `youtube-revision/thl.json`; resultados en `youtube-revision/thr2.json` (todos `ok`, no-para-niños ok) y volcados a `thr.json`, el CSV y `REVISION-2026-12.md` (revisión 300/329). **Quedan 49** (`grep ";no$" largos-miniatura-pendiente.csv`), desde `lever-seated-good-morning`: retomar desde ~07:40 (hora local) del 15-dic.
 - Procesador: el mismo de 6 octies, de a uno, con chequeo previo de `ytcpThumbnailUploaderHostSelected` (si ya la tiene, `ya`, no gasta cupo). Studio no permite `eval` (CSP): hay que pegar la función entera en cada pestaña. Para «pestaña nueva» **navegar la misma pestaña** a `studio.youtube.com` (crear una y cerrar la otra hizo perder el grupo de la extensión). Esperas de ≤38 s por llamada.
+
+## 6 undecies. 2026-12-15: largos al día, todas las miniaturas de largos, cortos del dataset (84/325)
+
+- **Miniaturas de largos: 0 pendientes.** Las 49 que quedaban + las de los 15 largos nuevos (`thr3.json`, `thr4.json`, `thr5.json` en `youtube-revision/`). `largos-miniatura-pendiente.csv` sin filas `no`.
+- **15 largos programados** (n 592–606, 15 abr 16:00 → **19 abr 2027 08:00**): las 10 fichas de barra del 12-dic, `olympic-barbell-triceps-extension`, `snatch-pull`, `squat-jerk` (Chatterbox, voz verificada), `barbell-zercher-squat`, `finger-curls`. Siguiente franja libre: **19 abr 2027 12:00**.
+- **Retenidos por voz dudosa (Whisper «⚠ VOZ»), no subidos:** `floor-fly-with-barbell`, `frankenstein-squat`, `kneeling-jump-squat`, `landmine-180`, `landmine-lateral-raise`, `lever-bent-over-row`, `lever-one-arm-bent-over-row`, `olympic-barbell-hammer-curl` (renderizados hoy, voz Piper; ver `videos/<slug>/voz-dudosas.txt`). El profe escucha y decide.
+- **Render:** `npx hyperframes` dio ETARGET (0.10.44): renderizar con `HF_PKG=hyperframes@0.8.171`.
+- **Cortos del dataset:** plan en `youtube-revision/plan-cortos.json` (325, orden alfabético). Subidos públicos **0–84** salvo el **9 `barbell-clean-and-press`** (revisar que no haya quedado un borrador suyo antes de subirlo) y el **85 `cable-floor-seated-wide-grip-row`**, que chocó con «Límite diario de subida alcanzado» (~100 subidas en el día: 15 largos + 84 cortos). Retomar desde 85 (y el 9). Resultados en `youtube-revision/rc.json`; miniatura en 37 de ellos (`rcm.json`, hasta el tope de miniaturas); los otros 47 quedan `no` en `cortos-subidos.csv`. Vinculación: el corto lleva el link al largo en la descripción; *Vídeo relacionado* y largo→corto quedan `pendiente` (los largos están programados).
+- Se regeneraron 20 `.corto.youtube.txt` que no tenían el link al largo (`node plantilla/corto-youtube.mjs <slugs>`).
+
+**Método (todo JS en Studio, sin coordenadas):**
+- Servidor local `srv.py` (127.0.0.1:8767, CORS, `POST /save/<x>.json` → `youtube-revision/`, y **`GET /sleep/<ms>`**). La espera de los scripts se hace con `fetch('/sleep/ms')`, porque Chrome congela `setTimeout` en pestañas no visibles (Worker no se puede: Trusted Types).
+- Abrir el diálogo: botón «Crear» (`ytcp-button` con texto «Crear») → ítem «Subir vídeos». Etiquetas sin teclear: por etiqueta `execCommand('insertText', tag)` + `KeyboardEvent('keydown', Enter)` sobre `#tags-container input`. Lista: `ytcp-video-metadata-playlists ytcp-dropdown-trigger` → `ytcp-playlist-dialog label` «Videos cortos de ejercicios» → «Hecho» (reintentar: a veces el selector no carga).
+- **Studio solo avanza mientras la pestaña se dibuja**: un bucle suelto en segundo plano se queda en «Publicar de todas formas». Funciona manejándolo con llamadas: por corto `A(N)` (abrir + archivo + título/desc + lista + no niños + IA + etiquetas) y `B(N)` (Siguiente×3, Público, Publicar, «Publicar de todas formas», espera «publicado/procesando»), **2 cortos por `browser_batch`** (con 3–4 se corta la conexión, aunque el lote sigue corriendo en Chrome: verificar antes de repetir).
+- Tras ~2 h la pestaña se cuelga: abrir otra y volver a pegar las funciones. Cerrar pestañas del grupo puede borrar el grupo entero.
+
+## 6 duodecies. 2026-12-16: auditoría de cortos y funciones guardadas
+
+- **Funciones de Studio guardadas** en `youtube-revision/studio-cortos.js` (A/B para subir, FILL/PUBL para terminar un
+  borrador, CHK1 para auditar). Se pegan enteras con `javascript_tool` (Studio no deja `eval`). Servidor: `srv.py` en
+  127.0.0.1:8767 (copiarlo de un scratchpad anterior; sirve la raíz, `/sleep/<ms>` y `POST /save/<x>.json`).
+- **Lista de reproducción:** el checkbox de «Videos cortos de ejercicios» se busca por
+  `ytcp-playlist-dialog ytcp-checkbox-lit[test-id^="PLaxjIdaCJSz8"]` y se cierra con `ytcp-button.done-button`
+  (buscar el label por texto falla: el diálogo a veces no está dibujado).
+- **Tope de subida = ventana móvil de 24 h** (~100 subidas). Si ayer se llegó al tope a la tarde, hoy recién se libera a
+  esa misma hora. Studio deja elegir el archivo y completar todo, y recién muestra «Límite diario de subida alcanzado» en
+  el pie del diálogo: `A()` lo detecta y no publica; cerrar con la X (no queda borrador).
+- **Tope de miniaturas** igual (24 h móviles). El aviso «Límite de miniaturas personalizadas diarias superado» es un
+  popup aparte (no dentro del diálogo de subida).
+- **Trampa encontrada en la auditoría:** el registro de un `PUB` no garantiza que el corto esté publicado. 2 cortos del
+  15-dic (`barbell-rack-pull` `b39wF3_8g2U`, `barbell-standing-rocking-leg-calf-raise` `V3t1giw-dgM`) habían quedado
+  como **borrador** con el título del archivo y sin descripción; se completaron y publicaron el 16-dic. Y
+  `barbell-clean-and-press` (`sYJ8y7ekT9E`), que se creía colgado, sí estaba público: registrado.
+- **Cómo auditar** (solo lectura): inventario de *Contenido → Shorts* recorriendo páginas (id, título, visibilidad,
+  `mqdefault`/`mq2`) → `youtube-revision/inv-shorts-1216.json`; los borradores no tienen link `/video/` en la fila (se
+  buscan filtrando por título «corto»). Lista: `studio.youtube.com/playlist/PLaxjIdaCJSz8/videos` → `plids.json`.
+  Detalle por video con `CHK1` → `chk-res.json`.
+- Resultado 16-dic: 466 cortos registrados = todos públicos y con 🎬; 3 no estaban en la lista (agregados:
+  `back-extension-45` y los 2 borradores). Los 86 del 15/16-dic: IA = Sí, no para niños, etiquetas, link al largo y a
+  la app, todo bien. Miniatura: el CSV coincide con Studio (50 cortos `no`).
+- **Borrador duplicado borrado (16-dic, con OK del dueño):** `84yVlr1bLdY` («cable cross over revers fly corto»); el corto bueno es `SenDfQfKosE`. Studio queda con 0 borradores en Shorts.
+- `vinculos.csv` tenía una fila rota (slug vacío, del 15-dic) de `cable-alternate-shoulder-press`: corregida.
+
+**Subida del 16-dic (cierre):**
+- El cupo volvió a las **19:15** (el tope de ayer había llegado a las ~20:06; entre las 15:25 y las 19:10 todo intento dio
+  «Límite diario»). De 19:15 a 20:00: **cortos 86–186 públicos** (101) + el largo nuevo `standing-behind-neck-press`
+  (`6rwglEqTDkw`, programado **19 abr 2027 12:00**, n 607; siguiente franja libre **19 abr 2027 16:00**). El 187
+  (`cable-standing-rear-delt-row-with-rope`) chocó con el tope: **retomar desde el 187** (quedan 138, 187–324), mañana
+  desde ~20:00.
+- Largo con fecha programada: en el paso *Visibilidad* abrir `#second-container-expand-button`; la fecha y la hora hay
+  que **teclearlas** (triple clic en el campo + `type` + Enter): `execCommand` no las toma.
+- Auditoría de los 102 cortos del día con `CHK1` (`chk-res2.json`): todos públicos, en la lista, IA = Sí, no para niños,
+  etiquetas, link al largo y a la app.
+- **Miniaturas** (iframe de 6 octies, de a uno, `thl6.json` → `thr6.json`): 98 cargadas desde las ~20:35 (97 cortos +
+  el largo nuevo) hasta «Límite de miniaturas» (el 99.º, `cable-pulldown-bicep-curl`). Quedan **54 cortos `no`**
+  (`awk -F';' '$6=="no"' cortos-subidos.csv`). Lanzar el bucle «suelto» (sin esperar la llamada) dio `timeout` sin
+  guardar: hacerlo con llamadas de ~22 s (2 por llamada, 4 llamadas por `browser_batch`) y recargar cada ~25.
+- Total en `cortos-subidos.csv`: **565** (los 1220 del dataset no tienen todos corto: el plan es de 325).
