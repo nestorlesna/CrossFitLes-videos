@@ -1,0 +1,63 @@
+{
+ "01.es": {
+  "sha": "ddfb234302b153d52f50ea7af0e624572d1b9100",
+  "esperado": "Remo inclinado con barra. Espalda alta y control en cada repetición.",
+  "score": 0.818,
+  "faltan": [
+   "remo",
+   "barra"
+  ],
+  "oido": "Tema inclinado con vara, espalda alta y control en cada repetición."
+ },
+ "02": {
+  "sha": "3c80f1d73c121adad279d7ba803e635d82ff216b",
+  "esperado": "Hacé bisagra de cadera con las rodillas blandas y la espalda recta. La barra cuelga de los brazos.",
+  "score": 0.857,
+  "faltan": [
+   "bisagra",
+   "barra",
+   "cuelga"
+  ],
+  "oido": "Hace visabra de cadera con las rodillas blandas y la espalda recta. La barracuela de los brazos."
+ },
+ "03": {
+  "sha": "6598c7659dc779c558084024a05f0e7954a4e25c",
+  "esperado": "Paso uno. Tirá la barra hacia el pecho bajo, llevando los codos atrás y juntando los omóplatos.",
+  "score": 0.882,
+  "faltan": [
+   "barra",
+   "omoplatos"
+  ],
+  "oido": "Paso 1. Tira la bra hacia el pecho bajo, llevando los codos atrás y juntando los homóplatos."
+ },
+ "04": {
+  "sha": "5f7e1d03e65ff0b3d81f1e5a6fd65d6dc298397b",
+  "esperado": "Paso dos. Bajá la barra controlado hasta estirar los brazos, sin mover el tronco.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 2. Baja la barra controlado hasta estirar los brazos sin mover el tronco."
+ },
+ "05": {
+  "sha": "b856332eb751bcf116f4b60942886f6c2f81411f",
+  "esperado": "Así no. Si el tronco sube y bajás a los tirones, perdés tensión en la espalda.",
+  "score": 0.938,
+  "faltan": [
+   "perdes"
+  ],
+  "oido": "Así no. Si el tronco sube y bajas a los tirones, tiras tensión en la espalda."
+ },
+ "06": {
+  "sha": "542636a8cf361705ce6e7e24da825594d38a1c68",
+  "esperado": "Claves: espalda recta, codos atrás, tronco quieto y bajada controlada.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "claves, espalda recta, codos atrás, tronco quieto y bajada controlada."
+ },
+ "07": {
+  "sha": "cd282a593e1a78715c00d7b6cfc6271cd4d89a73",
+  "esperado": "Ocho repeticiones, cuatro series. Si el tronco se levanta, bajá el peso.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "8 repeticiones, 4 series. Si el tronco se levanta, baja el peso."
+ }
+}

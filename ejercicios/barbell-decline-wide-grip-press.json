@@ -1,0 +1,442 @@
+{
+  "slug": "barbell-decline-wide-grip-press",
+  "name": "Barbell Decline Wide-grip Press",
+  "category": "GIMNASIO · PECHO",
+  "tags": [
+    "Pectorales",
+    "Tríceps"
+  ],
+  "descripcion": "Acostado en un banco declinado con los pies sujetos y la cabeza más baja que las caderas, agarrá la barra con un agarre amplio, un poco más ancho que los hombros. Bajá la barra hacia el pecho con los codos hacia los costados y empujala de vuelta arriba hasta estirar por completo los brazos.",
+  "revisado": false,
+  "notas": "El GIF muestra un press declinado con barra y agarre amplio (codos hacia los costados). Se modeló con el bench inclinado -15° y la barra libre con IK a las manos, igual que barbell-decline-bench-press. De perfil el ancho del agarre no se ve: la diferencia con el press declinado es el texto y que la bajada llega un poco más arriba al pecho.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 563,
+    "y": 1508.2,
+    "scale": 0.7
+  },
+  "initialPose": "ARRIBA",
+  "props": [
+    {
+      "type": "bench",
+      "x0": -380,
+      "x1": 80,
+      "h": 300,
+      "tilt": -15,
+      "pivot": [
+        80,
+        -266
+      ]
+    },
+    {
+      "type": "barbell",
+      "off": [
+        0,
+        -8
+      ],
+      "r": 72
+    }
+  ],
+  "poses": {
+    "ARRIBA": {
+      "hip": [
+        0,
+        -272
+      ],
+      "ankle": [
+        235,
+        0
+      ],
+      "b": -105,
+      "hd": -107,
+      "ft": 0,
+      "g": 1,
+      "hx": -235,
+      "ed": 1,
+      "hy": -505
+    },
+    "MEDIO": {
+      "hip": [
+        0,
+        -272
+      ],
+      "ankle": [
+        235,
+        0
+      ],
+      "b": -105,
+      "hd": -107,
+      "ft": 0,
+      "g": 1,
+      "hx": -235,
+      "ed": 1,
+      "hy": -365
+    },
+    "ABAJO": {
+      "hip": [
+        0,
+        -272
+      ],
+      "ankle": [
+        235,
+        0
+      ],
+      "b": -105,
+      "hd": -107,
+      "ft": 0,
+      "g": 1,
+      "hx": -235,
+      "ed": 1,
+      "hy": -228
+    },
+    "CORTO_BAD": {
+      "hip": [
+        0,
+        -272
+      ],
+      "ankle": [
+        235,
+        0
+      ],
+      "b": -105,
+      "hd": -107,
+      "ft": 0,
+      "g": 1,
+      "hx": -235,
+      "ed": 1,
+      "hy": -417
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5,
+      "badge": "GIMNASIO · PECHO",
+      "head": [
+        "AGARRE",
+        "ANCHO"
+      ],
+      "sub": "Press declinado",
+      "vo": "Barbell Decline Wide-grip Press: press declinado con agarre ancho. Bajá al pecho y empujá fuerte.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ABAJO",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ARRIBA",
+              0.6
+            ]
+          ],
+          "at": 0.8,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "PIES",
+        "SUJETOS"
+      ],
+      "sub": "Espalda apoyada",
+      "vo": "Acostate en el banco declinado, con los pies sujetos y la espalda apoyada.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "AGARRE AMPLIO",
+          "anchor": "start",
+          "at": 1
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 2",
+      "head": [
+        "BAJÁ AL",
+        "PECHO"
+      ],
+      "sub": "Codos hacia los costados",
+      "vo": "Paso uno. Con agarre amplio, bajá la barra al pecho con los codos hacia los costados.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.5,
+          "dur": 0.5
+        },
+        {
+          "to": "ABAJO",
+          "at": 1,
+          "dur": 0.65
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": {
+            "j": "ABAJO.W"
+          },
+          "r": 62,
+          "at": 1.3
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "AL PECHO",
+          "anchor": "start",
+          "at": 1.3
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 2",
+      "head": [
+        "EMPUJÁ",
+        "ARRIBA"
+      ],
+      "sub": "Sin rebotar",
+      "vo": "Paso dos. Empujá la barra hasta estirar los brazos, sin rebotar ni mover los pies.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.5,
+          "dur": 0.5
+        },
+        {
+          "to": "ARRIBA",
+          "at": 1,
+          "dur": 0.6,
+          "ease": "power1.out"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "BRAZOS ESTIRADOS",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 5,
+      "badge": "ASÍ NO",
+      "head": [
+        "RANGO",
+        "CORTO"
+      ],
+      "sub": "No llegás al pecho",
+      "vo": "Así no. Si cortás el recorrido y no llegás al pecho, el pecho trabaja a medias.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.4,
+          "dur": 0.45
+        },
+        {
+          "to": "CORTO_BAD",
+          "at": 0.85,
+          "dur": 0.65
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": {
+            "j": "CORTO_BAD.W"
+          },
+          "r": 58,
+          "at": 1.4
+        },
+        {
+          "type": "label",
+          "pos": [
+            840,
+            760
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "NO LLEGÁS AL PECHO",
+          "anchor": "start",
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 6.2,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Agarre amplio",
+        "Codos abiertos",
+        "Barra al pecho",
+        "Empuje completo"
+      ],
+      "vo": "Claves: agarre amplio, codos hacia los costados, barra al pecho y empuje completo.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ABAJO",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ARRIBA",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 5.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 8-12"
+      ],
+      "sub": "Pectorales",
+      "vo": "Tres series de ocho a doce repeticiones con noventa segundos de pausa. Usá un peso que controles.",
+      "chips": [
+        {
+          "label": "1 · BAJÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · TOCÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · EMPUJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ABAJO",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ARRIBA",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "ARRIBA",
+    "grip": 1,
+    "zoom": 1.02,
+    "dy": 60
+  },
+  "youtube": {
+    "titulo": "Press Declinado con Agarre Ancho 🔥 Pectorales Fuertes | Gimnasio",
+    "tags": [
+      "barbell decline wide grip press",
+      "press declinado agarre ancho",
+      "press declinado",
+      "press de banca declinado",
+      "wide grip bench press",
+      "pecho",
+      "pectorales",
+      "tríceps",
+      "barra",
+      "gimnasio",
+      "musculación"
+    ],
+    "descripcion": "🔥 BARBELL DECLINE WIDE-GRIP PRESS (Press declinado con agarre ancho) — acostado en banco declinado, agarre amplio y bajada completa al pecho\n\n¿Querés sumar trabajo al pecho con un agarre más amplio? El press declinado con agarre ancho te exige bajar hasta el pecho y empujar parejo sin perder el apoyo de la espalda. 💪\n\n📋 PASO A PASO\n1️⃣ Acostate en un banco declinado con los pies sujetos y la cabeza más baja que las caderas.\n2️⃣ Agarrá la barra con un agarre amplio, un poco más ancho que los hombros.\n3️⃣ Bajá la barra hacia el pecho manteniendo los codos hacia los costados.\n4️⃣ Empujá la barra de vuelta arriba hasta estirar por completo los brazos.\n\n⚠️ ERRORES COMUNES\n❌ Cortar el recorrido y no llegar al pecho\n❌ Rebotar la barra en el pecho\n❌ Despegar la cadera o mover los pies\n\n✅ CLAVES DE TÉCNICA\n• Agarre amplio y firme\n• Codos hacia los costados\n• Barra hasta el pecho\n• Empuje completo sin rebotar\n\n🎯 QUÉ TRABAJA\nPectorales · Tríceps · Hombros\n\n⏱️ CUÁNTO\n3 series de 8-12 repeticiones con 90 segundos de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de entrenamiento.\n\nUsá un compañero de seguridad o un soporte para sacar y dejar la barra, y empezá con un peso que puedas controlar.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #PressDeclinadoAgarreAncho #Pecho #Musculacion #Entrenamiento"
+  }
+}

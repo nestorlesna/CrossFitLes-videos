@@ -1,0 +1,55 @@
+{
+ "01.es": {
+  "sha": "cf64e0bc31eea37e3b55cbdf114cea0d787aea08",
+  "esperado": "Con los pies en el banco, subí la cadera con la barra y apretá el glúteo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Con los pies en el banco, subí la cadera con la barra y apretá el glúteo."
+ },
+ "02": {
+  "sha": "aa044d5ba70afdac3cab18a13b29ddc74a480d5c",
+  "esperado": "Apoyá la espalda y la cabeza en el piso, con los pies en el banco y la barra sobre la cadera.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Apoya la espalda y la cabeza en el piso con los pies en el banco y la barra sobre la cadera."
+ },
+ "03": {
+  "sha": "72c31589056a9fa7a4801dd80f9c98e218682b5b",
+  "esperado": "Paso uno. Empujá con los talones y subí la cadera hasta alinear rodillas, cadera y hombros.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 1. Empuja con los talones y subí la cadera hasta alinear rodillas, cadera y hombros."
+ },
+ "04": {
+  "sha": "53f70aef75f1e100cb99f5248a53109d995d872d",
+  "esperado": "Paso dos. Apretá el glúteo un segundo arriba y bajá la cadera controlando la barra.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 2. Apretá el glúteo un segundo arriba y bajá la cadera controlando la barra."
+ },
+ "05": {
+  "sha": "c4cd5fa3e18fac0aca289cd7dab600fe7115017c",
+  "esperado": "Así no. Si subís arqueando la espalda, el trabajo se va a la lumbar. Subí solo hasta la línea recta.",
+  "score": 0.95,
+  "faltan": [
+   "subi"
+  ],
+  "oido": "Así no. Si subís arqueando la espalda, el trabajo se va a la lumbar. Subís solo hasta la línea recta."
+ },
+ "06": {
+  "sha": "94387623ce37f52e80386518274702dc280686c3",
+  "esperado": "Claves: pies firmes en el banco, empujá con los talones, subí hasta la línea recta y apretá el glúteo.",
+  "score": 0.947,
+  "faltan": [],
+  "oido": "claves, pies firmes en el banco, empuja con los talones, subí hasta la línea recta y aprieta el glúteo."
+ },
+ "07": {
+  "sha": "d18a10f8e6a34d0ad2413fe3795406a56d422efa",
+  "esperado": "Tres series de diez a doce repeticiones con un minuto de pausa. Usá una toalla si la barra molesta en la cadera.",
+  "score": 0.955,
+  "faltan": [
+   "usa"
+  ],
+  "oido": "Tres series de 10 a 12 repeticiones con un minuto de pausa. Usó una toalla si la barra molesta en la cadera."
+ }
+}

@@ -6,42 +6,42 @@ mode: autonomous
 music: plantilla/musica/bgm-base.wav
 ---
 
-## Frame 1 — GIMNASIO Â· HOMBROS LANDMINE LATERAL RAISE
+## Frame 1 — GIMNASIO · HOMBROS LANDMINE LATERAL RAISE
 
 - status: animated
 - min: 4.8s
-- voiceover: "Landmine Lateral Raise: elevaciÃ³n lateral con barra anclada. Hombros fuertes y core estable."
+- voiceover: "Landmine Lateral Raise: elevación lateral con barra anclada. Hombros fuertes y core estable."
 - poses: —
 
-## Frame 2 — POSICIÃ“N INICIAL BARRA ANCLADA
+## Frame 2 — POSICIÓN INICIAL BARRA ANCLADA
 
 - status: animated
 - min: 5.2s
 - voiceover: "Parate con la barra anclada al piso, una mano en la punta y los pies firmes."
 - poses: —
 
-## Frame 3 — PASO 1 / 3 SUBÃ DE COSTADO
+## Frame 3 — PASO 1 / 3 SUBÍ DE COSTADO
 
 - status: animated
 - min: 5.6s
-- voiceover: "Paso uno. ElevÃ¡ la barra hacia el costado hasta la altura del hombro, con el codo casi recto."
+- voiceover: "Paso uno. Elevá la barra hacia el costado hasta la altura del hombro, con el codo casi recto."
 - poses: SIDE
 
-## Frame 4 — PASO 2 / 3 BAJÃ CONTROLADO
+## Frame 4 — PASO 2 / 3 BAJÁ CONTROLADO
 
 - status: animated
 - min: 5.6s
-- voiceover: "Paso dos. BajÃ¡ la barra despacio, sin dejar que el hombro se vaya adelante."
+- voiceover: "Paso dos. Bajá la barra despacio, sin dejar que el hombro se vaya adelante."
 - poses: DOWN
 
-## Frame 5 — PASO 3 / 3 ASÃ NO INCLINARSE
+## Frame 5 — PASO 3 / 3 ASÍ NO INCLINARSE
 
 - status: animated
 - min: 5.6s
-- voiceover: "AsÃ­ no. Si te inclinÃ¡s para subir la barra, el impulso hace el trabajo. Core firme."
+- voiceover: "Así no. Si te inclinás para subir la barra, el impulso hace el trabajo. Core firme."
 - poses: LEAN_BAD → SIDE
 
-## Frame 6 — CLAVES TÃ‰CNICA
+## Frame 6 — CLAVES TÉCNICA
 
 - status: animated
 - min: 7.4s
@@ -52,5 +52,5 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 6.4s
-- voiceover: "Diez repeticiones por brazo, tres series. CambiÃ¡ de lado con el mismo control."
+- voiceover: "Diez repeticiones por brazo, tres series. Cambiá de lado con el mismo control."
 - poses: —

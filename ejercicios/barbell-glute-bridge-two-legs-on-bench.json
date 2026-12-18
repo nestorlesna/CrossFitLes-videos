@@ -1,0 +1,356 @@
+{
+  "slug": "barbell-glute-bridge-two-legs-on-bench",
+  "name": "Barbell Glute Bridge Two Legs on Bench",
+  "maquina": true,
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Glúteos",
+    "Isquiotibiales",
+    "Core"
+  ],
+  "descripcion": "Acostado boca arriba con la espalda y la cabeza en el piso, apoyá los dos pies en un banco y colocá la barra sobre la cadera sujetándola con firmeza. Empujá con los talones y subí la cadera hasta alinear rodillas, cadera y hombros; hacé una pausa breve y bajá controlando la barra.",
+  "revisado": false,
+  "notas": "El GIF muestra un puente de glúteo con la espalda en el piso, los pies apoyados en un banco y la barra sobre la cadera (el texto del dataset describe otra variante). Se modeló con un prop bench a la derecha (h 160) y las poses de barbell-glute-bridge con los tobillos elevados a la altura del banco.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 535,
+    "y": 1502,
+    "scale": 0.88
+  },
+  "shadow": false,
+  "initialPose": "DOWN",
+  "props": [
+    {
+      "type": "bench",
+      "x0": 300,
+      "x1": 520,
+      "h": 160
+    },
+    {
+      "type": "barbell",
+      "r": 74,
+      "off": [
+        0,
+        -10
+      ]
+    }
+  ],
+  "poses": {
+    "DOWN": {
+      "g": 1,
+      "ed": 1,
+      "ft": -8,
+      "ft2": -8,
+      "hip": [
+        0,
+        -20
+      ],
+      "ankle": [
+        330,
+        -160
+      ],
+      "b": -90,
+      "hd": -92,
+      "hx": 16,
+      "hy": -26
+    },
+    "UP": {
+      "g": 1,
+      "ed": 1,
+      "ft": -8,
+      "ft2": -8,
+      "hip": [
+        0,
+        -170
+      ],
+      "ankle": [
+        330,
+        -160
+      ],
+      "b": -122.5,
+      "hd": -92,
+      "hx": 16,
+      "hy": -176
+    },
+    "ARCH_BAD": {
+      "g": 1,
+      "ed": 1,
+      "ft": -8,
+      "ft2": -8,
+      "hip": [
+        0,
+        -196
+      ],
+      "ankle": [
+        330,
+        -156
+      ],
+      "b": -140,
+      "hd": -70,
+      "cv": -16,
+      "hx": 16,
+      "hy": -200
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.2,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "PUENTE DE",
+        "GLÚTEO"
+      ],
+      "sub": "Pies en el banco",
+      "vo": "Barbell Glute Bridge Two Legs on Bench: con los pies en el banco, subí la cadera con la barra y apretá el glúteo.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "UP",
+          "at": 0.9,
+          "dur": 0.7
+        },
+        {
+          "to": "DOWN",
+          "at": 2.0,
+          "dur": 0.8
+        }
+      ]
+    },
+    {
+      "min": 5.0,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "ESPALDA",
+        "EN EL PISO"
+      ],
+      "sub": "Pies arriba, en el banco",
+      "vo": "Apoyá la espalda y la cabeza en el piso, con los pies en el banco y la barra sobre la cadera.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "BARRA EN LA CADERA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "numeral": "1",
+      "badge": "PASO 1 / 2",
+      "head": [
+        "SUBÍ LA",
+        "CADERA"
+      ],
+      "sub": "Empujá con los talones",
+      "vo": "Paso uno. Empujá con los talones y subí la cadera hasta alinear rodillas, cadera y hombros.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "UP",
+          "at": 0.6,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "APRETÁ ARRIBA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 2",
+      "head": [
+        "BAJÁ",
+        "CONTROLANDO"
+      ],
+      "sub": "Sin soltar la barra",
+      "vo": "Paso dos. Apretá el glúteo un segundo arriba y bajá la cadera controlando la barra.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "to": "DOWN",
+          "at": 0.6,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "BAJÁ LENTO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "ASÍ NO",
+      "head": [
+        "ARQUEAR",
+        "LA ESPALDA"
+      ],
+      "sub": "Glúteo, no lumbar",
+      "vo": "Así no. Si subís arqueando la espalda, el trabajo se va a la lumbar. Subí solo hasta la línea recta.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "ARCH_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            840,
+            760
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7.6,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Pies firmes en el banco",
+        "Empujá con los talones",
+        "Subí hasta la línea recta",
+        "Apretá el glúteo arriba"
+      ],
+      "vo": "Claves: pies firmes en el banco, empujá con los talones, subí hasta la línea recta y apretá el glúteo.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              0.9
+            ],
+            [
+              "DOWN",
+              1.0
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 7.0,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 10-12"
+      ],
+      "sub": "Glúteo e isquios",
+      "vo": "Tres series de diez a doce repeticiones con un minuto de pausa. Usá una toalla si la barra molesta en la cadera.",
+      "chips": [
+        {
+          "label": "1 · SUBÍ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              0.9
+            ],
+            [
+              "DOWN",
+              1.0
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "UP",
+    "grip": 1,
+    "zoom": 1.08,
+    "dy": 30
+  },
+  "youtube": {
+    "titulo": "Puente de Glúteo con Barra y Pies en el Banco 🔥 Glúteos y Femorales | Gimnasio",
+    "tags": [
+      "barbell glute bridge two legs on bench",
+      "puente de glúteo con barra",
+      "glute bridge pies en el banco",
+      "puente de glúteo pies elevados",
+      "glúteos",
+      "isquiotibiales",
+      "core",
+      "barra",
+      "gimnasio",
+      "musculación"
+    ],
+    "descripcion": "🔥 BARBELL GLUTE BRIDGE TWO LEGS ON BENCH (Puente de glúteo con barra y pies en el banco) — espalda en el piso, pies apoyados en el banco y barra sobre la cadera\n\n¿Querés sentir el glúteo al máximo? Con los pies elevados en el banco, el puente de glúteo con barra te da un recorrido más exigente y estable. 💪\n\n📋 PASO A PASO\n1️⃣ Acostate boca arriba con la espalda y la cabeza en el piso.\n2️⃣ Apoyá los dos pies en un banco, separados a la altura de las caderas, y colocá la barra sobre la cadera sujetándola con firmeza.\n3️⃣ Empujá con los talones y subí la cadera hasta alinear rodillas, cadera y hombros.\n4️⃣ Apretá el glúteo arriba, hacé una pausa breve y bajá la cadera controlando la barra.\n\n⚠️ ERRORES COMUNES\n❌ Arquear la espalda y subir de más\n❌ Empujar con la punta de los pies en lugar de los talones\n❌ Soltar la barra o dejar que ruede durante el movimiento\n\n✅ CLAVES DE TÉCNICA\n• Pies firmes en el banco\n• Empujá con los talones\n• Subí hasta la línea recta\n• Apretá el glúteo arriba\n\n🎯 QUÉ TRABAJA\nGlúteos · Isquiotibiales · Core\n\n⏱️ CUÁNTO\n3 series de 10-12 repeticiones con 60 segundos de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de entrenamiento.\n\nUsá una toalla o almohadilla sobre la cadera para que la barra no moleste.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #PuenteDeGluteoConBarra #Piernas #Musculacion #Entrenamiento"
+  }
+}

@@ -1,6 +1,6 @@
 # SCRIPT — finger-curls
 
-**Voice:** es_AR-daniela-high (piper, español rioplatense)
+**Voice:** Daniela (piper, español rioplatense)
 **Voice direction:** Coach claro y motivador.
 
 ---

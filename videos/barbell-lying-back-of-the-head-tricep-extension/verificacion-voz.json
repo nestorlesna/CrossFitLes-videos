@@ -1,0 +1,55 @@
+{
+ "01.es": {
+  "sha": "daad294e3a54a0ecdc7bf4a02412885253732478",
+  "esperado": "Acostado, bajá la barra detrás de la cabeza.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Acostado, baja la barra detrás de la cabeza."
+ },
+ "02": {
+  "sha": "ff7ef94fac82b1ca1b3864093a989957635f7e8f",
+  "esperado": "Acostate en un banco plano con los pies firmes y sostené la barra sobre el pecho con los brazos estirados.",
+  "score": 0.95,
+  "faltan": [
+   "sostene"
+  ],
+  "oido": "Acostate en un banco plano con los pies firmes y sostén la barra sobre el pecho con los brazos estirados."
+ },
+ "03": {
+  "sha": "a0becfe95d1ffd056d692ae70e1751ced81453f2",
+  "esperado": "Paso uno. Mantené los brazos superiores quietos y bajá la barra lentamente por detrás de la cabeza.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 1. Mantene los brazos superiores quietos y baja la barra lentamente por detrás de la cabeza."
+ },
+ "04": {
+  "sha": "65ba0463076ec68a1b3323912a1d9f0a299a08fd",
+  "esperado": "Paso dos. Hacé una pausa breve y estirá los codos para volver a subir la barra sobre el pecho.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 2. Hace una pausa breve y estirá los codos para volver a subir la barra sobre el pecho."
+ },
+ "05": {
+  "sha": "d7be148a78ae58700ff13905d7831901bbc2cb47",
+  "esperado": "Así no. Si movés los codos hacia adelante, el tríceps pierde aislamiento y el hombro hace más fuerza.",
+  "score": 0.944,
+  "faltan": [
+   "moves"
+  ],
+  "oido": "así no. Si mueve los codos hacia adelante, el tríceps pierde aislamiento y el hombro hace más fuerza."
+ },
+ "06": {
+  "sha": "1e5e8cb9678ec217f9bee26a306f2ad296d9b64b",
+  "esperado": "Claves: codos quietos, bajada detrás de la cabeza, recorrido completo y pies firmes.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "claves, codos quietos, bajada detrás de la cabeza, recorrido completo y pies firmes."
+ },
+ "07": {
+  "sha": "34de892e43107925b21eb969db6f911e4ac8bbf5",
+  "esperado": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Usá un peso que te permita frenar la bajada.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tres series de 10 a 12 repeticiones con 90 segundos de pausa. Usa un peso que te permita frenar la bajada."
+ }
+}

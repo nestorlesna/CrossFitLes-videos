@@ -13,7 +13,7 @@ angle: how-to
 ## Intent
 
 Video instructivo vertical del ejercicio "Olympic Barbell Hammer Curl" para que un alumno sepa cómo ejecutarlo.
-Descripción (verbatim): "Curl con barra en agarre neutro: subÃ­ con los codos quietos al costado, apretÃ¡ arriba y bajÃ¡ lento. Trabaja bÃ­ceps y antebrazos sin balanceo."
+Descripción (verbatim): "Curl con barra en agarre neutro: subí con los codos quietos al costado, apretá arriba y bajá lento. Trabaja bíceps y antebrazos sin balanceo."
 
 ## Notes
 

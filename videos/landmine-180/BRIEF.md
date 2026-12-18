@@ -13,7 +13,7 @@ angle: how-to
 ## Intent
 
 Video instructivo vertical del ejercicio "Landmine 180" para que un alumno sepa cómo ejecutarlo.
-Descripción (verbatim): "Con la barra anclada al piso, girÃ¡ el torso y llevÃ¡ la barra de una cadera al hombro opuesto, alternando lados. Caderas estables y core firme."
+Descripción (verbatim): "Con la barra anclada al piso, girá el torso y llevá la barra de una cadera al hombro opuesto, alternando lados. Caderas estables y core firme."
 
 ## Notes
 

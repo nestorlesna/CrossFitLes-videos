@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Bench Front Squat",
+      "text": "Sentadilla frontal al banco. Codos arriba, sentate atrás y empujá con los talones."
+    },
+    {
+      "id": "02",
+      "text": "De pie, barra apoyada en la parte alta del pecho y codos bien arriba."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Llevá la cadera atrás y bajá con control hasta tocar el banco con los glúteos."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Empujá con los talones para pararte, con el pecho alto y la espalda firme."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si dejás caer los codos, la barra se va para adelante y perdés el pecho alto."
+    },
+    {
+      "id": "06",
+      "text": "Claves: codos arriba, pecho alto, espalda firme y talones bien apoyados en el piso."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Bajá con control."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

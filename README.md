@@ -127,7 +127,7 @@ VidesoEjercicios/
 | `programacion-largos-subidos.csv`, `plan-programacion-largos.json` | Largos subidos y programados (fecha, hora, ID). | Claude Code al programar. |
 | `CALENDARIO-YOUTUBE.md` | Calendario de publicación (fecha, hora, tema, video, ID, estado). | A mano/Claude al programar. |
 | `PLAN-REVISION-YOUTUBE.md` | Pendientes de revisión en YouTube con su estado. | A mano/Claude. |
-| `videos-youtube-para-app.csv` | Para cada ejercicio, URL del corto y del largo para cargar en la app FitLesUY (sin máquinas ni dataset; largos no publicados, vacíos). | `python plantilla/generar-videos-youtube-para-app.py` (ver «Regenerar la planilla para la app»). |
+| `videos-youtube-para-app.csv` | Para cada ejercicio, URL del corto y del largo para cargar en la app FitLesUY (ejercicios, máquinas `M…` y dataset `D…`; largos no publicados, vacíos). | `python plantilla/generar-videos-youtube-para-app.py` (ver «Regenerar la planilla para la app»). |
 | `SUBIR-A-TIKTOK.md` → «Registro de subidas» + `salida/subidos/plan-tiktok-*.json` | Qué se subió a TikTok, cuándo, y el plan por día. | Claude Code al subir. |
 | `videos-largos/LISTA.md` | Estado de los videos 16:9. | `node plantilla/largo/make-largo.mjs --lista` |
 | `ejercicios/completados.csv` | Datos que se completaron en la lista maestra (para que el dueño los importe en la app). | A mano/agente. |
@@ -160,7 +160,7 @@ python plantilla/generar-videos-youtube-para-app.py
 **Cuándo:** después de subir o publicar videos, y cada tanto mientras haya largos programados: aparecen recién al correr el script pasada su fecha y hora (usa el reloj de la PC).
 
 **Qué incluye** (`serial;clave;nombre;video_corto;video_largo`):
-- Solo ejercicios (`ejercicios/ejercicios.csv`). La app **todavía no tiene máquinas ni dataset**.
+- Todos los videos subidos, en este orden: **ejercicios** (`ejercicios/ejercicios.csv`, serial = número de fila), **máquinas** (`ejercicios/maquinas.csv`, serial `M1`, `M2`…) y **dataset** (`ejercicios/dataset.csv` + `dataset-equivalencias.csv`, serial `D<id_dataset>`, p. ej. `D0595`). Al final, las filas viejas cuya clave ya no está en ninguna lista (hoy solo `squat-to-stand`, serial vacío). Desde el 2026-12-17.
 - Los largos **no publicados se dejan vacíos**. Una fila sin corto y sin largo publicado no se lista.
 - Los cortos salen de `cortos-subidos.csv`; los largos de `vinculos.csv`, `programacion-largos-subidos.csv` y `largos-miniatura-pendiente.csv` (solo IDs válidos de 11 caracteres). El script **no mira la columna de visibilidad ni consulta YouTube**.
 

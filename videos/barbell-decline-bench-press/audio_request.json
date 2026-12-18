@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Decline Bench Press",
+      "text": "Press declinado con barra. Bajá al pecho con control y empujá arriba sin rebotar."
+    },
+    {
+      "id": "02",
+      "text": "Acostate en el banco declinado, con los pies sujetos y la cabeza más baja que la cadera."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Bajá la barra con control hacia el pecho bajo, manteniendo los codos cerca del torso."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Hacé una pausa breve y empujá la barra hasta estirar los brazos, sin rebotar ni mover los pies."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si despegás la cadera del banco para empujar, arqueás la espalda y perdés fuerza y estabilidad."
+    },
+    {
+      "id": "06",
+      "text": "Claves: barra al pecho bajo, codos cerca del torso, pausa al tocar y empuje sin rebotar."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de ocho a doce repeticiones con noventa segundos de pausa. Elegí un peso que controles."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+ "01.es": {
+  "sha": "9e2f3a164ac3a844b57ce68a09c9637cbb66b8eb",
+  "esperado": "En declinado, con agarre amplio, bajá la barra detrás de la cabeza y volvé.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En declinado con agarre amplio, baja la barra detrás de la cabeza y volvé."
+ },
+ "02": {
+  "sha": "8fa75c55fc3572cedb3b9b87d2a7951276bd638f",
+  "esperado": "Acostate en el banco declinado con los pies sujetos y agarrá la barra con las manos bien separadas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Acostate en el banco declinado con los pies sujetos y agarra la barra con las manos bien separadas."
+ },
+ "03": {
+  "sha": "074e12df683d27b527cf92bb33780e566f16fc79",
+  "esperado": "Paso uno. Con los brazos casi rectos, bajá la barra en arco detrás de la cabeza sintiendo el estiramiento.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 1. Con los brazos casi rectos, bajá la barra en arco detrás de la cabeza sintiendo el estiramiento."
+ },
+ "04": {
+  "sha": "dff554711515a40fed158cbbbdc6bbac4d5617a8",
+  "esperado": "Paso dos. Hacé una pausa breve y volvé arriba llevando la barra con los dorsales, sin doblar los codos.",
+  "score": 0.947,
+  "faltan": [
+   "volve"
+  ],
+  "oido": "Paso 2. Hacé una pausa breve y volví arriba llevando la barra con los dorsales sin doblar los codos."
+ },
+ "05": {
+  "sha": "76cc61bff07460aa1f1f9daa1b8b79f5efab17c1",
+  "esperado": "Así no. Si doblás los codos, el pullover se vuelve extensión de tríceps y perdés el trabajo de dorsales.",
+  "score": 0.947,
+  "faltan": [],
+  "oido": "Así no. Si doblás los codos, el pushover se vuelve extensión de tríceps y perdés el trabajo de dorsales."
+ },
+ "06": {
+  "sha": "845954d8fccaa95712c555c22611d991770897a9",
+  "esperado": "Claves: agarre amplio, brazos casi rectos, arco detrás de la cabeza y pies bien sujetos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Claves, agarre amplio, brazos casi rectos, arco detrás de la cabeza y pies bien sujetos."
+ },
+ "07": {
+  "sha": "91759d0997167b1bfc9ad29d7c5a2025313981b2",
+  "esperado": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Elegí un peso que te deje controlar el arco.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tres series de 10 a 12 repeticiones con 90 segundos de pausa. Elegí un peso que te deje controlar el arco."
+ }
+}

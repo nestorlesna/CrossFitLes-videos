@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Incline Reverse-grip Press",
+      "text": "Press inclinado con agarre supino. Codos pegados y empuje controlado."
+    },
+    {
+      "id": "02",
+      "text": "Ubicá el banco a unos cuarenta y cinco grados y agarrá la barra con las palmas hacia vos."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Con un agarre un poco más abierto que los hombros, bajá la barra al pecho alto sin abrir los codos."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Hacé una pausa breve y empujá hasta estirar los brazos, con las muñecas firmes."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si levantás la cadera del banco, perdés estabilidad y podés sobrecargar el hombro."
+    },
+    {
+      "id": "06",
+      "text": "Claves: agarre supino, codos pegados al torso, muñecas firmes y pausa breve antes de empujar."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Empezá liviano por el agarre supino."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

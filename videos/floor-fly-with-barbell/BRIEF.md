@@ -13,7 +13,7 @@ angle: how-to
 ## Intent
 
 Video instructivo vertical del ejercicio "Floor Fly (With Barbell)" para que un alumno sepa cómo ejecutarlo.
-Descripción (verbatim): "Apertura acostado en el piso con barra: con los codos apenas flexionados, bajÃ¡ la barra a los costados hasta sentir el pecho y volvÃ© apretando. El piso limita el rango."
+Descripción (verbatim): "Apertura acostado en el piso con barra: con los codos apenas flexionados, bajá la barra a los costados hasta sentir el pecho y volvé apretando. El piso limita el rango."
 
 ## Notes
 

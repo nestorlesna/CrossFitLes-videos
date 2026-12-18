@@ -1,0 +1,430 @@
+{
+  "slug": "barbell-decline-close-grip-to-skull-press",
+  "name": "Barbell Decline Close Grip to Skull Press",
+  "category": "GIMNASIO · BRAZOS",
+  "tags": [
+    "Tríceps",
+    "Pecho"
+  ],
+  "descripcion": "Acostado en un banco declinado con la cabeza más baja que los pies, sostené la barra con agarre cerrado. Bajala hacia la frente flexionando los codos, con los brazos superiores quietos, y extendé los brazos para volver a la posición inicial.",
+  "revisado": false,
+  "notas": "El GIF muestra una extensión de tríceps en banco declinado (skull press) con agarre cerrado y barra olímpica. Se modeló con el bench inclinado -15° y la barra en las manos (g 0): brazos arriba (ua 170), flexión de codos hasta llevar la barra a la frente (fa 156) y vuelta. De perfil no se ve el ancho del agarre.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 563,
+    "y": 1508.2,
+    "scale": 0.7
+  },
+  "initialPose": "ARRIBA",
+  "props": [
+    {
+      "type": "bench",
+      "x0": -380,
+      "x1": 80,
+      "h": 300,
+      "tilt": -15,
+      "pivot": [
+        80,
+        -266
+      ]
+    },
+    {
+      "type": "barbell",
+      "r": 68
+    }
+  ],
+  "poses": {
+    "ARRIBA": {
+      "hip": [
+        0,
+        -272
+      ],
+      "ankle": [
+        235,
+        0
+      ],
+      "ft": 0,
+      "b": -105,
+      "hd": -107,
+      "g": 0,
+      "ed": 1,
+      "ua": 170,
+      "fa": 8,
+      "ua2": 174,
+      "fa2": 8
+    },
+    "MEDIO": {
+      "hip": [
+        0,
+        -272
+      ],
+      "ankle": [
+        235,
+        0
+      ],
+      "ft": 0,
+      "b": -105,
+      "hd": -107,
+      "g": 0,
+      "ed": 1,
+      "ua": 170,
+      "fa": 80,
+      "ua2": 174,
+      "fa2": 80
+    },
+    "FLEX": {
+      "hip": [
+        0,
+        -272
+      ],
+      "ankle": [
+        235,
+        0
+      ],
+      "ft": 0,
+      "b": -105,
+      "hd": -107,
+      "g": 0,
+      "ed": 1,
+      "ua": 170,
+      "fa": 156,
+      "ua2": 174,
+      "fa2": 156
+    },
+    "CODO_BAD": {
+      "hip": [
+        0,
+        -272
+      ],
+      "ankle": [
+        235,
+        0
+      ],
+      "ft": 0,
+      "b": -105,
+      "hd": -107,
+      "g": 0,
+      "ed": 1,
+      "ua": 132,
+      "fa": 150,
+      "ua2": 136,
+      "fa2": 150
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5,
+      "badge": "GIMNASIO · BRAZOS",
+      "head": [
+        "EXTENSIÓN",
+        "A LA FRENTE"
+      ],
+      "sub": "En banco declinado",
+      "vo": "Barbell Decline Close Grip to Skull Press: en declinado, bajá la barra a la frente con codos quietos y volvé.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "FLEX",
+              0.6
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ARRIBA",
+              0.55
+            ]
+          ],
+          "at": 0.8,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "ARRIBA"
+      ],
+      "sub": "Codos apuntando arriba",
+      "vo": "Acostate en el banco declinado, con los pies sujetos y la barra arriba del pecho.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "AGARRE CERRADO",
+          "anchor": "start",
+          "at": 1
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 2",
+      "head": [
+        "BAJÁ A",
+        "LA FRENTE"
+      ],
+      "sub": "Codos quietos",
+      "vo": "Paso uno. Flexioná los codos y bajá la barra hacia la frente sin mover los brazos superiores.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.5,
+          "dur": 0.5
+        },
+        {
+          "to": "FLEX",
+          "at": 1.05,
+          "dur": 0.6
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "CODO FIJO",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 2",
+      "head": [
+        "ESTIRÁ",
+        "LOS CODOS"
+      ],
+      "sub": "Sin rebotar",
+      "vo": "Paso dos. Estirá los codos para volver arriba, sin rebotar ni despegar la cadera del banco.",
+      "moves": [
+        {
+          "cut": "FLEX",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.5,
+          "dur": 0.5
+        },
+        {
+          "to": "ARRIBA",
+          "at": 1.05,
+          "dur": 0.6,
+          "ease": "power1.out"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "BRAZOS ESTIRADOS",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 5,
+      "badge": "ASÍ NO",
+      "head": [
+        "MÓVÉS",
+        "LOS CODOS"
+      ],
+      "sub": "Se va la tensión",
+      "vo": "Así no. Si movés los codos hacia adelante, la barra se va y el tríceps pierde tensión.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.35,
+          "dur": 0.45
+        },
+        {
+          "to": "CODO_BAD",
+          "at": 0.8,
+          "dur": 0.7
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            840,
+            760
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.3
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "CODO SE VA",
+          "anchor": "start",
+          "at": 1.3
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 6.2,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Codos quietos",
+        "Barra a la frente",
+        "Agarre cerrado",
+        "Sin arquear"
+      ],
+      "vo": "Claves: codos quietos, barra a la frente, agarre cerrado y sin arquear la espalda.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "FLEX",
+              0.6
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ARRIBA",
+              0.55
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 5.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 10-12"
+      ],
+      "sub": "Tríceps",
+      "vo": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Usá un peso que controles.",
+      "chips": [
+        {
+          "label": "1 · BAJÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · PAUSÁ",
+          "at": 1.2
+        },
+        {
+          "label": "3 · ESTIRÁ",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "FLEX",
+              0.6
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ARRIBA",
+              0.55
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "FLEX",
+    "grip": 0,
+    "zoom": 1.05,
+    "dy": 80
+  },
+  "youtube": {
+    "titulo": "Extensión a la Frente en Declinado con Barra 🔥 Tríceps Aislado | Gimnasio",
+    "tags": [
+      "barbell decline close grip to skull press",
+      "extensión a la frente",
+      "skull press",
+      "press francés declinado",
+      "extensión de tríceps declinado",
+      "tríceps",
+      "brazos",
+      "pecho",
+      "barra",
+      "gimnasio",
+      "musculación"
+    ],
+    "descripcion": "🔥 BARBELL DECLINE CLOSE GRIP TO SKULL PRESS (Extensión a la frente en declinado con agarre cerrado) — en banco declinado, barra a la frente con agarre cerrado y codos quietos\n\n¿Querés aislar el tríceps con un ángulo distinto? En banco declinado, la extensión a la frente con agarre cerrado te obliga a mantener los codos quietos y controlar cada centímetro de la bajada. 💪\n\n📋 PASO A PASO\n1️⃣ Acostate en un banco declinado con la cabeza más baja que los pies y agarrá la barra con agarre cerrado.\n2️⃣ Extendé los brazos arriba del pecho con los brazos superiores apuntando al techo.\n3️⃣ Bajá la barra hacia la frente flexionando solo los codos.\n4️⃣ Hacé una pausa breve y extendé los brazos para volver arriba.\n\n⚠️ ERRORES COMUNES\n❌ Mover los codos hacia adelante para empujar\n❌ Arquear la espalda y despegar la cadera\n❌ Rebotar la barra en la frente o bajar de golpe\n\n✅ CLAVES DE TÉCNICA\n• Brazos superiores quietos\n• Barra a la frente, no al pecho\n• Agarre cerrado y muñecas firmes\n• Recorrido completo y controlado\n\n🎯 QUÉ TRABAJA\nTríceps · Pecho · Hombros\n\n⏱️ CUÁNTO\n3 series de 10-12 repeticiones con 90 segundos de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de entrenamiento.\n\nEmpezá con la barra vacía y pedí a un coach que mire la posición de los codos antes de sumar peso.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #ExtensionALaFrenteDeclinado #Brazos #Musculacion #Entrenamiento"
+  }
+}

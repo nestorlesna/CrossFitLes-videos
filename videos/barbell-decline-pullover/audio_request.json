@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Decline Pullover",
+      "text": "En declinado, bajá la barra en arco detrás de la cabeza y volvé."
+    },
+    {
+      "id": "02",
+      "text": "Acostate en el banco declinado, con los pies sujetos y la barra arriba del pecho."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Con los brazos casi rectos, bajá la barra en arco detrás de la cabeza."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Sentí el estiramiento del pecho y volvé arriba sin doblar los codos."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si doblás los codos, el pullover se vuelve extensión y perdés el estiramiento del pecho."
+    },
+    {
+      "id": "06",
+      "text": "Claves: brazos casi rectos, arco detrás de la cabeza, pecho abierto y sin arquear la espalda."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Bajá con control."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

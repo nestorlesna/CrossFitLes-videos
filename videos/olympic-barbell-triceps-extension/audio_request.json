@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Olympic Barbell Triceps Extension",
+      "text": "Extensión de tríceps sentado con barra: codos quietos y la barra baja detrás de la nuca."
+    },
+    {
+      "id": "02",
+      "text": "Sentate al borde del banco, espalda firme, pies en el piso y la barra arriba."
+    },
+    {
+      "id": "03",
+      "text": "Bajá la barra detrás de la nuca flexionando los codos. Los brazos quedan cerca de la cabeza y quietos."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Estirá los brazos para volver arriba sin mover los codos y sin arquear la espalda."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si abrís los codos hacia los costados, el tríceps pierde tensión y el hombro trabaja de más."
+    },
+    {
+      "id": "06",
+      "text": "Claves: codos pegados a la cabeza, barra detrás de la nuca, espalda firme y rango completo."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Elegí un peso que controles."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

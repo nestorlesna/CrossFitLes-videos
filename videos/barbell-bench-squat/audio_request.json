@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Bench Squat",
+      "text": "Sentadilla al banco. Barra en la espalda, llevá la cadera atrás y empujá con los talones."
+    },
+    {
+      "id": "02",
+      "text": "De pie, barra apoyada en la espalda alta, manos firmes y pecho arriba."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Llevá la cadera atrás y flexioná las rodillas hasta tocar el banco con los glúteos."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Empujá con los talones para pararte, manteniendo el pecho alto y la espalda recta."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si levantás los talones, las rodillas se van para adelante y perdés fuerza y estabilidad."
+    },
+    {
+      "id": "06",
+      "text": "Claves: pecho alto, rodillas afuera, espalda recta y talones bien apoyados en el piso."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Bajá con control."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

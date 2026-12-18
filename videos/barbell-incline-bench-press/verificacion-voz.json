@@ -1,0 +1,51 @@
+{
+ "01.es": {
+  "sha": "576fc9ce532e87ed30fcbe556f893c4843131b8d",
+  "esperado": "Press inclinado con barra. Bajá al pecho alto y empujá hasta estirar.",
+  "score": 0.917,
+  "faltan": [],
+  "oido": "Press inclinado con barra, baja el pecho alto y empuja hasta estirar."
+ },
+ "02": {
+  "sha": "1cdb9ae394fc2cd269c6515f4e1e5831dd4af537",
+  "esperado": "Ubicá el banco a unos cuarenta y cinco grados y acostate con los pies firmes en el piso.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Ubica el banco a unos 45 grados y acostate con los pies firmes en el piso."
+ },
+ "03": {
+  "sha": "91b57dee27024d7bc562cf5ef03fbf71fea64738",
+  "esperado": "Paso uno. Agarrá la barra un poco más ancho que los hombros y bajala al pecho alto, con los codos a unos cuarenta y cinco grados.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 1. Agarra la barra un poco más ancho que los hombros y bajala al pecho alto, con los codos a unos 45 grados."
+ },
+ "04": {
+  "sha": "fe948cf8c66ecea5a7272157dc0e1fd62292267a",
+  "esperado": "Paso dos. Hacé una pausa breve arriba del pecho y empujá la barra hasta estirar los brazos, sin rebotar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 2. Hace una pausa breve arriba del pecho y empuja la barra hasta estirar los brazos, sin rebotar."
+ },
+ "05": {
+  "sha": "a0ed3b1047c948c01e82605719f582ce89ba1edb",
+  "esperado": "Así no. Si despegás la cadera del banco, arqueás de más la espalda y perdés estabilidad.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Así no. Si despegas la cadera del banco, arqueas de más la espalda y perdés estabilidad."
+ },
+ "06": {
+  "sha": "8edef8308f025217740e3a3346c331d202127f2d",
+  "esperado": "Claves: banco inclinado, codos a cuarenta y cinco grados, pausa en el pecho alto y pies firmes.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Claves. Banco inclinado. Codos a 45 grados. Pausa en el pecho alto y pies firmes."
+ },
+ "07": {
+  "sha": "f6ccd2b35624f35c85bac697a6868c8cff38f7cb",
+  "esperado": "Tres series de ocho a doce repeticiones con noventa segundos de pausa. Elegí un peso que te deje controlar la bajada.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "3 series de 8 a 12 repeticiones con 90 segundos de pausa. Elegí un peso que te deje controlar la bajada."
+ }
+}

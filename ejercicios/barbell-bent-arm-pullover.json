@@ -1,0 +1,438 @@
+{
+  "slug": "barbell-bent-arm-pullover",
+  "name": "Barbell Bent Arm Pullover",
+  "category": "GIMNASIO · ESPALDA",
+  "tags": [
+    "Dorsales",
+    "Tríceps"
+  ],
+  "descripcion": "Acostate boca arriba en un banco plano, con la cabeza hacia un extremo y los pies en el piso. Sostené la barra sobre el pecho con agarre al ancho de los hombros y bajala detrás de la cabeza en un arco, con los codos siempre semiflexionados. Hacé una pausa breve y volvé arriba.",
+  "revisado": false,
+  "notas": "El GIF muestra un pullover acostado en banco plano con barra olímpica y los codos ligeramente flexionados. Se modeló con prop bench (x0 -380, x1 120) y barbell, con los codos algo flexionados durante todo el recorrido (fa 18-30) para diferenciarlo del pullover a brazos rectos.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 600,
+    "y": 1508.9,
+    "scale": 0.74
+  },
+  "initialPose": "ARRIBA",
+  "props": [
+    {
+      "type": "bench",
+      "x0": -380,
+      "x1": 120,
+      "h": 200
+    },
+    {
+      "type": "barbell",
+      "r": 80
+    }
+  ],
+  "poses": {
+    "ARRIBA": {
+      "hip": [
+        -20,
+        -196
+      ],
+      "ankle": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "b": -90,
+      "hd": -92,
+      "g": 0,
+      "ed": 1,
+      "ua": 172,
+      "fa": 18,
+      "ua2": 172,
+      "fa2": 18
+    },
+    "MEDIO": {
+      "hip": [
+        -20,
+        -196
+      ],
+      "ankle": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "b": -90,
+      "hd": -92,
+      "g": 0,
+      "ed": 1,
+      "ua": 198,
+      "fa": 24,
+      "ua2": 198,
+      "fa2": 24
+    },
+    "ATRAS": {
+      "hip": [
+        -20,
+        -196
+      ],
+      "ankle": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "b": -90,
+      "hd": -92,
+      "g": 0,
+      "ed": 1,
+      "ua": 224,
+      "fa": 30,
+      "ua2": 224,
+      "fa2": 30
+    },
+    "CODO_BAD": {
+      "hip": [
+        -20,
+        -196
+      ],
+      "ankle": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "b": -90,
+      "hd": -92,
+      "g": 0,
+      "ed": 1,
+      "ua": 200,
+      "fa": 90,
+      "ua2": 200,
+      "fa2": 90
+    },
+    "CADERA_BAD": {
+      "hip": [
+        -20,
+        -176
+      ],
+      "ankle": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "b": -96,
+      "hd": -96,
+      "g": 0,
+      "ed": 1,
+      "ua": 224,
+      "fa": 30,
+      "ua2": 224,
+      "fa2": 30
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5,
+      "badge": "GIMNASIO · ESPALDA",
+      "head": [
+        "PULLOVER",
+        "CON BARRA"
+      ],
+      "sub": "Codos semiflexionados",
+      "vo": "Barbell Bent Arm Pullover: bajá la barra detrás de la cabeza con los codos semiflexionados y volvé arriba.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.6
+            ],
+            [
+              "ATRAS",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ARRIBA",
+              0.65
+            ]
+          ],
+          "at": 0.8,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "ARRIBA"
+      ],
+      "sub": "Sobre el pecho",
+      "vo": "Acostate boca arriba en el banco, con los pies en el piso y la barra arriba del pecho.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "PIES EN EL PISO",
+          "anchor": "start",
+          "at": 1
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 2",
+      "head": [
+        "BAJÁ",
+        "DETRÁS"
+      ],
+      "sub": "En arco, controlado",
+      "vo": "Paso uno. Bajá la barra detrás de la cabeza formando un arco, con los codos semiflexionados.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.5,
+          "dur": 0.55
+        },
+        {
+          "to": "ATRAS",
+          "at": 1.05,
+          "dur": 0.65
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "CODO SEMIFLEXIONADO",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 2",
+      "head": [
+        "VOLVÉ",
+        "ARRIBA"
+      ],
+      "sub": "Sin estirar del todo",
+      "vo": "Paso dos. Volvé a subir la barra sobre el pecho sin estirar del todo los codos, sintiendo la espalda.",
+      "moves": [
+        {
+          "cut": "ATRAS",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.5,
+          "dur": 0.55
+        },
+        {
+          "to": "ARRIBA",
+          "at": 1.05,
+          "dur": 0.65
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "ESPALDA ACTIVA",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 5,
+      "badge": "ASÍ NO",
+      "head": [
+        "DOBLÁS",
+        "DE MÁS"
+      ],
+      "sub": "Se vuelve extensión",
+      "vo": "Así no. Si flexionás demasiado los codos, el pullover se convierte en una extensión y perdés el trabajo.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "CODO_BAD",
+          "at": 0.4,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            840,
+            760
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.2
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "CODO DE MÁS",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 6.2,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Codos semiflexionados",
+        "Barra detrás",
+        "Hombros estables",
+        "Sin arquear"
+      ],
+      "vo": "Claves: codos semiflexionados, barra detrás de la cabeza, hombros estables y sin arquear la espalda.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.6
+            ],
+            [
+              "ATRAS",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ARRIBA",
+              0.65
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 5.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 10-12"
+      ],
+      "sub": "Dorsales",
+      "vo": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Controlá siempre la bajada.",
+      "chips": [
+        {
+          "label": "1 · BAJÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · PAUSÁ",
+          "at": 1.2
+        },
+        {
+          "label": "3 · VOLVÉ",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.6
+            ],
+            [
+              "ATRAS",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ARRIBA",
+              0.65
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "ATRAS",
+    "grip": 0,
+    "zoom": 1,
+    "dy": 120
+  },
+  "youtube": {
+    "titulo": "Pullover con Barra Acostado 🔥 Espalda y Pecho con Codos Flexionados | Gimnasio",
+    "tags": [
+      "barbell bent arm pullover",
+      "pullover con barra",
+      "pullover acostado",
+      "pullover a codos flexionados",
+      "dorsales",
+      "espalda",
+      "pecho",
+      "tríceps",
+      "barra",
+      "gimnasio",
+      "musculación"
+    ],
+    "descripcion": "🔥 BARBELL BENT ARM PULLOVER (Pullover con barra a codos flexionados) — acostado en banco plano, bajá la barra detrás de la cabeza con codos semiflexionados\n\n¿Buscás abrir el pecho y trabajar la espalda en un solo movimiento? El pullover con codos semiflexionados y barra te da un estirón controlado sin soltar la tensión. 💪\n\n📋 PASO A PASO\n1️⃣ Acostate boca arriba en un banco plano con la cabeza en un extremo y los pies en el piso.\n2️⃣ Sostené una barra con agarre al ancho de los hombros y los brazos extendidos sobre el pecho.\n3️⃣ Bajá la barra detrás de la cabeza formando un arco, manteniendo los codos semiflexionados.\n4️⃣ Hacé una pausa breve y volvé a subir la barra sobre el pecho contrayendo la espalda.\n\n⚠️ ERRORES COMUNES\n❌ Flexionar de más los codos y convertir el pullover en una extensión\n❌ Arquear la espalda y despegar la cadera del banco\n❌ Bajar la barra de golpe y sin control\n\n✅ CLAVES DE TÉCNICA\n• Codos semiflexionados y fijos\n• Recorrido en arco, detrás de la cabeza\n• Hombros estables y lejos de las orejas\n• Espalda baja apoyada en el banco\n\n🎯 QUÉ TRABAJA\nDorsales · Tríceps · Pecho\n\n⏱️ CUÁNTO\n3 series de 10-12 repeticiones con 90 segundos de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de entrenamiento.\n\nSi recién empezás, hacelo primero con la barra vacía o un caño y pedile a un coach que mire el recorrido.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #PulloverCodosFlexionados #Espalda #Musculacion #Entrenamiento"
+  }
+}

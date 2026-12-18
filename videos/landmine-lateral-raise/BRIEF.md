@@ -13,7 +13,7 @@ angle: how-to
 ## Intent
 
 Video instructivo vertical del ejercicio "Landmine Lateral Raise" para que un alumno sepa cómo ejecutarlo.
-Descripción (verbatim): "Con la barra anclada al piso, elevÃ¡ la punta hacia el costado hasta la altura del hombro, con el codo casi recto. BajÃ¡ controlado y mantenÃ© el core firme."
+Descripción (verbatim): "Con la barra anclada al piso, elevá la punta hacia el costado hasta la altura del hombro, con el codo casi recto. Bajá controlado y mantené el core firme."
 
 ## Notes
 

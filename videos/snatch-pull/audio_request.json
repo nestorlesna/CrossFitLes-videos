@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Snatch Pull",
+      "text": "Tirón de arranque. Extensión completa y codos altos, sin recibir la barra."
+    },
+    {
+      "id": "02",
+      "text": "Barra en el piso, agarre ancho de arrancada y espalda neutra. Pies al ancho de la cadera."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Empujá el piso y subí la barra hasta la rodilla, con la espalda recta."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Extendé la cadera de golpe y tirá con los codos arriba y afuera."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Terminá parado, estirado y con la barra a la cadera. No la recibas arriba."
+    },
+    {
+      "id": "06",
+      "text": "Claves: barra pegada, espalda neutra, la cadera manda y los codos suben arriba."
+    },
+    {
+      "id": "07",
+      "text": "Dos repeticiones con veinte kilos. Rápido arriba y controlado al bajar."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

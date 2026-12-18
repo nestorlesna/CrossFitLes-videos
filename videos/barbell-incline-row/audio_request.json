@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Incline Row",
+      "text": "Remo con barra y pecho apoyado en banco inclinado. Tirá al pecho y bajá con control."
+    },
+    {
+      "id": "02",
+      "text": "Apoyá el pecho en el banco inclinado y dejá la barra colgando con los brazos estirados."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Tirá la barra hacia el pecho llevando los codos atrás, sin despegar el pecho del banco."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Hacé una pausa breve con la barra cerca del pecho y bajala despacio hasta estirar los brazos."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si levantás el pecho del banco para tirar, perdés el apoyo y la espalda baja ayuda de más."
+    },
+    {
+      "id": "06",
+      "text": "Claves: pecho apoyado en el banco, codos hacia atrás, pausa arriba y bajada controlada."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Apretá los omóplatos arriba sin impulso."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

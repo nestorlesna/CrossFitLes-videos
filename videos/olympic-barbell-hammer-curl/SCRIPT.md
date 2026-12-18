@@ -1,29 +1,29 @@
 # SCRIPT — olympic-barbell-hammer-curl
 
-**Voice:** es_AR-daniela-high (piper, español rioplatense)
+**Voice:** Daniela (piper, español rioplatense)
 **Voice direction:** Coach claro y motivador.
 
 ---
 
-## Line 1 — GIMNASIO Â· BRAZOS (Frame 1)
+## Line 1 — GIMNASIO · BRAZOS (Frame 1)
 
-    Olympic Barbell Hammer Curl: curl neutro con barra. BÃ­ceps y antebrazos, sin balanceo.
+    Olympic Barbell Hammer Curl: curl neutro con barra. Bíceps y antebrazos, sin balanceo.
 
-## Line 2 — GIMNASIO Â· BRAZOS (Frame 2)
+## Line 2 — GIMNASIO · BRAZOS (Frame 2)
 
-    De pie con la barra en agarre neutro, codos pegados al costado y muÃ±ecas firmes.
+    De pie con la barra en agarre neutro, codos pegados al costado y muñecas firmes.
 
-## Line 3 — GIMNASIO Â· BRAZOS (Frame 3)
+## Line 3 — GIMNASIO · BRAZOS (Frame 3)
 
-    Paso uno. SubÃ­ la barra con los codos quietos, manteniendo el agarre neutro.
+    Paso uno. Subí la barra con los codos quietos, manteniendo el agarre neutro.
 
-## Line 4 — GIMNASIO Â· BRAZOS (Frame 4)
+## Line 4 — GIMNASIO · BRAZOS (Frame 4)
 
-    Paso dos. ApretÃ¡ arriba un segundo y bajÃ¡ lento hasta estirar los brazos.
+    Paso dos. Apretá arriba un segundo y bajá lento hasta estirar los brazos.
 
-## Line 5 — GIMNASIO Â· BRAZOS (Frame 5)
+## Line 5 — GIMNASIO · BRAZOS (Frame 5)
 
-    AsÃ­ no. Si te tirÃ¡s atrÃ¡s para subir, el impulso hace el trabajo y el bÃ­ceps pierde tensiÃ³n.
+    Así no. Si te tirás atrás para subir, el impulso hace el trabajo y el bíceps pierde tensión.
 
 ## Line 6 — CLAVES (Frame 6)
 

@@ -1,0 +1,51 @@
+{
+ "01.es": {
+  "sha": "812b56c13192c0459554db39856e0dc69390c92c",
+  "esperado": "En declinado, bajá la barra a la frente con codos quietos y volvé.",
+  "score": 0.923,
+  "faltan": [],
+  "oido": "En declinado, baja la barra a la frente con codos quietos y vuelve."
+ },
+ "02": {
+  "sha": "0d5eba66800832868ff9d607c75b10d868ff66bd",
+  "esperado": "Acostate en el banco declinado, con los pies sujetos y la barra arriba del pecho.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Acostate en el banco declinado con los pies sujetos y la barra arriba del pecho."
+ },
+ "03": {
+  "sha": "13fa5d87cba7f74a8204b681ed0fbb3749a91b73",
+  "esperado": "Paso uno. Flexioná los codos y bajá la barra hacia la frente sin mover los brazos superiores.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 1. Flexiona los codos y baja la barra hacia la frente sin mover los brazos superiores."
+ },
+ "04": {
+  "sha": "e95822aaf18850e511a418b331ebc7bf0297791b",
+  "esperado": "Paso dos. Estirá los codos para volver arriba, sin rebotar ni despegar la cadera del banco.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 2. Estirá los codos para volver arriba, sin rebotar ni despegar la cadera del banco."
+ },
+ "05": {
+  "sha": "465ab7469f2955b45e7abe3fc035218d2e49a613",
+  "esperado": "Así no. Si movés los codos hacia adelante, la barra se va y el tríceps pierde tensión.",
+  "score": 0.941,
+  "faltan": [],
+  "oido": "así no. Si mueves los codos hacia adelante la barra se va y el tríceps pierde tensión."
+ },
+ "06": {
+  "sha": "619fe36a3f57f4e4fb5ca3c6d1526b60ff6ca4dd",
+  "esperado": "Claves: codos quietos, barra a la frente, agarre cerrado y sin arquear la espalda.",
+  "score": 0.963,
+  "faltan": [],
+  "oido": "claves, codos quietos, barra la frente, agarre cerrado y sin arquear la espalda."
+ },
+ "07": {
+  "sha": "230413105bce87b959e79fc380fb4d785ec6b02f",
+  "esperado": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Usá un peso que controles.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tres series de 10 a 12 repeticiones con 90 segundos de pausa. Usá un peso que controles."
+ }
+}

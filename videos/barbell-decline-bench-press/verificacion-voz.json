@@ -1,0 +1,53 @@
+{
+ "01.es": {
+  "sha": "0714163bde0ec710555ba11c4b98e65b6a4c089f",
+  "esperado": "Press declinado con barra. Bajá al pecho con control y empujá arriba sin rebotar.",
+  "score": 0.929,
+  "faltan": [],
+  "oido": "press declinado con barra. Baja el pecho con control y empuja arriba sin rebotar."
+ },
+ "02": {
+  "sha": "765576a3387f492c6ebd60d71fd80e7717fe0f50",
+  "esperado": "Acostate en el banco declinado, con los pies sujetos y la cabeza más baja que la cadera.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Acostate en el banco declinado, con los pies sujetos y la cabeza más baja que la cadera."
+ },
+ "03": {
+  "sha": "1822a07d1c52458faba4ea3e7a7eb28b0071b6d2",
+  "esperado": "Paso uno. Bajá la barra con control hacia el pecho bajo, manteniendo los codos cerca del torso.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 1. Baja la barra con control hacia el pecho bajo, manteniendo los codos cerca del torso."
+ },
+ "04": {
+  "sha": "f3e59928fdd331e92f8de650cf776992d11a837c",
+  "esperado": "Paso dos. Hacé una pausa breve y empujá la barra hasta estirar los brazos, sin rebotar ni mover los pies.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "paso 2. Hace una pausa breve y empuja la barra hasta estirar los brazos sin rebotar ni mover los pies."
+ },
+ "05": {
+  "sha": "05b20607184c70963b92b3d446852b5fdc969b74",
+  "esperado": "Así no. Si despegás la cadera del banco para empujar, arqueás la espalda y perdés fuerza y estabilidad.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Así no. Si despegas la cadera del banco para empujar, arqueas la espalda y perdés fuerza y estabilidad."
+ },
+ "06": {
+  "sha": "3463ce0e2ee07274336ee532af9fe31a18e40dd1",
+  "esperado": "Claves: barra al pecho bajo, codos cerca del torso, pausa al tocar y empuje sin rebotar.",
+  "score": 0.938,
+  "faltan": [
+   "codos"
+  ],
+  "oido": "Claves, barra al pecho bajo, codo cerca del torso, pausa al tocar y empuje sin rebotar."
+ },
+ "07": {
+  "sha": "24fcf52c88bea7246c7363e848b06e73dbcf193d",
+  "esperado": "Tres series de ocho a doce repeticiones con noventa segundos de pausa. Elegí un peso que controles.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "3 series de 8 a 12 repeticiones con 90 segundos de pausa. Elegí un peso que controles."
+ }
+}

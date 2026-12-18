@@ -13,7 +13,7 @@ angle: how-to
 ## Intent
 
 Video instructivo vertical del ejercicio "Lever Bent Over Row" para que un alumno sepa cómo ejecutarlo.
-Descripción (verbatim): "Remo inclinado con barra: hacÃ© bisagra de cadera, mantenÃ© la espalda recta y tirÃ¡ la barra hacia el pecho bajo llevando los codos atrÃ¡s. BajÃ¡ controlado."
+Descripción (verbatim): "Remo inclinado con barra: hacé bisagra de cadera, mantené la espalda recta y tirá la barra hacia el pecho bajo llevando los codos atrás. Bajá controlado."
 
 ## Notes
 

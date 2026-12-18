@@ -1,0 +1,53 @@
+{
+ "01.es": {
+  "sha": "8de04109f5c9a4edbd8ad66a6c1662918228c1e6",
+  "esperado": "En banco plano, bajá la barra detrás de la cabeza y volvé arriba.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "En banco plano, bajá la barra detrás de la cabeza y volvé arriba."
+ },
+ "02": {
+  "sha": "ca802253aa21e9509e4f2b964724bb1816bced7c",
+  "esperado": "Acostate boca arriba en el banco plano, con los pies en el piso y la barra arriba del pecho.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Acostate boca arriba en el banco plano, con los pies en el piso y la barra arriba del pecho."
+ },
+ "03": {
+  "sha": "98d3decfd75fa2be675482c03cab34765297d895",
+  "esperado": "Paso uno. Bajá la barra detrás de la cabeza formando un arco, con los codos semiflexionados.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 1. Baja la barra detrás de la cabeza formando un arco con los codos semiflexionados."
+ },
+ "04": {
+  "sha": "31f3cc19dd16ddef4f383d5ac559ebedf261eb03",
+  "esperado": "Paso dos. Volvé a subir la barra sobre el pecho sin estirar del todo los codos, sintiendo el pecho.",
+  "score": 0.947,
+  "faltan": [
+   "barra"
+  ],
+  "oido": "Paso 2. Volvé a subir la vara sobre el pecho sin estirar del todo los codos, sintiendo el pecho."
+ },
+ "05": {
+  "sha": "8f4f70fa22efb9c372a57e58c20bc4574f511a75",
+  "esperado": "Así no. Si flexionás demasiado los codos, el pullover se convierte en una extensión y perdés el trabajo.",
+  "score": 0.944,
+  "faltan": [],
+  "oido": "Así no. Si flexionas demasiado los codos, el pushover se convierte en una extensión y perdes el trabajo."
+ },
+ "06": {
+  "sha": "c83fb984bdb12b156ab1bc4c84ecc8c3c739a4de",
+  "esperado": "Claves: codos semiflexionados, barra detrás de la cabeza, pecho abierto y sin arquear la espalda.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "claves, codos semiflexionados, barra detrás de la cabeza, pecho abierto y sin arquear la espalda."
+ },
+ "07": {
+  "sha": "4e1b6e27ddf50283c2e669b12e8821b012501ce8",
+  "esperado": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Controlá siempre la bajada.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tres series de 10 a 12 repeticiones con 90 segundos de pausa. Controla siempre la bajada."
+ }
+}

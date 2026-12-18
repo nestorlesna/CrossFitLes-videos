@@ -1,0 +1,460 @@
+{
+  "slug": "barbell-decline-bench-press",
+  "name": "Barbell Decline Bench Press",
+  "category": "GIMNASIO · PECHO",
+  "tags": [
+    "Pectorales",
+    "Tríceps"
+  ],
+  "descripcion": "Acostate en un banco declinado con los pies sujetos y la cabeza más baja que las caderas. Agarrá la barra con agarre prono un poco más ancho que los hombros, bajala con control al pecho con los codos cerca del torso, hacé una pausa breve y empujá hasta estirar los brazos.",
+  "revisado": false,
+  "notas": "El GIF muestra un press declinado con barra olímpica y los pies enganchados en el extremo alto. Se modeló con el prop bench inclinado -15° (pivote [80,-266]) y la barra libre con IK a las manos; se reutilizaron las poses probadas de smith-decline-bench-press / cable-decline-press (hy -510 arriba, -360 medio, -220 al pecho).",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 563,
+    "y": 1508.2,
+    "scale": 0.7
+  },
+  "initialPose": "ARRIBA",
+  "props": [
+    {
+      "type": "bench",
+      "x0": -380,
+      "x1": 80,
+      "h": 300,
+      "tilt": -15,
+      "pivot": [
+        80,
+        -266
+      ]
+    },
+    {
+      "type": "barbell",
+      "off": [
+        0,
+        -8
+      ],
+      "r": 72
+    }
+  ],
+  "poses": {
+    "ARRIBA": {
+      "hip": [
+        0,
+        -272
+      ],
+      "ankle": [
+        235,
+        0
+      ],
+      "b": -105,
+      "hd": -107,
+      "ft": 0,
+      "g": 1,
+      "hx": -235,
+      "ed": 1,
+      "hy": -510
+    },
+    "MEDIO": {
+      "hip": [
+        0,
+        -272
+      ],
+      "ankle": [
+        235,
+        0
+      ],
+      "b": -105,
+      "hd": -107,
+      "ft": 0,
+      "g": 1,
+      "hx": -235,
+      "ed": 1,
+      "hy": -360
+    },
+    "ABAJO": {
+      "hip": [
+        0,
+        -272
+      ],
+      "ankle": [
+        235,
+        0
+      ],
+      "b": -105,
+      "hd": -107,
+      "ft": 0,
+      "g": 1,
+      "hx": -235,
+      "ed": 1,
+      "hy": -220
+    },
+    "CADERA_BAD": {
+      "hip": [
+        0,
+        -306
+      ],
+      "ankle": [
+        235,
+        0
+      ],
+      "b": -117,
+      "hd": -107,
+      "ft": 0,
+      "g": 1,
+      "hx": -235,
+      "ed": 1,
+      "hy": -360,
+      "cv": -20
+    },
+    "CORTO_BAD": {
+      "hip": [
+        0,
+        -272
+      ],
+      "ankle": [
+        235,
+        0
+      ],
+      "b": -105,
+      "hd": -107,
+      "ft": 0,
+      "g": 1,
+      "hx": -235,
+      "ed": 1,
+      "hy": -417
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5,
+      "badge": "GIMNASIO · PECHO",
+      "head": [
+        "PRESS",
+        "DECLINADO"
+      ],
+      "sub": "Pecho bajo y tríceps",
+      "vo": "Barbell Decline Bench Press: press declinado con barra. Bajá al pecho con control y empujá arriba sin rebotar.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ABAJO",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ARRIBA",
+              0.6
+            ]
+          ],
+          "at": 0.8,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "PIES",
+        "SUJETOS"
+      ],
+      "sub": "Cabeza más baja",
+      "vo": "Acostate en el banco declinado, con los pies sujetos y la cabeza más baja que la cadera.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "PIES ENGANCHADOS",
+          "anchor": "start",
+          "at": 1
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 2",
+      "head": [
+        "BAJÁ AL",
+        "PECHO"
+      ],
+      "sub": "Codos cerca del torso",
+      "vo": "Paso uno. Bajá la barra con control hacia el pecho bajo, manteniendo los codos cerca del torso.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.5,
+          "dur": 0.5
+        },
+        {
+          "to": "ABAJO",
+          "at": 1,
+          "dur": 0.65
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": {
+            "j": "ABAJO.W"
+          },
+          "r": 62,
+          "at": 1.3
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "AL PECHO BAJO",
+          "anchor": "start",
+          "at": 1.3
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 2",
+      "head": [
+        "EMPUJÁ",
+        "ARRIBA"
+      ],
+      "sub": "Sin rebotar",
+      "vo": "Paso dos. Hacé una pausa breve y empujá la barra hasta estirar los brazos, sin rebotar ni mover los pies.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.5,
+          "dur": 0.5
+        },
+        {
+          "to": "ARRIBA",
+          "at": 1,
+          "dur": 0.6,
+          "ease": "power1.out"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "BRAZOS ESTIRADOS",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 5,
+      "badge": "ASÍ NO",
+      "head": [
+        "DESPEGÁS",
+        "LA CADERA"
+      ],
+      "sub": "Perdés apoyo",
+      "vo": "Así no. Si despegás la cadera del banco para empujar, arqueás la espalda y perdés fuerza y estabilidad.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.35,
+          "dur": 0.45
+        },
+        {
+          "to": "CADERA_BAD",
+          "at": 0.8,
+          "dur": 0.7
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": {
+            "j": "CADERA_BAD.H"
+          },
+          "r": 58,
+          "at": 1.4
+        },
+        {
+          "type": "label",
+          "pos": [
+            840,
+            760
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "CADERA AFUERA",
+          "anchor": "start",
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 6.2,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Pecho bajo",
+        "Codos cerca",
+        "Pausa al tocar",
+        "Sin rebotar"
+      ],
+      "vo": "Claves: barra al pecho bajo, codos cerca del torso, pausa al tocar y empuje sin rebotar.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ABAJO",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ARRIBA",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 5.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 8-12"
+      ],
+      "sub": "Pecho inferior",
+      "vo": "Tres series de ocho a doce repeticiones con noventa segundos de pausa. Elegí un peso que controles.",
+      "chips": [
+        {
+          "label": "1 · BAJÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · PAUSÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · EMPUJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ABAJO",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ARRIBA",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "ARRIBA",
+    "grip": 1,
+    "zoom": 1.02,
+    "dy": 60
+  },
+  "youtube": {
+    "titulo": "Press Declinado con Barra 🔥 Pecho Inferior y Tríceps | Gimnasio",
+    "tags": [
+      "barbell decline bench press",
+      "press declinado",
+      "press declinado con barra",
+      "press de banca declinado",
+      "pecho",
+      "pectorales",
+      "pecho inferior",
+      "tríceps",
+      "barra",
+      "gimnasio",
+      "musculación"
+    ],
+    "descripcion": "🔥 BARBELL DECLINE BENCH PRESS (Press declinado con barra) — acostado en banco declinado, bajá la barra al pecho y empujá sin rebotar\n\n¿Querés trabajar el pecho inferior con un movimiento estable? El press declinado con barra te deja fijar bien los pies y empujar fuerte sin perder el apoyo de la espalda. 💪\n\n📋 PASO A PASO\n1️⃣ Acostate en un banco declinado con los pies sujetos y la cabeza más baja que las caderas.\n2️⃣ Agarrá la barra con agarre prono, un poco más ancho que los hombros.\n3️⃣ Bajá la barra con control hacia el pecho, manteniendo los codos cerca del cuerpo.\n4️⃣ Hacé una pausa breve abajo y empujá la barra de vuelta arriba hasta estirar los brazos.\n\n⚠️ ERRORES COMUNES\n❌ Rebotar la barra en el pecho\n❌ Despegar la cadera del banco para empujar\n❌ Bajar la barra al cuello o a la cara en lugar del pecho\n\n✅ CLAVES DE TÉCNICA\n• Barra al pecho bajo\n• Codos cerca del torso\n• Pausa breve al tocar\n• Cadera y espalda apoyadas\n\n🎯 QUÉ TRABAJA\nPectorales · Tríceps · Hombros\n\n⏱️ CUÁNTO\n3 series de 8-12 repeticiones con 90 segundos de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de entrenamiento.\n\nPedí ayuda para sacar y dejar la barra o hacelo con un compañero de seguridad: en declinado el soporte no siempre está a mano.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #PressDeclinadoConBarra #Pecho #Musculacion #Entrenamiento"
+  }
+}

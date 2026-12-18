@@ -6,49 +6,49 @@ mode: autonomous
 music: plantilla/musica/bgm-base.wav
 ---
 
-## Frame 1 — GIMNASIO Â· PIERNAS FRANKENSTEIN SQUAT
+## Frame 1 — GIMNASIO · PIERNAS FRANKENSTEIN SQUAT
 
 - status: animated
 - min: 4.6s
 - voiceover: "Frankenstein Squat: sentadilla con la barra adelante y los brazos rectos. Torso vertical y core firme."
 - poses: HALF → BOTTOM → HALF → STAND
 
-## Frame 2 — GIMNASIO Â· PIERNAS BARRA ADELANTE
+## Frame 2 — GIMNASIO · PIERNAS BARRA ADELANTE
 
 - status: animated
 - min: 4.8s
-- voiceover: "SostenÃ© la barra adelante con los brazos rectos, los pies al ancho de los hombros y el abdomen firme."
+- voiceover: "Sostené la barra adelante con los brazos rectos, los pies al ancho de los hombros y el abdomen firme."
 - poses: —
 
-## Frame 3 — GIMNASIO Â· PIERNAS INSPIRÃ Y BRACEÃ
+## Frame 3 — GIMNASIO · PIERNAS INSPIRÁ Y BRACEÁ
 
 - status: animated
 - min: 5.2s
-- voiceover: "Paso uno. InspirÃ¡, braceÃ¡ el abdomen y mantenÃ© el pecho alto antes de bajar."
+- voiceover: "Paso uno. Inspirá, braceá el abdomen y mantené el pecho alto antes de bajar."
 - poses: BRACE
 
-## Frame 4 — GIMNASIO Â· PIERNAS BAJÃ CONTROLADO
+## Frame 4 — GIMNASIO · PIERNAS BAJÁ CONTROLADO
 
 - status: animated
 - min: 5.6s
-- voiceover: "Paso dos. BajÃ¡ con la cadera atrÃ¡s y las rodillas afuera, sin perder el pecho."
+- voiceover: "Paso dos. Bajá con la cadera atrás y las rodillas afuera, sin perder el pecho."
 - poses: HALF → BOTTOM
 
-## Frame 5 — GIMNASIO Â· PIERNAS ASÃ NO CODO DOBLADO
+## Frame 5 — GIMNASIO · PIERNAS ASÍ NO CODO DOBLADO
 
 - status: animated
 - min: 6s
-- voiceover: "AsÃ­ no. Si doblÃ¡s los codos o dejÃ¡s caer el pecho, la barra se va adelante y perdÃ©s fuerza."
+- voiceover: "Así no. Si doblás los codos o dejás caer el pecho, la barra se va adelante y perdés fuerza."
 - poses: BOTTOM → ELBOWS_DOWN → BOTTOM
 
-## Frame 6 — GIMNASIO Â· PIERNAS SUBÃ EMPUJANDO
+## Frame 6 — GIMNASIO · PIERNAS SUBÍ EMPUJANDO
 
 - status: animated
 - min: 5.2s
-- voiceover: "Paso tres. SubÃ­ empujando el piso con los talones y extendÃ© la cadera con control."
+- voiceover: "Paso tres. Subí empujando el piso con los talones y extendé la cadera con control."
 - poses: HALF → STAND
 
-## Frame 7 — CLAVES TÃ‰CNICA
+## Frame 7 — CLAVES TÉCNICA
 
 - status: animated
 - min: 7.5s
@@ -59,5 +59,5 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 6s
-- voiceover: "Seis repeticiones, tres series. Si la barra se va adelante, bajÃ¡ el peso."
+- voiceover: "Seis repeticiones, tres series. Si la barra se va adelante, bajá el peso."
 - poses: —

@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Decline Close Grip to Skull Press",
+      "text": "En declinado, bajá la barra a la frente con codos quietos y volvé."
+    },
+    {
+      "id": "02",
+      "text": "Acostate en el banco declinado, con los pies sujetos y la barra arriba del pecho."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Flexioná los codos y bajá la barra hacia la frente sin mover los brazos superiores."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Estirá los codos para volver arriba, sin rebotar ni despegar la cadera del banco."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si movés los codos hacia adelante, la barra se va y el tríceps pierde tensión."
+    },
+    {
+      "id": "06",
+      "text": "Claves: codos quietos, barra a la frente, agarre cerrado y sin arquear la espalda."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Usá un peso que controles."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

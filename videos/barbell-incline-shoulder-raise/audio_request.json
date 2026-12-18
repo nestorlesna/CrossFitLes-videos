@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Incline Shoulder Raise",
+      "text": "En banco inclinado, con brazos largos, elevá los hombros y bajá con control."
+    },
+    {
+      "id": "02",
+      "text": "Sentate en el banco inclinado con la espalda apoyada y la barra por encima de la cabeza con brazos casi rectos."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Sin doblar los codos, elevá los hombros unos centímetros llevando la barra un poco más arriba."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Hacé una pausa breve arriba y bajá la barra unos centímetros con control."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si doblás los codos, convertís la elevación en un press y perdés el trabajo del hombro."
+    },
+    {
+      "id": "06",
+      "text": "Claves: brazos largos, recorrido corto, sin doblar los codos y pausa breve arriba."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de doce a quince repeticiones con sesenta segundos de pausa. Usá un peso liviano."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

@@ -1,0 +1,444 @@
+{
+  "slug": "barbell-decline-pullover",
+  "name": "Barbell Decline Pullover",
+  "category": "GIMNASIO · PECHO",
+  "tags": [
+    "Pectorales",
+    "Tríceps"
+  ],
+  "descripcion": "Acostado en un banco declinado con la cabeza más baja que las caderas y los pies sujetos, sostené la barra con agarre prono y las manos un poco más separadas que los hombros. Extendé los brazos arriba del pecho con una leve flexión de codos, bajá la barra en arco detrás de la cabeza sintiendo el estiramiento del pecho y volvé invirtiendo el movimiento.",
+  "revisado": false,
+  "notas": "El GIF muestra un pullover en banco declinado con barra y los brazos casi rectos. Se modeló con el bench inclinado -15° y la barra en las manos (g 0), con codos casi extendidos (fa 4-8) durante todo el recorrido. La diferencia con barbell-decline-bent-arm-pullover es la flexión de codos (allí 16-28) y el foco en pecho.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 563,
+    "y": 1508.2,
+    "scale": 0.7
+  },
+  "initialPose": "ARRIBA",
+  "props": [
+    {
+      "type": "bench",
+      "x0": -380,
+      "x1": 80,
+      "h": 300,
+      "tilt": -15,
+      "pivot": [
+        80,
+        -266
+      ]
+    },
+    {
+      "type": "barbell",
+      "r": 80
+    }
+  ],
+  "poses": {
+    "ARRIBA": {
+      "hip": [
+        0,
+        -272
+      ],
+      "ankle": [
+        235,
+        0
+      ],
+      "ft": 0,
+      "b": -105,
+      "hd": -107,
+      "g": 0,
+      "ed": 1,
+      "ua": 186,
+      "fa": 4,
+      "ua2": 186,
+      "fa2": 4
+    },
+    "MEDIO": {
+      "hip": [
+        0,
+        -272
+      ],
+      "ankle": [
+        235,
+        0
+      ],
+      "ft": 0,
+      "b": -105,
+      "hd": -107,
+      "g": 0,
+      "ed": 1,
+      "ua": 210,
+      "fa": 6,
+      "ua2": 210,
+      "fa2": 6
+    },
+    "ATRAS": {
+      "hip": [
+        0,
+        -272
+      ],
+      "ankle": [
+        235,
+        0
+      ],
+      "ft": 0,
+      "b": -105,
+      "hd": -107,
+      "g": 0,
+      "ed": 1,
+      "ua": 234,
+      "fa": 8,
+      "ua2": 234,
+      "fa2": 8
+    },
+    "CODO_BAD": {
+      "hip": [
+        0,
+        -272
+      ],
+      "ankle": [
+        235,
+        0
+      ],
+      "ft": 0,
+      "b": -105,
+      "hd": -107,
+      "g": 0,
+      "ed": 1,
+      "ua": 210,
+      "fa": 80,
+      "ua2": 210,
+      "fa2": 80
+    },
+    "CADERA_BAD": {
+      "hip": [
+        0,
+        -306
+      ],
+      "ankle": [
+        235,
+        0
+      ],
+      "ft": 0,
+      "b": -117,
+      "hd": -107,
+      "g": 0,
+      "ed": 1,
+      "cv": -20,
+      "ua": 234,
+      "fa": 8,
+      "ua2": 234,
+      "fa2": 8
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5,
+      "badge": "GIMNASIO · PECHO",
+      "head": [
+        "PULLOVER",
+        "DECLINADO"
+      ],
+      "sub": "Brazos casi rectos",
+      "vo": "Barbell Decline Pullover: en declinado, bajá la barra en arco detrás de la cabeza y volvé.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.6
+            ],
+            [
+              "ATRAS",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ARRIBA",
+              0.65
+            ]
+          ],
+          "at": 0.8,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "ARRIBA"
+      ],
+      "sub": "Pecho abierto",
+      "vo": "Acostate en el banco declinado, con los pies sujetos y la barra arriba del pecho.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "PIES SUJETOS",
+          "anchor": "start",
+          "at": 1
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 2",
+      "head": [
+        "BAJÁ",
+        "EN ARCO"
+      ],
+      "sub": "Detrás de la cabeza",
+      "vo": "Paso uno. Con los brazos casi rectos, bajá la barra en arco detrás de la cabeza.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.5,
+          "dur": 0.55
+        },
+        {
+          "to": "ATRAS",
+          "at": 1.05,
+          "dur": 0.65
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "BRAZOS CASI RECTOS",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 2",
+      "head": [
+        "VOLVÉ",
+        "ARRIBA"
+      ],
+      "sub": "Pecho y hombros",
+      "vo": "Paso dos. Sentí el estiramiento del pecho y volvé arriba sin doblar los codos.",
+      "moves": [
+        {
+          "cut": "ATRAS",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.5,
+          "dur": 0.55
+        },
+        {
+          "to": "ARRIBA",
+          "at": 1.05,
+          "dur": 0.65
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "PECHO ABIERTO",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 5,
+      "badge": "ASÍ NO",
+      "head": [
+        "DOBLÁS",
+        "LOS CODOS"
+      ],
+      "sub": "Se vuelve extensión",
+      "vo": "Así no. Si doblás los codos, el pullover se vuelve extensión y perdés el estiramiento del pecho.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "CODO_BAD",
+          "at": 0.4,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            840,
+            760
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.2
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "CODO DOBLADO",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 6.2,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Brazos casi rectos",
+        "Arco detrás",
+        "Pecho abierto",
+        "Sin arquear"
+      ],
+      "vo": "Claves: brazos casi rectos, arco detrás de la cabeza, pecho abierto y sin arquear la espalda.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.6
+            ],
+            [
+              "ATRAS",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ARRIBA",
+              0.65
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 5.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 10-12"
+      ],
+      "sub": "Pectorales",
+      "vo": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Bajá con control.",
+      "chips": [
+        {
+          "label": "1 · BAJÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · SENTÍ",
+          "at": 1.2
+        },
+        {
+          "label": "3 · VOLVÉ",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.6
+            ],
+            [
+              "ATRAS",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ARRIBA",
+              0.65
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "MEDIO",
+    "grip": 0,
+    "zoom": 1.04,
+    "dy": 80
+  },
+  "youtube": {
+    "titulo": "Pullover Declinado con Barra 🔥 Estiramiento de Pecho y Espalda | Gimnasio",
+    "tags": [
+      "barbell decline pullover",
+      "pullover declinado",
+      "pullover en banco declinado",
+      "pullover con barra",
+      "pecho",
+      "pectorales",
+      "espalda",
+      "tríceps",
+      "barra",
+      "gimnasio",
+      "musculación"
+    ],
+    "descripcion": "🔥 BARBELL DECLINE PULLOVER (Pullover declinado con barra) — en banco declinado, bajá la barra en arco detrás de la cabeza con brazos casi rectos\n\n¿Querés abrir el pecho y ganar movilidad en los hombros? El pullover declinado con brazos casi rectos te da un arco amplio con los pies bien sujetos. 💪\n\n📋 PASO A PASO\n1️⃣ Acostate en un banco declinado con la cabeza más baja que las caderas y los pies sujetos.\n2️⃣ Sostené la barra con agarre prono, manos un poco más separadas que los hombros.\n3️⃣ Extendé los brazos arriba del pecho con una leve flexión de codos.\n4️⃣ Bajá la barra en arco detrás de la cabeza, hacé una pausa breve y volvé invirtiendo el movimiento.\n\n⚠️ ERRORES COMUNES\n❌ Doblar los codos y convertirlo en una extensión de tríceps\n❌ Arquear la espalda y despegar la cadera\n❌ Bajar la barra de golpe sin controlar el arco\n\n✅ CLAVES DE TÉCNICA\n• Brazos casi rectos y estables\n• Arco largo detrás de la cabeza\n• Hombros estables, lejos de las orejas\n• Pecho abierto y sin arquear\n\n🎯 QUÉ TRABAJA\nPectorales · Tríceps · Hombros\n\n⏱️ CUÁNTO\n3 series de 10-12 repeticiones con 90 segundos de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de entrenamiento.\n\nSi recién arrancás, hacelo con la barra vacía y consultá a un coach si sentís molestia en los hombros.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #PulloverDeclinadoConBarra #Pecho #Musculacion #Entrenamiento"
+  }
+}

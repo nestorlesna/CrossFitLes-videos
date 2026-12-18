@@ -1,0 +1,51 @@
+{
+ "01.es": {
+  "sha": "0321272e48570b7f0ff51045d91ea68630a7067a",
+  "esperado": "Press de banca con agarre cerrado. Codos pegados y empuje hasta estirar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "press de banca con agarre cerrado, codos pegados y empuje hasta estirar."
+ },
+ "02": {
+  "sha": "5a32cb672e9de97c6d3d23f4b2bfca31d8bc59ec",
+  "esperado": "Acostate en el banco plano, con los pies firmes en el piso y la espalda bien apoyada.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Acostate en el banco plano, con los pies firmes en el piso y la espalda bien apoyada."
+ },
+ "03": {
+  "sha": "7e6628597491c958cc4286d5fb5f0179e159afe0",
+  "esperado": "Paso uno. Bajá la barra con control hasta el pecho, manteniendo los codos cerca del torso.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 1. Baja la barra con control hasta el pecho, manteniendo los codos cerca del torso."
+ },
+ "04": {
+  "sha": "969986303d4cbcd408bd7f7494b84012948a4f14",
+  "esperado": "Paso dos. Hacé una pausa breve y empujá la barra hasta estirar los brazos, sin rebotar en el pecho.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "paso 2. Hacé una pausa breve y empujá la barra hasta estirar los brazos, sin rebotar en el pecho."
+ },
+ "05": {
+  "sha": "7fee5532ca52626f2c9ad198972165e53077a71c",
+  "esperado": "Así no. Si abrís los codos hacia los costados, el pecho se lleva el trabajo y el tríceps pierde tensión.",
+  "score": 0.95,
+  "faltan": [],
+  "oido": "Así no, si abrís los codos hacia los costados, el pecho se lleva al trabajo y el tríceps pierde tensión."
+ },
+ "06": {
+  "sha": "028eff0876fa29fa135e05baf11c0178e4050ded",
+  "esperado": "Claves: agarre cerrado, codos pegados al torso, pausa breve al pecho y empuje sin rebotar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "claves, agarre cerrado, codos pegados al torso, pausa breve al pecho y empuje sin rebotar."
+ },
+ "07": {
+  "sha": "15b772f14243060844b7100634886fe6d53974a5",
+  "esperado": "Tres series de ocho a doce repeticiones con noventa segundos de pausa. Elegí un peso que controles.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "3 series de 8 a 12 repeticiones con 90 segundos de pausa. Elegí un peso que controles."
+ }
+}

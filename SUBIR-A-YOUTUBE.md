@@ -438,3 +438,19 @@ Largos del dataset (barbell-*, cable-*, hands-bike, alternate-lateral-pulldown�
   (`awk -F';' '$6=="no"' cortos-subidos.csv`). Lanzar el bucle «suelto» (sin esperar la llamada) dio `timeout` sin
   guardar: hacerlo con llamadas de ~22 s (2 por llamada, 4 llamadas por `browser_batch`) y recargar cada ~25.
 - Total en `cortos-subidos.csv`: **565** (los 1220 del dataset no tienen todos corto: el plan es de 325).
+
+**Subida del 17-dic:**
+- El cupo volvió a las ~20:00. **Cortos 187–288 públicos** (102), hasta «Límite diario de subida» en el 289
+  (`smith-front-squat-clean-grip`): **retomar desde el 289** (quedan 36, 289–324), mañana desde ~21:15.
+- Miniaturas: 55 cargadas en la subida (187–241); en el 242 saltó el tope. Los cortos con miniatura `no` quedan en
+  **100** (lista en `youtube-revision/thl7.json`). Con el tope activo, el iframe de 6 octies no muestra «Límite…»:
+  sale un `alert` «No se ha podido guardar el vídeo» que **congela la pestaña** (anularlo: `iframe.contentWindow.alert = …`).
+- Navegador: esta vez solo estaba conectado «Browser 1» (no el `a64d121a-…`); entra igual a FitLesUY.
+- Trampas nuevas: `A()`+`B()` juntos en un solo `javascript_tool` pasan los 45 s del CDP (usar `A(N)` y luego
+  `BC(N)` = `B` + `CP`, que reespera el diálogo «Se ha publicado»). 3 cortos por `browser_batch` corta la conexión
+  (aunque termina en Chrome); 2 va bien. El 267 (`lever-unilateral-row`, `n4R34-aS5Rg`) devolvió ID vacío y había
+  quedado **borrador**: se encontró con el buscador de Studio (la fila del borrador no tiene link; el ID sale de la
+  imagen `/vi/<ID>/`) y se terminó con *Editar borrador* → `FILL(267)` + `PUBL()`.
+- Auditoría `CHK1` de los 102 (`youtube-revision/chk-res3.json`): todos públicos, 🎬, IA = Sí, no para niños,
+  etiquetas, link al largo y a la app. 8 dieron «sin lista» pero sí están en la lista (falso negativo: la sección
+  aún no estaba dibujada); verificar en `studio.youtube.com/playlist/PLaxjIdaCJSz8/videos`.

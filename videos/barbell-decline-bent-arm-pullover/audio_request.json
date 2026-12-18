@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Decline Bent Arm Pullover",
+      "text": "En declinado, bajá la barra detrás de la cabeza con codos semiflexionados."
+    },
+    {
+      "id": "02",
+      "text": "Acostate en el banco declinado, con los pies sujetos y la barra arriba del pecho."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Con los codos semiflexionados, bajá la barra detrás de la cabeza en un arco controlado."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Volvé a subir la barra sobre el pecho contrayendo los dorsales, sin estirar del todo los codos."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si flexionás demasiado los codos, el pullover se convierte en una extensión y perdés el trabajo."
+    },
+    {
+      "id": "06",
+      "text": "Claves: codos semiflexionados, arco detrás de la cabeza, dorsales activos y sin arquear la espalda."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Controlá siempre la bajada."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

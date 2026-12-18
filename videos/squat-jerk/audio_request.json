@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Squat Jerk",
+      "text": "Dip, drive y recibí la barra arriba en sentadilla profunda."
+    },
+    {
+      "id": "02",
+      "text": "Barra en el rack frontal, codos altos, pies al ancho de los hombros y abdomen firme."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Hacé un dip corto: flexioná las rodillas sin inclinar el torso."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Extendé las piernas de golpe y empujá la barra arriba."
+    },
+    {
+      "id": "05",
+      "text": "Paso tres. Recibí la barra en sentadilla profunda, brazos bloqueados, y ponete de pie."
+    },
+    {
+      "id": "06",
+      "text": "Claves: dip corto, drive explosivo, recibí en sentadilla y bloqueá los brazos."
+    },
+    {
+      "id": "07",
+      "text": "Tres repeticiones con veinte kilos. Rápido abajo y firme arriba."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Front Raise and Pullover",
+      "text": "En banco plano, bajá la barra detrás de la cabeza y volvé arriba."
+    },
+    {
+      "id": "02",
+      "text": "Acostate boca arriba en el banco plano, con los pies en el piso y la barra arriba del pecho."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Bajá la barra detrás de la cabeza formando un arco, con los codos semiflexionados."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Volvé a subir la barra sobre el pecho sin estirar del todo los codos, sintiendo el pecho."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si flexionás demasiado los codos, el pullover se convierte en una extensión y perdés el trabajo."
+    },
+    {
+      "id": "06",
+      "text": "Claves: codos semiflexionados, barra detrás de la cabeza, pecho abierto y sin arquear la espalda."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Controlá siempre la bajada."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

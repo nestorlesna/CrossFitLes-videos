@@ -1,0 +1,416 @@
+{
+  "slug": "squat-jerk",
+  "name": "Squat Jerk",
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Cuádriceps",
+    "Glúteos",
+    "Isquiotibiales"
+  ],
+  "descripcion": "Con la barra en el rack frontal, hacé un dip corto y explosivo, empujá la barra arriba y recibila por encima de la cabeza en una sentadilla profunda, con los brazos bloqueados. Después te parás manteniendo la barra arriba.",
+  "revisado": false,
+  "notas": "El GIF muestra un envión con sentadilla (ambos pies abajo), no una zancada dividida como dice el texto del dataset: manda el GIF.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1509,
+    "scale": 0.72
+  },
+  "props": [
+    {
+      "type": "barbell",
+      "torso": [
+        60,
+        30
+      ],
+      "r": 72,
+      "blend": true
+    }
+  ],
+  "pronuncia": {
+    "Squat Jerk": "Skuat yerk"
+  },
+  "initialPose": "RACK",
+  "poses": {
+    "RACK": {
+      "s": 0,
+      "t": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 90,
+      "fa": 176,
+      "ua2": 94,
+      "fa2": 172,
+      "bf": 1,
+      "b": 0
+    },
+    "DIP": {
+      "s": 20,
+      "t": -52,
+      "hd": 4,
+      "g": 0,
+      "ua": 78,
+      "fa": 176,
+      "ua2": 82,
+      "fa2": 172,
+      "bf": 1,
+      "b": 12
+    },
+    "DRIVE": {
+      "s": 0,
+      "t": 2,
+      "hd": -4,
+      "ft": -16,
+      "ft2": -16,
+      "g": 0,
+      "ua": 92,
+      "fa": 176,
+      "ua2": 96,
+      "fa2": 172,
+      "bf": 1,
+      "b": -2
+    },
+    "SQUAT_OH": {
+      "s": 40,
+      "t": -112,
+      "b": 14,
+      "hd": 6,
+      "g": 0,
+      "ua": 184,
+      "fa": 0,
+      "ua2": 184,
+      "fa2": 0,
+      "bf": 0
+    },
+    "STAND_OH": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 8,
+      "g": 0,
+      "ua": 184,
+      "fa": 0,
+      "ua2": 184,
+      "fa2": 0,
+      "bf": 0
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.0,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "SQUAT",
+        "JERK"
+      ],
+      "vo": "Squat Jerk: dip, drive y recibí la barra arriba en sentadilla profunda.",
+      "moves": [
+        {
+          "cut": "RACK",
+          "at": 0
+        },
+        {
+          "to": "DIP",
+          "at": 0.7,
+          "dur": 0.4
+        },
+        {
+          "to": "DRIVE",
+          "at": 1.1,
+          "dur": 0.2,
+          "ease": "power2.out"
+        },
+        {
+          "to": "SQUAT_OH",
+          "at": 1.4,
+          "dur": 0.4
+        },
+        {
+          "to": "STAND_OH",
+          "at": 2.6,
+          "dur": 0.5
+        },
+        {
+          "to": "RACK",
+          "at": 3.4,
+          "dur": 0.5
+        }
+      ]
+    },
+    {
+      "min": 5.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "RACK",
+        "FRONTAL"
+      ],
+      "sub": "Codos altos",
+      "vo": "Barra en el rack frontal, codos altos, pies al ancho de los hombros y abdomen firme.",
+      "moves": [
+        {
+          "cut": "RACK",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "CODOS ALTOS",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "DIP",
+        "CORTO"
+      ],
+      "sub": "Sin inclinar el torso",
+      "vo": "Paso uno. Hacé un dip corto: flexioná las rodillas sin inclinar el torso.",
+      "moves": [
+        {
+          "cut": "RACK",
+          "at": 0
+        },
+        {
+          "to": "DIP",
+          "at": 0.5,
+          "dur": 0.7
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": {
+            "j": "DIP.K"
+          },
+          "r": 62,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "DRIVE",
+        "EXPLOSIVO"
+      ],
+      "sub": "Y empujá la barra",
+      "vo": "Paso dos. Extendé las piernas de golpe y empujá la barra arriba.",
+      "moves": [
+        {
+          "cut": "DIP",
+          "at": 0
+        },
+        {
+          "to": "DRIVE",
+          "at": 0.3,
+          "dur": 0.25,
+          "ease": "power2.out"
+        },
+        {
+          "to": "SQUAT_OH",
+          "at": 0.75,
+          "dur": 0.45
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "EXTENDÉ",
+          "anchor": "start",
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "RECIBÍ",
+        "ABAJO"
+      ],
+      "sub": "Sentadilla profunda",
+      "vo": "Paso tres. Recibí la barra en sentadilla profunda, brazos bloqueados, y ponete de pie.",
+      "moves": [
+        {
+          "cut": "SQUAT_OH",
+          "at": 0
+        },
+        {
+          "to": "STAND_OH",
+          "at": 1.4,
+          "dur": 0.8
+        },
+        {
+          "to": "RACK",
+          "at": 3.2,
+          "dur": 0.6
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            860
+          ],
+          "text": "SENTADILLA PROFUNDA",
+          "anchor": "start",
+          "at": 1.2,
+          "out": 3.0
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            860
+          ],
+          "text": "BLOQUEÁ ARRIBA",
+          "anchor": "start",
+          "at": 3.1
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7.6,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.8,
+      "keys": [
+        "Dip corto",
+        "Drive explosivo",
+        "Recibí en sentadilla",
+        "Brazos bloqueados"
+      ],
+      "vo": "Claves: dip corto, drive explosivo, recibí en sentadilla y bloqueá los brazos.",
+      "moves": [
+        {
+          "cut": "RACK",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "DIP",
+              0.5
+            ],
+            [
+              "DRIVE",
+              0.3
+            ],
+            [
+              "SQUAT_OH",
+              0.7
+            ],
+            [
+              "STAND_OH",
+              0.8
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 REPS"
+      ],
+      "sub": "Con 20 kg",
+      "vo": "Tres repeticiones con veinte kilos. Rápido abajo y firme arriba.",
+      "chips": [
+        {
+          "label": "1 · DIP",
+          "at": 0.4
+        },
+        {
+          "label": "2 · DRIVE",
+          "at": 1.0
+        },
+        {
+          "label": "3 · RECIBÍ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "RACK",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "DIP",
+              0.5
+            ],
+            [
+              "DRIVE",
+              0.3
+            ],
+            [
+              "SQUAT_OH",
+              0.7
+            ],
+            [
+              "STAND_OH",
+              0.8
+            ],
+            [
+              "RACK",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "STAND_OH",
+    "grip": 0,
+    "zoom": 1.05,
+    "dy": 80
+  },
+  "youtube": {
+    "titulo": "Squat Jerk 🔥 Recibí la barra en sentadilla | Gimnasio",
+    "tags": [
+      "squat jerk",
+      "envión con sentadilla",
+      "jerk",
+      "envión",
+      "halterofilia",
+      "levantamiento olímpico",
+      "sentadilla overhead",
+      "cuádriceps",
+      "glúteos",
+      "isquiotibiales",
+      "potencia"
+    ],
+    "descripcion": "🔥 SQUAT JERK (envión con sentadilla) — dip, drive y recibo profundo\n\n¿Querés subir la barra arriba con potencia y estabilidad? El squat jerk combina un dip corto, un drive explosivo y una recepción en sentadilla profunda con los brazos bloqueados. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Barra en el rack frontal, codos altos, pies al ancho de los hombros y abdomen firme.\n2️⃣ Hacé un dip corto: flexioná las rodillas sin inclinar el torso.\n3️⃣ Extendé las piernas de golpe y empujá la barra arriba.\n4️⃣ Recibí la barra en sentadilla profunda, con los brazos bloqueados y el torso firme.\n5️⃣ Ponete de pie manteniendo la barra arriba.\n\n✅ CLAVES DE TÉCNICA\n• Dip corto y con el torso vertical\n• Drive explosivo con las piernas\n• Recibí en sentadilla profunda, no en zancada\n• Brazos bloqueados y barra sobre el centro del pie\n\n🎯 QUÉ TRABAJA\nCuádriceps · Glúteo mayor · Isquiotibiales · Hombros · Core\n\n⏱️ CUÁNTO\n3 repeticiones con 20 kg, por series. Va en bloques de fuerza y técnica de envión.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de entrenamiento.\n\nSi nunca hiciste levantamiento olímpico, aprendé la técnica con un caño de PVC o la barra sola y con un coach al lado antes de cargar peso.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #SquatJerk #Piernas #Musculacion #Entrenamiento"
+  }
+}

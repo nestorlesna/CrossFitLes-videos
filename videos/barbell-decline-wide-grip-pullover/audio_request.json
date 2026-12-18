@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Decline Wide-grip Pullover",
+      "text": "En declinado, con agarre amplio, bajá la barra detrás de la cabeza y volvé."
+    },
+    {
+      "id": "02",
+      "text": "Acostate en el banco declinado con los pies sujetos y agarrá la barra con las manos bien separadas."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Con los brazos casi rectos, bajá la barra en arco detrás de la cabeza sintiendo el estiramiento."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Hacé una pausa breve y volvé arriba llevando la barra con los dorsales, sin doblar los codos."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si doblás los codos, el pullover se vuelve extensión de tríceps y perdés el trabajo de dorsales."
+    },
+    {
+      "id": "06",
+      "text": "Claves: agarre amplio, brazos casi rectos, arco detrás de la cabeza y pies bien sujetos."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Elegí un peso que te deje controlar el arco."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

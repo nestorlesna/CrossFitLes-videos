@@ -13,7 +13,7 @@ angle: how-to
 ## Intent
 
 Video instructivo vertical del ejercicio "Frankenstein Squat" para que un alumno sepa cómo ejecutarlo.
-Descripción (verbatim): "Sentadilla con la barra adelante y los brazos rectos: mantenÃ© el pecho alto, bajÃ¡ con la cadera atrÃ¡s y subÃ­ empujando el piso sin dejar que la barra se vaya."
+Descripción (verbatim): "Sentadilla con la barra adelante y los brazos rectos: mantené el pecho alto, bajá con la cadera atrás y subí empujando el piso sin dejar que la barra se vaya."
 
 ## Notes
 

@@ -1,0 +1,433 @@
+{
+  "slug": "snatch-pull",
+  "name": "Snatch Pull",
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Cuádriceps",
+    "Isquiotibiales",
+    "Glúteos"
+  ],
+  "descripcion": "Tirón de arranque: desde el piso, con agarre ancho, empujá el piso y subí la barra hasta la cadera extendiendo la cadera y las rodillas de forma explosiva. Los codos suben arriba y afuera y la barra queda pegada. Terminás parado y estirado, sin recibir la barra arriba.",
+  "revisado": false,
+  "notas": "El GIF muestra un tirón desde el piso que termina con la barra a la cadera, sin recibir arriba (el texto del dataset describe una arrancada completa: manda el GIF). Es distinto de snatch-high-pull, que tira hasta el pecho.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1509,
+    "scale": 0.74
+  },
+  "props": [
+    {
+      "type": "barbell",
+      "r": 96
+    }
+  ],
+  "pronuncia": {
+    "Snatch Pull": "Snach pul"
+  },
+  "initialPose": "SETUP",
+  "poses": {
+    "SETUP": {
+      "g": 1,
+      "ed": 1,
+      "s": 0,
+      "t": 0,
+      "b": 72,
+      "hd": 5,
+      "hx": 30,
+      "hy": -62,
+      "hip": [
+        -150,
+        -285
+      ],
+      "ankle": [
+        0,
+        0
+      ]
+    },
+    "KNEE": {
+      "g": 1,
+      "ed": 1,
+      "s": 5,
+      "t": -55,
+      "b": 52,
+      "hd": 12,
+      "hx": 30,
+      "hy": -215
+    },
+    "HIP": {
+      "s": 18,
+      "t": -38,
+      "b": 18,
+      "hd": 10,
+      "g": 0,
+      "ua": 2,
+      "fa": 0,
+      "ua2": 2,
+      "fa2": 0
+    },
+    "EXT": {
+      "s": -4,
+      "t": 4,
+      "b": -8,
+      "hd": -6,
+      "ft": -22,
+      "ft2": -22,
+      "g": 0,
+      "ua": 6,
+      "fa": 0,
+      "ua2": 6,
+      "fa2": 0
+    },
+    "PULL": {
+      "s": -2,
+      "t": 2,
+      "b": -4,
+      "hd": -4,
+      "ft": -18,
+      "ft2": -18,
+      "g": 0,
+      "ua": 55,
+      "fa": -55,
+      "ua2": 55,
+      "fa2": -55
+    },
+    "FINISH": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 2,
+      "fa": 0,
+      "ua2": 2,
+      "fa2": 0
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.8,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "SNATCH",
+        "PULL"
+      ],
+      "vo": "Snatch Pull: tirón de arranque. Extensión completa y codos altos, sin recibir la barra.",
+      "moves": [
+        {
+          "cut": "SETUP",
+          "at": 0
+        },
+        {
+          "to": "KNEE",
+          "at": 0.8,
+          "dur": 0.5
+        },
+        {
+          "to": "HIP",
+          "at": 1.3,
+          "dur": 0.3
+        },
+        {
+          "to": "EXT",
+          "at": 1.6,
+          "dur": 0.2,
+          "ease": "power2.out"
+        },
+        {
+          "to": "PULL",
+          "at": 1.8,
+          "dur": 0.25,
+          "ease": "power2.out"
+        },
+        {
+          "to": "FINISH",
+          "at": 2.6,
+          "dur": 0.5
+        },
+        {
+          "to": "SETUP",
+          "at": 3.5,
+          "dur": 0.6
+        }
+      ]
+    },
+    {
+      "min": 5.2,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "EN EL PISO"
+      ],
+      "sub": "Agarre ancho",
+      "vo": "Barra en el piso, agarre ancho de arrancada y espalda neutra. Pies al ancho de la cadera.",
+      "moves": [
+        {
+          "cut": "SETUP",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            140,
+            1120
+          ],
+          "text": "AGARRE ANCHO",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "numeral": "1",
+      "badge": "PASO 1 / 3",
+      "head": [
+        "HASTA",
+        "LA RODILLA"
+      ],
+      "sub": "Espalda recta",
+      "vo": "Paso uno. Empujá el piso y subí la barra hasta la rodilla, con la espalda recta.",
+      "moves": [
+        {
+          "cut": "SETUP",
+          "at": 0
+        },
+        {
+          "to": "KNEE",
+          "at": 0.5,
+          "dur": 1.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "ring",
+          "pos": {
+            "j": "KNEE.K"
+          },
+          "r": 62,
+          "at": 1.6
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 3",
+      "head": [
+        "EXTENDÉ",
+        "Y TIRÁ"
+      ],
+      "sub": "Codos arriba y afuera",
+      "vo": "Paso dos. Extendé la cadera de golpe y tirá con los codos arriba y afuera.",
+      "moves": [
+        {
+          "cut": "KNEE",
+          "at": 0
+        },
+        {
+          "to": "HIP",
+          "at": 0.4,
+          "dur": 0.3
+        },
+        {
+          "to": "EXT",
+          "at": 0.7,
+          "dur": 0.3,
+          "ease": "power2.out"
+        },
+        {
+          "to": "PULL",
+          "at": 1.0,
+          "dur": 0.35,
+          "ease": "power2.out"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "CODOS ARRIBA",
+          "anchor": "start",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": {
+            "j": "PULL.E"
+          },
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "numeral": "3",
+      "badge": "PASO 3 / 3",
+      "head": [
+        "TERMINÁ",
+        "PARADO"
+      ],
+      "sub": "Sin recibir la barra",
+      "vo": "Paso tres. Terminá parado, estirado y con la barra a la cadera. No la recibas arriba.",
+      "moves": [
+        {
+          "cut": "PULL",
+          "at": 0
+        },
+        {
+          "to": "FINISH",
+          "at": 0.6,
+          "dur": 0.6
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "SIN RECIBIR",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7.6,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.8,
+      "keys": [
+        "Barra pegada",
+        "Espalda neutra",
+        "La cadera manda",
+        "Codos arriba"
+      ],
+      "vo": "Claves: barra pegada, espalda neutra, la cadera manda y los codos suben arriba.",
+      "moves": [
+        {
+          "cut": "SETUP",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "KNEE",
+              0.7
+            ],
+            [
+              "EXT",
+              0.5
+            ],
+            [
+              "PULL",
+              0.5
+            ],
+            [
+              "SETUP",
+              0.8
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "2 REPS"
+      ],
+      "sub": "Con 20 kg",
+      "vo": "Dos repeticiones con veinte kilos. Rápido arriba y controlado al bajar.",
+      "chips": [
+        {
+          "label": "1 · EXTENDÉ",
+          "at": 1.0
+        },
+        {
+          "label": "2 · TIRÁ",
+          "at": 1.4
+        },
+        {
+          "label": "3 · REPETÍ",
+          "at": 2.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "SETUP",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "KNEE",
+              0.5
+            ],
+            [
+              "HIP",
+              0.25
+            ],
+            [
+              "EXT",
+              0.2
+            ],
+            [
+              "PULL",
+              0.25
+            ],
+            [
+              "FINISH",
+              0.5
+            ],
+            [
+              "SETUP",
+              0.7
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "PULL",
+    "grip": 0,
+    "zoom": 1.15,
+    "dy": 170
+  },
+  "youtube": {
+    "titulo": "Snatch Pull 🔥 Tirón de arranque desde el piso | Gimnasio",
+    "tags": [
+      "snatch pull",
+      "tirón de arranque",
+      "tirón de snatch",
+      "snatch",
+      "arrancada",
+      "levantamiento olímpico",
+      "halterofilia",
+      "cuádriceps",
+      "isquiotibiales",
+      "glúteos",
+      "potencia"
+    ],
+    "descripcion": "🔥 SNATCH PULL (tirón de arranque) — extensión completa y codos altos\n\n¿Querés más potencia en la arrancada? El snatch pull entrena la extensión y el tirón desde el piso, sin la complejidad de recibir la barra arriba. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Barra en el piso, agarre ancho de arrancada, pies al ancho de la cadera y espalda neutra.\n2️⃣ Empujá el piso y subí la barra hasta la rodilla con la espalda recta.\n3️⃣ Extendé la cadera de golpe y tirá con los codos arriba y afuera, pegando la barra al cuerpo.\n4️⃣ Terminá parado, estirado y con la barra a la cadera. No la recibas arriba: es un tirón, no una arrancada completa.\n\n✅ CLAVES DE TÉCNICA\n• Barra pegada al cuerpo\n• Espalda neutra, pecho alto\n• La cadera manda la barra\n• Codos arriba y afuera, nunca atrás\n• Terminá parado y estirado\n\n🎯 QUÉ TRABAJA\nCuádriceps · Isquiotibiales · Glúteo mayor · Trapecio · Gemelos\n\n⏱️ CUÁNTO\n2 repeticiones con 20 kg, por series. Va en bloques de fuerza y técnica de arranque.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de entrenamiento.\n\nSi nunca hiciste levantamiento olímpico, aprendé la técnica con un caño de PVC o la barra sola y con un coach al lado antes de cargar peso.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #SnatchPull #Piernas #Musculacion #Entrenamiento"
+  }
+}

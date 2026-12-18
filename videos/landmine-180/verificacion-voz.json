@@ -1,0 +1,59 @@
+{
+ "01.es": {
+  "sha": "67b838b47fb9f55f62bba330f8c89aeb737a8496",
+  "esperado": "Giro de core con la barra anclada al piso. Potencia y control.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Giro de core con la barra anclada al piso. Potencia y control."
+ },
+ "02": {
+  "sha": "925b9aeea3c235b0aeaf8b40d0c95983345e96d6",
+  "esperado": "Sostené la barra con las dos manos frente al pecho y flexioná apenas las rodillas.",
+  "score": 0.933,
+  "faltan": [],
+  "oido": "Sostiene la barra con las dos manos frente al pecho y flexiona apenas las rodillas."
+ },
+ "03": {
+  "sha": "bfce8763e9000f28197a5efffe82e23d7eb85bc9",
+  "esperado": "Paso uno. Rotá el torso y llevá la barra hacia la cadera, con los brazos extendidos.",
+  "score": 0.938,
+  "faltan": [
+   "rota"
+  ],
+  "oido": "Paso 1. Bota el torso y lleva la barra hacia la cadera con los brazos extendidos."
+ },
+ "04": {
+  "sha": "76fa2643860d8baacad6e48b8a905443f9429728",
+  "esperado": "Paso dos. Invertí el giro y llevá la barra en diagonal hacia el hombro opuesto.",
+  "score": 0.933,
+  "faltan": [
+   "inverti"
+  ],
+  "oido": "Paso 2. Invertigue el giro y lleva la barra en diagonal hacia el hombro opuesto."
+ },
+ "05": {
+  "sha": "c334a511fea9cacc7c56d3133215d02976d38097",
+  "esperado": "Paso tres. Mantené el core firme y las caderas estables; el movimiento sale del torso.",
+  "score": 0.933,
+  "faltan": [
+   "torso"
+  ],
+  "oido": "Paso 3. Mantené el core firme y las caderas estables. El movimiento sale del toso."
+ },
+ "06": {
+  "sha": "897e71dce7a66a311eea5f72735911cdf67c9076",
+  "esperado": "Claves: barra pegada, giro controlado, caderas estables y core firme.",
+  "score": 0.9,
+  "faltan": [
+   "barra"
+  ],
+  "oido": "claves para pegada, giro controlado, caderas estables y core firme."
+ },
+ "07": {
+  "sha": "42cd09fc6cd770b0ea27c341f2f95c54703d55cf",
+  "esperado": "Diez giros alternados, tres series. Sin tirar de la lumbar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "10 giros alternados, 3 series, sin tirar de la lumbar."
+ }
+}

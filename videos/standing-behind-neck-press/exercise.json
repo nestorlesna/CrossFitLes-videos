@@ -1,0 +1,391 @@
+{
+  "slug": "standing-behind-neck-press",
+  "name": "Standing Behind Neck Press",
+  "category": "GIMNASIO · HOMBROS",
+  "tags": [
+    "Hombros",
+    "Tríceps"
+  ],
+  "descripcion": "De pie, con los pies al ancho de los hombros y la barra apoyada detrás de la nuca, empujá la barra arriba estirando los codos y sin arquear la espalda. Hacé una pausa breve arriba y bajá la barra con control hasta los hombros.",
+  "revisado": false,
+  "notas": "El GIF muestra el press de pie detrás de la nuca con barra olímpica. Se modeló estricto (sin flexión de rodillas), con la barra en el rack tras la nuca (bf 1) y bloqueo arriba. La barra sale del tronco mientras está en los hombros y pasa a las manos (bf 0) al empujar.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1509,
+    "scale": 0.68
+  },
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "barbell",
+      "torso": [
+        -46,
+        24
+      ],
+      "r": 68,
+      "blend": true
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 2,
+      "g": 0,
+      "ua": -12,
+      "fa": 178,
+      "ua2": -16,
+      "fa2": 176,
+      "bf": 1
+    },
+    "MID": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 4,
+      "g": 0,
+      "ua": 68,
+      "fa": 124,
+      "ua2": 72,
+      "fa2": 120,
+      "bf": 0
+    },
+    "LOCK": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 8,
+      "g": 0,
+      "ua": 184,
+      "fa": 0,
+      "ua2": 184,
+      "fa2": 0,
+      "bf": 0
+    },
+    "ARCH_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": -20,
+      "hd": -6,
+      "g": 0,
+      "ua": 158,
+      "fa": 14,
+      "ua2": 158,
+      "fa2": 14,
+      "bf": 0
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5,
+      "badge": "GIMNASIO · HOMBROS",
+      "head": [
+        "PRESS",
+        "DETRÁS"
+      ],
+      "sub": "De pie, estricto",
+      "vo": "Standing Behind Neck Press: press de pie detrás de la nuca. Codos abajo, core firme y empujá la barra arriba.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MID",
+              0.55
+            ],
+            [
+              "LOCK",
+              0.65
+            ],
+            [
+              "MID",
+              0.5
+            ],
+            [
+              "STAND",
+              0.75
+            ]
+          ],
+          "at": 0.8,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "EN HOMBROS"
+      ],
+      "sub": "Codos abajo",
+      "vo": "De pie, pies al ancho de los hombros, barra detrás de la nuca y codos abajo.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "CODO ABAJO",
+          "anchor": "start",
+          "at": 1
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 2",
+      "head": [
+        "BAJÁ LA",
+        "BARRA"
+      ],
+      "sub": "Con control",
+      "vo": "Bajá la barra despacio hasta los hombros, con la espalda firme y sin soltar el core.",
+      "moves": [
+        {
+          "cut": "LOCK",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.5,
+          "dur": 0.5
+        },
+        {
+          "to": "STAND",
+          "at": 1,
+          "dur": 0.7
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "ESPALDA FIRME",
+          "anchor": "start",
+          "at": 1.1
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 2",
+      "head": [
+        "EMPUJÁ",
+        "ARRIBA"
+      ],
+      "sub": "Bloqueo completo",
+      "vo": "Paso dos. Empujá la barra arriba hasta estirar los codos por completo, sin arquear la espalda.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.5,
+          "dur": 0.5
+        },
+        {
+          "to": "LOCK",
+          "at": 1,
+          "dur": 0.6,
+          "ease": "power2.out"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "BLOQUEO FIRME",
+          "anchor": "start",
+          "at": 1.1
+        }
+      ]
+    },
+    {
+      "min": 5,
+      "badge": "ASÍ NO",
+      "head": [
+        "ARQUEÁS",
+        "LA ESPALDA"
+      ],
+      "sub": "Le sacás fuerza al hombro",
+      "vo": "Así no. Si arqueás la espalda y bajás el pecho, la barra se va hacia atrás y los hombros trabajan de más.",
+      "moves": [
+        {
+          "cut": "LOCK",
+          "at": 0
+        },
+        {
+          "to": "ARCH_BAD",
+          "at": 0.4,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            840,
+            760
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.2
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "ESPALDA ARQUEADA",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 6.2,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Codos abajo",
+        "Barra detrás",
+        "Core firme",
+        "Bloqueo completo"
+      ],
+      "vo": "Claves: codos abajo, barra detrás de la nuca, core firme y bloqueo completo arriba.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MID",
+              0.55
+            ],
+            [
+              "LOCK",
+              0.65
+            ],
+            [
+              "MID",
+              0.5
+            ],
+            [
+              "STAND",
+              0.75
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 5.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 8-10"
+      ],
+      "sub": "Press de hombros",
+      "vo": "Tres series de ocho a diez repeticiones con noventa segundos de pausa. Usá un peso que controles.",
+      "chips": [
+        {
+          "label": "1 · EMPUJÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · PAUSÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MID",
+              0.55
+            ],
+            [
+              "LOCK",
+              0.65
+            ],
+            [
+              "MID",
+              0.5
+            ],
+            [
+              "STAND",
+              0.75
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "LOCK",
+    "grip": 0,
+    "zoom": 1.18,
+    "dy": 150
+  },
+  "youtube": {
+    "titulo": "Press de Pie Detrás de la Nuca con Barra 🔥 Hombros Fuertes | Gimnasio",
+    "tags": [
+      "standing behind neck press",
+      "press detrás de la nuca",
+      "press de pie",
+      "press de hombros",
+      "barra",
+      "hombros",
+      "deltoides",
+      "tríceps",
+      "gimnasio",
+      "musculación",
+      "fuerza"
+    ],
+    "descripcion": "🔥 STANDING BEHIND NECK PRESS (Press de pie detrás de la nuca) — de pie, barra detrás de la nuca y empuje estricto arriba\n\n¿Querés hombros fuertes sin ayuda de las piernas? El press de pie detrás de la nuca exige core firme y una espalda que no se mueva mientras la barra sube. 💪\n\n📋 PASO A PASO\n1️⃣ Parate con los pies al ancho de los hombros y la barra apoyada detrás de la nuca, con los codos abajo.\n2️⃣ Activá el core y mantené la espalda recta, sin arquear la zona lumbar.\n3️⃣ Empujá la barra arriba hasta estirar por completo los codos.\n4️⃣ Hacé una pausa breve arriba y bajá la barra con control hasta los hombros.\n\n⚠️ ERRORES COMUNES\n❌ Arquear la espalda y sacar el pecho para empujar\n❌ Bajar la barra con las piernas flexionadas (hacerlo estricto)\n❌ Quedarte corto y no estirar del todo los codos\n\n✅ CLAVES DE TÉCNICA\n• Codos abajo y apuntando al piso\n• Barra detrás de la nuca, no adelante\n• Core firme y espalda neutra\n• Bloqueo completo arriba\n\n🎯 QUÉ TRABAJA\nDeltoides · Tríceps · Espalda alta\n\n⏱️ CUÁNTO\n3 series de 8-10 repeticiones con 90 segundos de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de entrenamiento.\n\nSi te cuesta la posición detrás de la nuca, probá primero con la barra sola o un caño y siempre con supervisión de un coach.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #PressDetrasDeLaNuca #Hombros #Musculacion #Entrenamiento"
+  }
+}

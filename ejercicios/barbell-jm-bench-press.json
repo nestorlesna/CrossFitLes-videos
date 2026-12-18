@@ -1,0 +1,422 @@
+{
+  "slug": "barbell-jm-bench-press",
+  "name": "Barbell JM Bench Press",
+  "category": "GIMNASIO · BRAZOS",
+  "tags": [
+    "Tríceps",
+    "Pecho",
+    "Hombros"
+  ],
+  "descripcion": "Acostate en un banco plano con los pies firmes en el piso y la espalda apoyada. Agarrá la barra con agarre prono al ancho de los hombros, bajala con control hacia la parte baja del pecho con los codos muy pegados al torso y empujá hasta estirar los brazos.",
+  "revisado": false,
+  "notas": "El GIF muestra un press de banca con barra y codos muy pegados al torso, bajando hacia el esternón; se modeló con bench plano y barra libre como barbell-close-grip-bench-press, pero con la barra un poco más adelante, sobre la parte baja del pecho (ua 34/fa 136 en ABAJO). De perfil el agarre no se ve: se marca con voz y texto.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 600,
+    "y": 1500,
+    "scale": 0.9
+  },
+  "initialPose": "UP",
+  "props": [
+    {
+      "type": "bench",
+      "x0": -330,
+      "x1": 60,
+      "h": 200
+    },
+    {
+      "type": "barbell",
+      "off": [
+        0,
+        -8
+      ],
+      "r": 60
+    }
+  ],
+  "poses": {
+    "UP": {
+      "rx": 270,
+      "ry": -10,
+      "s": -8.68,
+      "t": -101.38,
+      "ft": 0,
+      "s2": -11.13,
+      "t2": -99,
+      "ft2": 0,
+      "b": -90,
+      "hd": -92,
+      "g": 0,
+      "ua": 178,
+      "fa": 2,
+      "ua2": 178,
+      "fa2": 2
+    },
+    "PRESS": {
+      "rx": 270,
+      "ry": -10,
+      "s": -8.68,
+      "t": -101.38,
+      "ft": 0,
+      "s2": -11.13,
+      "t2": -99,
+      "ft2": 0,
+      "b": -90,
+      "hd": -92,
+      "g": 0,
+      "ua": 62,
+      "fa": 112,
+      "ua2": 66,
+      "fa2": 108
+    },
+    "ABAJO": {
+      "rx": 270,
+      "ry": -10,
+      "s": -8.68,
+      "t": -101.38,
+      "ft": 0,
+      "s2": -11.13,
+      "t2": -99,
+      "ft2": 0,
+      "b": -90,
+      "hd": -92,
+      "g": 0,
+      "ua": 34,
+      "fa": 136,
+      "ua2": 38,
+      "fa2": 132
+    },
+    "CORTO_BAD": {
+      "rx": 270,
+      "ry": -10,
+      "s": -8.68,
+      "t": -101.38,
+      "ft": 0,
+      "s2": -11.13,
+      "t2": -99,
+      "ft2": 0,
+      "b": -90,
+      "hd": -92,
+      "g": 0,
+      "ua": 110,
+      "fa": 40,
+      "ua2": 114,
+      "fa2": 36
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5,
+      "badge": "GIMNASIO · BRAZOS",
+      "head": [
+        "PRESS",
+        "JM"
+      ],
+      "sub": "Codos muy pegados",
+      "vo": "Barbell JM Bench Press: press de banca con codos pegados y barra al pecho bajo.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "PRESS",
+              0.45
+            ],
+            [
+              "ABAJO",
+              0.55
+            ],
+            [
+              "PRESS",
+              0.45
+            ],
+            [
+              "UP",
+              0.55
+            ]
+          ],
+          "at": 0.8,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "ACOSTADO",
+        "FIRME"
+      ],
+      "sub": "Pies en el piso",
+      "vo": "Acostate en el banco plano con los pies firmes en el piso y la espalda bien apoyada.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "PIES FIRMES",
+          "anchor": "start",
+          "at": 1
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 2",
+      "head": [
+        "BAJÁ AL",
+        "ESTERNÓN"
+      ],
+      "sub": "Codos pegados al torso",
+      "vo": "Paso uno. Agarrá la barra al ancho de los hombros y bajala a la parte baja del pecho con los codos pegados.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "to": "PRESS",
+          "at": 0.5,
+          "dur": 0.45
+        },
+        {
+          "to": "ABAJO",
+          "at": 0.95,
+          "dur": 0.55
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "CODO PEGADO",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 2",
+      "head": [
+        "EMPUJÁ",
+        "Y ESTIRÁ"
+      ],
+      "sub": "Sin rebotar",
+      "vo": "Paso dos. Hacé una pausa breve y empujá la barra hasta estirar los brazos, sin rebotar en el pecho.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        },
+        {
+          "to": "PRESS",
+          "at": 0.45,
+          "dur": 0.45
+        },
+        {
+          "to": "UP",
+          "at": 0.9,
+          "dur": 0.55,
+          "ease": "power1.out"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "BRAZOS ESTIRADOS",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 5,
+      "badge": "ASÍ NO",
+      "head": [
+        "CODOS",
+        "AFUERA"
+      ],
+      "sub": "Se pierde el tríceps",
+      "vo": "Así no. Si abrís los codos hacia los costados, el pecho se lleva el trabajo y el tríceps pierde tensión.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "to": "PRESS",
+          "at": 0.4,
+          "dur": 0.45
+        },
+        {
+          "to": "CORTO_BAD",
+          "at": 0.85,
+          "dur": 0.65
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            840,
+            760
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.3
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "CODO ABIERTO",
+          "anchor": "start",
+          "at": 1.3
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 6.2,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Codos muy pegados",
+        "Barra al esternón",
+        "Pausa breve",
+        "Sin rebotar"
+      ],
+      "vo": "Claves: codos muy pegados, barra al pecho bajo, pausa breve y empuje sin rebotar.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "PRESS",
+              0.45
+            ],
+            [
+              "ABAJO",
+              0.55
+            ],
+            [
+              "PRESS",
+              0.45
+            ],
+            [
+              "UP",
+              0.55
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 5.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 8-12"
+      ],
+      "sub": "Tríceps",
+      "vo": "Tres series de ocho a doce repeticiones con noventa segundos de pausa. Elegí un peso controlable.",
+      "chips": [
+        {
+          "label": "1 · BAJÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · PAUSÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · EMPUJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "PRESS",
+              0.45
+            ],
+            [
+              "ABAJO",
+              0.55
+            ],
+            [
+              "PRESS",
+              0.45
+            ],
+            [
+              "UP",
+              0.55
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "ABAJO",
+    "grip": 0,
+    "zoom": 1.04,
+    "dy": 80
+  },
+  "youtube": {
+    "titulo": "Press JM con Barra 🔥 Tríceps y Fuerza de Empuje | Gimnasio",
+    "tags": [
+      "barbell jm bench press",
+      "press jm con barra",
+      "press jm",
+      "jm press",
+      "tríceps",
+      "press de banca",
+      "pecho",
+      "barra",
+      "banco plano",
+      "gimnasio",
+      "musculación"
+    ],
+    "descripcion": "🔥 BARBELL JM BENCH PRESS (Press JM con barra en banco plano) — en banco plano, bajá la barra al esternón con los codos muy pegados y empujá hasta estirar\n\n¿Buscás un empuje que castigue de verdad al tríceps? El press JM combina el press de banca con un recorrido más bajo y los codos muy pegados al torso. 💪\n\n📋 PASO A PASO\n1️⃣ Acostate en un banco plano con los pies firmes en el piso y la espalda bien apoyada.\n2️⃣ Agarrá la barra con agarre prono al ancho de los hombros.\n3️⃣ Bajá la barra con control hacia la parte baja del pecho, con los codos muy pegados al torso.\n4️⃣ Hacé una pausa breve y empujá hasta estirar los brazos sin rebotar.\n\n⚠️ ERRORES COMUNES\n❌ Abrir los codos hacia los costados\n❌ Rebotar la barra en el pecho\n❌ Despegar la cadera o los pies del piso\n\n✅ CLAVES DE TÉCNICA\n• Codos muy pegados al torso\n• Barra hacia la parte baja del pecho\n• Pausa breve abajo\n• Empuje completo sin rebotar\n\n🎯 QUÉ TRABAJA\nTríceps · Pecho · Hombros\n\n⏱️ CUÁNTO\n3 series de 8-12 repeticiones con 90 segundos de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de entrenamiento.\n\nEntrená siempre con un compañero de seguridad o con un soporte adecuado: la barra no se sostiene sola.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #PressJMConBarra #Brazos #Musculacion #Entrenamiento"
+  }
+}

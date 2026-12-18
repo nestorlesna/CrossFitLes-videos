@@ -1,0 +1,53 @@
+{
+ "01.es": {
+  "sha": "8bbe3e5a55894ad6c629c9d3f113344fe4d6b5b0",
+  "esperado": "Curl neutro con barra. Bíceps y antebrazos, sin balanceo.",
+  "score": 0.889,
+  "faltan": [],
+  "oido": "Curio neutro con barra, bíceps y antebrazos sin balanceo."
+ },
+ "02": {
+  "sha": "7e12b3f24f31dab4b86af94e4f1a6d940880ca40",
+  "esperado": "De pie con la barra en agarre neutro, codos pegados al costado y muñecas firmes.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "De pie con la barra en agarre neutro, codos pegados al costado y muñecas firmes."
+ },
+ "03": {
+  "sha": "6ec3388ec9f88e67601370e0b871c0093fdaf755",
+  "esperado": "Paso uno. Subí la barra con los codos quietos, manteniendo el agarre neutro.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 1. Subí la barra con los codos quietos, manteniendo el agarre neutro."
+ },
+ "04": {
+  "sha": "2c8dd37a33e48dcf95585baedd57e8b8b360e800",
+  "esperado": "Paso dos. Apretá arriba un segundo y bajá lento hasta estirar los brazos.",
+  "score": 0.923,
+  "faltan": [
+   "apreta"
+  ],
+  "oido": "Paso 2. Apeta arriba un segundo y baja lento hasta estirar los brazos."
+ },
+ "05": {
+  "sha": "170c0600a1b7a249de32c2be818936b6ebf5e661",
+  "esperado": "Así no. Si te tirás atrás para subir, el impulso hace el trabajo y el bíceps pierde tensión.",
+  "score": 0.944,
+  "faltan": [],
+  "oido": "Así no, si te tirás atrás para subir e impulso hace el trabajo y el bíceps pierde tensión."
+ },
+ "06": {
+  "sha": "392cfc8cb874b46f751ff0dd4fadb52a20777227",
+  "esperado": "Claves: codos quietos, agarre neutro, sin balanceo y bajada lenta.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Claves, codos quietos, agarre neutro, sin balanceo y bajada lenta."
+ },
+ "07": {
+  "sha": "8b0a52490bbf276f66d3123837b0fff3c2dd0ffc",
+  "esperado": "Tres series de ocho a doce repeticiones, con un minuto de pausa.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tres series de 8 a 12 repeticiones con un minuto de pausa."
+ }
+}

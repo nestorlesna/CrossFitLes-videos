@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Incline Bench Press",
+      "text": "Press inclinado con barra. Bajá al pecho alto y empujá hasta estirar."
+    },
+    {
+      "id": "02",
+      "text": "Ubicá el banco a unos cuarenta y cinco grados y acostate con los pies firmes en el piso."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Agarrá la barra un poco más ancho que los hombros y bajala al pecho alto, con los codos a unos cuarenta y cinco grados."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Hacé una pausa breve arriba del pecho y empujá la barra hasta estirar los brazos, sin rebotar."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si despegás la cadera del banco, arqueás de más la espalda y perdés estabilidad."
+    },
+    {
+      "id": "06",
+      "text": "Claves: banco inclinado, codos a cuarenta y cinco grados, pausa en el pecho alto y pies firmes."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de ocho a doce repeticiones con noventa segundos de pausa. Elegí un peso que te deje controlar la bajada."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

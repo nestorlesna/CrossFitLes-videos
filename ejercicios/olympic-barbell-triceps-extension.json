@@ -1,0 +1,373 @@
+{
+  "slug": "olympic-barbell-triceps-extension",
+  "name": "Olympic Barbell Triceps Extension",
+  "category": "GIMNASIO · BRAZOS",
+  "tags": [
+    "Tríceps",
+    "Hombros"
+  ],
+  "descripcion": "Sentado al borde de un banco plano, con la barra sobre la cabeza y las manos al ancho de los hombros, bajá la barra detrás de la nuca flexionando los codos. Los brazos superiores quedan cerca de la cabeza y quietos, la espalda firme y los pies en el piso. Estirá los brazos para volver arriba.",
+  "revisado": false,
+  "notas": "El GIF muestra sentado al borde de un banco plano (no de pie, como dice el dataset): se modeló con prop bench y tronco vertical.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 520,
+    "y": 1508,
+    "scale": 0.72
+  },
+  "shadow": false,
+  "initialPose": "ESTIRA",
+  "props": [
+    {
+      "type": "bench",
+      "x0": -520,
+      "x1": 120,
+      "h": 200
+    },
+    {
+      "type": "barbell",
+      "r": 84
+    }
+  ],
+  "poses": {
+    "ESTIRA": {
+      "hip": [0, -196],
+      "ankle": [250, 0],
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 166,
+      "fa": 8,
+      "ua2": 166,
+      "fa2": 8
+    },
+    "MEDIO": {
+      "hip": [0, -196],
+      "ankle": [250, 0],
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 166,
+      "fa": 62,
+      "ua2": 166,
+      "fa2": 62
+    },
+    "FLEX": {
+      "hip": [0, -196],
+      "ankle": [250, 0],
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 166,
+      "fa": 118,
+      "ua2": 166,
+      "fa2": 118
+    },
+    "CODO_BAD": {
+      "hip": [0, -196],
+      "ankle": [250, 0],
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 122,
+      "fa": 62,
+      "ua2": 122,
+      "fa2": 62
+    },
+    "ESPALDA_BAD": {
+      "hip": [0, -196],
+      "ankle": [250, 0],
+      "b": -16,
+      "hd": -8,
+      "g": 0,
+      "ua": 166,
+      "fa": 8,
+      "ua2": 166,
+      "fa2": 8
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.4,
+      "badge": "GIMNASIO · BRAZOS",
+      "head": [
+        "EXTENSIÓN",
+        "SENTADO"
+      ],
+      "sub": "Codos quietos",
+      "vo": "Extensión de tríceps sentado con barra: codos quietos y la barra baja detrás de la nuca.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.9,
+          "dur": 0.6
+        },
+        {
+          "to": "FLEX",
+          "at": 1.7,
+          "dur": 0.7
+        },
+        {
+          "to": "ESTIRA",
+          "at": 3.2,
+          "dur": 0.9
+        }
+      ]
+    },
+    {
+      "min": 5.0,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "ARRIBA"
+      ],
+      "sub": "Brazos estirados",
+      "vo": "Sentate al borde del banco, espalda firme, pies en el piso y la barra arriba.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "BRAZOS ESTIRADOS",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.4,
+      "numeral": "1",
+      "badge": "PASO 1 / 2",
+      "head": [
+        "BAJÁ",
+        "DETRÁS"
+      ],
+      "sub": "Codo cerca de la cabeza",
+      "vo": "Bajá la barra detrás de la nuca flexionando los codos. Los brazos quedan cerca de la cabeza y quietos.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.6,
+          "dur": 0.7
+        },
+        {
+          "to": "FLEX",
+          "at": 1.3,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "CODO CERCA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "numeral": "2",
+      "badge": "PASO 2 / 2",
+      "head": [
+        "ESTIRÁ",
+        "ARRIBA"
+      ],
+      "sub": "Sin arquear",
+      "vo": "Paso dos. Estirá los brazos para volver arriba sin mover los codos y sin arquear la espalda.",
+      "moves": [
+        {
+          "cut": "FLEX",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.6,
+          "dur": 0.7
+        },
+        {
+          "to": "ESTIRA",
+          "at": 1.4,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "SIN ARQUEAR",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 5.6,
+      "badge": "ASÍ NO",
+      "head": [
+        "ABRIR LOS",
+        "CODOS"
+      ],
+      "sub": "Codos apuntan arriba",
+      "vo": "Así no. Si abrís los codos hacia los costados, el tríceps pierde tensión y el hombro trabaja de más.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "to": "CODO_BAD",
+          "at": 0.5,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            840,
+            760
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.4
+        },
+        {
+          "type": "ring",
+          "pos": {
+            "j": "CODO_BAD.E"
+          },
+          "r": 54,
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7.2,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Codos pegados",
+        "Barra detrás",
+        "Espalda firme",
+        "Rango completo"
+      ],
+      "vo": "Claves: codos pegados a la cabeza, barra detrás de la nuca, espalda firme y rango completo.",
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "FLEX",
+              0.8
+            ],
+            [
+              "ESTIRA",
+              0.9
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6.6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 10-12"
+      ],
+      "sub": "Tríceps",
+      "vo": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Elegí un peso que controles.",
+      "chips": [
+        {
+          "label": "1 · BAJÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · ESTIRÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · REPETÍ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "ESTIRA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "FLEX",
+              0.8
+            ],
+            [
+              "ESTIRA",
+              0.9
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "FLEX",
+    "grip": 0,
+    "zoom": 1.05,
+    "dy": 100
+  },
+  "youtube": {
+    "titulo": "Extensión de Tríceps Sentado con Barra 🔥 Codos quietos | Gimnasio",
+    "tags": [
+      "olympic barbell triceps extension",
+      "extensión de tríceps",
+      "tríceps sentado",
+      "tríceps sobre la cabeza",
+      "tríceps",
+      "brazos",
+      "barra",
+      "gimnasio",
+      "musculación",
+      "banco plano"
+    ],
+    "descripcion": "🔥 OLYMPIC BARBELL TRICEPS EXTENSION (extensión de tríceps sentado con barra) — codos quietos, barra detrás y espalda firme\n\n¿Te cuesta aislar el tríceps? Sentado al borde del banco, con la espalda firme y los codos cerca, la barra trabaja el tríceps sin que el torso haga trampa. 💪\n\n📋 PASO A PASO\n1️⃣ Sentate al borde de un banco plano, pies en el piso, espalda firme y barra arriba con los brazos estirados.\n2️⃣ Bajá la barra detrás de la nuca flexionando los codos.\n3️⃣ Mantené los brazos superiores cerca de la cabeza y quietos.\n4️⃣ Estirá los brazos para volver arriba sin arquear la espalda.\n\n✅ CLAVES DE TÉCNICA\n• Codos cerca de la cabeza y quietos\n• Barra detrás de la nuca\n• Espalda firme, sin arquear\n• Rango completo, sin rebotar\n\n🎯 QUÉ TRABAJA\nTríceps · Hombros\n\n⏱️ CUÁNTO\n3 series de 10-12 repeticiones con 90 segundos de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de entrenamiento.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #ExtensionDeTriceps #Brazos #Musculacion #Entrenamiento"
+  }
+}

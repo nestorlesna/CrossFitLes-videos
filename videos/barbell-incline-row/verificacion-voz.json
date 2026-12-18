@@ -1,0 +1,51 @@
+{
+ "01.es": {
+  "sha": "bddc24d168baad359c46e9aa3aae150f8e9c0844",
+  "esperado": "Remo con barra y pecho apoyado en banco inclinado. Tirá al pecho y bajá con control.",
+  "score": 0.938,
+  "faltan": [],
+  "oido": "Remo con barra y pecho apoyado en banco inclinado. Tira el pecho y baja con control."
+ },
+ "02": {
+  "sha": "8cc8d12b528ed01149182a39c236a4d5806afc4d",
+  "esperado": "Apoyá el pecho en el banco inclinado y dejá la barra colgando con los brazos estirados.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Apoya el pecho en el banco inclinado y deja la barra colgando con los brazos estirados."
+ },
+ "03": {
+  "sha": "0cb2e2b863dc00a385180a461436b75de9121ee5",
+  "esperado": "Paso uno. Tirá la barra hacia el pecho llevando los codos atrás, sin despegar el pecho del banco.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 1. Tira la barra hacia el pecho llevando los codos atrás, sin despegar el pecho del banco."
+ },
+ "04": {
+  "sha": "59934d418755d65d646f788c3bcb561a469f34f8",
+  "esperado": "Paso dos. Hacé una pausa breve con la barra cerca del pecho y bajala despacio hasta estirar los brazos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 2. Hace una pausa breve con la barra cerca del pecho y bájala despacio hasta estirar los brazos."
+ },
+ "05": {
+  "sha": "36fc8b7a1b4dd0638f645737192f73ff5dcc09b9",
+  "esperado": "Así no. Si levantás el pecho del banco para tirar, perdés el apoyo y la espalda baja ayuda de más.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Así no, si levantás el pecho del banco para tirar, perdés el apoyo y la espalda baja ayuda de más."
+ },
+ "06": {
+  "sha": "900301b45a6d727cc9debcd1059dbeed3a521563",
+  "esperado": "Claves: pecho apoyado en el banco, codos hacia atrás, pausa arriba y bajada controlada.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Claves, pecho apoyado en el banco, codos hacia atrás, pausa arriba y bajada controlada."
+ },
+ "07": {
+  "sha": "7c623ac3cfe39eb7fa9367708e5bfae6d85bbd73",
+  "esperado": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Apretá los omóplatos arriba sin impulso.",
+  "score": 0.833,
+  "faltan": [],
+  "oido": "3 series de 10 a 12 repeticiones con 90 segundos de pausa. Apretalo somó platos arriba sin impulso."
+ }
+}

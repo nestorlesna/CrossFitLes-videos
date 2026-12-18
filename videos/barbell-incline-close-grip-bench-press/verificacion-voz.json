@@ -1,0 +1,51 @@
+{
+ "01.es": {
+  "sha": "44a8c9385256c13e4b5b6afe66c35601b16b70b4",
+  "esperado": "Press inclinado con agarre cerrado. Codos pegados y empuje hasta estirar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "press inclinado con agarre cerrado, codos pegados y empuje hasta estirar."
+ },
+ "02": {
+  "sha": "5eb1e962c90cd4aa0887ab303fd09d77f66d82c3",
+  "esperado": "Ubicá el banco a unos cuarenta y cinco grados y acostate con los pies firmes.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Ubica el banco a unos 45 grados y acostate con los pies firmes."
+ },
+ "03": {
+  "sha": "0b5a5eb894d034bda55012c6798cd2423aa8c96f",
+  "esperado": "Paso uno. Agarrá la barra más cerrado que los hombros y bajala al pecho alto con los codos pegados al torso.",
+  "score": 0.952,
+  "faltan": [],
+  "oido": "Paso 1. Agarra la barra más cerrado que los hombros y bajala el pecho alto con los codos pegados al torso."
+ },
+ "04": {
+  "sha": "e37e0bbfae6b0d41d081d559f30c2bdbc12ace6e",
+  "esperado": "Paso dos. Hacé una pausa breve y empujá hasta estirar los brazos, manteniendo los codos cerca del cuerpo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 2. Hace una pausa breve y empuja hasta estirar los brazos, manteniendo los codos cerca del cuerpo."
+ },
+ "05": {
+  "sha": "623b784e7206942ef708a236531e3a059532a679",
+  "esperado": "Así no. Si frenás la barra a mitad de camino, el tríceps trabaja menos y te falta recorrido.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Así no. Si frenas la barra a mitad de camino, el tríceps trabaja menos y te falta recorrido."
+ },
+ "06": {
+  "sha": "c336e0821f957b1e35b17de0ded8ff9ba92384a5",
+  "esperado": "Claves: agarre cerrado, codos pegados al torso, pausa breve y recorrido completo al pecho.",
+  "score": 0.933,
+  "faltan": [],
+  "oido": "Claves, agarre cerrado, codos pegados al torso, pausa breve y recorrido completo al pecho. Al pecho."
+ },
+ "07": {
+  "sha": "1eafece0673d61c0d2507cb5a5db68473ea1e20b",
+  "esperado": "Tres series de ocho a doce repeticiones con noventa segundos de pausa. Bajá el peso si abrís los codos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "3 series de 8 a 12 repeticiones con 90 segundos de pausa. Baja el peso si abrís los codos."
+ }
+}

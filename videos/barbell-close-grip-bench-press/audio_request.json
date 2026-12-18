@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Close-grip Bench Press",
+      "text": "Press de banca con agarre cerrado. Codos pegados y empuje hasta estirar."
+    },
+    {
+      "id": "02",
+      "text": "Acostate en el banco plano, con los pies firmes en el piso y la espalda bien apoyada."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Bajá la barra con control hasta el pecho, manteniendo los codos cerca del torso."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Hacé una pausa breve y empujá la barra hasta estirar los brazos, sin rebotar en el pecho."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si abrís los codos hacia los costados, el pecho se lleva el trabajo y el tríceps pierde tensión."
+    },
+    {
+      "id": "06",
+      "text": "Claves: agarre cerrado, codos pegados al torso, pausa breve al pecho y empuje sin rebotar."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de ocho a doce repeticiones con noventa segundos de pausa. Elegí un peso que controles."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Lying Back of the Head Tricep Extension",
+      "text": "Acostado, bajá la barra detrás de la cabeza."
+    },
+    {
+      "id": "02",
+      "text": "Acostate en un banco plano con los pies firmes y sostené la barra sobre el pecho con los brazos estirados."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Mantené los brazos superiores quietos y bajá la barra lentamente por detrás de la cabeza."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Hacé una pausa breve y estirá los codos para volver a subir la barra sobre el pecho."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si movés los codos hacia adelante, el tríceps pierde aislamiento y el hombro hace más fuerza."
+    },
+    {
+      "id": "06",
+      "text": "Claves: codos quietos, bajada detrás de la cabeza, recorrido completo y pies firmes."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Usá un peso que te permita frenar la bajada."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

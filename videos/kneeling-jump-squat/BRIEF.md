@@ -13,7 +13,7 @@ angle: how-to
 ## Intent
 
 Video instructivo vertical del ejercicio "Kneeling Jump Squat" para que un alumno sepa cómo ejecutarlo.
-Descripción (verbatim): "De rodillas con la barra en la espalda, saltÃ¡ explosivo extendiendo caderas y rodillas, y aterrizÃ¡ suave con las rodillas blandas. Peso liviano y calidad antes que altura."
+Descripción (verbatim): "De rodillas con la barra en la espalda, saltá explosivo extendiendo caderas y rodillas, y aterrizá suave con las rodillas blandas. Peso liviano y calidad antes que altura."
 
 ## Notes
 

@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Decline Wide-grip Press",
+      "text": "Press declinado con agarre ancho. Bajá al pecho y empujá fuerte."
+    },
+    {
+      "id": "02",
+      "text": "Acostate en el banco declinado, con los pies sujetos y la espalda apoyada."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Con agarre amplio, bajá la barra al pecho con los codos hacia los costados."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Empujá la barra hasta estirar los brazos, sin rebotar ni mover los pies."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si cortás el recorrido y no llegás al pecho, el pecho trabaja a medias."
+    },
+    {
+      "id": "06",
+      "text": "Claves: agarre amplio, codos hacia los costados, barra al pecho y empuje completo."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de ocho a doce repeticiones con noventa segundos de pausa. Usá un peso que controles."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

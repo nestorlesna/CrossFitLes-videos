@@ -499,3 +499,23 @@ Problemas encontrados al generar videos, cómo se resolvieron y qué conviene ha
   OpenCode) con el paso a paso de un video nuevo. Prueba del largo borrada.
 - `make-largo --lista` borra los links de YouTube de la LISTA: los sacaba de `~/.claude/skills/youtube-upload/uploads_log.csv`,
   que ya no existe. Por ahora, `git checkout videos-largos/LISTA.md` después de regenerarla.
+- **2026-12-14: «barra» vs «barba/vara» en Whisper (Chatterbox).** En `olympic-barbell-triceps-extension` la línea que dice
+  «barra» se oyó «barba» (0,95) o «vara» (0,90) en varias tomas; a veces sale 1,00 en la toma 4. No es un problema audible
+  del TTS: si tras 6 tomas sigue, queda en `voz-dudosas.txt` y el profe escucha esa línea antes de publicar. No reescribir
+  la frase entera solo por esto.
+- **Duración de un short: el `min` no recorta si el audio es más largo.** `build-index.mjs` arma cada escena como
+  `VO_LEAD (0,25) + audio + TAIL (0,75)`; si el wav dura más que `min`, manda el wav. Bajar `min` no acorta nada. Para
+  recortar hay que acortar el `vo` (en D346, sacar «Paso uno.» porque el badge ya dice «PASO 1 / 2» ahorró 1,4 s y dejó
+  el video en 50,8 s). Ojo: cualquier cambio de texto en la ficha hace que Whisper vuelva a controlar todas las líneas.
+
+## 2026-12-17 — Lote dataset D353–D362 (10 cortos, Chatterbox, `barbell + bench`)
+- 10/10 renderizados y con voz verificada por Whisper; checklist dataset 362/1220. Todos usan `barbell` + `bench` (props ya dibujados, sin cambios de `PROPS`).
+- D353–D358 (press/pullover en banco declinado y plano): `bench` con `tilt -15°, pivot [80,-266]` y rig `{x:563,y:1508.2,scale:0.7}`; D353 en banco plano con rig `{x:600,y:1500,scale:0.9}`.
+- D359 reutiliza poses de `barbell-decline-pullover`; D360, las de `barbell-bent-arm-pullover`. D361 reutiliza poses de `barbell-glute-bridge` con banco a la derecha (`{x0:300,x1:520,h:160}`), rig `{x:535,y:1502,scale:0.88}` y tobillos en `[330,-160]`.
+- **GIF manda sobre el CSV cuando se contradicen** (casos de este lote, documentados en `notas`):
+  - D360 `barbell-front-raise-and-pullover`: el CSV pedía elevación frontal de pie, pero el GIF es pullover en banco plano; se modeló el pullover.
+  - D361 `barbell-glute-bridge-two-legs-on-bench`: el CSV pedía puente con una pierna, pero el GIF es puente de glúteos a dos piernas con hombros/cabeza en el piso, pies en el banco y barra sobre la cadera; se modeló el GIF.
+- **Miniatura con poses que pisan el `g` (`g:1`)**: en D361 la miniatura tenía `grip:0` y el brazo libre ignoraba la barra (la barra quedaba dibujada debajo del piso) aunque el video salía bien. Corregido con `miniatura.grip = 1` y regenerado solo la miniatura. Revisar siempre la miniatura cuando la pose pisa `g`/`ua`/`fa`.
+- D361 `barbell-guillotine-bench-press`: se rebasó sobre `barbell-bench-press` renombrando poses a `ARRIBA/MEDIO/ABAJO`; al principio falló `build-index.mjs` porque los `moves` seguían con `UP/PRESS/DOWN`. Si se renombran poses en la ficha, actualizar también `cut`/`to`/`seq` y `miniatura.pose`.
+- Avisos de Whisper para que escuche el profe antes de publicar: D354 `06` «codos»→«codo»; D359 `04` «volvé»→«volví»; D360 `04` «barra»→«vara»; D361 `05` «subí»→«subís» y `07` «usá»→«usó». Las transcripciones quedan en `videos/<slug>/voz-dudosas.txt`.
+

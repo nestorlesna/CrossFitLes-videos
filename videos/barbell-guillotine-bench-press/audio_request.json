@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Guillotine Bench Press",
+      "text": "En banco plano, bajá la barra hacia el cuello con los codos abiertos y empujá."
+    },
+    {
+      "id": "02",
+      "text": "Acostate en el banco plano con los pies firmes, la espalda apoyada y la barra arriba del pecho."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Bajá la barra lentamente hacia el cuello, manteniendo los codos apuntando hacia afuera."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Hacé una pausa breve con la barra sobre el cuello y empujá hasta estirar los brazos."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si no estirás los brazos arriba, perdés fuerza y el trabajo del pecho baja."
+    },
+    {
+      "id": "06",
+      "text": "Claves: barra hacia el cuello, codos abiertos, pausa breve y empuje controlado hasta estirar los brazos."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de ocho a doce repeticiones con noventa segundos de pausa. Usá un peso que puedas controlar siempre."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

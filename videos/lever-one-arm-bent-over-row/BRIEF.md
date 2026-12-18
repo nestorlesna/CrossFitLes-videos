@@ -13,7 +13,7 @@ angle: how-to
 ## Intent
 
 Video instructivo vertical del ejercicio "Lever One Arm Bent Over Row" para que un alumno sepa cómo ejecutarlo.
-Descripción (verbatim): "Remo inclinado a un brazo con barra: inclinate desde la cadera con la espalda recta, tirÃ¡ la barra al pecho con el codo atrÃ¡s y cambiÃ¡ de brazo."
+Descripción (verbatim): "Remo inclinado a un brazo con barra: inclinate desde la cadera con la espalda recta, tirá la barra al pecho con el codo atrás y cambiá de brazo."
 
 ## Notes
 

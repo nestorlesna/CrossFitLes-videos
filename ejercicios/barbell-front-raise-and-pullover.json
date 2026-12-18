@@ -1,0 +1,440 @@
+{
+  "slug": "barbell-front-raise-and-pullover",
+  "name": "Barbell Front Raise and Pullover",
+  "category": "GIMNASIO · PECHO",
+  "tags": [
+    "Pectorales",
+    "Hombros",
+    "Tríceps"
+  ],
+  "descripcion": "Acostado en un banco plano con los pies firmes en el piso, sostené la barra con agarre prono y los brazos casi rectos arriba del pecho. Bajá la barra en arco detrás de la cabeza, hacé una pausa breve y volvé a la posición inicial.",
+  "revisado": false,
+  "notas": "El GIF del dataset muestra un pullover con barra en banco plano (no una elevación frontal de pie); manda el GIF según GENERAR_VIDEOS_DATASET §4. Se reutilizaron las poses probadas de barbell-bent-arm-pullover, con codos semiflexionados.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 600,
+    "y": 1508.9,
+    "scale": 0.74
+  },
+  "initialPose": "ARRIBA",
+  "props": [
+    {
+      "type": "bench",
+      "x0": -380,
+      "x1": 120,
+      "h": 200
+    },
+    {
+      "type": "barbell",
+      "r": 80
+    }
+  ],
+  "poses": {
+    "ARRIBA": {
+      "hip": [
+        -20,
+        -196
+      ],
+      "ankle": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "b": -90,
+      "hd": -92,
+      "g": 0,
+      "ed": 1,
+      "ua": 172,
+      "fa": 18,
+      "ua2": 172,
+      "fa2": 18
+    },
+    "MEDIO": {
+      "hip": [
+        -20,
+        -196
+      ],
+      "ankle": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "b": -90,
+      "hd": -92,
+      "g": 0,
+      "ed": 1,
+      "ua": 198,
+      "fa": 24,
+      "ua2": 198,
+      "fa2": 24
+    },
+    "ATRAS": {
+      "hip": [
+        -20,
+        -196
+      ],
+      "ankle": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "b": -90,
+      "hd": -92,
+      "g": 0,
+      "ed": 1,
+      "ua": 224,
+      "fa": 30,
+      "ua2": 224,
+      "fa2": 30
+    },
+    "CODO_BAD": {
+      "hip": [
+        -20,
+        -196
+      ],
+      "ankle": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "b": -90,
+      "hd": -92,
+      "g": 0,
+      "ed": 1,
+      "ua": 200,
+      "fa": 90,
+      "ua2": 200,
+      "fa2": 90
+    },
+    "CADERA_BAD": {
+      "hip": [
+        -20,
+        -176
+      ],
+      "ankle": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "b": -96,
+      "hd": -96,
+      "g": 0,
+      "ed": 1,
+      "ua": 224,
+      "fa": 30,
+      "ua2": 224,
+      "fa2": 30
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5.0,
+      "badge": "GIMNASIO · PECHO",
+      "head": [
+        "PULLOVER",
+        "EN BANCO"
+      ],
+      "sub": "Brazos semiflexionados",
+      "vo": "Barbell Front Raise and Pullover: en banco plano, bajá la barra detrás de la cabeza y volvé arriba.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.6
+            ],
+            [
+              "ATRAS",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ARRIBA",
+              0.65
+            ]
+          ],
+          "at": 0.8,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "ARRIBA"
+      ],
+      "sub": "Pecho abierto",
+      "vo": "Acostate boca arriba en el banco plano, con los pies en el piso y la barra arriba del pecho.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1210
+          ],
+          "text": "PIES EN EL PISO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 2",
+      "head": [
+        "BAJÁ",
+        "DETRÁS"
+      ],
+      "sub": "En arco, controlado",
+      "vo": "Paso uno. Bajá la barra detrás de la cabeza formando un arco, con los codos semiflexionados.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.5,
+          "dur": 0.55
+        },
+        {
+          "to": "ATRAS",
+          "at": 1.05,
+          "dur": 0.65
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "CODO SEMIFLEXIONADO",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 2",
+      "head": [
+        "VOLVÉ",
+        "ARRIBA"
+      ],
+      "sub": "Sin estirar del todo",
+      "vo": "Paso dos. Volvé a subir la barra sobre el pecho sin estirar del todo los codos, sintiendo el pecho.",
+      "moves": [
+        {
+          "cut": "ATRAS",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.5,
+          "dur": 0.55
+        },
+        {
+          "to": "ARRIBA",
+          "at": 1.05,
+          "dur": 0.65
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "PECHO ACTIVO",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 5.0,
+      "badge": "ASÍ NO",
+      "head": [
+        "DOBLÁS",
+        "DE MÁS"
+      ],
+      "sub": "Se vuelve extensión",
+      "vo": "Así no. Si flexionás demasiado los codos, el pullover se convierte en una extensión y perdés el trabajo.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "CODO_BAD",
+          "at": 0.4,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            840,
+            760
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.2
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "CODO DE MÁS",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 6.2,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Codos semiflexionados",
+        "Barra detrás de la cabeza",
+        "Pecho abierto",
+        "Sin arquear la espalda"
+      ],
+      "vo": "Claves: codos semiflexionados, barra detrás de la cabeza, pecho abierto y sin arquear la espalda.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.6
+            ],
+            [
+              "ATRAS",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ARRIBA",
+              0.65
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 5.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 10-12"
+      ],
+      "sub": "Pecho y dorsales",
+      "vo": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Controlá siempre la bajada.",
+      "chips": [
+        {
+          "label": "1 · BAJÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · PAUSÁ",
+          "at": 1.2
+        },
+        {
+          "label": "3 · VOLVÉ",
+          "at": 1.8
+        }
+      ],
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.6
+            ],
+            [
+              "ATRAS",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ARRIBA",
+              0.65
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "ATRAS",
+    "grip": 0,
+    "zoom": 1.0,
+    "dy": 120
+  },
+  "youtube": {
+    "titulo": "Pullover en Banco Plano con Barra 🔥 Pecho y Hombros | Gimnasio",
+    "tags": [
+      "barbell front raise and pullover",
+      "pullover en banco plano",
+      "pullover con barra",
+      "pullover acostado",
+      "pecho",
+      "pectorales",
+      "hombros",
+      "deltoides",
+      "tríceps",
+      "barra",
+      "gimnasio",
+      "musculación"
+    ],
+    "descripcion": "🔥 BARBELL FRONT RAISE AND PULLOVER (Pullover en banco plano con barra) — acostado en banco plano, bajá la barra en arco detrás de la cabeza con codos semiflexionados\n\n¿Querés abrir el pecho y ganar movilidad en los hombros? El pullover en banco plano con barra te da un arco amplio y controlado. 💪\n\n📋 PASO A PASO\n1️⃣ Acostate boca arriba en un banco plano con los pies firmes en el piso.\n2️⃣ Agarrá la barra con agarre prono, con las manos un poco más separadas que los hombros.\n3️⃣ Extendé los brazos arriba del pecho con los codos semiflexionados.\n4️⃣ Bajá la barra en arco detrás de la cabeza, hacé una pausa breve y volvé a la posición inicial.\n\n⚠️ ERRORES COMUNES\n❌ Doblar demasiado los codos y convertirlo en extensión\n❌ Arquear la espalda y despegar la cadera\n❌ Bajar la barra de golpe sin controlar el arco\n\n✅ CLAVES DE TÉCNICA\n• Codos semiflexionados y estables\n• Arco largo detrás de la cabeza\n• Pecho abierto y hombros lejos de las orejas\n• Pies firmes en el piso\n\n🎯 QUÉ TRABAJA\nPectorales · Hombros · Tríceps\n\n⏱️ CUÁNTO\n3 series de 10-12 repeticiones con 90 segundos de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de entrenamiento.\n\nEmpezá con la barra vacía y pedí supervisión si sentís molestia en los hombros.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #PulloverBancoPlano #Pecho #Musculacion #Entrenamiento"
+  }
+}

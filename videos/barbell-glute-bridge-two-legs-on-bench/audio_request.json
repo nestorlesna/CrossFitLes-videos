@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Glute Bridge Two Legs on Bench",
+      "text": "Con los pies en el banco, subí la cadera con la barra y apretá el glúteo."
+    },
+    {
+      "id": "02",
+      "text": "Apoyá la espalda y la cabeza en el piso, con los pies en el banco y la barra sobre la cadera."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Empujá con los talones y subí la cadera hasta alinear rodillas, cadera y hombros."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Apretá el glúteo un segundo arriba y bajá la cadera controlando la barra."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si subís arqueando la espalda, el trabajo se va a la lumbar. Subí solo hasta la línea recta."
+    },
+    {
+      "id": "06",
+      "text": "Claves: pies firmes en el banco, empujá con los talones, subí hasta la línea recta y apretá el glúteo."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce repeticiones con un minuto de pausa. Usá una toalla si la barra molesta en la cadera."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}
