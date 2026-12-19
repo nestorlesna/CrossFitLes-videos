@@ -32,11 +32,11 @@ Todo el contenido (voz TTS, imagen generada) se marca en YouTube como **«conten
 
 ### Los tres grandes grupos de ejercicios
 
-| Grupo | Qué es | Lista maestra | Cómo se hace | Estado (2026-11-23, según `CHECKLIST.md`) |
+| Grupo | Qué es | Lista maestra | Cómo se hace | Estado (2026-12-18, según `CHECKLIST.md`) |
 |---|---|---|---|---|
-| **Normales** | Ejercicios de la app FitLesUY (CrossFit, movilidad, cardio…). | `ejercicios/ejercicios.csv` | `GENERAR_VIDEOS.md` | 339 fichas; **327 con largo renderizado** (auditoría 2026-11-23: ver §9 para los 12 que faltan, los cortos pendientes y desactualizados). Pueden aparecer nuevos. |
+| **Normales** | Ejercicios de la app FitLesUY (CrossFit, movilidad, cardio…). | `ejercicios/ejercicios.csv` | `GENERAR_VIDEOS.md` | **342/342** con largo y corto. Pueden aparecer nuevos. |
 | **Máquinas** | Ejercicios de máquinas de gimnasio más usadas. Una fila por video. | `ejercicios/maquinas.csv` (`M1, M2…`) | `GENERAR_VIDEOS_MAQUINAS.md` | **36/36 completos.** |
-| **Dataset** | Ejercicios de un proyecto externo público con miles de ejercicios, pasados a video. | `ejercicios/dataset.csv` (`D1, D2…`, lotes `Dxx`) | `GENERAR_VIDEOS_DATASET.md` (usa los dos anteriores según la columna `formato`) | **207/1222 (~17 %)**, sigue por `D208`. Hay props (implementos) sin dibujar que se listan en el CHECKLIST. |
+| **Dataset** | Ejercicios de un proyecto externo público con miles de ejercicios, pasados a video. | `ejercicios/dataset.csv` (`D1, D2…`, lotes `Dxx`) | `GENERAR_VIDEOS_DATASET.md` (usa los dos anteriores según la columna `formato`) | **371/1215 (~31 %)** renderizados; 359 largos y 325 cortos en YouTube. Hay props (implementos) sin dibujar que se listan en el CHECKLIST. |
 
 Cada ejercicio es un **slug** (ej. `air-squat`, `barbell-bench-press`); es la clave que une todos los archivos y
 registros. Una ficha JSON por ejercicio en `ejercicios/<slug>.json` es lo único que se escribe a mano; el resto se genera.
@@ -244,9 +244,22 @@ node plantilla/largo/make-largo.mjs --lista           # regenerar videos-largos/
 
 ---
 
-## 9. Estado de un vistazo (2026-11-23) y pendientes principales
+## 9. Estado de un vistazo (2026-12-18) y pendientes principales
 
 > Instantánea: los números reales salen de `CHECKLIST.md` y los CSV; actualizá esta sección al cerrar etapas grandes.
+
+**Estado al 2026-12-18:**
+
+- **Renders:** normales 342/342, máquinas 36/36, dataset 371/1215 (`CHECKLIST.md`). Los nuevos van con voz Chatterbox (ver `AGENTS.md`).
+- **Cortos en YouTube:** **703** en `cortos-subidos.csv`, todos públicos y en la lista «Videos cortos de ejercicios» (los 703 archivos en `subidos/EnYoutube/`). El plan de 325 cortos del dataset (`youtube-revision/plan-cortos.json`) quedó **terminado** el 2026-12-18. **103 cortos sin miniatura** (`awk -F';' '$6=="no"' cortos-subidos.csv`): se cargan cuando se renueva el tope diario (~100 cada 24 h móviles).
+- **Largos en YouTube:** **625** en `programacion-largos-subidos.csv` (el último, `barbell-lying-extension`, programado para el **23 abr 2027 20:00**; siguiente franja libre **24 abr 2027 08:00**, 4/día). `largos-miniatura-pendiente.csv`: **539 con miniatura, 0 pendientes**. `CALENDARIO-YOUTUBE.md`: 180 «publicado», 541 «programado».
+- **Largos retenidos por voz dudosa** (no se suben hasta que el dueño escuche `videos/<slug>/voz-dudosas.txt`): `barbell-decline-bench-press`, `barbell-decline-wide-grip-pullover`, `barbell-front-raise-and-pullover`, `barbell-glute-bridge-two-legs-on-bench`, y los 8 del 15-dic (`floor-fly-with-barbell`, `frankenstein-squat`, `kneeling-jump-squat`, `landmine-180`, `landmine-lateral-raise`, `lever-bent-over-row`, `lever-one-arm-bent-over-row`, `olympic-barbell-hammer-curl`).
+- **Sin corto todavía:** los largos nuevos del dataset posteriores al plan de cortos (p. ej. los 18 programados el 18-dic, `barbell-bench-front-squat` … `barbell-lying-extension`).
+- **Vinculación:** 737 filas en `vinculos.csv` (todas con ID de largo; 35 sin corto). Corto→largo hecho en 115 y largo→corto en 147; el resto queda `pendiente` porque el largo está programado (Studio solo ofrece videos públicos como «Vídeo relacionado»).
+- **Planilla para la app** (`videos-youtube-para-app.csv`): 703 filas, todas con corto y 233 con largo publicado (los programados aparecen al pasar su fecha).
+- Detalle de cada tanda y trampas de Studio: `SUBIR-A-YOUTUBE.md` (§6 duodecies y siguientes). Funciones para pegar en Studio: `youtube-revision/studio-cortos.js` y `studio-largos.js`.
+
+**Instantánea anterior (2026-11-23), como referencia histórica:**
 
 **Auditoría de archivos (2026-11-23, contra los `.mp4` reales con `ffprobe`: todos 1080×1920, con audio; largos 39–134 s, cortos 7,7–15,6 s):**
 

@@ -1,0 +1,51 @@
+{
+ "01.es": {
+  "sha": "5c218ea9dc2d1af71a1a17e30af1e070a55e6ee1",
+  "esperado": "Barbell Lying Lifting: puente de glúteo con la espalda alta en un banco y la barra sobre la cadera. Empujá con los talones y subí la cadera.",
+  "score": 0.963,
+  "faltan": [],
+  "oido": "Barbell Line Lifting. Puente de glúteo con la espalda alta en un banco y la barra sobre la cadera. Empujá con los talones y subí la cadera."
+ },
+ "02": {
+  "sha": "01ade4692ef698f704044622fdfe96bf68740e79",
+  "esperado": "Apoyá la espalda alta en el banco y los pies planos en el piso. Colocá la barra sobre la cadera y sujetala con las dos manos.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Apoyá la espalda alta en el banco y los pies planos en el piso. Colocá la barra sobre la cadera y sujetála con las dos manos."
+ },
+ "03": {
+  "sha": "5bd415e2d62599b42da8e50e64503968b2aa5694",
+  "esperado": "Paso uno. Empujá con los talones y subí la cadera hasta alinear rodillas, cadera y hombros. Apretá el glúteo arriba.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 1. Empujá con los talones y subí la cadera hasta alinear rodillas, cadera y hombros. Apretá el glúteo arriba."
+ },
+ "04": {
+  "sha": "cce18e98b9ee68d1f1cfe6c6e509db5e3dcb474d",
+  "esperado": "Paso dos. Hacé una pausa breve y bajá la cadera con control hasta la posición inicial, sin soltar la barra.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 2. Hace una pausa breve y baja la cadera con control hasta la posición inicial sin soltar la barra."
+ },
+ "05": {
+  "sha": "03f3773c2e008005bd7af38401c3e9dac297b69e",
+  "esperado": "Así no. Si subís más allá de la línea recta arqueando la espalda, el esfuerzo se va a la zona lumbar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Así no. Si subís más allá de la línea recta arqueando la espalda, el esfuerzo se va a la zona lumbar."
+ },
+ "06": {
+  "sha": "ae8aada53880e57311fb038626a21044c9ce0568",
+  "esperado": "Claves: espalda alta apoyada en el banco, pies firmes, empujá con los talones y apretá el glúteo arriba.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Claves, espalda alta, apoyada en el banco, pies firmes, empuja con los talones y apretá el glúteo arriba."
+ },
+ "07": {
+  "sha": "073377607c99319f645bc4640d00627cbb00730d",
+  "esperado": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Controlá la bajada y no arquees la espalda.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tres series de 10 a 12 repeticiones con 90 segundos de pausa. Controla la bajada y no arquees la espalda."
+ }
+}

@@ -11,7 +11,7 @@
 
 ## Line 2 — POSICIÓN INICIAL (Frame 2)
 
-    Acostate en un banco plano con los pies firmes y sostené la barra sobre el pecho con los brazos estirados.
+    Acostate en un banco plano con los pies firmes y agarrá la barra sobre el pecho con los brazos estirados.
 
 ## Line 3 — PASO 1 / 2 (Frame 3)
 
@@ -23,7 +23,7 @@
 
 ## Line 5 — ASÍ NO (Frame 5)
 
-    Así no. Si movés los codos hacia adelante, el tríceps pierde aislamiento y el hombro hace más fuerza.
+    Así no. Mover los codos hacia adelante hace que el tríceps pierda aislamiento y el hombro trabaje más.
 
 ## Line 6 — CLAVES (Frame 6)
 

@@ -1,0 +1,426 @@
+{
+  "slug": "barbell-lying-lifting-on-hip",
+  "name": "Barbell Lying Lifting (On Hip)",
+  "category": "GIMNASIO · PIERNAS",
+  "tags": [
+    "Glúteos",
+    "Isquiotibiales",
+    "Core"
+  ],
+  "descripcion": "Apoyá la espalda alta y la cabeza en un banco plano, con los pies planos en el piso y las rodillas flexionadas. Sujetá la barra con agarre prono sobre la cadera. Empujá con los talones y subí la cadera hasta alinear rodillas, cadera y hombros; hacé una pausa breve y bajá con control.",
+  "revisado": false,
+  "notas": "El GIF muestra un puente de glúteo con la espalda alta apoyada en un banco y los pies en el piso (hip thrust), con la barra sobre la cadera y las manos sujetándola. Se modeló con un prop bench detrás/izquierda y el hombro fijo en el banco: la cadera sube de (138,-32) a (220,-240) con b -45→-92 y los tobillos fijos en [500,0]. Distinto de barbell-glute-bridge (espalda en el piso) y de barbell-glute-bridge-two-legs-on-bench (pies en el banco).",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 500,
+    "y": 1505,
+    "scale": 0.78
+  },
+  "initialPose": "ABAJO",
+  "props": [
+    {
+      "type": "bench",
+      "x0": -440,
+      "x1": 20,
+      "h": 240
+    },
+    {
+      "type": "barbell",
+      "r": 70,
+      "off": [
+        0,
+        -10
+      ]
+    }
+  ],
+  "poses": {
+    "ABAJO": {
+      "g": 1,
+      "ed": 1,
+      "ankle": [
+        500,
+        0
+      ],
+      "ft": -6,
+      "ft2": -6,
+      "hip": [
+        137.99,
+        -32.01
+      ],
+      "b": -45,
+      "hd": -88,
+      "hx": 154,
+      "hy": -38
+    },
+    "MEDIO": {
+      "g": 1,
+      "ed": 1,
+      "ankle": [
+        500,
+        0
+      ],
+      "ft": -6,
+      "ft2": -6,
+      "hip": [
+        203.09,
+        -134.17
+      ],
+      "b": -70,
+      "hd": -88,
+      "hx": 219,
+      "hy": -140
+    },
+    "ARRIBA": {
+      "g": 1,
+      "ed": 1,
+      "ankle": [
+        500,
+        0
+      ],
+      "ft": -6,
+      "ft2": -6,
+      "hip": [
+        219.83,
+        -239.77
+      ],
+      "b": -92,
+      "hd": -88,
+      "hx": 236,
+      "hy": -246
+    },
+    "ARQUEO_BAD": {
+      "g": 1,
+      "ed": 1,
+      "ankle": [
+        500,
+        0
+      ],
+      "ft": -6,
+      "ft2": -6,
+      "hip": [
+        211.65,
+        -297.67
+      ],
+      "b": -104,
+      "hd": -82,
+      "hx": 228,
+      "hy": -304,
+      "cv": -16
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5,
+      "badge": "GIMNASIO · PIERNAS",
+      "head": [
+        "PUENTE",
+        "EN BANCO"
+      ],
+      "sub": "Barra en la cadera",
+      "vo": "Barbell Lying Lifting: puente de glúteo con la espalda alta en un banco y la barra sobre la cadera. Empujá con los talones y subí la cadera.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ARRIBA",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ABAJO",
+              0.6
+            ]
+          ],
+          "at": 0.8,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "ESPALDA",
+        "EN BANCO"
+      ],
+      "sub": "Pies en el piso",
+      "vo": "Apoyá la espalda alta en el banco y los pies planos en el piso. Colocá la barra sobre la cadera y sujetala con las dos manos.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "BARRA EN LA CADERA",
+          "anchor": "start",
+          "at": 1
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 2",
+      "head": [
+        "SUBÍ LA",
+        "CADERA"
+      ],
+      "sub": "Empujá con los talones",
+      "vo": "Paso uno. Empujá con los talones y subí la cadera hasta alinear rodillas, cadera y hombros. Apretá el glúteo arriba.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.5,
+          "dur": 0.45
+        },
+        {
+          "to": "ARRIBA",
+          "at": 0.95,
+          "dur": 0.55
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "APRETÁ ARRIBA",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 2",
+      "head": [
+        "BAJÁ",
+        "CONTROLANDO"
+      ],
+      "sub": "Sin soltar la barra",
+      "vo": "Paso dos. Hacé una pausa breve y bajá la cadera con control hasta la posición inicial, sin soltar la barra.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.45,
+          "dur": 0.45
+        },
+        {
+          "to": "ABAJO",
+          "at": 0.9,
+          "dur": 0.55,
+          "ease": "power1.out"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "BAJADA LENTA",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 5,
+      "badge": "ASÍ NO",
+      "head": [
+        "ARQUEAR",
+        "LA ESPALDA"
+      ],
+      "sub": "Se carga la lumbar",
+      "vo": "Así no. Si subís más allá de la línea recta arqueando la espalda, el esfuerzo se va a la zona lumbar.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.4,
+          "dur": 0.45
+        },
+        {
+          "to": "ARQUEO_BAD",
+          "at": 0.85,
+          "dur": 0.65
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            840,
+            760
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.3
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "CADERA DE MÁS",
+          "anchor": "start",
+          "at": 1.3
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 6.2,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Espalda alta en banco",
+        "Pies firmes en el piso",
+        "Empujá con los talones",
+        "Apretá el glúteo arriba"
+      ],
+      "vo": "Claves: espalda alta apoyada en el banco, pies firmes, empujá con los talones y apretá el glúteo arriba.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ARRIBA",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ABAJO",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 5.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 10-12"
+      ],
+      "sub": "Glúteos e isquios",
+      "vo": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Controlá la bajada y no arquees la espalda.",
+      "chips": [
+        {
+          "label": "1 · SUBÍ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ARRIBA",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ABAJO",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "ARRIBA",
+    "grip": 1,
+    "zoom": 1.06,
+    "dy": 70
+  },
+  "youtube": {
+    "titulo": "Puente de Glúteo con Barra y Espalda en Banco 🔥 Glúteos Fuertes | Gimnasio",
+    "tags": [
+      "barbell lying lifting on hip",
+      "puente de gluteo con barra",
+      "hip thrust en banco",
+      "glute bridge con barra",
+      "gluteos",
+      "isquiotibiales",
+      "barra",
+      "piernas",
+      "gimnasio",
+      "musculacion"
+    ],
+    "descripcion": "🔥 BARBELL LYING LIFTING (ON HIP) (Puente de glúteo con barra y espalda en banco) — espalda alta en el banco, barra en la cadera y subí el puente apretando el glúteo\n\n¿Buscás un ejercicio fuerte para glúteos? El puente con barra y espalda en el banco te permite empujar con los talones y activar el glúteo en todo su rango. 💪\n\n📋 PASO A PASO\n1️⃣ Apoyá la espalda alta y la cabeza en un banco plano, con los pies planos en el piso y las rodillas flexionadas.\n2️⃣ Sujetá la barra con agarre prono y apoyala sobre la cadera con las dos manos.\n3️⃣ Empujá con los talones y subí la cadera hasta alinear rodillas, cadera y hombros.\n4️⃣ Hacé una pausa breve arriba, apretá el glúteo y bajá con control hasta la posición inicial.\n\n⚠️ ERRORES COMUNES\n❌ Arquear la zona lumbar para subir más allá de la línea recta\n❌ Levantar los talones o empujar con los dedos\n❌ Soltar la barra o balancearla durante la bajada\n\n✅ CLAVES DE TÉCNICA\n• Espalda alta apoyada en el banco\n• Pies firmes en el piso\n• Empuje con los talones\n• Glúteo apretado arriba y bajada lenta\n\n🎯 QUÉ TRABAJA\nGlúteos · Isquiotibiales · Core\n\n⏱️ CUÁNTO\n3 series de 10-12 repeticiones con 90 segundos de pausa. Nivel: principiante-intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de entrenamiento.\n\nUsá un pad o toalla sobre la cadera si la barra molesta. Empezá con un peso moderado y priorizá no arquear la espalda.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #PuenteDeGluteo #Gluteos #Piernas #Musculacion #Entrenamiento"
+  }
+}

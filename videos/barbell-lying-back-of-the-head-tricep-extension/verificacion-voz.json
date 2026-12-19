@@ -1,52 +1,48 @@
 {
  "01.es": {
-  "sha": "daad294e3a54a0ecdc7bf4a02412885253732478",
+  "sha": "171fe31a4be42b5ca726ff804a733ea12511e762",
   "esperado": "Acostado, bajá la barra detrás de la cabeza.",
   "score": 1.0,
   "faltan": [],
   "oido": "Acostado, baja la barra detrás de la cabeza."
  },
  "02": {
-  "sha": "ff7ef94fac82b1ca1b3864093a989957635f7e8f",
-  "esperado": "Acostate en un banco plano con los pies firmes y sostené la barra sobre el pecho con los brazos estirados.",
-  "score": 0.95,
-  "faltan": [
-   "sostene"
-  ],
-  "oido": "Acostate en un banco plano con los pies firmes y sostén la barra sobre el pecho con los brazos estirados."
+  "sha": "1c16e86211d9d31f56a6b467722df9f15c851790",
+  "esperado": "Acostate en un banco plano con los pies firmes y agarrá la barra sobre el pecho con los brazos estirados.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Acostate en un banco plano con los pies firmes y agarra la barra sobre el pecho con los brazos estirados."
  },
  "03": {
-  "sha": "a0becfe95d1ffd056d692ae70e1751ced81453f2",
+  "sha": "cb930a63c4f19041d8c24859843e3dd9cb590e0f",
   "esperado": "Paso uno. Mantené los brazos superiores quietos y bajá la barra lentamente por detrás de la cabeza.",
   "score": 1.0,
   "faltan": [],
   "oido": "Paso 1. Mantene los brazos superiores quietos y baja la barra lentamente por detrás de la cabeza."
  },
  "04": {
-  "sha": "65ba0463076ec68a1b3323912a1d9f0a299a08fd",
+  "sha": "6cbd35d07c9a220a7ff67525dc7a11b7493ee5cd",
   "esperado": "Paso dos. Hacé una pausa breve y estirá los codos para volver a subir la barra sobre el pecho.",
   "score": 1.0,
   "faltan": [],
   "oido": "Paso 2. Hace una pausa breve y estirá los codos para volver a subir la barra sobre el pecho."
  },
  "05": {
-  "sha": "d7be148a78ae58700ff13905d7831901bbc2cb47",
-  "esperado": "Así no. Si movés los codos hacia adelante, el tríceps pierde aislamiento y el hombro hace más fuerza.",
-  "score": 0.944,
-  "faltan": [
-   "moves"
-  ],
-  "oido": "así no. Si mueve los codos hacia adelante, el tríceps pierde aislamiento y el hombro hace más fuerza."
+  "sha": "b8fb7cc75069f16521c375dfd2f77db825e86242",
+  "esperado": "Así no. Mover los codos hacia adelante hace que el tríceps pierda aislamiento y el hombro trabaje más.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Así no. Mover los codos hacia adelante hace que el tríceps pierda aislamiento y el hombro trabaje más."
  },
  "06": {
-  "sha": "1e5e8cb9678ec217f9bee26a306f2ad296d9b64b",
+  "sha": "d936d8e255735b812b67661dbff12794dabfc6b7",
   "esperado": "Claves: codos quietos, bajada detrás de la cabeza, recorrido completo y pies firmes.",
   "score": 1.0,
   "faltan": [],
   "oido": "claves, codos quietos, bajada detrás de la cabeza, recorrido completo y pies firmes."
  },
  "07": {
-  "sha": "34de892e43107925b21eb969db6f911e4ac8bbf5",
+  "sha": "24126ba6eaeba714c083e8b8c2d42ac546defd1f",
   "esperado": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Usá un peso que te permita frenar la bajada.",
   "score": 1.0,
   "faltan": [],

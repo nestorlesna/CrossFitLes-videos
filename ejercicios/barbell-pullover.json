@@ -1,0 +1,445 @@
+{
+  "slug": "barbell-pullover",
+  "name": "Barbell Pullover",
+  "category": "GIMNASIO · ESPALDA",
+  "tags": [
+    "Dorsales",
+    "Pecho",
+    "Tríceps"
+  ],
+  "descripcion": "Acostate boca arriba en un banco plano con la cabeza en un extremo y los pies firmes en el piso. Agarrá la barra con agarre prono al ancho de los hombros y extendé los brazos sobre el pecho. Manteniendo los brazos casi rectos, bajá la barra en arco por detrás de la cabeza y subila de nuevo sin arquear la espalda.",
+  "revisado": false,
+  "notas": "El GIF muestra el pullover clásico en banco plano con brazos casi rectos y bajada de la barra por detrás de la cabeza. Se reutilizaron bench [-380,120] h 200 y rig de barbell-bent-arm-pullover, pero con fa 4-8 (brazos casi rectos) frente a fa 18-30 del bent-arm-pullover y al banco declinado de barbell-decline-pullover (tilt -15). Poses ARRIBA ua 180 fa 4 → ATRAS ua 234 fa 8.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 600,
+    "y": 1508.9,
+    "scale": 0.74
+  },
+  "initialPose": "ARRIBA",
+  "props": [
+    {
+      "type": "bench",
+      "x0": -380,
+      "x1": 120,
+      "h": 200
+    },
+    {
+      "type": "barbell",
+      "r": 76
+    }
+  ],
+  "poses": {
+    "ARRIBA": {
+      "hip": [
+        -20,
+        -196
+      ],
+      "ankle": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "b": -90,
+      "hd": -92,
+      "g": 0,
+      "ed": 1,
+      "ua": 180,
+      "fa": 4,
+      "ua2": 182,
+      "fa2": 4
+    },
+    "MEDIO": {
+      "hip": [
+        -20,
+        -196
+      ],
+      "ankle": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "b": -90,
+      "hd": -92,
+      "g": 0,
+      "ed": 1,
+      "ua": 207,
+      "fa": 6,
+      "ua2": 209,
+      "fa2": 6
+    },
+    "ATRAS": {
+      "hip": [
+        -20,
+        -196
+      ],
+      "ankle": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "b": -90,
+      "hd": -92,
+      "g": 0,
+      "ed": 1,
+      "ua": 234,
+      "fa": 8,
+      "ua2": 236,
+      "fa2": 8
+    },
+    "CODO_BAD": {
+      "hip": [
+        -20,
+        -196
+      ],
+      "ankle": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "b": -90,
+      "hd": -92,
+      "g": 0,
+      "ed": 1,
+      "ua": 206,
+      "fa": 82,
+      "ua2": 208,
+      "fa2": 82
+    },
+    "CADERA_BAD": {
+      "hip": [
+        -20,
+        -176
+      ],
+      "ankle": [
+        230,
+        0
+      ],
+      "ft": 0,
+      "b": -96,
+      "hd": -96,
+      "g": 0,
+      "ed": 1,
+      "ua": 234,
+      "fa": 8,
+      "ua2": 236,
+      "fa2": 8,
+      "cv": -14
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5,
+      "badge": "GIMNASIO · ESPALDA",
+      "head": [
+        "PULLOVER",
+        "CON BARRA"
+      ],
+      "sub": "Brazos casi rectos",
+      "vo": "Barbell Pullover: acostado en banco plano, bajá la barra detrás de la cabeza con los brazos casi rectos y subila sin arquear la espalda.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ATRAS",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ARRIBA",
+              0.6
+            ]
+          ],
+          "at": 0.8,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA",
+        "ARRIBA"
+      ],
+      "sub": "Sobre el pecho",
+      "vo": "Acostate boca arriba en un banco plano con la cabeza en un extremo y los pies firmes en el piso. Agarrá la barra con agarre prono al ancho de los hombros y extendé los brazos sobre el pecho.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "PIES FIRMES",
+          "anchor": "start",
+          "at": 1
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 2",
+      "head": [
+        "BAJÁ",
+        "DETRÁS"
+      ],
+      "sub": "En arco controlado",
+      "vo": "Paso uno. Manteniendo los brazos casi rectos, bajá la barra en arco por detrás de la cabeza hasta donde te permita la movilidad.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.5,
+          "dur": 0.45
+        },
+        {
+          "to": "ATRAS",
+          "at": 0.95,
+          "dur": 0.55
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "BRAZOS RECTOS",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 2",
+      "head": [
+        "SUBÍ",
+        "DE NUEVO"
+      ],
+      "sub": "Sin arquear la espalda",
+      "vo": "Paso dos. Sentí el estiramiento del pecho y los dorsales, y subí la barra de nuevo sobre el pecho sin arquear la espalda.",
+      "moves": [
+        {
+          "cut": "ATRAS",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.45,
+          "dur": 0.45
+        },
+        {
+          "to": "ARRIBA",
+          "at": 0.9,
+          "dur": 0.55,
+          "ease": "power1.out"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "ESTIRÁ EL PECHO",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 5,
+      "badge": "ASÍ NO",
+      "head": [
+        "DOBLÁS",
+        "DE MÁS"
+      ],
+      "sub": "Se vuelve extensión",
+      "vo": "Así no. Si flexionás demasiado los codos, el pullover se convierte en una extensión de tríceps y perdés el trabajo de dorsales.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.4,
+          "dur": 0.45
+        },
+        {
+          "to": "CODO_BAD",
+          "at": 0.85,
+          "dur": 0.65
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            840,
+            760
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.3
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "CODOS FLEXIONADOS",
+          "anchor": "start",
+          "at": 1.3
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 6.2,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Brazos casi rectos",
+        "Barra detrás de la cabeza",
+        "Hombros estables",
+        "Sin arquear la espalda"
+      ],
+      "vo": "Claves: brazos casi rectos, barra detrás de la cabeza, hombros estables y sin arquear la zona lumbar.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ATRAS",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ARRIBA",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 5.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 10-12"
+      ],
+      "sub": "Dorsales y pecho",
+      "vo": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Empezá con poco peso y priorizá el recorrido completo.",
+      "chips": [
+        {
+          "label": "1 · BAJÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · PAUSÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · SUBÍ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ATRAS",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ARRIBA",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "ATRAS",
+    "grip": 0,
+    "zoom": 1.02,
+    "dy": 120
+  },
+  "youtube": {
+    "titulo": "Pullover con Barra en Banco Plano 🔥 Dorsales y Pecho | Gimnasio",
+    "tags": [
+      "barbell pullover",
+      "pullover con barra",
+      "pullover en banco plano",
+      "pullover brazos rectos",
+      "dorsales",
+      "espalda",
+      "pecho",
+      "barra",
+      "gimnasio",
+      "musculacion"
+    ],
+    "descripcion": "🔥 BARBELL PULLOVER (Pullover con barra en banco plano) — acostado en banco plano, bajá la barra detrás de la cabeza con brazos casi rectos y subí sin arquear\n\n¿Querés trabajar dorsales y pecho en un solo movimiento? El pullover con barra en banco plano te da un estiramiento profundo si mantenés los brazos casi rectos. 💪\n\n📋 PASO A PASO\n1️⃣ Acostate boca arriba en un banco plano con la cabeza en un extremo y los pies firmes en el piso.\n2️⃣ Agarrá la barra con agarre prono al ancho de los hombros y extendé los brazos sobre el pecho.\n3️⃣ Manteniendo los brazos casi rectos, bajá la barra en arco por detrás de la cabeza hasta donde te permita la movilidad.\n4️⃣ Sentí el estiramiento y subí la barra de nuevo sobre el pecho sin arquear la espalda.\n\n⚠️ ERRORES COMUNES\n❌ Flexionar demasiado los codos y convertirlo en extensión\n❌ Arquear la zona lumbar para bajar más\n❌ Bajar de golpe sin controlar el estiramiento\n\n✅ CLAVES DE TÉCNICA\n• Brazos casi rectos\n• Barra detrás de la cabeza\n• Hombros estables\n• Sin arquear la espalda\n\n🎯 QUÉ TRABAJA\nDorsales · Pecho · Tríceps\n\n⏱️ CUÁNTO\n3 series de 10-12 repeticiones con 90 segundos de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de entrenamiento.\n\nEmpezá con un peso liviano y aumentá el recorrido de a poco. Si sentís molestia en el hombro, reducí la bajada.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #PulloverConBarra #Dorsales #Espalda #Musculacion #Entrenamiento"
+  }
+}

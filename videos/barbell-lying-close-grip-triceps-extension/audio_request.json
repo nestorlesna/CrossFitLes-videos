@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Lying Close-grip Triceps Extension",
+      "text": "Acostado, agarre cerrado y palmas arriba, bajá la barra a la frente."
+    },
+    {
+      "id": "02",
+      "text": "Acostate en el banco plano y agarrá la barra cerrado, con las palmas hacia arriba."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Dejá los brazos quietos y bajá la barra con control hasta la frente."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Hacé una pausa breve y estirá los brazos para volver a subir la barra sobre el pecho."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si desplazás los codos hacia adelante, el movimiento se vuelve un press y el tríceps pierde tensión."
+    },
+    {
+      "id": "06",
+      "text": "Claves: agarre cerrado, palmas hacia arriba, codos fijos y bajada controlada hasta la frente."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Elegí un peso moderado por el agarre."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

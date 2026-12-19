@@ -1,0 +1,436 @@
+{
+  "slug": "barbell-prone-incline-curl",
+  "name": "Barbell Prone Incline Curl",
+  "category": "GIMNASIO · BRAZOS",
+  "tags": [
+    "Bíceps",
+    "Antebrazos"
+  ],
+  "descripcion": "Colocá un banco inclinado a unos 45 grados. Acostate boca abajo con el pecho y el abdomen apoyados, los pies firmes y los brazos colgando. Agarrá la barra con agarre supino al ancho de los hombros. Manteniendo los codos fijos, flexioná los brazos y subí la barra hacia los hombros; hacé una pausa y bajá despacio.",
+  "revisado": false,
+  "notas": "El GIF muestra un banco inclinado a 45 grados con el atleta boca abajo, pecho apoyado, brazos colgando y curl con barra en agarre supino. Se modeló con bench x0 -140..230, h 220, tilt -45 y pivot [0,-186] (línea del banco y = -186 - x); hip [-40,-167] y b 45 dejan el hombro en (158,-365), 21 px sobre la almohadilla. Brazos libres g 0: ua 6→4, fa 6→152. Distinto de barbell-lying-preacher-curl (banco plano) y de barbell-preacher-curl (sentado en Scott).",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 590,
+    "y": 1505,
+    "scale": 0.78
+  },
+  "initialPose": "ABAJO",
+  "props": [
+    {
+      "type": "bench",
+      "x0": -140,
+      "x1": 230,
+      "h": 220,
+      "tilt": -45,
+      "pivot": [
+        0,
+        -186
+      ]
+    },
+    {
+      "type": "barbell",
+      "r": 58,
+      "off": [
+        0,
+        -6
+      ]
+    }
+  ],
+  "poses": {
+    "ABAJO": {
+      "hip": [
+        -40,
+        -167
+      ],
+      "ankle": [
+        -150,
+        0
+      ],
+      "ft": 18,
+      "ft2": 18,
+      "b": 45,
+      "hd": 50,
+      "g": 0,
+      "ed": 1,
+      "ua": 6,
+      "fa": 6,
+      "ua2": 6,
+      "fa2": 6
+    },
+    "MEDIO": {
+      "hip": [
+        -40,
+        -167
+      ],
+      "ankle": [
+        -150,
+        0
+      ],
+      "ft": 18,
+      "ft2": 18,
+      "b": 45,
+      "hd": 50,
+      "g": 0,
+      "ed": 1,
+      "ua": 6,
+      "fa": 80,
+      "ua2": 6,
+      "fa2": 80
+    },
+    "ARRIBA": {
+      "hip": [
+        -40,
+        -167
+      ],
+      "ankle": [
+        -150,
+        0
+      ],
+      "ft": 18,
+      "ft2": 18,
+      "b": 45,
+      "hd": 50,
+      "g": 0,
+      "ed": 1,
+      "ua": 4,
+      "fa": 152,
+      "ua2": 4,
+      "fa2": 152
+    },
+    "CODO_BAD": {
+      "hip": [
+        -40,
+        -167
+      ],
+      "ankle": [
+        -150,
+        0
+      ],
+      "ft": 18,
+      "ft2": 18,
+      "b": 45,
+      "hd": 50,
+      "g": 0,
+      "ed": 1,
+      "ua": 32,
+      "fa": 128,
+      "ua2": 32,
+      "fa2": 128
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5,
+      "badge": "GIMNASIO · BRAZOS",
+      "head": [
+        "CURL",
+        "PRONO"
+      ],
+      "sub": "Banco a 45 grados",
+      "vo": "Barbell Prone Incline Curl: curl boca abajo en banco inclinado. Apoyá el pecho y subí la barra con los codos fijos.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ARRIBA",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ABAJO",
+              0.6
+            ]
+          ],
+          "at": 0.8,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "PECHO",
+        "APOYADO"
+      ],
+      "sub": "Brazos colgando",
+      "vo": "Colocá un banco inclinado a unos cuarenta y cinco grados. Apoyá el pecho y el abdomen boca abajo, dejá los brazos colgando y agarrá la barra con agarre supino.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "AGARRE SUPINO",
+          "anchor": "start",
+          "at": 1
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 2",
+      "head": [
+        "SUBÍ",
+        "LA BARRA"
+      ],
+      "sub": "Codos fijos",
+      "vo": "Paso uno. Sin mover los codos hacia adelante, flexioná los brazos y subí la barra hacia los hombros.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.5,
+          "dur": 0.45
+        },
+        {
+          "to": "ARRIBA",
+          "at": 0.95,
+          "dur": 0.55
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "CODO FIJO",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 2",
+      "head": [
+        "BAJÁ",
+        "DESPACIO"
+      ],
+      "sub": "Pecho apoyado",
+      "vo": "Paso dos. Apretá el bíceps arriba y bajá la barra despacio hasta estirar los brazos, manteniendo el pecho apoyado.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.45,
+          "dur": 0.45
+        },
+        {
+          "to": "ABAJO",
+          "at": 0.9,
+          "dur": 0.55,
+          "ease": "power1.out"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "SIN BALANCEO",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 5,
+      "badge": "ASÍ NO",
+      "head": [
+        "PECHO",
+        "DESPEGADO"
+      ],
+      "sub": "Se pierde tensión",
+      "vo": "Así no. Si despegás el pecho del banco o adelantás los codos, perdés la tensión del bíceps y hacés impulso.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.4,
+          "dur": 0.45
+        },
+        {
+          "to": "CODO_BAD",
+          "at": 0.85,
+          "dur": 0.65
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            840,
+            760
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.3
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "CODOS ADELANTE",
+          "anchor": "start",
+          "at": 1.3
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 6.2,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Banco a 45 grados",
+        "Pecho apoyado",
+        "Codos fijos",
+        "Bajada lenta"
+      ],
+      "vo": "Claves: pecho apoyado en el banco inclinado, codos fijos, agarre supino y bajada controlada.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ARRIBA",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ABAJO",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 5.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 10-12"
+      ],
+      "sub": "Bíceps",
+      "vo": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Controlá la bajada y evitá el balanceo.",
+      "chips": [
+        {
+          "label": "1 · SUBÍ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ARRIBA",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ABAJO",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "ARRIBA",
+    "grip": 0,
+    "zoom": 1.06,
+    "dy": 90
+  },
+  "youtube": {
+    "titulo": "Curl Prono en Banco Inclinado con Barra 🔥 Bíceps Sin Balanceo | Gimnasio",
+    "tags": [
+      "barbell prone incline curl",
+      "curl prone incline",
+      "curl boca abajo en banco inclinado",
+      "curl inclinado con barra",
+      "biceps",
+      "brazos",
+      "barra",
+      "gimnasio",
+      "musculacion"
+    ],
+    "descripcion": "🔥 BARBELL PRONE INCLINE CURL (Curl prono en banco inclinado con barra) — boca abajo en banco inclinado a 45 grados, pecho apoyado y curl con barra\n\n¿Querés un curl estricto y sin balanceo? El curl prono en banco inclinado te deja el pecho apoyado y los brazos colgando para aislar el bíceps. 💪\n\n📋 PASO A PASO\n1️⃣ Colocá un banco inclinado a unos 45 grados.\n2️⃣ Acostate boca abajo con el pecho y el abdomen apoyados y los brazos colgando rectos.\n3️⃣ Agarrá la barra con agarre supino al ancho de los hombros.\n4️⃣ Sin mover los codos, flexioná los brazos y subí la barra hacia los hombros; hacé una pausa y bajá despacio.\n\n⚠️ ERRORES COMUNES\n❌ Despegar el pecho del banco para impulsarse\n❌ Adelantar los codos durante la subida\n❌ Bajar la barra de golpe\n\n✅ CLAVES DE TÉCNICA\n• Banco a 45 grados\n• Pecho apoyado\n• Codos fijos\n• Bajada lenta y controlada\n\n🎯 QUÉ TRABAJA\nBíceps · Antebrazos\n\n⏱️ CUÁNTO\n3 series de 10-12 repeticiones con 90 segundos de pausa. Nivel: intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de entrenamiento.\n\nAjustá la inclinación a unos 45 grados y empezá con un peso liviano para sentir el bíceps sin compensar con los hombros.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #CurlInclinado #Biceps #Brazos #Musculacion #Entrenamiento"
+  }
+}

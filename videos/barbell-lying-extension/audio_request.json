@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Lying Extension",
+      "text": "Recostado en banco plano, bajá la barra hacia la frente con los codos fijos y estirá."
+    },
+    {
+      "id": "02",
+      "text": "Acostate en el banco plano con los pies firmes y sujetá la barra con agarre prono al ancho de los hombros."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Dejá los brazos quietos y bajá la barra con control hasta la frente."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Hacé una pausa breve y estirá los brazos para subir la barra, sin balancear."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si desplazás los codos hacia adelante, el tríceps pierde tensión y el hombro ayuda."
+    },
+    {
+      "id": "06",
+      "text": "Claves: agarre prono al ancho de los hombros, codos fijos, barra hacia la frente y sin balanceo."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Controlá la bajada sin dejar caer la barra."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

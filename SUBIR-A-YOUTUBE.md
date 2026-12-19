@@ -454,3 +454,27 @@ Largos del dataset (barbell-*, cable-*, hands-bike, alternate-lateral-pulldown�
 - Auditoría `CHK1` de los 102 (`youtube-revision/chk-res3.json`): todos públicos, 🎬, IA = Sí, no para niños,
   etiquetas, link al largo y a la app. 8 dieron «sin lista» pero sí están en la lista (falso negativo: la sección
   aún no estaba dibujada); verificar en `studio.youtube.com/playlist/PLaxjIdaCJSz8/videos`.
+
+**Subida del 18-dic (cortos terminados + 18 largos nuevos):**
+- El cupo ya estaba libre a las ~19:45. **18 largos nuevos del dataset** (barra + banco, Chatterbox, voz verificada)
+  programados **con miniatura** (n 608–625, 19 abr 16:00 → **23 abr 2027 20:00**; siguiente franja libre **24 abr 2027
+  08:00**). Resultados en `youtube-revision/lr.json`, plan en `plan-up.json`. **No subidos por voz dudosa** (el profe
+  tiene que escuchar `videos/<slug>/voz-dudosas.txt`): `barbell-decline-bench-press`, `barbell-decline-wide-grip-pullover`,
+  `barbell-front-raise-and-pullover`, `barbell-glute-bridge-two-legs-on-bench` (y siguen retenidos los 8 del 15-dic).
+- **Cortos 289–324 públicos: el plan de 325 cortos del dataset está terminado.** Miniatura en 289–322 salvo el 315; el
+  323 dio «No se ha podido guardar el vídeo» (= tope de miniaturas) y quedó público sin miniatura. Cortos `no`: **103** (incluye 315, 323 y 324).
+- Largo programado sin coordenadas (funciones en `youtube-revision/studio-largos.js`): `LA(N)` (= `A` sin lista) → `LB(N)` (Siguiente ×3, abre *Programar*, abre el
+  calendario y deja **enfocado y seleccionado** el campo de fecha) → `type` fecha + Enter → **esperar 1 s** → `FT()`
+  (enfoca la hora) → `type` hora + Enter → `LC(N)`, que comprueba fecha **y** el `value` del input de hora (el texto del
+  bloque no lo incluye) antes de *Programar*. Sin la espera de 1 s la hora quedó en 0:00; un `CLS()` posterior cerró el
+  diálogo y el largo quedó **borrador** (se terminó con *Editar borrador*). Todo en un `browser_batch` por largo.
+- Después de *Programar* aparece «Aún estamos comprobando…» con **Entendido** y luego «Se está procesando el vídeo»
+  (`ytcp-uploads-still-processing-dialog`): `CLS()` los cierra a los dos.
+- Auditoría por iframe (`chk-res4.json`): el **315 `smith-standing-back-wrist-curl` (`_23qylUcQVg`) había quedado
+  borrador** con el título del archivo aunque `B` dijo `PUB`; se completó y publicó. Auditar siempre. La pestaña se colgó
+  tras ~45 iframes (esta vez a mitad de una llamada): navegar la misma pestaña con `force`.
+- `vinculos.csv` tenía **CR sueltos** (`\r` sin `\n`) que partían filas al leerlo como CSV (`smith-decline-reverse-grip-press`,
+  `twin-handle-parallel-grip-lat-pulldown`): se limpiaron. Si `vincular.mjs` o `make-informacion.mjs` muestran una fila
+  con slug vacío, buscar `\r` sueltos.
+- Documentos regenerados al cierre: `CHECKLIST.md`, `BITACORA-VINCULOS.md` (`vincular.mjs --md`), `informacion.html`
+  (`make-informacion.mjs`), `videos-youtube-para-app.csv` y README §9 (estado al 18-dic).

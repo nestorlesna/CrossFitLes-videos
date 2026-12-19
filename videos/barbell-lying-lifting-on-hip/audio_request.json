@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Lying Lifting (On Hip)",
+      "text": "Barbell Lying Lifting: puente de glúteo con la espalda alta en un banco y la barra sobre la cadera. Empujá con los talones y subí la cadera."
+    },
+    {
+      "id": "02",
+      "text": "Apoyá la espalda alta en el banco y los pies planos en el piso. Colocá la barra sobre la cadera y sujetala con las dos manos."
+    },
+    {
+      "id": "03",
+      "text": "Paso uno. Empujá con los talones y subí la cadera hasta alinear rodillas, cadera y hombros. Apretá el glúteo arriba."
+    },
+    {
+      "id": "04",
+      "text": "Paso dos. Hacé una pausa breve y bajá la cadera con control hasta la posición inicial, sin soltar la barra."
+    },
+    {
+      "id": "05",
+      "text": "Así no. Si subís más allá de la línea recta arqueando la espalda, el esfuerzo se va a la zona lumbar."
+    },
+    {
+      "id": "06",
+      "text": "Claves: espalda alta apoyada en el banco, pies firmes, empujá con los talones y apretá el glúteo arriba."
+    },
+    {
+      "id": "07",
+      "text": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Controlá la bajada y no arquees la espalda."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

@@ -17,7 +17,7 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 4.8s
-- voiceover: "Acostate en un banco plano con los pies firmes y sostené la barra sobre el pecho con los brazos estirados."
+- voiceover: "Acostate en un banco plano con los pies firmes y agarrá la barra sobre el pecho con los brazos estirados."
 - poses: —
 
 ## Frame 3 — PASO 1 / 2 BAJÁ DETRÁS
@@ -38,7 +38,7 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 5s
-- voiceover: "Así no. Si movés los codos hacia adelante, el tríceps pierde aislamiento y el hombro hace más fuerza."
+- voiceover: "Así no. Mover los codos hacia adelante hace que el tríceps pierda aislamiento y el hombro trabaje más."
 - poses: MEDIO → CODO_BAD
 
 ## Frame 6 — CLAVES TÉCNICA

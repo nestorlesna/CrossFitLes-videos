@@ -1,0 +1,493 @@
+{
+  "slug": "barbell-preacher-curl",
+  "name": "Barbell Preacher Curl",
+  "category": "GIMNASIO · BRAZOS",
+  "tags": [
+    "Bíceps",
+    "Antebrazos"
+  ],
+  "descripcion": "Sentate en el banco predicador con el pecho contra el apoyo y los pies firmes. Apoyá los brazos extendidos sobre la almohadilla y agarrá la barra con agarre supino. Manteniendo los codos apoyados, flexioná los codos y subí la barra hacia los hombros; hacé una pausa, apretá el bíceps y bajá despacio.",
+  "revisado": false,
+  "notas": "El GIF muestra el curl sentado en banco Scott (preacher), con los brazos apoyados en la almohadilla inclinada y barra con agarre supino. Se reutilizó el prop preacher y las poses del cable one-arm-preacher-curl (ua 50 fija, fa -50→158) adaptadas a la barra en las dos manos; rig y zoom similares al cable preacher. El CSV lo da como similar_a barbell-bicep-curl, pero es un ejercicio distinto.",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 540,
+    "y": 1504.8,
+    "scale": 0.8
+  },
+  "initialPose": "ABAJO",
+  "props": [
+    {
+      "type": "preacher",
+      "seat": [
+        -260,
+        30,
+        -152
+      ],
+      "pad": [
+        0,
+        -420,
+        220,
+        32,
+        60
+      ]
+    },
+    {
+      "type": "barbell",
+      "r": 52,
+      "off": [
+        0,
+        -6
+      ]
+    }
+  ],
+  "poses": {
+    "ABAJO": {
+      "hip": [
+        -60,
+        -190
+      ],
+      "ankle": [
+        210,
+        0
+      ],
+      "ankle2": [
+        100,
+        0
+      ],
+      "ft": 0,
+      "ft2": 8,
+      "b": 12,
+      "hd": 10,
+      "g": 0,
+      "ed": 1,
+      "ua": 50,
+      "fa": -50
+    },
+    "MEDIO": {
+      "hip": [
+        -60,
+        -190
+      ],
+      "ankle": [
+        210,
+        0
+      ],
+      "ankle2": [
+        100,
+        0
+      ],
+      "ft": 0,
+      "ft2": 8,
+      "b": 12,
+      "hd": 10,
+      "g": 0,
+      "ed": 1,
+      "ua": 50,
+      "fa": 60
+    },
+    "ARRIBA": {
+      "hip": [
+        -60,
+        -190
+      ],
+      "ankle": [
+        210,
+        0
+      ],
+      "ankle2": [
+        100,
+        0
+      ],
+      "ft": 0,
+      "ft2": 8,
+      "b": 12,
+      "hd": 10,
+      "g": 0,
+      "ed": 1,
+      "ua": 50,
+      "fa": 158
+    },
+    "CODO_BAD": {
+      "hip": [
+        -60,
+        -190
+      ],
+      "ankle": [
+        210,
+        0
+      ],
+      "ankle2": [
+        100,
+        0
+      ],
+      "ft": 0,
+      "ft2": 8,
+      "b": 12,
+      "hd": 10,
+      "g": 0,
+      "ed": 1,
+      "ua": 26,
+      "fa": 150
+    },
+    "HOMBRO_BAD": {
+      "hip": [
+        -60,
+        -190
+      ],
+      "ankle": [
+        210,
+        0
+      ],
+      "ankle2": [
+        100,
+        0
+      ],
+      "ft": 0,
+      "ft2": 8,
+      "b": 12,
+      "hd": 10,
+      "g": 0,
+      "ed": 1,
+      "ua": 50,
+      "fa": 158,
+      "sh": 24
+    },
+    "CADERA_BAD": {
+      "hip": [
+        -60,
+        -190
+      ],
+      "ankle": [
+        210,
+        0
+      ],
+      "ankle2": [
+        100,
+        0
+      ],
+      "ft": 0,
+      "ft2": 8,
+      "b": -18,
+      "hd": -16,
+      "g": 0,
+      "ed": 1,
+      "ua": 50,
+      "fa": 158
+    }
+  },
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 5,
+      "badge": "GIMNASIO · BRAZOS",
+      "head": [
+        "CURL",
+        "PREDICADOR"
+      ],
+      "sub": "Banco Scott",
+      "vo": "Barbell Preacher Curl: curl en banco Scott con barra. Apoyá los brazos en la almohadilla y subí la barra sin despegar los codos.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ARRIBA",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ABAJO",
+              0.6
+            ]
+          ],
+          "at": 0.8,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "SENTADO",
+        "FIRME"
+      ],
+      "sub": "Brazos apoyados",
+      "vo": "Sentate en el banco predicador con el pecho contra el apoyo, los pies firmes y los brazos extendidos sobre la almohadilla. Agarrá la barra con agarre supino.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "AGARRE SUPINO",
+          "anchor": "start",
+          "at": 1
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "1",
+      "badge": "PASO 1 / 2",
+      "head": [
+        "SUBÍ",
+        "LA BARRA"
+      ],
+      "sub": "Codos apoyados",
+      "vo": "Paso uno. Sin despegar los brazos del apoyo, flexioná los codos y subí la barra hacia los hombros.",
+      "moves": [
+        {
+          "cut": "ABAJO",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.5,
+          "dur": 0.45
+        },
+        {
+          "to": "ARRIBA",
+          "at": 0.95,
+          "dur": 0.55
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "CODO FIJO",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "numeral": "2",
+      "badge": "PASO 2 / 2",
+      "head": [
+        "BAJÁ",
+        "DESPACIO"
+      ],
+      "sub": "Sin estirar de golpe",
+      "vo": "Paso dos. Apretá el bíceps arriba, hacé una pausa breve y bajá la barra despacio hasta estirar los brazos.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.45,
+          "dur": 0.45
+        },
+        {
+          "to": "ABAJO",
+          "at": 0.9,
+          "dur": 0.55,
+          "ease": "power1.out"
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "CONTROLÁ LA BAJADA",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 5,
+      "badge": "ASÍ NO",
+      "head": [
+        "IMPULSO",
+        "DE MÁS"
+      ],
+      "sub": "Se levanta el cuerpo",
+      "vo": "Así no. Si levantás los codos o el cuerpo del banco, hacés impulso y el bíceps pierde el trabajo.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "to": "MEDIO",
+          "at": 0.4,
+          "dur": 0.45
+        },
+        {
+          "to": "CODO_BAD",
+          "at": 0.85,
+          "dur": 0.65
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            840,
+            760
+          ],
+          "text": "ASÍ NO",
+          "anchor": "middle",
+          "at": 1.3
+        },
+        {
+          "type": "label",
+          "pos": [
+            60,
+            1250
+          ],
+          "text": "SEPARA LOS CODOS",
+          "anchor": "start",
+          "at": 1.3
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 6.2,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.78,
+      "keys": [
+        "Brazos en la almohadilla",
+        "Codos fijos",
+        "Agarre supino",
+        "Sin impulso"
+      ],
+      "vo": "Claves: brazos apoyados, codos fijos, agarre supino y bajada lenta sin impulso.",
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ARRIBA",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ABAJO",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 5.8,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 X 10-12"
+      ],
+      "sub": "Bíceps",
+      "vo": "Tres series de diez a doce repeticiones con noventa segundos de pausa. Priorizá la técnica sobre el peso.",
+      "chips": [
+        {
+          "label": "1 · SUBÍ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · APRETÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "ARRIBA",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MEDIO",
+              0.55
+            ],
+            [
+              "ARRIBA",
+              0.65
+            ],
+            [
+              "MEDIO",
+              0.5
+            ],
+            [
+              "ABAJO",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "ARRIBA",
+    "grip": 0,
+    "zoom": 1.12,
+    "dy": 60
+  },
+  "youtube": {
+    "titulo": "Curl Predicador con Barra en Banco Scott 🔥 Bíceps Aislados | Gimnasio",
+    "tags": [
+      "barbell preacher curl",
+      "curl predicador con barra",
+      "curl en banco scott",
+      "curl biceps barra",
+      "biceps",
+      "brazos",
+      "barra",
+      "gimnasio",
+      "musculacion"
+    ],
+    "descripcion": "🔥 BARBELL PREACHER CURL (Curl predicador con barra) — sentado en banco Scott, brazos apoyados y curl con barra sin impulso\n\n¿Querés un curl que no te deje hacer trampa? El curl predicador con barra te deja los brazos apoyados y aísla el bíceps sin impulso del cuerpo. 💪\n\n📋 PASO A PASO\n1️⃣ Sentate en el banco predicador con el pecho contra el apoyo, los pies firmes y las rodillas cómodas.\n2️⃣ Apoyá los brazos extendidos sobre la almohadilla y agarrá la barra con agarre supino.\n3️⃣ Manteniendo los codos apoyados, flexioná los codos y subí la barra hacia los hombros.\n4️⃣ Apretá el bíceps arriba, hacé una pausa breve y bajá la barra despacio hasta estirar los brazos.\n\n⚠️ ERRORES COMUNES\n❌ Levantar los codos o el cuerpo del banco\n❌ Usar impulso de cadera para subir la barra\n❌ Bajar de golpe y perder tensión\n\n✅ CLAVES DE TÉCNICA\n• Brazos apoyados en la almohadilla\n• Codos fijos\n• Agarre supino\n• Bajada lenta y controlada\n\n🎯 QUÉ TRABAJA\nBíceps · Antebrazos\n\n⏱️ CUÁNTO\n3 series de 10-12 repeticiones con 90 segundos de pausa. Nivel: principiante-intermedio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de entrenamiento.\n\nAjustá el asiento para que las axilas queden cerca del borde superior de la almohadilla y empezá con un peso moderado.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\r\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#Gimnasio #CurlPredicador #Biceps #Brazos #Musculacion #Entrenamiento"
+  }
+}
