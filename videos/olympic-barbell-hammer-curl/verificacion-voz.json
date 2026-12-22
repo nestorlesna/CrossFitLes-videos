@@ -1,50 +1,48 @@
 {
  "01.es": {
-  "sha": "8bbe3e5a55894ad6c629c9d3f113344fe4d6b5b0",
+  "sha": "2b045a55fa496df68e8d938cac38b42b48f0e583",
   "esperado": "Curl neutro con barra. Bíceps y antebrazos, sin balanceo.",
-  "score": 0.889,
+  "score": 1.0,
   "faltan": [],
-  "oido": "Curio neutro con barra, bíceps y antebrazos sin balanceo."
+  "oido": "Curl neutro con barra, bíceps y antebrazos, sin balanceo."
  },
  "02": {
-  "sha": "7e12b3f24f31dab4b86af94e4f1a6d940880ca40",
+  "sha": "318716d665534e5170b7a8afa639f3fed0b5a5c0",
   "esperado": "De pie con la barra en agarre neutro, codos pegados al costado y muñecas firmes.",
   "score": 1.0,
   "faltan": [],
   "oido": "De pie con la barra en agarre neutro, codos pegados al costado y muñecas firmes."
  },
  "03": {
-  "sha": "6ec3388ec9f88e67601370e0b871c0093fdaf755",
+  "sha": "645991b92b74a0173a38761dffeaef9015b4e3d3",
   "esperado": "Paso uno. Subí la barra con los codos quietos, manteniendo el agarre neutro.",
   "score": 1.0,
   "faltan": [],
   "oido": "Paso 1. Subí la barra con los codos quietos, manteniendo el agarre neutro."
  },
  "04": {
-  "sha": "2c8dd37a33e48dcf95585baedd57e8b8b360e800",
+  "sha": "8b055b089fceb95d33938f155a8f89d5265a646c",
   "esperado": "Paso dos. Apretá arriba un segundo y bajá lento hasta estirar los brazos.",
-  "score": 0.923,
-  "faltan": [
-   "apreta"
-  ],
-  "oido": "Paso 2. Apeta arriba un segundo y baja lento hasta estirar los brazos."
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 2. Apretá arriba un segundo y bajá lento hasta estirar los brazos."
  },
  "05": {
-  "sha": "170c0600a1b7a249de32c2be818936b6ebf5e661",
+  "sha": "8079842a35ee74e1b333bb6ce70da40e13635215",
   "esperado": "Así no. Si te tirás atrás para subir, el impulso hace el trabajo y el bíceps pierde tensión.",
-  "score": 0.944,
+  "score": 1.0,
   "faltan": [],
-  "oido": "Así no, si te tirás atrás para subir e impulso hace el trabajo y el bíceps pierde tensión."
+  "oido": "Así no, si te tiras atrás para subir, el impulso hace el trabajo y el bíceps pierde tensión."
  },
  "06": {
-  "sha": "392cfc8cb874b46f751ff0dd4fadb52a20777227",
+  "sha": "ca4b72170c9965e327fe278a5355f2d6ff8adfcd",
   "esperado": "Claves: codos quietos, agarre neutro, sin balanceo y bajada lenta.",
   "score": 1.0,
   "faltan": [],
-  "oido": "Claves, codos quietos, agarre neutro, sin balanceo y bajada lenta."
+  "oido": "claves, codos quietos, agarre neutro, sin balanceo y bajada lenta."
  },
  "07": {
-  "sha": "8b0a52490bbf276f66d3123837b0fff3c2dd0ffc",
+  "sha": "2858df991af7fcb4a2e524d7888556f168f4a62f",
   "esperado": "Tres series de ocho a doce repeticiones, con un minuto de pausa.",
   "score": 1.0,
   "faltan": [],

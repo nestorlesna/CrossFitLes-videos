@@ -528,3 +528,13 @@ Problemas encontrados al generar videos, cómo se resolvieron y qué conviene ha
 - D368 JM press y D369/D371 skull crushers en banco plano: rig `{x:600,y:1500,scale:0.9}`, `bench` `{x0:-330,x1:60,h:200}` y poses de ángulos (`g:0`) heredadas de D353 para el press JM y con `ua` fija ~170-188 para las extensiones (detrás de la cabeza vs. frente).
 - **GIF manda sobre CSV** (documentado en `notas`): D364 agarre cerrado, D365 agarre supino y D371/D372 diferencias de agarre no se ven de perfil; se marcan en voz, texto y disco, con poses de press o skull crusher según el GIF. D366: el GIF es remo con pecho apoyado en banco inclinado (el `similar_a` del CSV no aplica).
 - **Whisper (Chatterbox)**: imperativos voseo agudos tipo «sostené», «mantené» y formas como «movés» se oyeron como «sostén», «mantén», «mueve»; se reescribieron las líneas («agarrá», «dejá», «mover los codos…») y quedaron 7/7. Cuando la voz tarda mucho (>9 min) suele ser por GPU compartida con VideosCripto; conviene mirar `nvidia-smi` antes de lanzar.
+
+### 2026-12-22 — 12 largos retenidos por voz, rehechos con Chatterbox (aprobados por el dueño)
+- 8 pasaron de Piper a Chatterbox (a pedido del dueño: la «r» y la «rr» no se entendían); en los otros 4 se rehicieron solo las líneas dudosas.
+- **Reescribir una línea y conservar las demás:** `tomas-voz.py` en modo `retomar` con solo esas líneas y el mismo texto en
+  `audio_request.json`; así `make-exercise` reutiliza la voz. Ojo: la toma vieja compite con las nuevas y puede ganar aunque diga
+  la frase anterior: comparar `oido` con `esperado` en `verificacion-voz.json`.
+- «omóplato» y «braceá» dan falsa alarma en Whisper (escribe «homóplato», «braseá»: suenan igual). «Llegá» salía «Llegás».
+- **Barra que no se mueve:** con `g: 1` la mano queda atada a `hx/hy` y se ignoran `ua/fa` (landmine): usar `g: 0`. En el remo a un brazo
+  el disco sigue a la mano **cercana**: el que tira tiene que ser ese brazo. `barbell-one-arm-bent-over-row` tiene las mismas poses viejas: revisar.
+- `miniatura.grip` pisa el `g` de la pose: tiene que coincidir con él, si no la miniatura muestra los brazos en otra posición.

@@ -1,62 +1,51 @@
 {
  "01.es": {
-  "sha": "7d248941b6a9df45f19e227b5e3b1a32f4530e2a",
+  "sha": "f82aef6eab66bc57b171d2142ec59602296ad930",
   "esperado": "Floor Fly con barra: apertura acostado en el piso. Pecho y hombros, sin buscar rango de más.",
-  "score": 0.722,
-  "faltan": [
-   "pecho",
-   "rango"
-  ],
-  "oido": "Flores de la grilea con barra. Apertura acostado en el piso. Techo y hombros sin buscar rambo de más."
+  "score": 0.882,
+  "faltan": [],
+  "oido": "Flor Floyd con barra, apertura acostado en el piso, pecho y hombros, sin buscar rango de más."
  },
  "02": {
-  "sha": "beec74d2f6cd149a8a001c19ced5c48de7131d7e",
+  "sha": "56b60f455f417cde1b1e8612b97e65dc64fc8fa4",
   "esperado": "Acostate boca arriba, rodillas flexionadas y pies planos. Sostené la barra con agarre amplio sobre el pecho.",
-  "score": 0.765,
-  "faltan": [
-   "rodillas",
-   "sostene",
-   "barra"
-  ],
-  "oido": "Acostate boca arriba, podillas flexionadas y pies planos. Sostén el averra con agarre amplio sobre el pecho."
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Acostate boca arriba, rodillas flexionadas y pies planos. Sostené la barra con agarre amplio sobre el pecho."
  },
  "03": {
-  "sha": "49f4db029ed2ceab34977c67f39ecccae889fc27",
+  "sha": "2095fda74445a0a26da1058c3537bd4dca4ff721",
   "esperado": "Paso uno. Bajá la barra hacia los costados con los codos apenas flexionados, hasta sentir el pecho.",
   "score": 1.0,
   "faltan": [],
-  "oido": "Paso 1. Baja la barra hacia los costados con los codos apenas flexionados, hasta sentir el pecho."
+  "oido": "Paso 1. Bajá la barra hacia los costados con los codos apenas flexionados hasta sentir el pecho."
  },
  "04": {
-  "sha": "1b9401cfaed0e44266d81c559db67615a50e3646",
+  "sha": "d3fcf6bbc6354344ba0422fca5aed684b53feee4",
   "esperado": "Paso dos. Juntá los brazos y llevá la barra arriba del pecho, apretando el pecho.",
   "score": 1.0,
   "faltan": [],
-  "oido": "Paso 2. Junta los brazos y lleva la barra arriba del pecho, apretando el pecho."
+  "oido": "Paso 2. Juntá los brazos y lleva la barra arriba del pecho, apretando el pecho."
  },
  "05": {
-  "sha": "aa03ce674931bbb7fd7fec8ed1e48ddde4df8bc2",
+  "sha": "e2b98fe403b2b86a5573224dcc50eb177a35d937",
   "esperado": "Así no. Si doblás mucho los codos, la apertura se convierte en un press y perdés la tensión.",
-  "score": 0.857,
-  "faltan": [
-   "perdes"
-  ],
-  "oido": "Así no, si doblas mucho los codos. La apertura se convierte en un precipicio desde la tensión."
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Así no, si doblás mucho los codos la apertura se convierte en un press y perdés la tensión."
  },
  "06": {
-  "sha": "510c858fa971525f9206c27251e4615c57fce70c",
+  "sha": "90f4b33f5d944a610701fde550e7c7c830b0075f",
   "esperado": "Claves: codos casi rectos, hombros atrás, pecho arriba y bajada controlada.",
   "score": 1.0,
   "faltan": [],
-  "oido": "Claves, codos casi rectos, hombros atrás, pecho arriba y bajada controlada."
+  "oido": "claves, codos casi rectos, hombros atrás, pecho arriba y bajada controlada."
  },
  "07": {
-  "sha": "0f87c98609d72f85bfec98fd9c08fe985be2a74c",
+  "sha": "9b7d4fee7f992e6fa098a34b87eb3337a9da4e0d",
   "esperado": "Diez repeticiones, tres series. Si el hombro molesta, achicá el rango.",
-  "score": 0.909,
-  "faltan": [
-   "rango"
-  ],
-  "oido": "10 repeticiones, 3 series. Si el hombro molesta, achica el rambo."
+  "score": 1.0,
+  "faltan": [],
+  "oido": "10 repeticiones, 3 series. Si el hombro molesta, achica el rango."
  }
 }

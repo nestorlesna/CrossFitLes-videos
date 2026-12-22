@@ -1,56 +1,51 @@
 {
  "01.es": {
-  "sha": "c6964bc8a1622747cef01d576a40dc8f84da2496",
+  "sha": "c9366c255148ddda7e12439d1be99b12be76a488",
   "esperado": "Elevación lateral con barra anclada. Hombros fuertes y core estable.",
   "score": 1.0,
   "faltan": [],
-  "oido": "Elevación lateral con barra anclada. Hombros fuertes y core estable."
+  "oido": "Elevación lateral con barra anclada, hombros fuertes y core estable."
  },
  "02": {
-  "sha": "b8edb8a0a7c341275545ba3c76c0ca43912b56d5",
+  "sha": "37b68cc6375f8b1012b274399f5cd115f08b0a9a",
   "esperado": "Parate con la barra anclada al piso, una mano en la punta y los pies firmes.",
-  "score": 0.938,
-  "faltan": [
-   "anclada"
-  ],
-  "oido": "Parate con la barra ampliada al piso, una mano en la punta y los pies firmes."
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Parate con la barra anclada al piso, una mano en la punta y los pies firmes."
  },
  "03": {
-  "sha": "5dc78d2cf3e35555f4e0328044bbedf9b32a4eff",
+  "sha": "de8c0a0ac565b7c484b7bc899f5c561f80d305ce",
   "esperado": "Paso uno. Elevá la barra hacia el costado hasta la altura del hombro, con el codo casi recto.",
   "score": 1.0,
   "faltan": [],
   "oido": "Paso 1. Eleva la barra hacia el costado hasta la altura del hombro con el codo casi recto."
  },
  "04": {
-  "sha": "59cfcab49d5039fb6e1040a08997739eeeb3d538",
+  "sha": "1e490f888ea72a3dc9d04609c8805fcce85a0dfa",
   "esperado": "Paso dos. Bajá la barra despacio, sin dejar que el hombro se vaya adelante.",
   "score": 1.0,
   "faltan": [],
-  "oido": "Paso 2. Baja la barra despacio, sin dejar que el hombro se vaya adelante."
+  "oido": "Paso 2. Bajá la barra despacio, sin dejar que el hombro se vaya adelante."
  },
  "05": {
-  "sha": "80059b11b56588c78aeb34bc5aa2829424184233",
+  "sha": "8332cdf249ff46ac8efbdd4b6bd29b36e587df8c",
   "esperado": "Así no. Si te inclinás para subir la barra, el impulso hace el trabajo. Core firme.",
-  "score": 0.812,
-  "faltan": [
-   "inclinas",
-   "core"
-  ],
-  "oido": "Así no. Si te inquinas para subir la barra e impulso, hace el trabajo. Cole firme."
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Así no. Si te inclinas para subir la barra, el impulso hace el trabajo. Core firme."
  },
  "06": {
-  "sha": "7509932ea4fbd83f570b0d80c4eff159d78d1b83",
+  "sha": "e03f99278fb6df15c0a83f48e14b970c73c81624",
   "esperado": "Claves: codo casi recto, hombro abajo, core firme y bajada lenta.",
   "score": 1.0,
   "faltan": [],
-  "oido": "Claves, codo casi recto, hombro abajo, core firme y bajada lenta."
+  "oido": "claves, codo casi recto, hombro abajo, core firme y bajada lenta."
  },
  "07": {
-  "sha": "9b7f16bd72ab4dceba8e7a53d3690995d56a6098",
+  "sha": "a94bc50dc2cf07b60ff4ca97f714547e895d309a",
   "esperado": "Diez repeticiones por brazo, tres series. Cambiá de lado con el mismo control.",
   "score": 1.0,
   "faltan": [],
-  "oido": "10 repeticiones por brazo, 3 series, cambia de lado con el mismo control."
+  "oido": "10 repeticiones por brazo, 3 series. Cambia de lado con el mismo control."
  }
 }

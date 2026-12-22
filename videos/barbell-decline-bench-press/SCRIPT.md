@@ -27,7 +27,7 @@
 
 ## Line 6 — CLAVES (Frame 6)
 
-    Claves: barra al pecho bajo, codos cerca del torso, pausa al tocar y empuje sin rebotar.
+    Claves: barra al pecho bajo, los codos cerca del torso, pausa al tocar y empuje sin rebotar.
 
 ## Line 7 — A ENTRENAR (Frame 7)
 

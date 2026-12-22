@@ -38,14 +38,14 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 6s
-- voiceover: "Así no. Si doblás los codos o dejás caer el pecho, la barra se va adelante y perdés fuerza."
+- voiceover: "Así no. Si doblás los codos o dejás caer el pecho, la barra se va adelante."
 - poses: BOTTOM → ELBOWS_DOWN → BOTTOM
 
 ## Frame 6 — GIMNASIO · PIERNAS SUBÍ EMPUJANDO
 
 - status: animated
 - min: 5.2s
-- voiceover: "Paso tres. Subí empujando el piso con los talones y extendé la cadera con control."
+- voiceover: "Paso tres. Subí empujando el piso con los talones y extendé la cadera."
 - poses: HALF → STAND
 
 ## Frame 7 — CLAVES TÉCNICA

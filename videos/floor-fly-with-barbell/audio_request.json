@@ -1,8 +1,8 @@
 {
-  "provider": "piper",
+  "provider": "chatterbox",
   "lang": "es",
   "speed": 1,
-  "voice": "es_AR-daniela-high",
+  "voice": "chatterbox-daniela",
   "lines": [
     {
       "id": "01",
@@ -37,5 +37,13 @@
   "bgm": {
     "mode": "none"
   },
-  "enVoice": "kokoro:af_heart"
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
 }

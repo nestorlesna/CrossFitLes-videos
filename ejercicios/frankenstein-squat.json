@@ -237,7 +237,7 @@
         "CODO DOBLADO"
       ],
       "sub": "La barra se va",
-      "vo": "Así no. Si doblás los codos o dejás caer el pecho, la barra se va adelante y perdés fuerza.",
+      "vo": "Así no. Si doblás los codos o dejás caer el pecho, la barra se va adelante.",
       "moves": [
         {
           "to": "BOTTOM",
@@ -288,7 +288,7 @@
         "EMPUJANDO"
       ],
       "sub": "Talones al piso",
-      "vo": "Paso tres. Subí empujando el piso con los talones y extendé la cadera con control.",
+      "vo": "Paso tres. Subí empujando el piso con los talones y extendé la cadera.",
       "moves": [
         {
           "to": "HALF",
@@ -407,7 +407,7 @@
   "descripcion": "Sentadilla con la barra adelante y los brazos rectos: mantené el pecho alto, bajá con la cadera atrás y subí empujando el piso sin dejar que la barra se vaya.",
   "miniatura": {
     "pose": "BOTTOM",
-    "grip": 1,
+    "grip": 0,
     "zoom": 1.05,
     "dy": 120
   },

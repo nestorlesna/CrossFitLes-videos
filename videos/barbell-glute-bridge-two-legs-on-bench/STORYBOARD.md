@@ -38,7 +38,7 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 5.6s
-- voiceover: "Así no. Si subís arqueando la espalda, el trabajo se va a la lumbar. Subí solo hasta la línea recta."
+- voiceover: "Así no. Si subís arqueando la espalda, el trabajo se va a la lumbar. El movimiento termina en la línea recta."
 - poses: ARCH_BAD
 
 ## Frame 6 — CLAVES TÉCNICA

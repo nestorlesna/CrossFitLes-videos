@@ -28,13 +28,11 @@
   "oido": "Paso 2. Apretá el glúteo un segundo arriba y bajá la cadera controlando la barra."
  },
  "05": {
-  "sha": "c4cd5fa3e18fac0aca289cd7dab600fe7115017c",
-  "esperado": "Así no. Si subís arqueando la espalda, el trabajo se va a la lumbar. Subí solo hasta la línea recta.",
-  "score": 0.95,
-  "faltan": [
-   "subi"
-  ],
-  "oido": "Así no. Si subís arqueando la espalda, el trabajo se va a la lumbar. Subís solo hasta la línea recta."
+  "sha": "eb8296fd04d97b5905df9e8f1766de5eb4ded810",
+  "esperado": "Así no. Si subís arqueando la espalda, el trabajo se va a la lumbar. El movimiento termina en la línea recta.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Así no. Si subís arqueando la espalda, el trabajo se va a la lumbar. El movimiento termina en la línea recta."
  },
  "06": {
   "sha": "94387623ce37f52e80386518274702dc280686c3",
@@ -44,12 +42,10 @@
   "oido": "claves, pies firmes en el banco, empuja con los talones, subí hasta la línea recta y aprieta el glúteo."
  },
  "07": {
-  "sha": "d18a10f8e6a34d0ad2413fe3795406a56d422efa",
+  "sha": "367ce288cc71e3424b20815814ed3be307d89da3",
   "esperado": "Tres series de diez a doce repeticiones con un minuto de pausa. Usá una toalla si la barra molesta en la cadera.",
-  "score": 0.955,
-  "faltan": [
-   "usa"
-  ],
-  "oido": "Tres series de 10 a 12 repeticiones con un minuto de pausa. Usó una toalla si la barra molesta en la cadera."
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Tres series de 10 a 12 repeticiones con un minuto de pausa. Usa una toalla si la barra molesta en la cadera."
  }
 }

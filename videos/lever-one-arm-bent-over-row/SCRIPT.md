@@ -1,6 +1,6 @@
 # SCRIPT — lever-one-arm-bent-over-row
 
-**Voice:** Daniela (piper, español rioplatense)
+**Voice:** Daniela (chatterbox, español rioplatense)
 **Voice direction:** Coach claro y motivador.
 
 ---
@@ -15,11 +15,11 @@
 
 ## Line 3 — GIMNASIO · ESPALDA (Frame 3)
 
-    Paso uno. Tirá la barra hacia el pecho, llevando el codo atrás y juntando el omóplato.
+    Paso uno. Tirá la barra hacia el pecho, llevando el codo atrás y juntando la escápula.
 
 ## Line 4 — GIMNASIO · ESPALDA (Frame 4)
 
-    Paso dos. Bajá la barra controlado hasta estirar el brazo, manteniendo la espalda recta.
+    Paso dos. Con control, bajá la barra hasta estirar el brazo, manteniendo la espalda recta.
 
 ## Line 5 — GIMNASIO · ESPALDA (Frame 5)
 

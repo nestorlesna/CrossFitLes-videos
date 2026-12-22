@@ -1,21 +1,21 @@
 # SCRIPT — lever-bent-over-row
 
-**Voice:** Daniela (piper, español rioplatense)
+**Voice:** Daniela (chatterbox, español rioplatense)
 **Voice direction:** Coach claro y motivador.
 
 ---
 
 ## Line 1 — GIMNASIO · ESPALDA (Frame 1)
 
-    Lever Bent Over Row: remo inclinado con barra. Espalda alta y control en cada repetición.
+    Lever Bent Over Row: este remo inclinado con barra trabaja la espalda alta. Control en cada repetición.
 
 ## Line 2 — GIMNASIO · ESPALDA (Frame 2)
 
-    Hacé bisagra de cadera con las rodillas blandas y la espalda recta. La barra cuelga de los brazos.
+    Hacé bisagra de cadera, con las rodillas blandas y la espalda recta. Dejá colgar la barra.
 
 ## Line 3 — GIMNASIO · ESPALDA (Frame 3)
 
-    Paso uno. Tirá la barra hacia el pecho bajo, llevando los codos atrás y juntando los omóplatos.
+    Paso uno. Tirá la barra hacia el pecho bajo, llevando los codos atrás y juntando las escápulas.
 
 ## Line 4 — GIMNASIO · ESPALDA (Frame 4)
 

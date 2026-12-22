@@ -10,21 +10,21 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 4.8s
-- voiceover: "Lever Bent Over Row: remo inclinado con barra. Espalda alta y control en cada repetición."
+- voiceover: "Lever Bent Over Row: este remo inclinado con barra trabaja la espalda alta. Control en cada repetición."
 - poses: ROW → HINGE
 
 ## Frame 2 — GIMNASIO · ESPALDA BISAGRA ESPALDA RECTA
 
 - status: animated
 - min: 5.4s
-- voiceover: "Hacé bisagra de cadera con las rodillas blandas y la espalda recta. La barra cuelga de los brazos."
+- voiceover: "Hacé bisagra de cadera, con las rodillas blandas y la espalda recta. Dejá colgar la barra."
 - poses: —
 
 ## Frame 3 — GIMNASIO · ESPALDA TIRÁ AL PECHO
 
 - status: animated
 - min: 5.8s
-- voiceover: "Paso uno. Tirá la barra hacia el pecho bajo, llevando los codos atrás y juntando los omóplatos."
+- voiceover: "Paso uno. Tirá la barra hacia el pecho bajo, llevando los codos atrás y juntando las escápulas."
 - poses: ROW
 
 ## Frame 4 — GIMNASIO · ESPALDA BAJÁ CONTROLADO

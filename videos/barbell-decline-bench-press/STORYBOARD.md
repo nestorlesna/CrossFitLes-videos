@@ -45,7 +45,7 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 6.2s
-- voiceover: "Claves: barra al pecho bajo, codos cerca del torso, pausa al tocar y empuje sin rebotar."
+- voiceover: "Claves: barra al pecho bajo, los codos cerca del torso, pausa al tocar y empuje sin rebotar."
 - poses: —
 
 ## Frame 7 — A ENTRENAR 3 X 8-12

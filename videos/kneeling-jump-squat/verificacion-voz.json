@@ -1,61 +1,51 @@
 {
  "01.es": {
-  "sha": "1e08c7caa448bef892aa90d22b6eb68d73465848",
+  "sha": "d793e9408f76b24338f8597bbaf9fcc5a74a980e",
   "esperado": "De rodillas, saltá explosivo con la barra en la espalda y aterrizá suave.",
-  "score": 0.923,
-  "faltan": [
-   "aterriza"
-  ],
-  "oido": "De rodillas, salta explosivo con la barra en la espalda y lateriza suave."
+  "score": 1.0,
+  "faltan": [],
+  "oido": "De rodillas, salta explosivo con la barra en la espalda y aterriza suave."
  },
  "02": {
-  "sha": "74325238b2c15fe2d42abe7e5078f58aca689416",
+  "sha": "ee8a27e33d4bd33ccb206aee1fcdabd1308a2feb",
   "esperado": "Arrancá de rodillas, pies al ancho de la cadera y la barra apoyada en la espalda alta.",
-  "score": 0.941,
-  "faltan": [
-   "rodillas"
-  ],
-  "oido": "Arranca de podillas, pies al ancho de la cadera y la barra apoyada en la espalda alta."
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Arranca de rodillas, pies al ancho de la cadera y la barra apoyada en la espalda alta."
  },
  "03": {
-  "sha": "a07de4f79f9beed92f250f02b7e78ee35faa7202",
+  "sha": "97333200a72dac701013dfa863d7aa2e1bcf0584",
   "esperado": "Paso uno. Llevá la cadera atrás y cargá los glúteos, sin redondear la espalda.",
   "score": 1.0,
   "faltan": [],
-  "oido": "Paso 1. Lleva la cadera atrás y carga los glúteos sin redondear la espalda."
+  "oido": "paso 1, lleva la cadera atrás y carga los glúteos sin redondear la espalda."
  },
  "04": {
-  "sha": "6f82f3efba3dac231334687331515c43117417da",
+  "sha": "c630eec26111da4e412e4425dfb90a234af9ca32",
   "esperado": "Paso dos. Extendé caderas y rodillas de golpe y despegá del piso.",
-  "score": 0.917,
-  "faltan": [
-   "despega"
-  ],
-  "oido": "Paso 2. Extende caderas y rodillas de golpe y despegada del piso."
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 2. Extende caderas y rodillas de golpe y despega del piso."
  },
  "05": {
-  "sha": "c248d6c0c718005bb18466716f337e99937ff7cb",
+  "sha": "ccfb8c41d5939ea91ba30863bc2f751f572f2edd",
   "esperado": "Paso tres. Aterrizá con las rodillas blandas, absorbé el impacto y volvé a la posición.",
   "score": 1.0,
   "faltan": [],
-  "oido": "Paso 3. Aterrizá con las rodillas blandas, absorbe el impacto y volvé a la posición."
+  "oido": "Paso 3. Aterrizá con las rodillas blandas, absorbe el impacto y volve a la posición."
  },
  "06": {
-  "sha": "ad0b41c06657139ee43e941d3fd42cdbac4e3d0b",
+  "sha": "a2d57d21df0d61989ba726eddec20d5b26309ea1",
   "esperado": "Claves: barra firme, cadera atrás, salto explosivo y aterrizaje suave.",
-  "score": 0.9,
-  "faltan": [
-   "aterrizaje"
-  ],
-  "oido": "claves, barra firme, cadera atrás, salto explosivo y laterizaje suave."
+  "score": 1.0,
+  "faltan": [],
+  "oido": "claves, barra firme, cadera atrás, salto explosivo y aterrizaje suave."
  },
  "07": {
-  "sha": "782454a4cc324c1bad5018c4a183659b9844a4d4",
+  "sha": "c87803f40516937982f02502ee51e6e2763de054",
   "esperado": "Cinco repeticiones, tres series. Peso liviano y calidad antes que altura.",
-  "score": 0.909,
-  "faltan": [
-   "peso"
-  ],
-  "oido": "5 repeticiones, 3 series, queso liviano y calidad antes que altura."
+  "score": 1.0,
+  "faltan": [],
+  "oido": "5 repeticiones, 3 series, peso liviano y calidad antes que altura."
  }
 }

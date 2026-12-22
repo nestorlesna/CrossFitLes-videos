@@ -19,7 +19,7 @@
 
 ## Line 4 — PASO 2 / 2 (Frame 4)
 
-    Paso dos. Hacé una pausa breve y volvé arriba llevando la barra con los dorsales, sin doblar los codos.
+    Paso dos. Hacé una pausa breve y llevá la barra arriba con los dorsales, sin doblar los codos.
 
 ## Line 5 — ASÍ NO (Frame 5)
 

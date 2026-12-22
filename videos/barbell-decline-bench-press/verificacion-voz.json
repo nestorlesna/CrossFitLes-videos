@@ -35,13 +35,11 @@
   "oido": "Así no. Si despegas la cadera del banco para empujar, arqueas la espalda y perdés fuerza y estabilidad."
  },
  "06": {
-  "sha": "3463ce0e2ee07274336ee532af9fe31a18e40dd1",
-  "esperado": "Claves: barra al pecho bajo, codos cerca del torso, pausa al tocar y empuje sin rebotar.",
-  "score": 0.938,
-  "faltan": [
-   "codos"
-  ],
-  "oido": "Claves, barra al pecho bajo, codo cerca del torso, pausa al tocar y empuje sin rebotar."
+  "sha": "2442fbda79e6368fb665dfc11c49b0af4a3f8afe",
+  "esperado": "Claves: barra al pecho bajo, los codos cerca del torso, pausa al tocar y empuje sin rebotar.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "claves, barra al pecho bajo, los codos cerca del torso, pausa al tocar y empuje sin rebotar."
  },
  "07": {
   "sha": "24fcf52c88bea7246c7363e848b06e73dbcf193d",

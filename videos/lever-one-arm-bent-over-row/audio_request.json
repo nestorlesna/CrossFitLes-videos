@@ -1,8 +1,8 @@
 {
-  "provider": "piper",
+  "provider": "chatterbox",
   "lang": "es",
   "speed": 1,
-  "voice": "es_AR-daniela-high",
+  "voice": "chatterbox-daniela",
   "lines": [
     {
       "id": "01",
@@ -15,11 +15,11 @@
     },
     {
       "id": "03",
-      "text": "Paso uno. Tirá la barra hacia el pecho, llevando el codo atrás y juntando el omóplato."
+      "text": "Paso uno. Tirá la barra hacia el pecho, llevando el codo atrás y juntando la escápula."
     },
     {
       "id": "04",
-      "text": "Paso dos. Bajá la barra controlado hasta estirar el brazo, manteniendo la espalda recta."
+      "text": "Paso dos. Con control, bajá la barra hasta estirar el brazo, manteniendo la espalda recta."
     },
     {
       "id": "05",
@@ -37,5 +37,13 @@
   "bgm": {
     "mode": "none"
   },
-  "enVoice": "kokoro:af_heart"
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
 }

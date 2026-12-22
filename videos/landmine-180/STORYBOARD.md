@@ -25,14 +25,14 @@ music: plantilla/musica/bgm-base.wav
 - status: animated
 - min: 5.6s
 - voiceover: "Paso uno. Rotá el torso y llevá la barra hacia la cadera, con los brazos extendidos."
-- poses: MID → HIGH
+- poses: MID → LOW
 
 ## Frame 4 — PASO 2 / 3 GIRÁ AL OTRO LADO
 
 - status: animated
 - min: 5.6s
 - voiceover: "Paso dos. Invertí el giro y llevá la barra en diagonal hacia el hombro opuesto."
-- poses: MID → LOW
+- poses: MID → HIGH
 
 ## Frame 5 — PASO 3 / 3 CORE FIRME
 

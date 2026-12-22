@@ -1,60 +1,51 @@
 {
  "01.es": {
-  "sha": "464c04b2e8d5b8606e8aa99deb84bed0c8aeda32",
+  "sha": "10d486c8251abbca19f318fce39ebcf39d4433c0",
   "esperado": "Remo a un brazo con barra. Espalda alta y control unilateral.",
-  "score": 0.762,
-  "faltan": [
-   "remo",
-   "barra"
-  ],
-  "oido": "Pema un brazo con vaga, espalda alta y control unilateral."
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Remo a un brazo con barra, espalda alta y control unilateral."
  },
  "02": {
-  "sha": "fd844e5546f6470610e9333ca84c068b0491af08",
+  "sha": "a60d629d1d0375dfb6220b0bc57e2ab120246ea2",
   "esperado": "Hacé bisagra de cadera con la espalda recta y una mano en la barra.",
   "score": 1.0,
   "faltan": [],
-  "oido": "Hace bisagra de cadera con la espalda recta y una mano en la barra."
+  "oido": "Hacé bisagra de cadera con la espalda recta y una mano en la barra."
  },
  "03": {
-  "sha": "0107721ef2b260960d94b65f400ba81326bea18a",
-  "esperado": "Paso uno. Tirá la barra hacia el pecho, llevando el codo atrás y juntando el omóplato.",
-  "score": 0.938,
-  "faltan": [
-   "omoplato"
-  ],
-  "oido": "Paso 1. Tira la barra hacia el pecho, llevando el codo atrás y juntando el homoplato."
+  "sha": "838d79395935ce470507190e34ac81a84fc0f615",
+  "esperado": "Paso uno. Tirá la barra hacia el pecho, llevando el codo atrás y juntando la escápula.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 1. Tirá la barra hacia el pecho llevando el codo atrás y juntando la escápula."
  },
  "04": {
-  "sha": "dfc9ed87ab5f6fc5e8ac093882d5829cf5bcff94",
-  "esperado": "Paso dos. Bajá la barra controlado hasta estirar el brazo, manteniendo la espalda recta.",
-  "score": 0.929,
-  "faltan": [
-   "controlado"
-  ],
-  "oido": "Paso 2. Baja la barra controlada hasta estirar el brazo, manteniendo la espalda recta."
+  "sha": "dd332834faecf3fae07652d52500dec4f86d3106",
+  "esperado": "Paso dos. Con control, bajá la barra hasta estirar el brazo, manteniendo la espalda recta.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Paso 2. Con control, baja la barra hasta estirar el brazo manteniendo la espalda recta."
  },
  "05": {
-  "sha": "69f3f62e73fe90dc070ad7897d1a178db0f7b004",
+  "sha": "c7388074ffea74e9197e43ba1745fc4bb320e73f",
   "esperado": "Paso tres. Terminá las repeticiones y cambiá de brazo, con el mismo control y la espalda recta.",
   "score": 1.0,
   "faltan": [],
   "oido": "Paso 3. Termina las repeticiones y cambia de brazo con el mismo control y la espalda recta."
  },
  "06": {
-  "sha": "e2d593166f7f663f822f980a2f41f11b5abc6015",
+  "sha": "7d09f2001bb810bbdd65086d3ac0f05bdcbb236d",
   "esperado": "Claves: espalda recta, codo atrás, tronco quieto y cambiá de brazo.",
   "score": 1.0,
   "faltan": [],
-  "oido": "claves, espalda recta, codo atrás, tronco quieto y cambia de brazo."
+  "oido": "Claves, espalda recta, codo atrás, tronco quieto y cambiá de brazo."
  },
  "07": {
-  "sha": "a47bbbc2a1b1a8392c702e74fafc481a0e82a225",
+  "sha": "ea5a854ccc26687929b4eaeb96be613f816807de",
   "esperado": "Ocho repeticiones por brazo, cuatro series. Si el tronco se levanta, bajá el peso.",
-  "score": 0.929,
-  "faltan": [
-   "brazo"
-  ],
-  "oido": "8 repeticiones por brazos, 4 series. Si el tronco se levanta, baja el peso."
+  "score": 1.0,
+  "faltan": [],
+  "oido": "8 repeticiones por brazo, 4 series. Si el tronco se levanta, baja el peso."
  }
 }

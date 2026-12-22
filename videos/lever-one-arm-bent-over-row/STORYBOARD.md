@@ -24,14 +24,14 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 5.8s
-- voiceover: "Paso uno. Tirá la barra hacia el pecho, llevando el codo atrás y juntando el omóplato."
+- voiceover: "Paso uno. Tirá la barra hacia el pecho, llevando el codo atrás y juntando la escápula."
 - poses: ROW
 
 ## Frame 4 — GIMNASIO · ESPALDA BAJÁ CONTROLADO
 
 - status: animated
 - min: 5.8s
-- voiceover: "Paso dos. Bajá la barra controlado hasta estirar el brazo, manteniendo la espalda recta."
+- voiceover: "Paso dos. Con control, bajá la barra hasta estirar el brazo, manteniendo la espalda recta."
 - poses: HINGE
 
 ## Frame 5 — GIMNASIO · ESPALDA CAMBIÁ DE BRAZO

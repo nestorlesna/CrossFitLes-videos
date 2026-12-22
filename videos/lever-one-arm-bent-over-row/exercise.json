@@ -32,7 +32,7 @@
   },
   "miniatura": {
     "pose": "ROW",
-    "grip": 0,
+    "grip": 1,
     "zoom": 1.08,
     "dy": 140
   },
@@ -60,13 +60,13 @@
       ],
       "b": 62,
       "hd": 48,
-      "g": 0,
-      "ua": 12,
-      "fa": 10,
-      "g2": 1,
-      "ed2": 1,
-      "hx2": 30,
-      "hy2": -95
+      "g": 1,
+      "ed": 1,
+      "hx": 30,
+      "hy": -95,
+      "g2": 0,
+      "ua2": 12,
+      "fa2": 10
     },
     "ROW": {
       "hip": [
@@ -79,13 +79,13 @@
       ],
       "b": 62,
       "hd": 48,
-      "g": 0,
-      "ua": 12,
-      "fa": 10,
-      "g2": 1,
-      "ed2": -1,
-      "hx2": 150,
-      "hy2": -250
+      "g": 1,
+      "ed": -1,
+      "hx": 150,
+      "hy": -250,
+      "g2": 0,
+      "ua2": 12,
+      "fa2": 10
     },
     "SWING_BAD": {
       "hip": [
@@ -98,13 +98,13 @@
       ],
       "b": 40,
       "hd": 30,
-      "g": 0,
-      "ua": 12,
-      "fa": 10,
-      "g2": 1,
-      "ed2": 1,
-      "hx2": 60,
-      "hy2": -180
+      "g": 1,
+      "ed": 1,
+      "hx": 60,
+      "hy": -180,
+      "g2": 0,
+      "ua2": 12,
+      "fa2": 10
     },
     "BACK_BAD": {
       "hip": [
@@ -118,13 +118,13 @@
       "b": 70,
       "hd": 100,
       "cv": 30,
-      "g": 0,
-      "ua": 12,
-      "fa": 10,
-      "g2": 1,
-      "ed2": 1,
-      "hx2": 30,
-      "hy2": -90
+      "g": 1,
+      "ed": 1,
+      "hx": 30,
+      "hy": -90,
+      "g2": 0,
+      "ua2": 12,
+      "fa2": 10
     }
   },
   "frames": [
@@ -179,7 +179,7 @@
         "AL PECHO"
       ],
       "sub": "Codo atrás",
-      "vo": "Paso uno. Tirá la barra hacia el pecho, llevando el codo atrás y juntando el omóplato.",
+      "vo": "Paso uno. Tirá la barra hacia el pecho, llevando el codo atrás y juntando la escápula.",
       "moves": [
         {
           "cut": "HINGE",
@@ -201,7 +201,7 @@
         "CONTROLADO"
       ],
       "sub": "Estirá el brazo",
-      "vo": "Paso dos. Bajá la barra controlado hasta estirar el brazo, manteniendo la espalda recta.",
+      "vo": "Paso dos. Con control, bajá la barra hasta estirar el brazo, manteniendo la espalda recta.",
       "moves": [
         {
           "cut": "ROW",

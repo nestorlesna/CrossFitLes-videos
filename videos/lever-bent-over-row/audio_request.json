@@ -1,21 +1,21 @@
 {
-  "provider": "piper",
+  "provider": "chatterbox",
   "lang": "es",
   "speed": 1,
-  "voice": "es_AR-daniela-high",
+  "voice": "chatterbox-daniela",
   "lines": [
     {
       "id": "01",
       "en": "Lever Bent Over Row",
-      "text": "Remo inclinado con barra. Espalda alta y control en cada repetición."
+      "text": "Este remo inclinado con barra trabaja la espalda alta. Control en cada repetición."
     },
     {
       "id": "02",
-      "text": "Hacé bisagra de cadera con las rodillas blandas y la espalda recta. La barra cuelga de los brazos."
+      "text": "Hacé bisagra de cadera, con las rodillas blandas y la espalda recta. Dejá colgar la barra."
     },
     {
       "id": "03",
-      "text": "Paso uno. Tirá la barra hacia el pecho bajo, llevando los codos atrás y juntando los omóplatos."
+      "text": "Paso uno. Tirá la barra hacia el pecho bajo, llevando los codos atrás y juntando las escápulas."
     },
     {
       "id": "04",
@@ -37,5 +37,13 @@
   "bgm": {
     "mode": "none"
   },
-  "enVoice": "kokoro:af_heart"
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
 }

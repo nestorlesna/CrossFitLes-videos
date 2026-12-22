@@ -23,7 +23,7 @@
 
 ## Line 5 — ASÍ NO (Frame 5)
 
-    Así no. Si subís arqueando la espalda, el trabajo se va a la lumbar. Subí solo hasta la línea recta.
+    Así no. Si subís arqueando la espalda, el trabajo se va a la lumbar. El movimiento termina en la línea recta.
 
 ## Line 6 — CLAVES (Frame 6)
 

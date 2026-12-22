@@ -1,60 +1,48 @@
 {
  "01.es": {
-  "sha": "ddfb234302b153d52f50ea7af0e624572d1b9100",
-  "esperado": "Remo inclinado con barra. Espalda alta y control en cada repetición.",
-  "score": 0.818,
-  "faltan": [
-   "remo",
-   "barra"
-  ],
-  "oido": "Tema inclinado con vara, espalda alta y control en cada repetición."
+  "sha": "bb702e143cc27c5b6c1e93487119cc2ca9cadcd2",
+  "esperado": "Este remo inclinado con barra trabaja la espalda alta. Control en cada repetición.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Este remo inclinado con barra trabaja la espalda alta. Control en cada repetición."
  },
  "02": {
-  "sha": "3c80f1d73c121adad279d7ba803e635d82ff216b",
-  "esperado": "Hacé bisagra de cadera con las rodillas blandas y la espalda recta. La barra cuelga de los brazos.",
-  "score": 0.857,
-  "faltan": [
-   "bisagra",
-   "barra",
-   "cuelga"
-  ],
-  "oido": "Hace visabra de cadera con las rodillas blandas y la espalda recta. La barracuela de los brazos."
+  "sha": "b416feebc9cb197308d0f81eddb85093f0464b00",
+  "esperado": "Hacé bisagra de cadera, con las rodillas blandas y la espalda recta. Dejá colgar la barra.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Hacé bisagra de cadera, con las rodillas blandas y la espalda recta. Deja colgar la barra."
  },
  "03": {
-  "sha": "6598c7659dc779c558084024a05f0e7954a4e25c",
-  "esperado": "Paso uno. Tirá la barra hacia el pecho bajo, llevando los codos atrás y juntando los omóplatos.",
-  "score": 0.882,
-  "faltan": [
-   "barra",
-   "omoplatos"
-  ],
-  "oido": "Paso 1. Tira la bra hacia el pecho bajo, llevando los codos atrás y juntando los homóplatos."
+  "sha": "3de2d1864117c0f8749c9b9acc1dd382b65bd8b0",
+  "esperado": "Paso uno. Tirá la barra hacia el pecho bajo, llevando los codos atrás y juntando las escápulas.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "paso 1. Tira la barra hacia el pecho bajo, llevando los codos atrás y juntando las escápulas."
  },
  "04": {
-  "sha": "5f7e1d03e65ff0b3d81f1e5a6fd65d6dc298397b",
+  "sha": "1eb59ffe893b8d7657247065e1c69f4fbd860f2b",
   "esperado": "Paso dos. Bajá la barra controlado hasta estirar los brazos, sin mover el tronco.",
   "score": 1.0,
   "faltan": [],
-  "oido": "Paso 2. Baja la barra controlado hasta estirar los brazos sin mover el tronco."
+  "oido": "Paso 2. Baja la barra controlado hasta estirar los brazos, sin mover el tronco."
  },
  "05": {
-  "sha": "b856332eb751bcf116f4b60942886f6c2f81411f",
+  "sha": "cb93cd6bf0cc9a472da121836fcdd2574b6d3935",
   "esperado": "Así no. Si el tronco sube y bajás a los tirones, perdés tensión en la espalda.",
-  "score": 0.938,
-  "faltan": [
-   "perdes"
-  ],
-  "oido": "Así no. Si el tronco sube y bajas a los tirones, tiras tensión en la espalda."
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Así no, si el tronco sube y bajás a los tirones, perdés tensión en la espalda."
  },
  "06": {
-  "sha": "542636a8cf361705ce6e7e24da825594d38a1c68",
+  "sha": "b57736f5bfcb4bedfc3e04715baaf2a2f25be7d2",
   "esperado": "Claves: espalda recta, codos atrás, tronco quieto y bajada controlada.",
   "score": 1.0,
   "faltan": [],
   "oido": "claves, espalda recta, codos atrás, tronco quieto y bajada controlada."
  },
  "07": {
-  "sha": "cd282a593e1a78715c00d7b6cfc6271cd4d89a73",
+  "sha": "298a00437ebcbbb01fee9d16b8c16ae79c9e3648",
   "esperado": "Ocho repeticiones, cuatro series. Si el tronco se levanta, bajá el peso.",
   "score": 1.0,
   "faltan": [],

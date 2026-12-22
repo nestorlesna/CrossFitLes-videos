@@ -17,12 +17,12 @@
     "y": 1505,
     "scale": 0.8
   },
-  "initialPose": "LOW",
+  "initialPose": "HIGH",
   "props": [
     {
       "type": "tbarrow",
       "pivot": [
-        -560,
+        560,
         8
       ],
       "radius": 74,
@@ -35,44 +35,44 @@
       "t": 0,
       "b": 10,
       "hd": 6,
-      "g": 1,
-      "ua": 30,
-      "fa": 10,
-      "ua2": 8,
-      "fa2": 4
+      "g": 0,
+      "ua": 26,
+      "fa": 6,
+      "ua2": 22,
+      "fa2": 6
     },
     "MID": {
       "s": 0,
       "t": 0,
-      "b": 18,
-      "hd": 10,
-      "g": 1,
-      "ua": 75,
-      "fa": 6,
-      "ua2": 40,
-      "fa2": 6
+      "b": 5,
+      "hd": 4,
+      "g": 0,
+      "ua": 58,
+      "fa": 8,
+      "ua2": 54,
+      "fa2": 8
     },
     "HIGH": {
       "s": 0,
       "t": 0,
-      "b": 28,
-      "hd": 16,
-      "g": 1,
-      "ua": 150,
-      "fa": 2,
-      "ua2": 80,
-      "fa2": 4
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 92,
+      "fa": 8,
+      "ua2": 88,
+      "fa2": 8
     },
     "TWIST_BAD": {
       "s": 0,
       "t": 0,
-      "b": 44,
-      "hd": 34,
-      "g": 1,
-      "ua": 120,
-      "fa": 40,
-      "ua2": 30,
-      "fa2": 20
+      "b": 32,
+      "hd": 26,
+      "g": 0,
+      "ua": 40,
+      "fa": 10,
+      "ua2": 36,
+      "fa2": 10
     }
   },
   "frames": [
@@ -117,7 +117,7 @@
       "vo": "Sostené la barra con las dos manos frente al pecho y flexioná apenas las rodillas.",
       "moves": [
         {
-          "cut": "LOW",
+          "cut": "HIGH",
           "at": 0
         }
       ]
@@ -134,7 +134,7 @@
       "vo": "Paso uno. Rotá el torso y llevá la barra hacia la cadera, con los brazos extendidos.",
       "moves": [
         {
-          "cut": "LOW",
+          "cut": "HIGH",
           "at": 0
         },
         {
@@ -143,7 +143,7 @@
           "dur": 0.5
         },
         {
-          "to": "HIGH",
+          "to": "LOW",
           "at": 1.2,
           "dur": 0.6
         }
@@ -161,7 +161,7 @@
       "vo": "Paso dos. Invertí el giro y llevá la barra en diagonal hacia el hombro opuesto.",
       "moves": [
         {
-          "cut": "HIGH",
+          "cut": "LOW",
           "at": 0
         },
         {
@@ -170,7 +170,7 @@
           "dur": 0.5
         },
         {
-          "to": "LOW",
+          "to": "HIGH",
           "at": 1.2,
           "dur": 0.6
         }

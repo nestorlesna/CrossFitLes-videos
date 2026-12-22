@@ -1,6 +1,6 @@
 # SCRIPT — landmine-lateral-raise
 
-**Voice:** Daniela (piper, español rioplatense)
+**Voice:** Daniela (chatterbox, español rioplatense)
 **Voice direction:** Coach claro y motivador.
 
 ---

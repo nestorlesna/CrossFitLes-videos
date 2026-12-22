@@ -1,6 +1,6 @@
 # SCRIPT — frankenstein-squat
 
-**Voice:** Daniela (piper, español rioplatense)
+**Voice:** Daniela (chatterbox, español rioplatense)
 **Voice direction:** Coach claro y motivador.
 
 ---
@@ -23,11 +23,11 @@
 
 ## Line 5 — GIMNASIO · PIERNAS (Frame 5)
 
-    Así no. Si doblás los codos o dejás caer el pecho, la barra se va adelante y perdés fuerza.
+    Así no. Si doblás los codos o dejás caer el pecho, la barra se va adelante.
 
 ## Line 6 — GIMNASIO · PIERNAS (Frame 6)
 
-    Paso tres. Subí empujando el piso con los talones y extendé la cadera con control.
+    Paso tres. Subí empujando el piso con los talones y extendé la cadera.
 
 ## Line 7 — CLAVES (Frame 7)
 

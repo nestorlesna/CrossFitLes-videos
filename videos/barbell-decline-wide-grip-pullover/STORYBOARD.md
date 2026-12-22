@@ -31,7 +31,7 @@ music: plantilla/musica/bgm-base.wav
 
 - status: animated
 - min: 4.8s
-- voiceover: "Paso dos. Hacé una pausa breve y volvé arriba llevando la barra con los dorsales, sin doblar los codos."
+- voiceover: "Paso dos. Hacé una pausa breve y llevá la barra arriba con los dorsales, sin doblar los codos."
 - poses: MEDIO → ARRIBA
 
 ## Frame 5 — ASÍ NO DOBLÁS LOS CODOS

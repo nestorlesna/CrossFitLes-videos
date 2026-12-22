@@ -1,63 +1,60 @@
 {
  "01.es": {
-  "sha": "93ec327abfce37c7448b93ee50a1939efb8d99f4",
+  "sha": "b7bdcc9274c1a9938a392b5dee00ee09d9a22166",
   "esperado": "Sentadilla con la barra adelante y los brazos rectos. Torso vertical y core firme.",
   "score": 1.0,
   "faltan": [],
   "oido": "Sentadilla con la barra adelante y los brazos rectos. Torso vertical y core firme."
  },
  "02": {
-  "sha": "bb62e6e73f976ac69eb16dc37419b690966aa8e5",
+  "sha": "f963df98a1a3de0d518ee02e9de7c28a03547e54",
   "esperado": "Sostené la barra adelante con los brazos rectos, los pies al ancho de los hombros y el abdomen firme.",
-  "score": 0.895,
+  "score": 1.0,
   "faltan": [],
-  "oido": "Sostiene la barra adelante con los brazos rectos, los pies al ancho de los hombros y del abdomen firme."
+  "oido": "Sostené la barra adelante con los brazos rectos, los pies al ancho de los hombros y el abdomen firme."
  },
  "03": {
-  "sha": "72b96fab8cfdf2506399bf82cd7878b0d60c9b18",
+  "sha": "bdbe394b5048e9940d95b51738a3de1d24aaf317",
   "esperado": "Paso uno. Inspirá, braceá el abdomen y mantené el pecho alto antes de bajar.",
   "score": 0.929,
   "faltan": [
-   "mantene"
+   "bracea"
   ],
-  "oido": "Paso 1. Inspirá, braceá el abdomen y mantén el pecho alto antes de bajar."
+  "oido": "Paso 1. Inspirá, braseá el abdomen y mantené el pecho alto antes de bajar."
  },
  "04": {
-  "sha": "b8b35823f1de650af29cdb19168eb87bd70d7bca",
+  "sha": "cab3072f31d81314e639f4b0ae08619f1beb7f41",
   "esperado": "Paso dos. Bajá con la cadera atrás y las rodillas afuera, sin perder el pecho.",
   "score": 1.0,
   "faltan": [],
-  "oido": "Paso 2. Baja con la cadera atrás y las rodillas afuera sin perder el pecho."
+  "oido": "Paso 2. Baja con la cadera atrás y las rodillas afuera, sin perder el pecho."
  },
  "05": {
-  "sha": "f4ae4a92860b48f45921ecfd4e86d29c26c216e2",
-  "esperado": "Así no. Si doblás los codos o dejás caer el pecho, la barra se va adelante y perdés fuerza.",
-  "score": 0.947,
-  "faltan": [],
-  "oido": "Así no. Si doblas los codos o dejas caer el pecho, la barra se va adelante y pierdes fuerza."
- },
- "06": {
-  "sha": "d01ebc3e5c4c4eae23849d6d8315ea7fdd68f345",
-  "esperado": "Paso tres. Subí empujando el piso con los talones y extendé la cadera con control.",
+  "sha": "8d16db1cfda356284573a908ba1bf4cc692d54ea",
+  "esperado": "Así no. Si doblás los codos o dejás caer el pecho, la barra se va adelante.",
   "score": 1.0,
   "faltan": [],
-  "oido": "Paso 3. Subí empujando el piso con los talones y extendé la cadera con control."
+  "oido": "Así no. Si doblás los codos o dejas caer el pecho, la barra se va adelante."
+ },
+ "06": {
+  "sha": "adff7e8e972d9057d3b28f3f8007fada74a10615",
+  "esperado": "Paso tres. Subí empujando el piso con los talones y extendé la cadera.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "paso 3. Subí empujando el piso con los talones y extendé la cadera."
  },
  "07": {
-  "sha": "795085a314d766f64f1fcb185843730783f77a95",
+  "sha": "f064800b042bece1fe50fa1af39f0fa41a381889",
   "esperado": "Claves: brazos rectos, pecho alto, rodillas afuera y torso vertical.",
-  "score": 0.8,
-  "faltan": [
-   "rodillas",
-   "torso"
-  ],
-  "oido": "Claves, brazos rectos, pecho alto, poillas afuera y toso vertical."
+  "score": 1.0,
+  "faltan": [],
+  "oido": "claves, brazos rectos, pecho alto, rodillas afuera y torso vertical."
  },
  "08": {
-  "sha": "4687a734a75070aa3a4cf2569582c19bab1102e8",
+  "sha": "a1f5f1c275fdb176f01bb59665413006a63569db",
   "esperado": "Seis repeticiones, tres series. Si la barra se va adelante, bajá el peso.",
   "score": 1.0,
   "faltan": [],
-  "oido": "Seis repeticiones, tres series. Si la barra se va adelante, baja el peso."
+  "oido": "6 repeticiones, 3 series. Si la barra se va adelante, baja el peso."
  }
 }
