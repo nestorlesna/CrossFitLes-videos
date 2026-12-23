@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Bent-Over Dumbbell Shoulder Complex",
+      "text": "Tres ejercicios de hombro en una sola repetición."
+    },
+    {
+      "id": "02",
+      "text": "Con una mancuerna en cada mano, llevá la cadera atrás e incliná el torso."
+    },
+    {
+      "id": "03",
+      "text": "Abrí los dos brazos hacia los costados, hasta la altura de los hombros."
+    },
+    {
+      "id": "04",
+      "text": "Llevá las mancuernas al frente, siguiendo la línea del torso."
+    },
+    {
+      "id": "05",
+      "text": "Pegá los codos al cuerpo y llevá las manos hacia atrás, hasta estirar los brazos."
+    },
+    {
+      "id": "06",
+      "text": "Claves: torso quieto, espalda neutra y poco peso, sin balanceo."
+    },
+    {
+      "id": "07",
+      "text": "Hacé ocho ciclos completos con mancuernas livianas."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

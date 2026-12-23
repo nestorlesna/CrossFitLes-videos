@@ -5,7 +5,7 @@ el **link en la descripción** y el campo **Vídeo relacionado** de YouTube Stud
 **Contenido alterado por IA:** todos los videos de esta bitácora (cortos y largos) tienen marcado «Sí» en *Uso de IA* de YouTube Studio. Revisión del 2026-11-16: 149 videos anteriores corregidos y los de ese día ya salen marcados (los videos nuevos lo marcan al subirse).
 Datos en `vinculos.csv` (lo escribe `node plantilla/vincular.mjs`; no editar a mano).
 
-**Corto → largo:** 115 · **Largo → corto:** 147 · Filas: 737
+**Corto → largo:** 115 · **Largo → corto:** 147 · Filas: 749
 
 | Ejercicio | Largo (Daniela) | Corto | Corto apunta al largo | Largo apunta al corto | Fecha | Nota |
 |---|---|---|---|---|---|---|
@@ -72,18 +72,22 @@ Datos en `vinculos.csv` (lo escribe `node plantilla/vincular.mjs`; no editar a m
 | barbell-curl | [KSn7b_kw4Mc](https://youtu.be/KSn7b_kw4Mc) | [xVr7W8_ByYU](https://youtu.be/xVr7W8_ByYU) | pendiente | pendiente | 2026-12-15 | Corto subido 2026-12-15 (largo programado) |
 | barbell-deadlift | [NhRlgjzNuwE](https://youtu.be/NhRlgjzNuwE) | [hwxat8ViG6s](https://youtu.be/hwxat8ViG6s) | ✅ | ✅ | 2026-11-06 |  |
 | barbell-deadlift-to-knee-height | [BuPH4FaGZGw](https://youtu.be/BuPH4FaGZGw) | [-vdGkDWHM0I](https://youtu.be/-vdGkDWHM0I) | pendiente | pendiente | 2026-11-18 | vinculacion diferida |
+| barbell-decline-bench-press | [H5ImzscfZS8](https://youtu.be/H5ImzscfZS8) | — | pendiente | pendiente | 2026-12-22 | Largo programado 2027-04-24 |
 | barbell-decline-bent-arm-pullover | [FspJYTXQGko](https://youtu.be/FspJYTXQGko) | — | pendiente | pendiente | 2026-12-18 | Largo programado 2027-04-20 |
 | barbell-decline-close-grip-to-skull-press | [RqGp6HR4Mf8](https://youtu.be/RqGp6HR4Mf8) | — | pendiente | pendiente | 2026-12-18 | Largo programado 2027-04-20 |
 | barbell-decline-pullover | [oBaTx6rPqC8](https://youtu.be/oBaTx6rPqC8) | — | pendiente | pendiente | 2026-12-18 | Largo programado 2027-04-21 |
 | barbell-decline-wide-grip-press | [MdEATHWO4Kw](https://youtu.be/MdEATHWO4Kw) | — | pendiente | pendiente | 2026-12-18 | Largo programado 2027-04-21 |
+| barbell-decline-wide-grip-pullover | [CAKeihxQxM0](https://youtu.be/CAKeihxQxM0) | — | pendiente | pendiente | 2026-12-22 | Largo programado 2027-04-24 |
 | barbell-drag-curl | [3WN1182hnVw](https://youtu.be/3WN1182hnVw) | [ElMAMa2fPIw](https://youtu.be/ElMAMa2fPIw) | pendiente | pendiente | 2026-12-15 | Corto subido 2026-12-15 (largo programado) |
 | barbell-floor-calf-raise | [NqxcqVQ9WFU](https://youtu.be/NqxcqVQ9WFU) | [MuxDNiJGLp0](https://youtu.be/MuxDNiJGLp0) | pendiente | pendiente | 2026-12-15 | Corto subido 2026-12-15 (largo programado) |
 | barbell-front-chest-squat | [GIb5fPUxRjc](https://youtu.be/GIb5fPUxRjc) | [kj-qlrQI8JA](https://youtu.be/kj-qlrQI8JA) | pendiente | pendiente | 2026-12-15 | Corto subido 2026-12-15 (largo programado) |
 | barbell-front-rack-reverse-lunge | [Nf8zKTquPjo](https://youtu.be/Nf8zKTquPjo) | [UN8DMC8HBN0](https://youtu.be/UN8DMC8HBN0) | pendiente | ✅ | 2026-11-10 |  |
 | barbell-front-raise | [G5_lzlZYYIs](https://youtu.be/G5_lzlZYYIs) | [3elf748oneM](https://youtu.be/3elf748oneM) | pendiente | pendiente | 2026-12-15 | Corto subido 2026-12-15 (largo programado) |
+| barbell-front-raise-and-pullover | [_Wq9sgSwqN4](https://youtu.be/_Wq9sgSwqN4) | — | pendiente | pendiente | 2026-12-22 | Largo programado 2027-04-24 |
 | barbell-front-squat | [DoKrSiMTTz8](https://youtu.be/DoKrSiMTTz8) | [s5dALPG5tHQ](https://youtu.be/s5dALPG5tHQ) | ✅ | ✅ | 2026-11-06 | largo programado: falta Vídeo relacionado en el corto cuando el largo sea público (link en descripción ya está) |
 | barbell-full-zercher-squat | [nMqEMljibZs](https://youtu.be/nMqEMljibZs) | [FvFy7VX6CJ0](https://youtu.be/FvFy7VX6CJ0) | pendiente | pendiente | 2026-12-15 | Corto subido 2026-12-15 (largo programado) |
 | barbell-glute-bridge | [Yxpxn2oV_wQ](https://youtu.be/Yxpxn2oV_wQ) | [UbYGBGCkbpY](https://youtu.be/UbYGBGCkbpY) | pendiente | pendiente | 2026-12-15 | Corto subido 2026-12-15 (largo programado) |
+| barbell-glute-bridge-two-legs-on-bench | [hL1XQGPrMjY](https://youtu.be/hL1XQGPrMjY) | — | pendiente | pendiente | 2026-12-22 | Largo programado 2027-04-24 |
 | barbell-good-morning | [d_jIFk1fLsM](https://youtu.be/d_jIFk1fLsM) | [F1o30kVg05c](https://youtu.be/F1o30kVg05c) | ✅ | ✅ | 2026-11-16 |  |
 | barbell-guillotine-bench-press | [loCO4xA0GCs](https://youtu.be/loCO4xA0GCs) | — | pendiente | pendiente | 2026-12-18 | Largo programado 2027-04-21 |
 | barbell-hack-squat | [ZAA0QaObwAk](https://youtu.be/ZAA0QaObwAk) | [rT6E4TCVzwk](https://youtu.be/rT6E4TCVzwk) | pendiente | pendiente | 2026-12-15 | Corto subido 2026-12-15 (largo programado) |
@@ -410,6 +414,8 @@ Datos en `vinculos.csv` (lo escribe `node plantilla/vincular.mjs`; no editar a m
 | elliptical-trainer | [C7E__4ZutF4](https://youtu.be/C7E__4ZutF4) | [8UaC0qO0BgM](https://youtu.be/8UaC0qO0BgM) | ✅ | ✅ | 2026-11-18 | vinculacion diferida |
 | farmer-s-carry | [bymkkgRLdFk](https://youtu.be/bymkkgRLdFk) | [tQDnznoktSQ](https://youtu.be/tQDnznoktSQ) | pendiente | pendiente | 2026-11-18 | vinculacion diferida |
 | finger-curls | [gkjUXfCOB_o](https://youtu.be/gkjUXfCOB_o) | — | pendiente | pendiente | 2026-12-15 | Largo programado 2027-04-19 |
+| floor-fly-with-barbell | [2RYV25FakkY](https://youtu.be/2RYV25FakkY) | — | pendiente | pendiente | 2026-12-22 | Largo programado 2027-04-25 |
+| frankenstein-squat | [X4VSxFPOSnc](https://youtu.be/X4VSxFPOSnc) | — | pendiente | pendiente | 2026-12-22 | Largo programado 2027-04-25 |
 | general-stretching | [42JLrCpb7qE](https://youtu.be/42JLrCpb7qE) | [hIEwkbTUVrY](https://youtu.be/hIEwkbTUVrY) | ✅ | ✅ | 2026-11-06 | Cortos y largos vinculados (descripción + vídeo relacionado) |
 | ghd-back-extension | [tnypXSH1zUg](https://youtu.be/tnypXSH1zUg) | [jH8kr16qP4g](https://youtu.be/jH8kr16qP4g) | pendiente | pendiente | 2026-11-18 | vinculacion diferida |
 | ghd-sit-up | [NfKgLL9w4Tw](https://youtu.be/NfKgLL9w4Tw) | [VO3nFY5vGbw](https://youtu.be/VO3nFY5vGbw) | pendiente | pendiente | 2026-11-18 | vinculacion diferida |
@@ -474,9 +480,12 @@ Datos en `vinculos.csv` (lo escribe `node plantilla/vincular.mjs`; no editar a m
 | kettlebell-upright-row | [_JaCHmrXQLc](https://youtu.be/_JaCHmrXQLc) | [9mjJq5P1ihU](https://youtu.be/9mjJq5P1ihU) | pendiente | pendiente | 2026-11-19 | ID del largo completado 2026-12-11 (Largo programado 2026-12-28) |
 | kettlebell-windmill | [Pav4cMIflfM](https://youtu.be/Pav4cMIflfM) | [csrdRVvowBY](https://youtu.be/csrdRVvowBY) | pendiente | pendiente | 2026-11-19 | ID del largo completado 2026-12-11 (Largo programado 2026-12-16) |
 | knee-push-up | [iyLYxWiHeL8](https://youtu.be/iyLYxWiHeL8) | [Bh8WGRMAhsg](https://youtu.be/Bh8WGRMAhsg) | pendiente | pendiente | 2026-11-19 | ID del largo completado 2026-12-11 (Largo programado 2027-01-04) |
+| kneeling-jump-squat | [EQ0ACehgdpQ](https://youtu.be/EQ0ACehgdpQ) | — | pendiente | pendiente | 2026-12-22 | Largo programado 2027-04-25 |
 | kneeling-squat | [xhbqJgAf2Js](https://youtu.be/xhbqJgAf2Js) | [QNAw30QGS9I](https://youtu.be/QNAw30QGS9I) | pendiente | pendiente | 2026-11-19 | ID del largo completado 2026-12-11 (Largo programado 2026-12-13) |
 | kneeling-weighted-shoulder-car | [6UTVVNNUVwU](https://youtu.be/6UTVVNNUVwU) | [ItJS0xmf9ag](https://youtu.be/ItJS0xmf9ag) | pendiente | pendiente | 2026-12-01 | Corto subido 2026-12-01 |
 | l-sit-hold | [oeiGgc8KWOs](https://youtu.be/oeiGgc8KWOs) | [KPPPA5W9zNA](https://youtu.be/KPPPA5W9zNA) | pendiente | ✅ | 2026-11-10 |  |
+| landmine-180 | [a09TLeMjYCk](https://youtu.be/a09TLeMjYCk) | — | pendiente | pendiente | 2026-12-22 | Largo programado 2027-04-25 |
+| landmine-lateral-raise | [BFg6GYn6LBc](https://youtu.be/BFg6GYn6LBc) | — | pendiente | pendiente | 2026-12-22 | Largo programado 2027-04-26 |
 | lat-pulldown | [M1nW1T1S_Ks](https://youtu.be/M1nW1T1S_Ks) | [Bq9yQQYSI1s](https://youtu.be/Bq9yQQYSI1s) | ✅ | ✅ | 2026-11-23 | Vinculado en ambos sentidos (descripción + Vídeo relacionado) 2026-11-23 |
 | lateral-lunge | [Vrz8gay0U5g](https://youtu.be/Vrz8gay0U5g) | [HSIgkKdGwOA](https://youtu.be/HSIgkKdGwOA) | pendiente | pendiente | 2026-11-19 | ID del largo completado 2026-12-11 (Largo programado 2027-01-07) |
 | lateral-raise-to-overhead | [BaSF1awuv3Q](https://youtu.be/BaSF1awuv3Q) | [sspd6y24iz0](https://youtu.be/sspd6y24iz0) | pendiente | pendiente | 2026-11-19 | vinculacion diferida |
@@ -488,6 +497,7 @@ Datos en `vinculos.csv` (lo escribe `node plantilla/vincular.mjs`; no editar a m
 | lever-alternating-narrow-grip-seated-row | [J4U1KTw-Qwc](https://youtu.be/J4U1KTw-Qwc) | [pcyZD2R0M0c](https://youtu.be/pcyZD2R0M0c) | pendiente | pendiente | 2026-12-17 | Corto subido 2026-12-17 (largo programado) |
 | lever-assisted-chin-up | [THBrrRLqok4](https://youtu.be/THBrrRLqok4) | [sHL7iDn9n7A](https://youtu.be/sHL7iDn9n7A) | pendiente | pendiente | 2026-12-17 | Corto subido 2026-12-17 (largo programado) |
 | lever-back-extension | [qsblH5Ye_pA](https://youtu.be/qsblH5Ye_pA) | [pfQpYQg49Xc](https://youtu.be/pfQpYQg49Xc) | pendiente | pendiente | 2026-12-17 | Corto subido 2026-12-17 (largo programado) |
+| lever-bent-over-row | [kjM5tGlhDa4](https://youtu.be/kjM5tGlhDa4) | — | pendiente | pendiente | 2026-12-22 | Largo programado 2027-04-26 |
 | lever-bent-over-row-with-v-bar | [h1_RciNZUTc](https://youtu.be/h1_RciNZUTc) | [e0CeMGwIFvs](https://youtu.be/e0CeMGwIFvs) | pendiente | pendiente | 2026-12-17 | Corto subido 2026-12-17 (largo programado) |
 | lever-bicep-curl | [Pv3Lp_1WW5g](https://youtu.be/Pv3Lp_1WW5g) | [xbGKPWV4uiU](https://youtu.be/xbGKPWV4uiU) | pendiente | pendiente | 2026-12-17 | Corto subido 2026-12-17 (largo programado) |
 | lever-calf-press | [TizGV5HAaf0](https://youtu.be/TizGV5HAaf0) | [HCpVbvkKnB4](https://youtu.be/HCpVbvkKnB4) | pendiente | pendiente | 2026-12-17 | Corto subido 2026-12-17 (largo programado) |
@@ -508,6 +518,7 @@ Datos en `vinculos.csv` (lo escribe `node plantilla/vincular.mjs`; no editar a m
 | lever-lying-two-one-leg-curl | [ty_L173W0GU](https://youtu.be/ty_L173W0GU) | [Hi1nShUa5Xc](https://youtu.be/Hi1nShUa5Xc) | pendiente | pendiente | 2026-12-18 | Corto subido 2026-12-17 (largo programado) |
 | lever-military-press | [bUVKLbSS4JU](https://youtu.be/bUVKLbSS4JU) | [OKaOiroi3ak](https://youtu.be/OKaOiroi3ak) | pendiente | pendiente | 2026-12-18 | Corto subido 2026-12-17 (largo programado) |
 | lever-narrow-grip-seated-row | [ajxjsR6KP8I](https://youtu.be/ajxjsR6KP8I) | [-WL40MvBJYw](https://youtu.be/-WL40MvBJYw) | pendiente | pendiente | 2026-12-18 | Corto subido 2026-12-17 (largo programado) |
+| lever-one-arm-bent-over-row | [7zbS_tP__sE](https://youtu.be/7zbS_tP__sE) | — | pendiente | pendiente | 2026-12-22 | Largo programado 2027-04-26 |
 | lever-one-arm-lateral-high-row | [mDe8XqWRi2Y](https://youtu.be/mDe8XqWRi2Y) | [OOYNxOuk32Y](https://youtu.be/OOYNxOuk32Y) | pendiente | pendiente | 2026-12-18 | Corto subido 2026-12-17 (largo programado) |
 | lever-one-arm-lateral-wide-pulldown | [zRm60VWzsZI](https://youtu.be/zRm60VWzsZI) | [F8rZvG0XZMc](https://youtu.be/F8rZvG0XZMc) | pendiente | pendiente | 2026-12-18 | Corto subido 2026-12-17 (largo programado) |
 | lever-one-arm-shoulder-press | [pGcWyVN8N80](https://youtu.be/pGcWyVN8N80) | [4o56-MfUIM0](https://youtu.be/4o56-MfUIM0) | pendiente | pendiente | 2026-12-18 | Corto subido 2026-12-17 (largo programado) |
@@ -552,6 +563,7 @@ Datos en `vinculos.csv` (lo escribe `node plantilla/vincular.mjs`; no editar a m
 | negative-push-up | [mFvOkjQx_0E](https://youtu.be/mFvOkjQx_0E) | [EoMJ2He3aLI](https://youtu.be/EoMJ2He3aLI) | pendiente | pendiente | 2026-11-21 | ID del largo completado 2026-12-11 (Largo programado 2026-12-23) |
 | nordic-hamstring-curl | [jb4wVYgviXs](https://youtu.be/jb4wVYgviXs) | [bv4MIs-DiBM](https://youtu.be/bv4MIs-DiBM) | pendiente | pendiente | 2026-11-21 |  |
 | oblique-crunch | [mEZ9KoARYeE](https://youtu.be/mEZ9KoARYeE) | [ON8WgmzUIq0](https://youtu.be/ON8WgmzUIq0) | pendiente | ✅ | 2026-11-10 |  |
+| olympic-barbell-hammer-curl | [VapNiCo0gD0](https://youtu.be/VapNiCo0gD0) | — | pendiente | pendiente | 2026-12-22 | Largo programado 2027-04-26 |
 | olympic-barbell-triceps-extension | [1JNgYzXHTkc](https://youtu.be/1JNgYzXHTkc) | — | pendiente | pendiente | 2026-12-15 | Largo programado 2027-04-18 |
 | open-the-gate | [d8u_xJwjb2Y](https://youtu.be/d8u_xJwjb2Y) | [E-NLti3GGt0](https://youtu.be/E-NLti3GGt0) | pendiente | pendiente | 2026-12-01 | Corto subido 2026-12-01 |
 | overhead-squat | [7lQqU1ufOC4](https://youtu.be/7lQqU1ufOC4) | [Kk5yPZyPVpI](https://youtu.be/Kk5yPZyPVpI) | pendiente | pendiente | 2026-11-21 | ID del largo completado 2026-12-11 (Largo programado 2026-12-22) |

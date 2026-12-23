@@ -1,0 +1,36 @@
+<!doctype html><html><head>
+<script type="importmap">{ "imports": { "three": "../lib/three/build/three.module.js", "three/addons/": "../lib/three/examples/jsm/" } }</script>
+</head><body><script type="module">
+// Agrega clips de FBX de Mixamo a un GLB que ya tiene el personaje y otros clips (no se pierde ninguno).
+import * as THREE from "three";
+import { FBXLoader } from "three/addons/loaders/FBXLoader.js";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { GLTFExporter } from "three/addons/exporters/GLTFExporter.js";
+const params = new URLSearchParams(location.search);
+const base = params.get("base"), files = (params.get("files") || "").split(",").filter(Boolean), names = (params.get("names") || "").split(",");
+const strip = (n) => n.replace(/^mixamorig\d*:?/, "");
+window.__result = (async () => {
+  const gltf = await new GLTFLoader().loadAsync("../assets/" + base);
+  const hero = gltf.scene, nodes = {};
+  hero.traverse((o) => { if (o.isBone || o.type === "Object3D") nodes[strip(o.name)] = nodes[strip(o.name)] || o.name; });
+  const clips = [...gltf.animations];
+  const info = [];
+  for (let i = 0; i < files.length; i++) {
+    const fbx = await new FBXLoader().loadAsync("../assets/" + files[i]);
+    const c = fbx.animations[0]; c.name = names[i];
+    let miss = 0;
+    c.tracks = c.tracks.filter((t) => {
+      const pn = THREE.PropertyBinding.parseTrackName(t.name); const n = nodes[strip(pn.nodeName)];
+      if (!n) { miss++; return false; }
+      if (pn.propertyName === "position" && strip(pn.nodeName) !== "Hips") return false; // solo giros (y la cadera)
+      t.name = n + "." + pn.propertyName; return true;
+    });
+    clips.push(c); info.push(`+ ${c.name} ${c.duration.toFixed(2)}s ${c.tracks.length} tracks (${miss} sin hueso)`);
+  }
+  info.push("clips: " + clips.map((c) => c.name).join(", "));
+  const glb = await new GLTFExporter().parseAsync(hero, { binary: true, animations: clips, maxTextureSize: 1024, onlyVisible: true });
+  const b = new Uint8Array(glb); let s = "";
+  for (let i = 0; i < b.length; i += 0x8000) s += String.fromCharCode.apply(null, b.subarray(i, i + 0x8000));
+  return { info, b64: btoa(s) };
+})();
+</script></body></html>

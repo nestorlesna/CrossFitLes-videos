@@ -87,10 +87,61 @@ for (const r of out) {
   r.falta = f; r.sinTodo = r.pendiente;
 }
 
+// --- Clases follow-along 16:9 y videos largos 16:9 (Clases/LISTA.md y videos-largos/LISTA.md, autogenerados) ---
+function mdTable(file, primera) {
+  const o = [];
+  for (const ln of rd(file).split("\n")) {
+    if (!ln.startsWith("| ")) continue;
+    const c = ln.split("|").slice(1, -1).map((x) => x.trim());
+    if (c[0] === primera || /^[-: ]+$/.test(c[0])) continue;
+    o.push(c);
+  }
+  return o;
+}
+const busca16 = (carpeta, slug, ext) => [`${carpeta}/salida/${slug}${ext}`, `${carpeta}/salida/subidos/${slug}${ext}`, `${carpeta}/salida/subidos/EnYoutube/${slug}${ext}`].find((f) => fs.existsSync(path.join(ROOT, f))) || "";
+const fuente16 = (carpeta, slug) => { try { return JSON.parse(rd(`${carpeta}/fichas/${slug}.json`)).fuente || {}; } catch { return {}; } };
+const hrefYt = (s) => { const u = mdLink(s); return (u.match(/(?:youtu\.be\/|[?&]v=)([\w-]+)/) || [])[1] || ""; };
+function fila16(sec, tipo, c, carpeta) {
+  const slug = c[1].replace(/`/g, ""), fte = fuente16(carpeta, slug), link = mdLink(c[2]);
+  const r = {
+    sec, tipo, n: "", nombre: c[0], impl: "", slug,
+    ficha: true, voz: c[4] === "✅", vozDudas: /voz:.*dudosas|voz sin control/.test(c[12] || ""), comp: false, check: c[5] === "✅",
+    render: c[6] === "✅", renderStale: /desactualizado/.test(c[6]),
+    desc: tipo === "largo16" ? !!busca16(carpeta, slug, ".youtube.txt") : c[8] === "✅",
+    mini: c[7] === "✅", dur: c[9] === "-" ? "" : c[9], archivo: busca16(carpeta, slug, ".mp4"),
+    nombreEn: true, revisado: c[10] === "✅", subido: tipo === "largo16" ? !!hrefYt(c[8]) : false,
+    tiktok: "no", corto: false, cortoArchivo: "", cortoSubido: false, cortoMini: false, cortoVinc: false,
+    fecha: c[11] === "-" ? "" : c[11], notas: c[12] || "",
+    grupo: "", zona: fte.canal || "",
+    idLargo: tipo === "largo16" ? hrefYt(c[8]) : "", idCorto: "", progLargo: "",
+    cortoFecha: "", cortoLista: "", largoMini: c[7] === "✅",
+    originalUrl: link, originalCanal: fte.canal || "", originalTitulo: fte.titulo || "",
+    detalle: tipo === "largo16" ? `${c[3]} capítulos` : `${c[3]} ejercicios`,
+  };
+  const f = [];
+  if (!r.voz) f.push("voz"); if (!r.check) f.push("check");
+  if (r.renderStale) f.push("render desactualizado"); else if (!r.render) f.push("render");
+  if (!r.mini) f.push("miniatura"); if (!r.desc) f.push("texto de YouTube");
+  if (tipo === "largo16" && !r.idLargo) f.push("YouTube");
+  if (!r.revisado) f.push("revisado");
+  r.falta = f; r.sinTodo = false;
+  return r;
+}
+const filasClases = mdTable("Clases/LISTA.md", "Clase").filter((c) => c.length >= 13).map((c) => fila16("Clases", "clase", c, "Clases"));
+const filasLargos16 = mdTable("videos-largos/LISTA.md", "Video").filter((c) => c.length >= 13).map((c) => fila16("Videos largos", "largo16", c, "videos-largos"));
+out.push(...filasClases, ...filasLargos16);
+
 const stats = {};
 for (const s of ["Ejercicios", "Máquinas", "Dataset"]) {
   const a = out.filter((r) => r.sec === s);
-  stats[s] = { total: a.length, render: a.filter((r) => r.render).length, largo: a.filter((r) => r.idLargo).length, corto: a.filter((r) => r.idCorto).length, tiktok: a.filter((r) => r.tiktok === "ok" || r.tiktok === "borrador").length };
+  stats[s] = { total: a.length, bars: [["Renderizados", a.filter((r) => r.render).length], ["Largo en YouTube", a.filter((r) => r.idLargo).length], ["Corto en YouTube", a.filter((r) => r.idCorto).length], ["En TikTok", a.filter((r) => r.tiktok === "ok" || r.tiktok === "borrador").length]] };
+}
+for (const [s, etiquetaRender] of [["Clases", "Renderizadas"], ["Videos largos", "Renderizados"]]) {
+  const a = out.filter((r) => r.sec === s);
+  const bars = [[etiquetaRender, a.filter((r) => r.render).length], ["Con voz", a.filter((r) => r.voz).length], ["Check ok", a.filter((r) => r.check).length], ["Miniatura", a.filter((r) => r.mini).length], ["Texto YouTube", a.filter((r) => r.desc).length]];
+  if (s === "Videos largos") bars.push(["En YouTube", a.filter((r) => r.idLargo).length]);
+  bars.push(["Revisados", a.filter((r) => r.revisado).length]);
+  stats[s] = { total: a.length, bars };
 }
 const gen = new Date().toISOString().slice(0, 16).replace("T", " ");
 const json = JSON.stringify({ gen, stats, rows: out }).replace(/</g, "\u003c");

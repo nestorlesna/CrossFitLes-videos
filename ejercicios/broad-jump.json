@@ -1,0 +1,446 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · FUERZA",
+      "head": [
+        "BROAD",
+        "JUMP"
+      ],
+      "vo": "Broad Jump: un salto en largo desde parado, para ganar potencia de piernas.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "LOAD_L",
+              0.5
+            ],
+            [
+              "FLY",
+              0.35
+            ],
+            [
+              "LAND",
+              0.6
+            ],
+            [
+              "END",
+              0.7
+            ],
+            [
+              "START",
+              0.02
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "PIES AL",
+        "ANCHO"
+      ],
+      "sub": "De la cadera",
+      "vo": "Parate con los pies al ancho de la cadera.",
+      "moves": [
+        {
+          "cut": "START",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "DESDE PARADO",
+          "anchor": "start",
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "CARGÁ"
+      ],
+      "sub": "Cadera y brazos atrás",
+      "vo": "Llevá la cadera atrás y balanceá los brazos hacia atrás.",
+      "moves": [
+        {
+          "cut": "START",
+          "at": 0
+        },
+        {
+          "to": "LOAD_L",
+          "at": 0.7,
+          "dur": 0.6
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "BRAZOS ATRÁS",
+          "anchor": "start",
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "SALTÁ",
+        "ADELANTE"
+      ],
+      "sub": "Extendé todo",
+      "vo": "Extendé todo el cuerpo y saltá hacia adelante, lo más lejos que puedas.",
+      "moves": [
+        {
+          "cut": "LOAD_L",
+          "at": 0
+        },
+        {
+          "to": "FLY",
+          "at": 0.7,
+          "dur": 0.35
+        },
+        {
+          "to": "LAND",
+          "at": 1.1,
+          "dur": 0.35
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            775
+          ],
+          "text": "EXTENDÉ TODO",
+          "anchor": "start",
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "CAÉ",
+        "Y FRENÁ"
+      ],
+      "sub": "Los dos pies a la vez",
+      "vo": "Caé con los dos pies a la vez, cadera atrás, y quedate quieto un segundo.",
+      "moves": [
+        {
+          "cut": "FLY",
+          "at": 0
+        },
+        {
+          "to": "LAND",
+          "at": 0.6,
+          "dur": 0.35
+        },
+        {
+          "to": "END",
+          "at": 3.4,
+          "dur": 0.7
+        }
+      ],
+      "numeral": "3",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            775
+          ],
+          "text": "CADERA ATRÁS",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "NO CAIGAS",
+        "DURO"
+      ],
+      "sub": "Amortiguá con la cadera",
+      "vo": "Si caés con las piernas duras, sufren las rodillas.",
+      "moves": [
+        {
+          "cut": "LAND",
+          "at": 0
+        },
+        {
+          "to": "STIFF_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "LAND",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            775
+          ],
+          "text": "PIERNAS DURAS NO",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.7,
+      "keys": [
+        "Balanceo de brazos",
+        "Extensión completa",
+        "Caída silenciosa",
+        "Frenar entre saltos"
+      ],
+      "vo": "Claves: brazos, extensión completa y una caída silenciosa.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "LOAD_L",
+              0.5
+            ],
+            [
+              "FLY",
+              0.35
+            ],
+            [
+              "LAND",
+              0.6
+            ],
+            [
+              "END",
+              0.7
+            ],
+            [
+              "START",
+              0.02
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "5 SALTOS"
+      ],
+      "sub": "Con descanso entre cada uno",
+      "vo": "Hacé cinco saltos con descanso. Importa la calidad, no la cantidad.",
+      "chips": [
+        {
+          "label": "1 · CARGÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · SALTÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · FRENÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "START",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "LOAD_L",
+              0.5
+            ],
+            [
+              "FLY",
+              0.35
+            ],
+            [
+              "LAND",
+              0.6
+            ],
+            [
+              "END",
+              0.7
+            ],
+            [
+              "START",
+              0.02
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "broad-jump",
+  "name": "Broad Jump",
+  "category": "CROSSFIT · FUERZA",
+  "tags": [
+    "Piernas",
+    "Glúteos",
+    "Potencia"
+  ],
+  "descripcion": "Salto horizontal a pies juntos desde parado: llevar la cadera atrás balanceando los brazos hacia atrás y saltar hacia adelante lo más lejos posible con extensión completa de cadera, rodillas y tobillos. Aterrizar con los dos pies a la vez, amortiguando con la cadera atrás.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 460,
+    "y": 1511,
+    "scale": 0.7
+  },
+  "initialPose": "START",
+  "props": [],
+  "poses": {
+    "START": {
+      "hip": [
+        -180,
+        -470
+      ],
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "ua": 6,
+      "fa": 6
+    },
+    "LOAD_L": {
+      "hip": [
+        -215,
+        -300
+      ],
+      "b": 55,
+      "hd": 40,
+      "ua": -50,
+      "fa": 10,
+      "ua2": -45,
+      "fa2": 10,
+      "ankle": [
+        -170,
+        0
+      ]
+    },
+    "FLY": {
+      "hip": [
+        -20,
+        -640
+      ],
+      "s": -20,
+      "t": -40,
+      "b": 30,
+      "hd": 10,
+      "ua": 150,
+      "fa": 10,
+      "ua2": 145,
+      "fa2": 10
+    },
+    "END": {
+      "hip": [
+        190,
+        -470
+      ],
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "ua": 6,
+      "fa": 6
+    },
+    "STIFF_BAD": {
+      "hip": [
+        180,
+        -464
+      ],
+      "s": -2,
+      "t": -6,
+      "b": -6,
+      "hd": -4,
+      "ua": 30,
+      "fa": 10
+    },
+    "LAND": {
+      "hip": [
+        140,
+        -300
+      ],
+      "b": 45,
+      "hd": 30,
+      "ua": 35,
+      "fa": 20,
+      "ua2": 30,
+      "fa2": 20,
+      "ankle": [
+        190,
+        0
+      ]
+    }
+  },
+  "miniatura": {
+    "pose": "FLY",
+    "grip": 0,
+    "zoom": 1.15,
+    "dy": 150
+  },
+  "youtube": {
+    "titulo": "Broad Jump 🔥 Salto en largo desde parado paso a paso | CrossFit",
+    "descripcion": "🔥 BROAD JUMP — potencia de piernas sin ningún implemento\n\n¿Querés más explosión para correr, saltar y levantar? Este salto te la enseña. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Parate con los pies al ancho de la cadera.\n2️⃣ Llevá la cadera atrás y balanceá los brazos hacia atrás.\n3️⃣ Extendé todo el cuerpo y saltá hacia adelante, lo más lejos que puedas.\n4️⃣ Caé con los dos pies a la vez, cadera atrás, y quedate quieto un segundo.\n\n✅ CLAVES DE TÉCNICA\n• Balanceo de brazos\n• Extensión completa\n• Caída silenciosa\n• Frenar entre saltos\n\n🎯 QUÉ TRABAJA\nGlúteo mayor · Vasto lateral · Recto femoral · Gastrocnemio (gemelos) · Bíceps femoral · Sóleo\n\n⏱️ CUÁNTO\n5 saltos con descanso entre cada uno, en la activación o como potencia.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi nunca hiciste saltos, empezá con saltos cortos y aprendé primero a caer.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #Fuerza #Saltos #BroadJump #Entrenamiento",
+    "tags": [
+      "broad jump",
+      "standing long jump",
+      "salto en largo sin carrera",
+      "pliometría",
+      "potencia de piernas",
+      "salto horizontal",
+      "ejercicios en casa",
+      "crossfit",
+      "técnica crossfit",
+      "ejercicios en casa"
+    ]
+  }
+}

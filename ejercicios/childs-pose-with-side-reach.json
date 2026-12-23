@@ -1,0 +1,414 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · VUELTA A LA CALMA",
+      "head": [
+        "CHILD'S POSE",
+        "SIDE REACH"
+      ],
+      "vo": "Child's Pose with Side Reach: la postura del niño, con las manos hacia un costado.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "CHILD",
+              1.1
+            ],
+            [
+              "SIDE",
+              1.1
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ],
+      "topview": {
+        "mode": "libre",
+        "vista": "VISTA DE ARRIBA",
+        "label": "CAMINÁ LAS MANOS",
+        "fondo": "<line x1=\"106\" y1=\"214\" x2=\"92\" y2=\"262\" stroke=\"#3F3F9A\" stroke-width=\"24\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"214\" x2=\"160\" y2=\"262\" stroke=\"#3F3F9A\" stroke-width=\"24\" stroke-linecap=\"round\"/><rect x=\"96\" y=\"196\" width=\"60\" height=\"44\" rx=\"18\" fill=\"#3F3F9A\"/>",
+        "encima": "",
+        "grupos": [
+          {
+            "svg": "<rect x=\"102\" y=\"112\" width=\"48\" height=\"104\" rx=\"18\" fill=\"#2FB3A6\"/><line x1=\"112\" y1=\"118\" x2=\"104\" y2=\"36\" stroke=\"#E8B383\" stroke-width=\"13\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"118\" x2=\"148\" y2=\"36\" stroke=\"#E8B383\" stroke-width=\"13\" stroke-linecap=\"round\"/><circle cx=\"126\" cy=\"96\" r=\"21\" fill=\"#6B3B1F\"/>",
+            "anim": {
+              "rotation": [
+                0,
+                -26,
+                0,
+                26
+              ],
+              "dur": 1.1,
+              "at": 1.6,
+              "origin": "126 214"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "SENTATE EN",
+        "LOS TALONES"
+      ],
+      "sub": "Rodillas en el piso",
+      "vo": "Arrodillate y sentate sobre los talones.",
+      "moves": [
+        {
+          "cut": "HEELS",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            960
+          ],
+          "text": "CADERA ATRÁS",
+          "anchor": "middle",
+          "at": 0.9
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "ESTIRÁ",
+        "LOS BRAZOS"
+      ],
+      "sub": "Frente cerca del piso",
+      "vo": "Llevá el pecho hacia abajo y estirá los brazos adelante.",
+      "moves": [
+        {
+          "cut": "HEELS",
+          "at": 0
+        },
+        {
+          "to": "CHILD",
+          "at": 0.7,
+          "dur": 1.2
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            960
+          ],
+          "text": "BRAZOS LARGOS",
+          "anchor": "middle",
+          "at": 1.8
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "CAMINÁ",
+        "AL COSTADO"
+      ],
+      "sub": "La cadera no se mueve",
+      "vo": "Caminá con las manos hacia un lado, quedate ahí y después cambiá.",
+      "moves": [
+        {
+          "cut": "CHILD",
+          "at": 0
+        },
+        {
+          "to": "SIDE",
+          "at": 0.8,
+          "dur": 1.0
+        },
+        {
+          "to": "SIDE2",
+          "at": 2.4,
+          "dur": 1.0
+        }
+      ],
+      "topview": {
+        "mode": "libre",
+        "vista": "VISTA DE ARRIBA",
+        "label": "CAMINÁ LAS MANOS",
+        "fondo": "<line x1=\"106\" y1=\"214\" x2=\"92\" y2=\"262\" stroke=\"#3F3F9A\" stroke-width=\"24\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"214\" x2=\"160\" y2=\"262\" stroke=\"#3F3F9A\" stroke-width=\"24\" stroke-linecap=\"round\"/><rect x=\"96\" y=\"196\" width=\"60\" height=\"44\" rx=\"18\" fill=\"#3F3F9A\"/>",
+        "encima": "",
+        "grupos": [
+          {
+            "svg": "<rect x=\"102\" y=\"112\" width=\"48\" height=\"104\" rx=\"18\" fill=\"#2FB3A6\"/><line x1=\"112\" y1=\"118\" x2=\"104\" y2=\"36\" stroke=\"#E8B383\" stroke-width=\"13\" stroke-linecap=\"round\"/><line x1=\"140\" y1=\"118\" x2=\"148\" y2=\"36\" stroke=\"#E8B383\" stroke-width=\"13\" stroke-linecap=\"round\"/><circle cx=\"126\" cy=\"96\" r=\"21\" fill=\"#6B3B1F\"/>",
+            "anim": {
+              "rotation": [
+                0,
+                -26,
+                0,
+                26
+              ],
+              "dur": 1.6,
+              "at": 0.8,
+              "origin": "126 214"
+            }
+          }
+        ]
+      },
+      "numeral": "2"
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "CADERA",
+        "QUIETA"
+      ],
+      "sub": "Sobre los talones",
+      "vo": "Si levantás la cadera, el costado deja de estirarse.",
+      "moves": [
+        {
+          "cut": "CHILD",
+          "at": 0
+        },
+        {
+          "to": "HIP_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "CHILD",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            960
+          ],
+          "text": "CADERA ARRIBA NO",
+          "anchor": "middle",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.85,
+      "keys": [
+        "Cadera en los talones",
+        "Brazos largos",
+        "Respirar al costado",
+        "Sin apuro"
+      ],
+      "vo": "Claves: cadera en los talones, brazos largos y aire hacia el costado que se estira.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "SIDE",
+              1.2
+            ],
+            [
+              "SIDE2",
+              1.2
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "30 SEG"
+      ],
+      "sub": "Por lado",
+      "vo": "Quedate treinta segundos de cada lado.",
+      "chips": [
+        {
+          "label": "1 · ATRÁS",
+          "at": 0.6
+        },
+        {
+          "label": "2 · ESTIRÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · COSTADO",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "HEELS",
+          "at": 0
+        },
+        {
+          "to": "CHILD",
+          "at": 0.6,
+          "dur": 1.0
+        },
+        {
+          "seq": [
+            [
+              "SIDE",
+              1.1
+            ],
+            [
+              "CHILD",
+              1.0
+            ]
+          ],
+          "at": 1.8,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "childs-pose-with-side-reach",
+  "name": "Child's Pose with Side Reach",
+  "category": "CROSSFIT · VUELTA A LA CALMA",
+  "tags": [
+    "Espalda",
+    "Dorsales",
+    "Hombros"
+  ],
+  "descripcion": "En la postura del niño, caminar con las manos hacia un lado y luego hacia el otro para estirar el costado de la espalda.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 520,
+    "y": 1504,
+    "scale": 0.82
+  },
+  "initialPose": "HEELS",
+  "props": [],
+  "poses": {
+    "HEELS": {
+      "hip": [
+        -200,
+        -72
+      ],
+      "s": 90,
+      "t": -70,
+      "s2": 90,
+      "t2": -70,
+      "ft": 172,
+      "ft2": 172,
+      "b": 2,
+      "hd": 0,
+      "ua": 4,
+      "fa": 10
+    },
+    "CHILD": {
+      "hip": [
+        -200,
+        -110
+      ],
+      "s": 90,
+      "t": -60,
+      "s2": 90,
+      "t2": -60,
+      "ft": 172,
+      "ft2": 172,
+      "b": 86,
+      "hd": 104,
+      "g": 1,
+      "hx": 400,
+      "hy": 15
+    },
+    "SIDE": {
+      "hip": [
+        -200,
+        -108
+      ],
+      "s": 90,
+      "t": -60,
+      "s2": 90,
+      "t2": -60,
+      "ft": 172,
+      "ft2": 172,
+      "b": 84,
+      "hd": 104,
+      "g": 1,
+      "hx": 360,
+      "hy": 15
+    },
+    "SIDE2": {
+      "hip": [
+        -200,
+        -110
+      ],
+      "s": 90,
+      "t": -60,
+      "s2": 90,
+      "t2": -60,
+      "ft": 172,
+      "ft2": 172,
+      "b": 86,
+      "hd": 104,
+      "g": 1,
+      "hx": 378,
+      "hy": 15
+    },
+    "HIP_BAD": {
+      "hip": [
+        -150,
+        -190
+      ],
+      "s": 90,
+      "t": -26,
+      "s2": 90,
+      "t2": -26,
+      "ft": 172,
+      "ft2": 172,
+      "b": 94,
+      "hd": 104,
+      "g": 1,
+      "hx": 400,
+      "hy": 15
+    }
+  },
+  "miniatura": {
+    "pose": "CHILD",
+    "grip": 1,
+    "zoom": 1.15,
+    "dy": 140
+  },
+  "nombreEnVoz": "Child's pose with side reach",
+  "youtube": {
+    "titulo": "Child's Pose with Side Reach 🔥 Postura del niño lateral paso a paso | CrossFit",
+    "descripcion": "🔥 CHILD'S POSE WITH SIDE REACH — espalda y dorsales más livianos\n\n¿Dorsales duros después de dominadas o remo? Este gesto estira todo el costado. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Arrodillate y sentate sobre los talones.\n2️⃣ Llevá el pecho hacia abajo y estirá los brazos adelante.\n3️⃣ Caminá con las manos hacia un lado, quedate ahí y después cambiá.\n\n✅ CLAVES DE TÉCNICA\n• Cadera en los talones\n• Brazos largos\n• Respirar al costado\n• Sin apuro\n\n🎯 QUÉ TRABAJA\nDorsal ancho · Oblicuo externo · Erectores espinales\n\n⏱️ CUÁNTO\n30 segundos por lado, en la vuelta a la calma.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi te molestan las rodillas, poné una toalla entre los muslos y las pantorrillas.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #VueltaALaCalma #Espalda #ChildSPoseWithSideReach #Entrenamiento",
+    "tags": [
+      "child's pose with side reach",
+      "postura del niño",
+      "estirar dorsales",
+      "estirar espalda",
+      "estiramiento lateral",
+      "vuelta a la calma",
+      "estiramientos en casa",
+      "crossfit",
+      "técnica crossfit",
+      "ejercicios en casa"
+    ]
+  }
+}

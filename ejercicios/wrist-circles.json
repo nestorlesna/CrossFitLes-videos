@@ -1,0 +1,439 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · ENTRADA EN CALOR",
+      "head": [
+        "WRIST",
+        "CIRCLES"
+      ],
+      "vo": "Wrist Circles: círculos de muñeca, antes de agarrar la barra.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "W0",
+              0.3
+            ],
+            [
+              "W1",
+              0.3
+            ],
+            [
+              "W2",
+              0.3
+            ],
+            [
+              "W3",
+              0.3
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "ENTRELAZÁ",
+        "LOS DEDOS"
+      ],
+      "sub": "Frente al pecho",
+      "vo": "Entrelazá los dedos y llevá las manos frente al pecho.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "CLASP",
+          "at": 0.8,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "DEDOS CRUZADOS",
+          "anchor": "start",
+          "at": 1.5
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "GIRÁ LAS",
+        "MUÑECAS"
+      ],
+      "sub": "Círculos completos",
+      "vo": "Girá las muñecas dibujando círculos completos.",
+      "moves": [
+        {
+          "cut": "CLASP",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "W0",
+              0.3
+            ],
+            [
+              "W1",
+              0.3
+            ],
+            [
+              "W2",
+              0.3
+            ],
+            [
+              "W3",
+              0.3
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ],
+      "topview": {
+        "mode": "libre",
+        "vista": "VISTA DE FRENTE",
+        "label": "CÍRCULOS COMPLETOS",
+        "fondo": "<line x1=\"114\" y1=\"180\" x2=\"110\" y2=\"262\" stroke=\"#3F3F9A\" stroke-width=\"18\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"180\" x2=\"142\" y2=\"262\" stroke=\"#3F3F9A\" stroke-width=\"18\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"88\" width=\"52\" height=\"96\" rx=\"18\" fill=\"#2FB3A6\"/><circle cx=\"126\" cy=\"62\" r=\"22\" fill=\"#6B3B1F\"/><path d=\"M106 62 a20 20 0 0 0 40 0 Z\" fill=\"#E8B383\"/>",
+        "encima": "",
+        "grupos": [
+          {
+            "svg": "<line x1=\"104\" y1=\"104\" x2=\"78\" y2=\"158\" stroke=\"#D29A68\" stroke-width=\"14\" stroke-linecap=\"round\"/><line x1=\"148\" y1=\"104\" x2=\"174\" y2=\"158\" stroke=\"#D29A68\" stroke-width=\"14\" stroke-linecap=\"round\"/>",
+            "anim": null
+          },
+          {
+            "svg": "<line x1=\"78\" y1=\"158\" x2=\"118\" y2=\"142\" stroke=\"#E8B383\" stroke-width=\"13\" stroke-linecap=\"round\"/><line x1=\"174\" y1=\"158\" x2=\"134\" y2=\"142\" stroke=\"#E8B383\" stroke-width=\"13\" stroke-linecap=\"round\"/><circle cx=\"126\" cy=\"140\" r=\"17\" fill=\"#E8B383\"/>",
+            "anim": {
+              "x": [
+                0,
+                10,
+                14,
+                10,
+                0,
+                -10,
+                -14,
+                -10
+              ],
+              "y": [
+                -13,
+                -9,
+                0,
+                9,
+                13,
+                9,
+                0,
+                -9
+              ],
+              "dur": 0.4,
+              "at": 0.8,
+              "ease": "none"
+            }
+          }
+        ]
+      },
+      "numeral": "1"
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "CAMBIÁ DE",
+        "SENTIDO"
+      ],
+      "sub": "Mitad y mitad",
+      "vo": "A la mitad, cambiá de sentido.",
+      "moves": [
+        {
+          "cut": "W0",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "W3",
+              0.35
+            ],
+            [
+              "W2",
+              0.35
+            ],
+            [
+              "W1",
+              0.35
+            ],
+            [
+              "W0",
+              0.35
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "PARA EL OTRO LADO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "CODOS",
+        "CERCA"
+      ],
+      "sub": "Del cuerpo",
+      "vo": "Si estirás los brazos, mueve el hombro y no la muñeca.",
+      "moves": [
+        {
+          "cut": "CLASP",
+          "at": 0
+        },
+        {
+          "to": "ELBOW_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "CLASP",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "BRAZOS LARGOS NO",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.7,
+      "keys": [
+        "Hombros relajados",
+        "Codos cerca",
+        "Círculos amplios",
+        "Sin dolor"
+      ],
+      "vo": "Claves: hombros relajados, codos cerca y círculos amplios, sin dolor.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "W0",
+              0.3
+            ],
+            [
+              "W1",
+              0.3
+            ],
+            [
+              "W2",
+              0.3
+            ],
+            [
+              "W3",
+              0.3
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "20 CÍRCULOS"
+      ],
+      "sub": "10 para cada lado",
+      "vo": "Hacé diez círculos para cada lado.",
+      "chips": [
+        {
+          "label": "1 · ENTRELAZÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · GIRÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · CAMBIÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "CLASP",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "W0",
+              0.3
+            ],
+            [
+              "W1",
+              0.3
+            ],
+            [
+              "W2",
+              0.3
+            ],
+            [
+              "W3",
+              0.3
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "wrist-circles",
+  "name": "Wrist Circles",
+  "category": "CROSSFIT · ENTRADA EN CALOR",
+  "tags": [
+    "Muñecas",
+    "Antebrazos"
+  ],
+  "descripcion": "Con las dos manos entrelazadas frente al pecho, girar las muñecas en círculos en un sentido y en el otro.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 420,
+    "y": 1500,
+    "scale": 0.88
+  },
+  "initialPose": "STAND",
+  "props": [],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 4,
+      "fa": 6
+    },
+    "CLASP": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 12,
+      "fa": 104
+    },
+    "W0": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 21,
+      "fa": 104
+    },
+    "W1": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 12,
+      "fa": 118
+    },
+    "W2": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 3,
+      "fa": 104
+    },
+    "W3": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 12,
+      "fa": 90
+    },
+    "ELBOW_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 66,
+      "fa": 36
+    }
+  },
+  "miniatura": {
+    "pose": "CLASP",
+    "grip": 0,
+    "zoom": 1.25,
+    "dy": 220
+  },
+  "youtube": {
+    "titulo": "Wrist Circles 🔥 Calentar las muñecas paso a paso | CrossFit",
+    "descripcion": "🔥 WRIST CIRCLES — muñecas listas para barra, flexiones y handstand\n\n¿Te molestan las muñecas en el front rack o las flexiones? Calentalas primero. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Entrelazá los dedos y llevá las manos frente al pecho.\n2️⃣ Girá las muñecas dibujando círculos completos.\n3️⃣ A la mitad, cambiá de sentido.\n\n✅ CLAVES DE TÉCNICA\n• Hombros relajados\n• Codos cerca\n• Círculos amplios\n• Sin dolor\n\n🎯 QUÉ TRABAJA\nFlexores antebrazo · Braquiorradial · Extensores antebrazo\n\n⏱️ CUÁNTO\n10 círculos por sentido, en la entrada en calor.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #EntradaEnCalor #Munecas #WristCircles #Entrenamiento",
+    "tags": [
+      "wrist circles",
+      "círculos de muñeca",
+      "calentar muñecas",
+      "movilidad de muñeca",
+      "dolor de muñeca",
+      "entrada en calor",
+      "calentamiento en casa",
+      "crossfit",
+      "técnica crossfit",
+      "ejercicios en casa"
+    ]
+  }
+}

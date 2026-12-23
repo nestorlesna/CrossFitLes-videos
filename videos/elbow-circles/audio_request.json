@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Elbow Circles",
+      "text": "Círculos con los antebrazos, para calentar los codos antes de cargar."
+    },
+    {
+      "id": "02",
+      "text": "Abrí los brazos a la altura de los hombros."
+    },
+    {
+      "id": "03",
+      "text": "Dibujá círculos con los antebrazos, alrededor del codo."
+    },
+    {
+      "id": "04",
+      "text": "Del hombro al codo no se mueve nada. A la mitad, cambiá de sentido."
+    },
+    {
+      "id": "05",
+      "text": "Si los codos se caen, volvé a subirlos."
+    },
+    {
+      "id": "06",
+      "text": "Claves: codos altos, brazo quieto y círculos amplios en los dos sentidos."
+    },
+    {
+      "id": "07",
+      "text": "Hacé diez círculos para cada lado, sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

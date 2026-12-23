@@ -1,0 +1,53 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Inchworm Push-Up",
+      "text": "Caminás con las manos, hacés una flexión y volvés."
+    },
+    {
+      "id": "02",
+      "text": "Parado, bajá y apoyá las manos cerca de los pies."
+    },
+    {
+      "id": "03",
+      "text": "Caminá con las manos hacia adelante, hasta la plancha alta."
+    },
+    {
+      "id": "04",
+      "text": "Hacé una flexión, con el cuerpo bien alineado."
+    },
+    {
+      "id": "05",
+      "text": "Caminá con las manos hacia los pies y parate."
+    },
+    {
+      "id": "06",
+      "text": "No dejes caer la cadera: abdomen firme todo el tiempo."
+    },
+    {
+      "id": "07",
+      "text": "Claves: pasos cortos, cuerpo alineado y abdomen firme."
+    },
+    {
+      "id": "08",
+      "text": "Hacé ocho repeticiones, sin apuro."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "beeca2cc-743c-4df7-9db1-d6a111ca07c6",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "73e4d3b87a62ed71166b973c6fd877bfabc07f4d3eb7bdd3aecffc77f38745c3",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\beeca2cc-743c-4df7-9db1-d6a111ca07c6\\blobs\\73\\73e4d3b87a62ed71166b973c6fd877bfabc07f4d3eb7bdd3aecffc77f38745c3"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\beeca2cc-743c-4df7-9db1-d6a111ca07c6\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "672ed83fc62bf51ad6f1138070fff71e81197fb757c5ec0429014ebd61f29346",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\beeca2cc-743c-4df7-9db1-d6a111ca07c6\\blobs\\67\\672ed83fc62bf51ad6f1138070fff71e81197fb757c5ec0429014ebd61f29346"
+    },
+    "meta.json": {
+      "hash": "f6fef14de8e8ce19f6c50cb93d32e18924b3f25696f54803f34bc01b36b89933",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\beeca2cc-743c-4df7-9db1-d6a111ca07c6\\blobs\\f6\\f6fef14de8e8ce19f6c50cb93d32e18924b3f25696f54803f34bc01b36b89933"
+    },
+    "package.json": {
+      "hash": "44836d9355c51c23ed0eaba86dd093da63a4af1f9ab823bb544fafcc0d882722",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\beeca2cc-743c-4df7-9db1-d6a111ca07c6\\blobs\\44\\44836d9355c51c23ed0eaba86dd093da63a4af1f9ab823bb544fafcc0d882722"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "cdd9e2e7-2e51-43d2-81d8-a625c02bf9d5",
+      "completedAt": 1798018314800,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\burpee-to-plate\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

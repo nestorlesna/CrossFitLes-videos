@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Standing Torso Twist with Arm Swing",
+      "text": "Girás el tronco y los brazos acompañan."
+    },
+    {
+      "id": "02",
+      "text": "Parate con los pies separados y los brazos sueltos."
+    },
+    {
+      "id": "03",
+      "text": "Girá el tronco y llevá los dos brazos hacia ese lado, un poco arriba."
+    },
+    {
+      "id": "04",
+      "text": "Despegá el talón contrario, así la rodilla no se tuerce."
+    },
+    {
+      "id": "05",
+      "text": "Si te tirás para atrás, bajá un poco los brazos."
+    },
+    {
+      "id": "06",
+      "text": "Claves: giro controlado, el talón acompaña y la mirada sigue a las manos."
+    },
+    {
+      "id": "07",
+      "text": "Hacé diez giros para cada lado, con ritmo."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

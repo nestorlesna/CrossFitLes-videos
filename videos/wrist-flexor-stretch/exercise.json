@@ -1,0 +1,395 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · VUELTA A LA CALMA",
+      "head": [
+        "WRIST FLEXOR",
+        "STRETCH"
+      ],
+      "vo": "Wrist Flexor Stretch: para soltar el antebrazo después de tanto agarre.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "FLEX",
+              0.7
+            ],
+            [
+              "PULL",
+              0.9
+            ],
+            [
+              "PULL2",
+              1.0
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BRAZO",
+        "AL FRENTE"
+      ],
+      "sub": "Codo estirado",
+      "vo": "Estirá un brazo al frente, a la altura del hombro.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "ARM_OUT",
+          "at": 0.8,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            600,
+            690
+          ],
+          "text": "CODO ESTIRADO",
+          "anchor": "start",
+          "at": 1.5
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "PALMA",
+        "ADELANTE"
+      ],
+      "sub": "Dedos hacia arriba",
+      "vo": "Levantá la mano, como diciendo pará: palma adelante y dedos arriba.",
+      "moves": [
+        {
+          "cut": "ARM_OUT",
+          "at": 0
+        },
+        {
+          "to": "FLEX",
+          "at": 0.8,
+          "dur": 0.7
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            600,
+            690
+          ],
+          "text": "DEDOS ARRIBA",
+          "anchor": "start",
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "TIRÁ",
+        "SUAVE"
+      ],
+      "sub": "Con la otra mano",
+      "vo": "Con la otra mano, llevá los dedos hacia vos con una tracción suave.",
+      "moves": [
+        {
+          "cut": "FLEX",
+          "at": 0
+        },
+        {
+          "to": "PULL",
+          "at": 0.7,
+          "dur": 0.9
+        },
+        {
+          "to": "PULL2",
+          "at": 2.2,
+          "dur": 1.0
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            600,
+            690
+          ],
+          "text": "HACIA VOS",
+          "anchor": "start",
+          "at": 1.6
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "CODO",
+        "ESTIRADO"
+      ],
+      "sub": "Si no, no estira",
+      "vo": "Si doblás el codo, el estiramiento desaparece.",
+      "moves": [
+        {
+          "cut": "PULL",
+          "at": 0
+        },
+        {
+          "to": "BENT_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "PULL",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            600,
+            690
+          ],
+          "text": "CODO DOBLADO NO",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.7,
+      "keys": [
+        "Codo estirado",
+        "Tirar de la palma",
+        "Tracción suave",
+        "Sin rebotes"
+      ],
+      "vo": "Claves: codo estirado, tracción suave y sin rebotes.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "PULL",
+              1.2
+            ],
+            [
+              "PULL2",
+              1.2
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "30 SEG"
+      ],
+      "sub": "Con cada brazo",
+      "vo": "Quedate treinta segundos con cada brazo.",
+      "chips": [
+        {
+          "label": "1 · ESTIRÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · PALMA",
+          "at": 1.1
+        },
+        {
+          "label": "3 · TIRÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "ARM_OUT",
+          "at": 0.5,
+          "dur": 0.6
+        },
+        {
+          "to": "FLEX",
+          "at": 1.2,
+          "dur": 0.5
+        },
+        {
+          "seq": [
+            [
+              "PULL",
+              1.2
+            ],
+            [
+              "PULL2",
+              1.3
+            ]
+          ],
+          "at": 1.9,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "wrist-flexor-stretch",
+  "name": "Wrist Flexor Stretch",
+  "category": "CROSSFIT · VUELTA A LA CALMA",
+  "tags": [
+    "Antebrazos",
+    "Muñecas"
+  ],
+  "descripcion": "De pie con un brazo estirado al frente y la palma apuntando hacia adelante, tirar de los dedos hacia el cuerpo con la otra mano para estirar el antebrazo. Cambiar de brazo.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 420,
+    "y": 1500,
+    "scale": 0.88
+  },
+  "initialPose": "STAND",
+  "props": [],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "g2": 0,
+      "ua": 6,
+      "fa": 6,
+      "ua2": 4,
+      "fa2": 4
+    },
+    "ARM_OUT": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "g2": 0,
+      "ua": 6,
+      "fa": 6,
+      "ua2": 92,
+      "fa2": 0,
+      "wr2": 0
+    },
+    "FLEX": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "g2": 0,
+      "ua": 6,
+      "fa": 6,
+      "ua2": 92,
+      "fa2": 0,
+      "wr2": 82
+    },
+    "PULL": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 6,
+      "g": 1,
+      "hb": 1,
+      "hx": 330,
+      "hy": -52,
+      "ed": 1,
+      "wr": 40,
+      "g2": 0,
+      "ua2": 92,
+      "fa2": 0,
+      "wr2": 92
+    },
+    "PULL2": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 6,
+      "g": 1,
+      "hb": 1,
+      "hx": 318,
+      "hy": -54,
+      "ed": 1,
+      "wr": 40,
+      "g2": 0,
+      "ua2": 92,
+      "fa2": 0,
+      "wr2": 102
+    },
+    "BENT_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 6,
+      "g": 1,
+      "hb": 1,
+      "hx": 250,
+      "hy": -40,
+      "ed": 1,
+      "wr": 40,
+      "g2": 0,
+      "ua2": 70,
+      "fa2": 46,
+      "wr2": 70
+    }
+  },
+  "miniatura": {
+    "pose": "PULL2",
+    "grip": 1,
+    "zoom": 1.2,
+    "dy": 200
+  },
+  "fingers": true,
+  "youtube": {
+    "titulo": "Wrist Flexor Stretch 🔥 Estirar el antebrazo paso a paso | CrossFit",
+    "descripcion": "🔥 WRIST FLEXOR STRETCH — antebrazos sueltos después de barra y dominadas\n\n¿Antebrazos duros como piedra después del WOD? Este estiramiento los afloja. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Estirá un brazo al frente, a la altura del hombro.\n2️⃣ Levantá la mano, como diciendo pará: palma adelante y dedos arriba.\n3️⃣ Con la otra mano, llevá los dedos hacia vos con una tracción suave.\n\n✅ CLAVES DE TÉCNICA\n• Codo estirado\n• Tirar de la palma\n• Tracción suave\n• Sin rebotes\n\n🎯 QUÉ TRABAJA\nFlexores antebrazo · Braquiorradial · Braquial anterior\n\n⏱️ CUÁNTO\n30 segundos por brazo, en la vuelta a la calma.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #VueltaALaCalma #Antebrazos #WristFlexorStretch #Entrenamiento",
+    "tags": [
+      "wrist flexor stretch",
+      "estirar antebrazo",
+      "estirar muñeca",
+      "flexores de muñeca",
+      "antebrazos cargados",
+      "vuelta a la calma",
+      "estiramientos en casa",
+      "crossfit",
+      "técnica crossfit",
+      "ejercicios en casa"
+    ]
+  }
+}

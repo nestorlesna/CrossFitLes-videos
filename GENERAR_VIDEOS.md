@@ -188,6 +188,67 @@ Si algo de esto falla y no lo podés arreglar, frená y avisale al usuario qué 
 
 ---
 
+### 4 bis. Los 37 ejercicios nuevos de la app (agregados y renderizados el 2026-12-22)
+
+**Estado:** los 37 tienen ficha, voz Chatterbox verificada con Whisper y largo y corto (2026-12-23) en `salida/`. **Falta:** revisión del dueño
+y subirlos. Las poses y los textos se editan en `plantilla/normales/n_poses.py` y `n_frames.py` (correr los dos, en ese orden), no en el JSON.
+Lo que sigue es el plan original.
+
+Normales (ni máquina ni dataset), ya cargados al final de `ejercicios/ejercicios.csv` (filas 339–375, en el orden del export de la
+app: primero los más usados en las clases). Todos traen `descripcion` y `tecnica_coach` y ninguno tiene ficha todavía. El avance real
+se ve en `CHECKLIST.md`; los lotes son solo una propuesta para pedirlos de a tandas. Van con voz Chatterbox (`AGENTS.md`), de a uno
+por vez, y después el corto (`--corto`). «Ficha parecida» es un punto de partida para las poses, no una equivalencia.
+
+Para pedir un lote: `Seguí GENERAR_VIDEOS.md. EJERCICIOS: <claves del lote>.`
+
+| Lote | # | Clave | Implemento | Ficha parecida |
+|---|---|---|---|---|
+| N1 | 339 | `barbell-hang-squat-snatch` | Disco, Barra olímpica | `barbell-hang-power-snatch` |
+| N1 | 340 | `barbell-split-jerk` | Barra olímpica | `barbell-clean-and-jerk` |
+| N1 | 341 | `band-single-arm-diagonal-raise` | Banda elástica | `band-external-rotation` |
+| N1 | 342 | `banded-90-90-hip-internal-rotation` | Banda elástica | `90-90-hip-rotation` |
+| N1 | 343 | `barbell-high-hang-squat-snatch` | Barra olímpica | `barbell-high-hang-squat-clean` |
+| N2 | 344 | `barbell-lateral-hop` | Barra olímpica | `burpee-over-the-bar` |
+| N2 | 345 | `plate-squat-to-overhead-press` | Disco | `plate-jump-over-and-squat` |
+| N2 | 346 | `90-90-hip-switch-with-lift` | Ninguno | `90-90-hip-rotation` |
+| N2 | 347 | `american-dumbbell-swing` | Mancuernas | `kettlebell-swing` |
+| N2 | 348 | `bent-over-dumbbell-shoulder-complex` | Mancuernas | `dumbbell-push-press` |
+| N3 | 349 | `broad-jump` | Ninguno | `burpee-broad-jump` |
+| N3 | 350 | `burpee-to-plate` | Disco | `squat-jump-to-plate` |
+| N3 | 351 | `butterfly-stretch` | Ninguno | `seated-forward-fold` |
+| N3 | 352 | `childs-pose-with-side-reach` | Ninguno | `child-s-pose` |
+| N3 | 353 | `cross-body-shoulder-stretch` | Ninguno | `overhead-triceps-stretch` |
+| N4 | 354 | `dead-hang` | Pull-up bar | `hanging-toes-to-bar` |
+| N4 | 355 | `dumbbell-zottman-curl` | Mancuernas | `barbell-bicep-curl` |
+| N4 | 356 | `elbow-circles` | Ninguno | `standing-biceps-stretch` |
+| N4 | 357 | `half-kneeling-plate-thoracic-rotation` | Disco | `half-kneeling-thoracic-rotation` |
+| N4 | 358 | `hand-release-push-up-with-overhead-reach` | Ninguno | `bodyweight-push-up` |
+| N5 | 359 | `inchworm-push-up` | Ninguno | `bodyweight-push-up` |
+| N5 | 360 | `kettlebell-calf-raise` | Kettlebell | `calf-raise` |
+| N5 | 361 | `plate-front-hold` | Disco | `lateral-raise-to-overhead` |
+| N5 | 362 | `plate-ground-to-overhead` | Disco | `kettlebell-ground-to-overhead` |
+| N5 | 363 | `prone-shoulder-stretch` | Ninguno | `cobra-pose` |
+| N6 | 364 | `reverse-lunge-with-plate-reach` | Disco | `weighted-lunge` |
+| N6 | 365 | `seated-single-leg-forward-fold` | Ninguno | `seated-forward-fold` |
+| N6 | 366 | `seated-spinal-twist` | Ninguno | `supine-spinal-twist` |
+| N6 | 367 | `standing-ankle-circles` | Ninguno | `calf-raise` |
+| N6 | 368 | `standing-calf-stretch` | Pared | `wall-lat-stretch` |
+| N7 | 369 | `standing-hip-circles` | Ninguno | `squat-to-stand` |
+| N7 | 370 | `standing-knee-bends` | Ninguno | `air-squat` |
+| N7 | 371 | `standing-torso-twist-with-arm-swing` | Ninguno | `lunge-with-open-rotation` |
+| N7 | 372 | `thread-the-needle` | Ninguno | `quadruped-thoracic-rotation` |
+| N7 | 373 | `wrist-circles` | Ninguno | `wrist-extensor-stretch` |
+| N8 | 374 | `wrist-circles-with-neck-tilts` | Ninguno | `wrist-extensor-stretch` |
+| N8 | 375 | `wrist-flexor-stretch` | Ninguno | `wrist-extensor-stretch` |
+
+Los discos se dibujan con el prop `plate`; los demás implementos también existen en `runtime.js`. `banded-90-90-hip-internal-rotation`
+necesita la banda fijada al rack y alrededor de la rodilla: revisar si `band` alcanza o hay que ampliarlo.
+`dumbbell-zottman-curl`, `wrist-circles`, `standing-calf-stretch` (`standing-calves-calf-stretch`) y `butterfly-stretch`
+(`butterfly-yoga-pose`) estaban también en el dataset: se sacaron de ahí con `dataset-equivalencias.csv`, y los números `D`
+posteriores a 545 se corrieron.
+
+---
+
 ## 5. Procedimiento por ejercicio
 
 ### 5.1 Pensar el movimiento (antes de escribir nada)

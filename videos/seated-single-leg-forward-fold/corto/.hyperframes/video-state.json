@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "255a3708-a4ab-42aa-984d-bf1497c56958",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\255a3708-a4ab-42aa-984d-bf1497c56958\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\255a3708-a4ab-42aa-984d-bf1497c56958\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "0379ea6a4e9b42fdf63327d898030f8f8bc48c77adc185e8129482b440278991",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\255a3708-a4ab-42aa-984d-bf1497c56958\\blobs\\03\\0379ea6a4e9b42fdf63327d898030f8f8bc48c77adc185e8129482b440278991"
+    },
+    "meta.json": {
+      "hash": "6c7c3ccd21ffeb97e9922fe89cb38c4d17c2d677352486704ed75aa0b3c5865e",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\255a3708-a4ab-42aa-984d-bf1497c56958\\blobs\\6c\\6c7c3ccd21ffeb97e9922fe89cb38c4d17c2d677352486704ed75aa0b3c5865e"
+    },
+    "package.json": {
+      "hash": "c3181f0a0af829d5a29b683570910889e1d9aebe1309b1c2ff4988eb53b55307",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\255a3708-a4ab-42aa-984d-bf1497c56958\\blobs\\c3\\c3181f0a0af829d5a29b683570910889e1d9aebe1309b1c2ff4988eb53b55307"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "e3e5b090-11b7-4940-9357-2eb29e184110",
+      "completedAt": 1798018658112,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\seated-single-leg-forward-fold\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

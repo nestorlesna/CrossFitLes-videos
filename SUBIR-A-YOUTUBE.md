@@ -4,6 +4,11 @@ Resumen práctico del skill `youtube-upload`. La guía completa (configuración 
 `C:\Users\nesto\.claude\skills\youtube-upload\README.md`.
 
 > También podés pedírselo a Claude: *"subí arm-circles a YouTube"*. Claude corre el `--dry-run`, te muestra los datos y sube cuando confirmes.
+>
+> **Sin Claude in Chrome (OpenCode / Playwright MCP):** para subir y **programar** por Studio con Playwright está
+> `SUBIR-A-YOUTUBE-OPENCODE.md` (`plantilla/studio-server.py` + `plantilla/studio-helpers.js` +
+> `plantilla/largo-programado.mjs`). Este documento sigue siendo la referencia de reglas, calendario, miniaturas,
+> vinculación y límites.
 
 ---
 

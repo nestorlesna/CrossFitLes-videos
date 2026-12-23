@@ -1,0 +1,53 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell High Hang Squat Snatch",
+      "text": "El arranque más corto, todo sale de la cadera."
+    },
+    {
+      "id": "02",
+      "text": "Parate con agarre ancho y la barra apoyada en el pliegue de la cadera."
+    },
+    {
+      "id": "03",
+      "text": "Flexioná un poco las rodillas, con el torso derecho y los brazos largos."
+    },
+    {
+      "id": "04",
+      "text": "Extendé la cadera con fuerza: eso es lo que hace volar la barra."
+    },
+    {
+      "id": "05",
+      "text": "Metete rápido bajo la barra y recibila con los codos bloqueados."
+    },
+    {
+      "id": "06",
+      "text": "Si los codos quedan flojos, la barra se te viene encima."
+    },
+    {
+      "id": "07",
+      "text": "Claves: brazos largos, cadera explosiva y codos bloqueados al recibir."
+    },
+    {
+      "id": "08",
+      "text": "Hacé tres repeticiones livianas, buscando velocidad."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

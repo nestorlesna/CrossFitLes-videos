@@ -1,0 +1,53 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "American Dumbbell Swing",
+      "text": "De entre las piernas a arriba de la cabeza, con golpe de cadera."
+    },
+    {
+      "id": "02",
+      "text": "Tomá la mancuerna de una punta, con las dos manos y agarre firme."
+    },
+    {
+      "id": "03",
+      "text": "Llevá la cadera atrás y pasá la mancuerna entre las piernas."
+    },
+    {
+      "id": "04",
+      "text": "Extendé la cadera de golpe: los brazos solo acompañan."
+    },
+    {
+      "id": "05",
+      "text": "Terminá arriba de la cabeza, con el abdomen y los glúteos firmes."
+    },
+    {
+      "id": "06",
+      "text": "Si arqueás la espalda arriba, bajá el peso."
+    },
+    {
+      "id": "07",
+      "text": "Claves: bisagra de cadera, espalda plana y sin arquear arriba."
+    },
+    {
+      "id": "08",
+      "text": "Hacé quince repeticiones a ritmo parejo."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

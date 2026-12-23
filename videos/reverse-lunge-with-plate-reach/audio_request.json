@@ -1,0 +1,53 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Reverse Lunge with Plate Reach",
+      "text": "Zancada atrás y el disco bien lejos."
+    },
+    {
+      "id": "02",
+      "text": "Parate derecho, con un disco liviano contra el pecho."
+    },
+    {
+      "id": "03",
+      "text": "Da un paso largo hacia atrás y bajá hasta casi tocar el piso."
+    },
+    {
+      "id": "04",
+      "text": "Desde abajo, estirá el disco hacia adelante y arriba."
+    },
+    {
+      "id": "05",
+      "text": "Volvé el disco al pecho y subí empujando con la pierna de adelante."
+    },
+    {
+      "id": "06",
+      "text": "Si arqueás la espalda baja, estirá un poco menos."
+    },
+    {
+      "id": "07",
+      "text": "Claves: paso largo, torso alto y brazos casi extendidos."
+    },
+    {
+      "id": "08",
+      "text": "Hacé diez repeticiones, alternando la pierna que va atrás."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

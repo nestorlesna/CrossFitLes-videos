@@ -1,0 +1,427 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · WOD",
+      "head": [
+        "AMERICAN",
+        "DB SWING"
+      ],
+      "vo": "American Dumbbell Swing: de entre las piernas a arriba de la cabeza, con golpe de cadera.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "HIKE",
+              0.5
+            ],
+            [
+              "EYE",
+              0.35
+            ],
+            [
+              "OH",
+              0.55
+            ],
+            [
+              "EYE",
+              0.35
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "AGARRÁ",
+        "UNA PUNTA"
+      ],
+      "sub": "Con las dos manos",
+      "vo": "Tomá la mancuerna de una punta, con las dos manos y agarre firme.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "AGARRE FIRME",
+          "anchor": "start",
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "CADERA",
+        "ATRÁS"
+      ],
+      "sub": "Espalda plana",
+      "vo": "Llevá la cadera atrás y pasá la mancuerna entre las piernas.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HIKE",
+          "at": 0.7,
+          "dur": 0.7
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "ESPALDA PLANA",
+          "anchor": "start",
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "GOLPE DE",
+        "CADERA"
+      ],
+      "sub": "Los brazos acompañan",
+      "vo": "Extendé la cadera de golpe: los brazos solo acompañan.",
+      "moves": [
+        {
+          "cut": "HIKE",
+          "at": 0
+        },
+        {
+          "to": "EYE",
+          "at": 0.7,
+          "dur": 0.4
+        },
+        {
+          "to": "HIKE",
+          "at": 2.4,
+          "dur": 0.5
+        },
+        {
+          "to": "EYE",
+          "at": 3.1,
+          "dur": 0.4
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "CADERA A FONDO",
+          "anchor": "start",
+          "at": 1.1
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "ARRIBA DE",
+        "LA CABEZA"
+      ],
+      "sub": "Abdomen y glúteos firmes",
+      "vo": "Terminá arriba de la cabeza, con el abdomen y los glúteos firmes.",
+      "moves": [
+        {
+          "cut": "EYE",
+          "at": 0
+        },
+        {
+          "to": "OH",
+          "at": 0.6,
+          "dur": 0.5
+        }
+      ],
+      "numeral": "3",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "ABDOMEN FIRME",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "NO ARQUEES"
+      ],
+      "sub": "Costillas abajo",
+      "vo": "Si arqueás la espalda arriba, bajá el peso.",
+      "moves": [
+        {
+          "cut": "OH",
+          "at": 0
+        },
+        {
+          "to": "ARCH_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "OH",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "ESPALDA ARQUEADA",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.62,
+      "keys": [
+        "Bisagra, no sentadilla",
+        "Golpe de cadera",
+        "Espalda plana",
+        "Sin arquear arriba"
+      ],
+      "vo": "Claves: bisagra de cadera, espalda plana y sin arquear arriba.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "HIKE",
+              0.5
+            ],
+            [
+              "EYE",
+              0.35
+            ],
+            [
+              "OH",
+              0.55
+            ],
+            [
+              "EYE",
+              0.35
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "15 REPS"
+      ],
+      "sub": "Ritmo parejo",
+      "vo": "Hacé quince repeticiones a ritmo parejo.",
+      "chips": [
+        {
+          "label": "1 · ATRÁS",
+          "at": 0.6
+        },
+        {
+          "label": "2 · CADERA",
+          "at": 1.1
+        },
+        {
+          "label": "3 · ARRIBA",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "HIKE",
+              0.5
+            ],
+            [
+              "EYE",
+              0.35
+            ],
+            [
+              "OH",
+              0.55
+            ],
+            [
+              "EYE",
+              0.35
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "american-dumbbell-swing",
+  "name": "American Dumbbell Swing",
+  "category": "CROSSFIT · WOD",
+  "tags": [
+    "Glúteos",
+    "Isquios",
+    "Hombros"
+  ],
+  "descripcion": "Con una mancuerna tomada con las dos manos y las piernas algo abiertas, llevarla entre las piernas y subirla por encima de la cabeza con un golpe de cadera.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 430,
+    "y": 1508,
+    "scale": 0.7
+  },
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "dumbbell",
+      "hand": "near",
+      "side": true,
+      "swing": true,
+      "r": 42
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 4,
+      "fa": 0,
+      "ua2": 4,
+      "fa2": 0
+    },
+    "HIKE": {
+      "s": 8,
+      "t": -22,
+      "b": 66,
+      "hd": 54,
+      "g": 0,
+      "ua": -44,
+      "fa": 0,
+      "ua2": -44,
+      "fa2": 0
+    },
+    "EYE": {
+      "s": 0,
+      "t": 0,
+      "b": -3,
+      "hd": -2,
+      "g": 0,
+      "ua": 90,
+      "fa": 0,
+      "ua2": 90,
+      "fa2": 0
+    },
+    "OH": {
+      "s": 0,
+      "t": 0,
+      "b": -2,
+      "hd": 6,
+      "g": 0,
+      "ua": 184,
+      "fa": 0,
+      "ua2": 184,
+      "fa2": 0
+    },
+    "SQUAT_BAD": {
+      "s": 36,
+      "t": -100,
+      "b": 30,
+      "hd": 16,
+      "g": 0,
+      "ua": 24,
+      "fa": 0,
+      "ua2": 24,
+      "fa2": 0
+    },
+    "ARCH_BAD": {
+      "s": 0,
+      "t": 4,
+      "b": -14,
+      "hd": -10,
+      "cv": -22,
+      "g": 0,
+      "ua": 176,
+      "fa": 0,
+      "ua2": 176,
+      "fa2": 0
+    }
+  },
+  "miniatura": {
+    "pose": "EYE",
+    "grip": 0,
+    "zoom": 1.2,
+    "dy": 180
+  },
+  "youtube": {
+    "titulo": "American Dumbbell Swing 🔥 Swing con mancuerna paso a paso | CrossFit",
+    "descripcion": "🔥 AMERICAN DUMBBELL SWING — potencia de cadera con una sola mancuerna\n\n¿No tenés kettlebell a mano? Con una mancuerna trabajás el mismo golpe de cadera. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Tomá la mancuerna de una punta, con las dos manos y agarre firme.\n2️⃣ Llevá la cadera atrás y pasá la mancuerna entre las piernas.\n3️⃣ Extendé la cadera de golpe: los brazos solo acompañan.\n4️⃣ Terminá arriba de la cabeza, con el abdomen y los glúteos firmes.\n\n✅ CLAVES DE TÉCNICA\n• Bisagra, no sentadilla\n• Golpe de cadera\n• Espalda plana\n• Sin arquear arriba\n\n🎯 QUÉ TRABAJA\nGlúteo mayor · Deltoides anterior · Bíceps femoral · Recto abdominal · Erectores espinales\n\n⏱️ CUÁNTO\n15 repeticiones por serie, dentro del WOD o como fuerza.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi nunca hiciste swings, empezá hasta la altura de los ojos y con un coach al lado.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #WOD #Mancuernas #AmericanDumbbellSwing #Entrenamiento",
+    "tags": [
+      "american dumbbell swing",
+      "swing con mancuerna",
+      "dumbbell swing",
+      "american swing",
+      "golpe de cadera",
+      "ejercicios con mancuerna",
+      "bisagra de cadera",
+      "crossfit",
+      "técnica crossfit",
+      "entrenamiento funcional"
+    ]
+  }
+}

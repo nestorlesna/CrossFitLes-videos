@@ -1,0 +1,497 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · ENTRADA EN CALOR",
+      "head": [
+        "STANDING",
+        "HIP CIRCLES"
+      ],
+      "vo": "Standing Hip Circles: círculos de cadera, para arrancar suelto.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "FWD",
+              0.5
+            ],
+            [
+              "SIDE",
+              0.5
+            ],
+            [
+              "BACK",
+              0.5
+            ],
+            [
+              "SIDE_B",
+              0.5
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ],
+      "topview": {
+        "mode": "libre",
+        "vista": "VISTA DE ARRIBA",
+        "label": "CÍRCULO COMPLETO",
+        "fondo": "<rect x=\"74\" y=\"116\" width=\"34\" height=\"76\" rx=\"16\" fill=\"#C9C7DD\"/><rect x=\"144\" y=\"116\" width=\"34\" height=\"76\" rx=\"16\" fill=\"#C9C7DD\"/><ellipse cx=\"126\" cy=\"150\" rx=\"44\" ry=\"40\" fill=\"none\" stroke=\"#E85D5D\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/>",
+        "encima": "",
+        "grupos": [
+          {
+            "svg": "<rect x=\"90\" y=\"128\" width=\"72\" height=\"44\" rx=\"22\" fill=\"#3F3F9A\"/><circle cx=\"126\" cy=\"150\" r=\"9\" fill=\"#E85D5D\"/>",
+            "anim": {
+              "x": [
+                0,
+                31,
+                44,
+                31,
+                0,
+                -31,
+                -44,
+                -31
+              ],
+              "y": [
+                -40,
+                -28,
+                0,
+                28,
+                40,
+                28,
+                0,
+                -28
+              ],
+              "dur": 0.25,
+              "at": 0.9,
+              "ease": "none"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "MANOS EN",
+        "LA CINTURA"
+      ],
+      "sub": "Pies al ancho de hombros",
+      "vo": "Parate con las manos en la cintura y los pies separados.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ],
+      "stance": true,
+      "stanceLabel": "ANCHO DE HOMBROS"
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "DIBUJÁ",
+        "CÍRCULOS"
+      ],
+      "sub": "Adelante, costado, atrás",
+      "vo": "Llevá la cadera adelante, al costado y atrás, dibujando un círculo.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "FWD",
+              0.5
+            ],
+            [
+              "SIDE",
+              0.5
+            ],
+            [
+              "BACK",
+              0.5
+            ],
+            [
+              "SIDE_B",
+              0.5
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ],
+      "topview": {
+        "mode": "libre",
+        "vista": "VISTA DE ARRIBA",
+        "label": "CÍRCULO COMPLETO",
+        "fondo": "<rect x=\"74\" y=\"116\" width=\"34\" height=\"76\" rx=\"16\" fill=\"#C9C7DD\"/><rect x=\"144\" y=\"116\" width=\"34\" height=\"76\" rx=\"16\" fill=\"#C9C7DD\"/><ellipse cx=\"126\" cy=\"150\" rx=\"44\" ry=\"40\" fill=\"none\" stroke=\"#E85D5D\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/>",
+        "encima": "",
+        "grupos": [
+          {
+            "svg": "<rect x=\"90\" y=\"128\" width=\"72\" height=\"44\" rx=\"22\" fill=\"#3F3F9A\"/><circle cx=\"126\" cy=\"150\" r=\"9\" fill=\"#E85D5D\"/>",
+            "anim": {
+              "x": [
+                0,
+                31,
+                44,
+                31,
+                0,
+                -31,
+                -44,
+                -31
+              ],
+              "y": [
+                -40,
+                -28,
+                0,
+                28,
+                40,
+                28,
+                0,
+                -28
+              ],
+              "dur": 0.25,
+              "at": 1.1,
+              "ease": "none"
+            }
+          }
+        ]
+      },
+      "numeral": "1"
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "CAMBIÁ DE",
+        "SENTIDO"
+      ],
+      "sub": "La cabeza queda quieta",
+      "vo": "A la mitad cambiá de sentido. La cabeza casi no se mueve.",
+      "moves": [
+        {
+          "cut": "SIDE",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "BACK",
+              0.5
+            ],
+            [
+              "SIDE",
+              0.5
+            ],
+            [
+              "FWD",
+              0.5
+            ],
+            [
+              "SIDE_B",
+              0.5
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "CABEZA QUIETA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "PIERNAS",
+        "LARGAS"
+      ],
+      "sub": "Se mueve la cadera",
+      "vo": "Si flexionás mucho las rodillas, el círculo se achica.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "KNEE_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "STAND",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "RODILLAS FLOJAS NO",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.7,
+      "keys": [
+        "Círculos amplios",
+        "Cabeza quieta",
+        "Pies fijos",
+        "Los dos sentidos"
+      ],
+      "vo": "Claves: círculos amplios, cabeza quieta y pies fijos.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "FWD",
+              0.5
+            ],
+            [
+              "SIDE",
+              0.5
+            ],
+            [
+              "BACK",
+              0.5
+            ],
+            [
+              "SIDE_B",
+              0.5
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "20 CÍRCULOS"
+      ],
+      "sub": "10 para cada lado",
+      "vo": "Hacé diez círculos para cada lado.",
+      "chips": [
+        {
+          "label": "1 · ADELANTE",
+          "at": 0.6
+        },
+        {
+          "label": "2 · COSTADO",
+          "at": 1.1
+        },
+        {
+          "label": "3 · ATRÁS",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "FWD",
+              0.5
+            ],
+            [
+              "SIDE",
+              0.5
+            ],
+            [
+              "BACK",
+              0.5
+            ],
+            [
+              "SIDE_B",
+              0.5
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "standing-hip-circles",
+  "name": "Standing Hip Circles",
+  "category": "CROSSFIT · ENTRADA EN CALOR",
+  "tags": [
+    "Cadera",
+    "Zona lumbar",
+    "Core"
+  ],
+  "descripcion": "De pie con las manos en la cintura, dibujar círculos amplios con la cadera hacia un lado y después hacia el otro.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 420,
+    "y": 1500,
+    "scale": 0.88
+  },
+  "initialPose": "STAND",
+  "props": [],
+  "poses": {
+    "STAND": {
+      "g": 1,
+      "hb": 1,
+      "hx": 40,
+      "hy": 262,
+      "ed": -1,
+      "ankle": [
+        0,
+        0
+      ],
+      "hip": [
+        -2,
+        -469.4
+      ],
+      "b": 0,
+      "hd": 0
+    },
+    "FWD": {
+      "g": 1,
+      "hb": 1,
+      "hx": 40,
+      "hy": 262,
+      "ed": -1,
+      "ankle": [
+        0,
+        0
+      ],
+      "hip": [
+        62,
+        -464
+      ],
+      "b": -13,
+      "hd": 2
+    },
+    "SIDE": {
+      "g": 1,
+      "hb": 1,
+      "hx": 40,
+      "hy": 262,
+      "ed": -1,
+      "ankle": [
+        0,
+        0
+      ],
+      "hip": [
+        -8,
+        -466
+      ],
+      "b": 2,
+      "hd": 0
+    },
+    "BACK": {
+      "g": 1,
+      "hb": 1,
+      "hx": 40,
+      "hy": 262,
+      "ed": -1,
+      "ankle": [
+        0,
+        0
+      ],
+      "hip": [
+        -72,
+        -460
+      ],
+      "b": 19,
+      "hd": 2
+    },
+    "SIDE_B": {
+      "g": 1,
+      "hb": 1,
+      "hx": 40,
+      "hy": 262,
+      "ed": -1,
+      "ankle": [
+        0,
+        0
+      ],
+      "hip": [
+        -8,
+        -464
+      ],
+      "b": 1,
+      "hd": 0
+    },
+    "KNEE_BAD": {
+      "g": 1,
+      "hb": 1,
+      "hx": 40,
+      "hy": 262,
+      "ed": -1,
+      "ankle": [
+        0,
+        0
+      ],
+      "hip": [
+        -60,
+        -400
+      ],
+      "b": 26,
+      "hd": 22
+    }
+  },
+  "miniatura": {
+    "pose": "FWD",
+    "grip": 1,
+    "zoom": 1.2,
+    "dy": 220
+  },
+  "youtube": {
+    "titulo": "Standing Hip Circles 🔥 Calentar la cadera paso a paso | CrossFit",
+    "descripcion": "🔥 STANDING HIP CIRCLES — cadera y zona lumbar sueltas antes de cargar\n\n¿Venís de estar sentado todo el día? Arrancá por acá. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Parate con las manos en la cintura y los pies separados.\n2️⃣ Llevá la cadera adelante, al costado y atrás, dibujando un círculo.\n3️⃣ A la mitad cambiá de sentido. La cabeza casi no se mueve.\n\n✅ CLAVES DE TÉCNICA\n• Círculos amplios\n• Cabeza quieta\n• Pies fijos\n• Los dos sentidos\n\n🎯 QUÉ TRABAJA\nGlúteo medio · Glúteo mayor · Oblicuo externo · Erectores espinales\n\n⏱️ CUÁNTO\n10 círculos por sentido, al empezar la entrada en calor.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #EntradaEnCalor #Cadera #StandingHipCircles #Entrenamiento",
+    "tags": [
+      "standing hip circles",
+      "círculos de cadera",
+      "calentar cadera",
+      "movilidad de cadera",
+      "entrada en calor",
+      "cadera rígida",
+      "calentamiento en casa",
+      "crossfit",
+      "técnica crossfit",
+      "ejercicios en casa"
+    ]
+  }
+}

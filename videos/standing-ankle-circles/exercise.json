@@ -1,0 +1,519 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · ENTRADA EN CALOR",
+      "head": [
+        "STANDING",
+        "ANKLE CIRCLES"
+      ],
+      "vo": "Standing Ankle Circles: círculos de tobillo, antes de correr o saltar.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "A0",
+              0.35
+            ],
+            [
+              "A1",
+              0.35
+            ],
+            [
+              "A2",
+              0.35
+            ],
+            [
+              "A3",
+              0.35
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "PUNTA",
+        "EN EL PISO"
+      ],
+      "sub": "Manos en la cintura",
+      "vo": "Parado, apoyá la punta de un pie en el piso y despegá el talón.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "TIP",
+          "at": 0.8,
+          "dur": 0.7
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "TALÓN ARRIBA",
+          "anchor": "start",
+          "at": 1.5
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "GIRÁ",
+        "EL TOBILLO"
+      ],
+      "sub": "Punta fija",
+      "vo": "Dibujá círculos con el tobillo, sin mover la punta.",
+      "moves": [
+        {
+          "cut": "TIP",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "A0",
+              0.35
+            ],
+            [
+              "A1",
+              0.35
+            ],
+            [
+              "A2",
+              0.35
+            ],
+            [
+              "A3",
+              0.35
+            ]
+          ],
+          "at": 0.7,
+          "until": "end"
+        }
+      ],
+      "topview": {
+        "mode": "libre",
+        "vista": "VISTA DE ARRIBA",
+        "label": "CÍRCULOS AMPLIOS",
+        "fondo": "<rect x=\"98\" y=\"40\" width=\"56\" height=\"96\" rx=\"26\" fill=\"#3B3FA3\"/><ellipse cx=\"126\" cy=\"190\" rx=\"48\" ry=\"44\" fill=\"none\" stroke=\"#E85D5D\" stroke-width=\"4\" stroke-dasharray=\"10 8\"/>",
+        "encima": "",
+        "grupos": [
+          {
+            "svg": "<circle cx=\"126\" cy=\"190\" r=\"26\" fill=\"#E8B383\"/><circle cx=\"126\" cy=\"190\" r=\"11\" fill=\"#E85D5D\"/>",
+            "anim": {
+              "x": [
+                0,
+                34,
+                48,
+                34,
+                0,
+                -34,
+                -48,
+                -34
+              ],
+              "y": [
+                -44,
+                -31,
+                0,
+                31,
+                44,
+                31,
+                0,
+                -31
+              ],
+              "dur": 0.5,
+              "at": 0.8,
+              "ease": "none"
+            }
+          }
+        ]
+      },
+      "numeral": "1"
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "CAMBIÁ DE",
+        "SENTIDO"
+      ],
+      "sub": "Lento y amplio",
+      "vo": "A la mitad, cambiá de sentido. Lento y bien amplio.",
+      "moves": [
+        {
+          "cut": "A0",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "A3",
+              0.4
+            ],
+            [
+              "A2",
+              0.4
+            ],
+            [
+              "A1",
+              0.4
+            ],
+            [
+              "A0",
+              0.4
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "PARA EL OTRO LADO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "NO ES",
+        "LA RODILLA"
+      ],
+      "sub": "Se mueve el tobillo",
+      "vo": "Si solo se mueve la rodilla, hacelo más chico y más lento.",
+      "moves": [
+        {
+          "cut": "TIP",
+          "at": 0
+        },
+        {
+          "to": "KNEE_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "TIP",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "RODILLA NO",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.7,
+      "keys": [
+        "Punta apoyada",
+        "Círculos amplios",
+        "Los dos sentidos",
+        "Peso en la otra pierna"
+      ],
+      "vo": "Claves: punta apoyada, círculos amplios y peso en la otra pierna.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "A0",
+              0.35
+            ],
+            [
+              "A1",
+              0.35
+            ],
+            [
+              "A2",
+              0.35
+            ],
+            [
+              "A3",
+              0.35
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "10 CÍRCULOS"
+      ],
+      "sub": "Por sentido y por pie",
+      "vo": "Hacé diez círculos por sentido y cambiá de pie.",
+      "chips": [
+        {
+          "label": "1 · PUNTA",
+          "at": 0.6
+        },
+        {
+          "label": "2 · GIRÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · CAMBIÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "TIP",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "A0",
+              0.35
+            ],
+            [
+              "A1",
+              0.35
+            ],
+            [
+              "A2",
+              0.35
+            ],
+            [
+              "A3",
+              0.35
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "standing-ankle-circles",
+  "name": "Standing Ankle Circles",
+  "category": "CROSSFIT · ENTRADA EN CALOR",
+  "tags": [
+    "Tobillos",
+    "Gemelos"
+  ],
+  "descripcion": "De pie, apoyando la punta de un pie en el suelo, girar el tobillo en círculos hacia adentro y luego hacia afuera. Cambiar de pie.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 430,
+    "y": 1500,
+    "scale": 0.92
+  },
+  "initialPose": "STAND",
+  "props": [],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 4,
+      "fa": 6
+    },
+    "TIP": {
+      "hip": [
+        0,
+        -470
+      ],
+      "ankle": [
+        30,
+        -46
+      ],
+      "ankle2": [
+        0,
+        0
+      ],
+      "ft": 36,
+      "ft2": 0,
+      "b": 0,
+      "hd": 4,
+      "g": 1,
+      "hb": 1,
+      "hx": 40,
+      "hy": 262,
+      "ed": -1
+    },
+    "A0": {
+      "hip": [
+        0,
+        -470
+      ],
+      "ankle": [
+        48,
+        -42
+      ],
+      "ankle2": [
+        0,
+        0
+      ],
+      "ft": 32,
+      "ft2": 0,
+      "b": 0,
+      "hd": 4,
+      "g": 1,
+      "hb": 1,
+      "hx": 40,
+      "hy": 262,
+      "ed": -1
+    },
+    "A1": {
+      "hip": [
+        0,
+        -470
+      ],
+      "ankle": [
+        30,
+        -64
+      ],
+      "ankle2": [
+        0,
+        0
+      ],
+      "ft": 44,
+      "ft2": 0,
+      "b": 0,
+      "hd": 4,
+      "g": 1,
+      "hb": 1,
+      "hx": 40,
+      "hy": 262,
+      "ed": -1
+    },
+    "A2": {
+      "hip": [
+        0,
+        -470
+      ],
+      "ankle": [
+        14,
+        -46
+      ],
+      "ankle2": [
+        0,
+        0
+      ],
+      "ft": 40,
+      "ft2": 0,
+      "b": 0,
+      "hd": 4,
+      "g": 1,
+      "hb": 1,
+      "hx": 40,
+      "hy": 262,
+      "ed": -1
+    },
+    "A3": {
+      "hip": [
+        0,
+        -470
+      ],
+      "ankle": [
+        32,
+        -34
+      ],
+      "ankle2": [
+        0,
+        0
+      ],
+      "ft": 28,
+      "ft2": 0,
+      "b": 0,
+      "hd": 4,
+      "g": 1,
+      "hb": 1,
+      "hx": 40,
+      "hy": 262,
+      "ed": -1
+    },
+    "KNEE_BAD": {
+      "hip": [
+        0,
+        -470
+      ],
+      "ankle": [
+        60,
+        -90
+      ],
+      "ankle2": [
+        0,
+        0
+      ],
+      "ft": 46,
+      "ft2": 0,
+      "b": 4,
+      "hd": 4,
+      "g": 1,
+      "hb": 1,
+      "hx": 40,
+      "hy": 262,
+      "ed": -1
+    }
+  },
+  "miniatura": {
+    "pose": "A1",
+    "grip": 1,
+    "zoom": 1.2,
+    "dy": 230
+  },
+  "youtube": {
+    "titulo": "Standing Ankle Circles 🔥 Calentar los tobillos paso a paso | CrossFit",
+    "descripcion": "🔥 STANDING ANKLE CIRCLES — tobillos listos para correr, saltar y agacharte\n\n¿Arrancás a correr con los tobillos fríos? Veinte círculos por pie y listo. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Parado, apoyá la punta de un pie en el piso y despegá el talón.\n2️⃣ Dibujá círculos con el tobillo, sin mover la punta.\n3️⃣ A la mitad, cambiá de sentido. Lento y bien amplio.\n\n✅ CLAVES DE TÉCNICA\n• Punta apoyada\n• Círculos amplios\n• Los dos sentidos\n• Peso en la otra pierna\n\n🎯 QUÉ TRABAJA\nTibial anterior · Gastrocnemio (gemelos) · Sóleo\n\n⏱️ CUÁNTO\n10 círculos por sentido con cada pie, al empezar la entrada en calor.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #EntradaEnCalor #Tobillos #StandingAnkleCircles #Entrenamiento",
+    "tags": [
+      "standing ankle circles",
+      "círculos de tobillo",
+      "calentar tobillos",
+      "movilidad de tobillo",
+      "entrada en calor",
+      "prevenir esguinces",
+      "calentamiento en casa",
+      "crossfit",
+      "técnica crossfit",
+      "ejercicios en casa"
+    ]
+  }
+}

@@ -1,0 +1,425 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · MOVILIDAD",
+      "head": [
+        "LUNGE CON",
+        "PLATE REACH"
+      ],
+      "vo": "Reverse Lunge with Plate Reach: zancada atrás y el disco bien lejos.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "STAND",
+              0.6
+            ],
+            [
+              "LUNGE",
+              0.6
+            ],
+            [
+              "REACH",
+              0.8
+            ],
+            [
+              "LUNGE",
+              0.5
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "DISCO",
+        "AL PECHO"
+      ],
+      "sub": "Pies al ancho de cadera",
+      "vo": "Parate derecho, con un disco liviano contra el pecho.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "DISCO LIVIANO",
+          "anchor": "start",
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "PASO",
+        "ATRÁS"
+      ],
+      "sub": "Rodilla casi al piso",
+      "vo": "Da un paso largo hacia atrás y bajá hasta casi tocar el piso.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "LUNGE",
+          "at": 0.8,
+          "dur": 1.0
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "PASO LARGO",
+          "anchor": "start",
+          "at": 1.5
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "ESTIRÁ",
+        "EL DISCO"
+      ],
+      "sub": "Adelante y arriba",
+      "vo": "Desde abajo, estirá el disco hacia adelante y arriba.",
+      "moves": [
+        {
+          "cut": "LUNGE",
+          "at": 0
+        },
+        {
+          "to": "REACH",
+          "at": 0.8,
+          "dur": 0.8
+        },
+        {
+          "to": "LUNGE",
+          "at": 3.0,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "BIEN LEJOS",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.0
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "VOLVÉ"
+      ],
+      "sub": "Empuja la de adelante",
+      "vo": "Volvé el disco al pecho y subí empujando con la pierna de adelante.",
+      "moves": [
+        {
+          "cut": "REACH",
+          "at": 0
+        },
+        {
+          "to": "LUNGE",
+          "at": 0.6,
+          "dur": 0.7
+        },
+        {
+          "to": "STAND",
+          "at": 1.7,
+          "dur": 0.9
+        }
+      ],
+      "numeral": "3",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "DISCO AL PECHO",
+          "anchor": "start",
+          "at": 0.9
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "SIN ARQUEAR"
+      ],
+      "sub": "Costillas abajo",
+      "vo": "Si arqueás la espalda baja, estirá un poco menos.",
+      "moves": [
+        {
+          "cut": "REACH",
+          "at": 0
+        },
+        {
+          "to": "ARCH_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "REACH",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "ESPALDA ARQUEADA",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.7,
+      "keys": [
+        "Paso largo",
+        "Torso alto",
+        "Brazos casi extendidos",
+        "Alternar la pierna"
+      ],
+      "vo": "Claves: paso largo, torso alto y brazos casi extendidos.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "STAND",
+              0.6
+            ],
+            [
+              "LUNGE",
+              0.6
+            ],
+            [
+              "REACH",
+              0.8
+            ],
+            [
+              "LUNGE",
+              0.5
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "10 REPS"
+      ],
+      "sub": "Alternando piernas",
+      "vo": "Hacé diez repeticiones, alternando la pierna que va atrás.",
+      "chips": [
+        {
+          "label": "1 · ATRÁS",
+          "at": 0.6
+        },
+        {
+          "label": "2 · ESTIRÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · SUBÍ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "LUNGE",
+              0.7
+            ],
+            [
+              "REACH",
+              0.7
+            ],
+            [
+              "LUNGE",
+              0.6
+            ],
+            [
+              "STAND",
+              0.7
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "reverse-lunge-with-plate-reach",
+  "name": "Reverse Lunge with Plate Reach",
+  "category": "CROSSFIT · MOVILIDAD",
+  "tags": [
+    "Piernas",
+    "Core",
+    "Hombros"
+  ],
+  "descripcion": "Con un disco sostenido contra el pecho, dar un paso largo hacia atrás y bajar hasta que la rodilla trasera casi toque el piso. Desde abajo, extender el disco hacia adelante y arriba (alcance), volver a llevarlo al pecho y subir empujando con la pierna de adelante.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 438,
+    "y": 1500,
+    "scale": 0.78
+  },
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "plate",
+      "hand": "near",
+      "r": 72,
+      "off": [
+        12,
+        -8
+      ]
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 20,
+      "fa": 126,
+      "ua2": 20,
+      "fa2": 126
+    },
+    "LUNGE": {
+      "s": 89.94,
+      "t": 10.81,
+      "s2": 1.95,
+      "t2": -82.31,
+      "rx": -215,
+      "ry": -26,
+      "ft": 48,
+      "ft2": 0,
+      "b": 4,
+      "hd": 0,
+      "g": 0,
+      "ua": 20,
+      "fa": 124,
+      "ua2": 20,
+      "fa2": 124
+    },
+    "REACH": {
+      "s": 89.94,
+      "t": 10.81,
+      "s2": 1.95,
+      "t2": -82.31,
+      "rx": -215,
+      "ry": -26,
+      "ft": 48,
+      "ft2": 0,
+      "b": 4,
+      "hd": -4,
+      "g": 0,
+      "ua": 122,
+      "fa": 6,
+      "ua2": 120,
+      "fa2": 6
+    },
+    "ARCH_BAD": {
+      "s": 89.94,
+      "t": 10.81,
+      "s2": 1.95,
+      "t2": -82.31,
+      "rx": -215,
+      "ry": -26,
+      "ft": 48,
+      "ft2": 0,
+      "b": -16,
+      "hd": -12,
+      "g": 0,
+      "ua": 140,
+      "fa": 6,
+      "ua2": 138,
+      "fa2": 6,
+      "cv": -22
+    }
+  },
+  "miniatura": {
+    "pose": "REACH",
+    "grip": 0,
+    "zoom": 1.12,
+    "dy": 180
+  },
+  "youtube": {
+    "titulo": "Reverse Lunge with Plate Reach 🔥 Estocada atrás con disco paso a paso | CrossFit",
+    "descripcion": "🔥 REVERSE LUNGE WITH PLATE REACH — piernas, core y hombros coordinados\n\n¿Buscás una entrada en calor que prenda todo? Zancada y alcance en un solo gesto. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Parate derecho, con un disco liviano contra el pecho.\n2️⃣ Da un paso largo hacia atrás y bajá hasta casi tocar el piso.\n3️⃣ Desde abajo, estirá el disco hacia adelante y arriba.\n4️⃣ Volvé el disco al pecho y subí empujando con la pierna de adelante.\n\n✅ CLAVES DE TÉCNICA\n• Paso largo\n• Torso alto\n• Brazos casi extendidos\n• Alternar la pierna\n\n🎯 QUÉ TRABAJA\nRecto femoral · Vasto lateral · Deltoides anterior · Glúteo medio · Recto abdominal · Glúteo mayor\n\n⏱️ CUÁNTO\n10 repeticiones alternando, con un disco liviano, en la entrada en calor.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #Movilidad #Piernas #ReverseLungeWithPlateReach #Entrenamiento",
+    "tags": [
+      "reverse lunge with plate reach",
+      "zancada atrás con disco",
+      "estocada inversa",
+      "reverse lunge",
+      "entrada en calor piernas",
+      "movilidad de cadera",
+      "disco crossfit",
+      "crossfit",
+      "técnica crossfit",
+      "entrenamiento funcional"
+    ]
+  }
+}

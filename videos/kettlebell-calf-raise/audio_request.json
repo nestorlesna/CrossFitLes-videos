@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Kettlebell Calf Raise",
+      "text": "Gemelos fuertes con una sola pesa."
+    },
+    {
+      "id": "02",
+      "text": "Parate derecho y agarrá la pesa con las dos manos, pegada al cuerpo."
+    },
+    {
+      "id": "03",
+      "text": "Subí los talones hasta quedar en puntas de pie."
+    },
+    {
+      "id": "04",
+      "text": "Aguantá un segundo arriba y bajá lento, hasta apoyar el talón."
+    },
+    {
+      "id": "05",
+      "text": "Si flexionás las rodillas, el gemelo trabaja menos."
+    },
+    {
+      "id": "06",
+      "text": "Claves: subir bien alto, pausa arriba, bajar lento y rodillas extendidas."
+    },
+    {
+      "id": "07",
+      "text": "Hacé tres series de quince repeticiones."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

@@ -32,6 +32,7 @@ Tarda ~1–2 min (no hay voz ni snapshots). Sale en **`salida/<slug>.corto.mp4`*
 - El nombre es el slug del ejercicio; el prefijo del largo no se usa. **No renombres a mano.**
 - Si el largo está en `salida/subidos/`, el corto igual sale en `salida/` (no toques `subidos/`).
 - Flags: `--check` corre `hyperframes check` sobre el corto (por defecto no, ya pasó en el largo).
+- `--sin-checklist`: no rehace el CHECKLIST después de cada corto (ahorra ~20 s); en tanda, correr `--checklist` una sola vez al final.
 - El proyecto del corto vive en `videos/<slug>/corto/` (se regenera siempre; no editar a mano).
 
 ## Cuántas repeticiones (regla automática, `plantilla/build-index.mjs`)

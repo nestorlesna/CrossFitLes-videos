@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Wrist Flexor Stretch",
+      "text": "Para soltar el antebrazo después de tanto agarre."
+    },
+    {
+      "id": "02",
+      "text": "Estirá un brazo al frente, a la altura del hombro."
+    },
+    {
+      "id": "03",
+      "text": "Levantá la mano, como diciendo pará: palma adelante y dedos arriba."
+    },
+    {
+      "id": "04",
+      "text": "Con la otra mano, llevá los dedos hacia vos con una tracción suave."
+    },
+    {
+      "id": "05",
+      "text": "Si doblás el codo, el estiramiento desaparece."
+    },
+    {
+      "id": "06",
+      "text": "Claves: codo estirado, tracción suave y sin rebotes."
+    },
+    {
+      "id": "07",
+      "text": "Quedate treinta segundos con cada brazo."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

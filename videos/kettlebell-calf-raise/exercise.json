@@ -1,0 +1,379 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · ACCESORIO",
+      "head": [
+        "KETTLEBELL",
+        "CALF RAISE"
+      ],
+      "vo": "Kettlebell Calf Raise: gemelos fuertes con una sola pesa.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "STAND",
+              0.6
+            ],
+            [
+              "UP",
+              0.9
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "PESA",
+        "AL FRENTE"
+      ],
+      "sub": "Pies al ancho de cadera",
+      "vo": "Parate derecho y agarrá la pesa con las dos manos, pegada al cuerpo.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "PESA PEGADA",
+          "anchor": "start",
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "SUBÍ LOS",
+        "TALONES"
+      ],
+      "sub": "Hasta la punta de los pies",
+      "vo": "Subí los talones hasta quedar en puntas de pie.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "UP",
+          "at": 0.8,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "BIEN ARRIBA",
+          "anchor": "start",
+          "at": 1.5
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "PAUSA",
+        "Y BAJÁ"
+      ],
+      "sub": "Con control",
+      "vo": "Aguantá un segundo arriba y bajá lento, hasta apoyar el talón.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "to": "STAND",
+          "at": 1.8,
+          "dur": 1.4
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "1 SEGUNDO",
+          "anchor": "start",
+          "at": 0.8,
+          "out": 1.8
+        },
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "BAJÁ LENTO",
+          "anchor": "start",
+          "at": 2.1
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "RODILLAS",
+        "LARGAS"
+      ],
+      "sub": "Sin flexionarlas",
+      "vo": "Si flexionás las rodillas, el gemelo trabaja menos.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "KNEES_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "STAND",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "RODILLAS FLOJAS NO",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.7,
+      "keys": [
+        "Subir bien alto",
+        "Pausa arriba",
+        "Bajar lento",
+        "Rodillas extendidas"
+      ],
+      "vo": "Claves: subir bien alto, pausa arriba, bajar lento y rodillas extendidas.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "STAND",
+              0.6
+            ],
+            [
+              "UP",
+              0.9
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "15 REPS"
+      ],
+      "sub": "Tres series",
+      "vo": "Hacé tres series de quince repeticiones.",
+      "chips": [
+        {
+          "label": "1 · SUBÍ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · PAUSA",
+          "at": 1.1
+        },
+        {
+          "label": "3 · BAJÁ LENTO",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "UP",
+              0.7
+            ],
+            [
+              "UP",
+              0.5
+            ],
+            [
+              "STAND",
+              1.0
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "kettlebell-calf-raise",
+  "name": "Kettlebell Calf Raise",
+  "category": "CROSSFIT · ACCESORIO",
+  "tags": [
+    "Gemelos",
+    "Tobillos"
+  ],
+  "descripcion": "De pie sosteniendo una kettlebell, elevar los talones hasta quedar en puntas de pie y bajar con control hasta apoyar el talón.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 500,
+    "y": 1501,
+    "scale": 0.88
+  },
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "kettlebell",
+      "off": [
+        0,
+        0
+      ]
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "hip": [
+        0,
+        -470
+      ],
+      "s": 0,
+      "t": 0,
+      "ft": 0,
+      "ft2": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 10,
+      "fa": 6,
+      "ua2": 10,
+      "fa2": 6
+    },
+    "UP": {
+      "hip": [
+        40,
+        -514
+      ],
+      "ankle": [
+        40,
+        -44.6
+      ],
+      "ft": 32,
+      "ft2": 32,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 10,
+      "fa": 6,
+      "ua2": 10,
+      "fa2": 6
+    },
+    "HALF_BAD": {
+      "hip": [
+        16,
+        -489
+      ],
+      "ankle": [
+        16,
+        -20
+      ],
+      "ft": 14,
+      "ft2": 14,
+      "b": 2,
+      "hd": 4,
+      "g": 0,
+      "ua": 10,
+      "fa": 6,
+      "ua2": 10,
+      "fa2": 6
+    },
+    "KNEES_BAD": {
+      "hip": [
+        -50,
+        -440
+      ],
+      "ankle": [
+        10,
+        -20
+      ],
+      "ft": 14,
+      "ft2": 14,
+      "b": 12,
+      "hd": 8,
+      "g": 0,
+      "ua": 6,
+      "fa": 6
+    }
+  },
+  "miniatura": {
+    "pose": "UP",
+    "grip": 0,
+    "zoom": 1.2,
+    "dy": 240
+  },
+  "youtube": {
+    "titulo": "Kettlebell Calf Raise 🔥 Gemelos con kettlebell paso a paso | CrossFit",
+    "descripcion": "🔥 KETTLEBELL CALF RAISE — tobillos firmes para correr y saltar\n\n¿Gemelos flojos o tobillos inestables? Con una pesa alcanza para fortalecerlos. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Parate derecho y agarrá la pesa con las dos manos, pegada al cuerpo.\n2️⃣ Subí los talones hasta quedar en puntas de pie.\n3️⃣ Aguantá un segundo arriba y bajá lento, hasta apoyar el talón.\n\n✅ CLAVES DE TÉCNICA\n• Subir bien alto\n• Pausa arriba\n• Bajar lento\n• Rodillas extendidas\n\n🎯 QUÉ TRABAJA\nGastrocnemio (gemelos) · Flexores antebrazo · Tibial anterior · Sóleo\n\n⏱️ CUÁNTO\n3 series de 15 repeticiones, como accesorio o en la activación.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #Accesorio #Gemelos #KettlebellCalfRaise #Entrenamiento",
+    "tags": [
+      "kettlebell calf raise",
+      "elevación de talones",
+      "gemelos con pesa",
+      "ejercicios de gemelos",
+      "pantorrillas",
+      "kettlebell gemelos",
+      "gemelos en casa",
+      "crossfit",
+      "técnica crossfit",
+      "ejercicios en casa"
+    ]
+  }
+}

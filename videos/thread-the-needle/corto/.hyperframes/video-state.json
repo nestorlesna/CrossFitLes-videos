@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "bf67f182-eb8e-4b1a-a456-7263477e31e0",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "eef04f9b14219e7d6236ddba3f862e0dd0493deec69a44601c117801db8a5440",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bf67f182-eb8e-4b1a-a456-7263477e31e0\\blobs\\ee\\eef04f9b14219e7d6236ddba3f862e0dd0493deec69a44601c117801db8a5440"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bf67f182-eb8e-4b1a-a456-7263477e31e0\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "d42ddab934c36e95faf4c1cae813004c9576b588002aea9079abf8ad75bc28b2",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bf67f182-eb8e-4b1a-a456-7263477e31e0\\blobs\\d4\\d42ddab934c36e95faf4c1cae813004c9576b588002aea9079abf8ad75bc28b2"
+    },
+    "meta.json": {
+      "hash": "21c0fe487d6adc62ae70cdef429a128822ef8015a917fc8467ccb6f0d6fe54d7",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bf67f182-eb8e-4b1a-a456-7263477e31e0\\blobs\\21\\21c0fe487d6adc62ae70cdef429a128822ef8015a917fc8467ccb6f0d6fe54d7"
+    },
+    "package.json": {
+      "hash": "a44cbc15c95c6d4f6f0f8f35e4e916e41b791a070e7b6814f19ce0f3f0d53068",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bf67f182-eb8e-4b1a-a456-7263477e31e0\\blobs\\a4\\a44cbc15c95c6d4f6f0f8f35e4e916e41b791a070e7b6814f19ce0f3f0d53068"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "e66b4b89-55e3-4908-bd9e-0e4c1f93e2d2",
+      "completedAt": 1798018792934,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\thread-the-needle\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

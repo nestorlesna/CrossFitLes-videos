@@ -67,3 +67,19 @@ __pycache__/
 **/tomas_request.json
 **/tomas_meta.json
 **/tts_nuevas.json
+
+# Clases (Clases/): videos follow-along 16:9; se versionan fichas, análisis y plan, no fotogramas ni mp4
+Clases/fuentes/*/_frames/
+Clases/salida/*.mp4
+Clases/proyectos/*/renders/
+Clases/proyectos/*/assets/
+Clases/proyectos/*/snapshots/
+Clases/proyectos/_poselab/
+Clases/proyectos/*/_prox/
+Clases/proyectos/*/.hyperframes/
+Clases/proyectos/*/miniatura/
+plantilla/clase/sonidos/*.wav
+Clases/prueba-3d/
+Clases/proyectos/*/3d/
+plantilla/clase/3d/personaje.glb
+plantilla/clase/3d/assets/

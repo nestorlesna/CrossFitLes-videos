@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Seated Single-Leg Forward Fold",
+      "text": "Isquiotibiales, de a una pierna."
+    },
+    {
+      "id": "02",
+      "text": "Sentate con una pierna estirada y la planta del otro pie contra el muslo."
+    },
+    {
+      "id": "03",
+      "text": "Subí los brazos y alargá la espalda."
+    },
+    {
+      "id": "04",
+      "text": "Incliná el torso desde la cadera, buscando la punta del pie."
+    },
+    {
+      "id": "05",
+      "text": "No tires de la espalda: mejor bajá menos y con el pecho largo."
+    },
+    {
+      "id": "06",
+      "text": "Claves: espalda larga, bisagra de cadera y sin rebotes."
+    },
+    {
+      "id": "07",
+      "text": "Quedate treinta segundos con cada pierna."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

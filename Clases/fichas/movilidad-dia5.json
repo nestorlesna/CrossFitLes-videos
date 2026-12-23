@@ -1,0 +1,226 @@
+{
+  "slug": "movilidad-dia5",
+  "name": "Mobility Routine · Day 5",
+  "nameEs": "Rutina de movilidad · Día 5",
+  "badge": "CLASE GUIADA · DÍA 5",
+  "titulo": { "en": ["MOBILITY", "ROUTINE"], "es": "Rutina de movilidad guiada · seguí la clase" },
+  "cierre": { "titulo": "¡MUY BIEN!", "es": "Terminaste la clase de movilidad." },
+  "creditoVideo": "Based on the class by Djanko (YouTube) · Basada en la clase de Djanko",
+  "fuente": {
+    "url": "https://www.youtube.com/watch?v=QIz0tvJTeAw",
+    "canal": "Djanko",
+    "titulo": "CALISTHENICS Program for Beginners | DAY 5 - Mobility routine Follow Along",
+    "duracion": "10:36",
+    "nota": "Mismo orden, repeticiones, esperas y tiempos que el original (medidos al segundo, ver Clases/fuentes/movilidad-dia5/analisis.md). Las transiciones del original son las pausas."
+  },
+  "revisado": true,
+  "notas": "Revisada por el dueño el 2026-12-20 (voz de Psoas escuchada: OK).",
+  "rig": { "x": 1410, "y": 848, "scale": 0.95 },
+  "initialPose": "KNEEL_TALL",
+  "personaje3d": "movilidad-dia5.poses3d.js",
+  "vozCierre": "Muy bien, terminaste la clase.",
+  "capituloIntro": "Intro",
+  "poses": {
+    "KNEEL_TALL": { "hip": [-60, -250], "s": 90, "t": 0, "s2": 90, "t2": 0, "ft": 172, "ft2": 172, "b": 0, "hd": 0, "g": 0, "ua": 6, "fa": 6 },
+    "HALF_KNEEL": { "ankle": [200, 0], "hip": [0, -230], "s2": 90, "t2": 5, "ft2": 172, "b": -3, "hd": 0, "g": 1, "hx": 190, "hy": -250 },
+    "PUSH": { "ankle": [200, 0], "hip": [60, -212], "s2": 90, "t2": 24, "ft2": 172, "b": -6, "hd": -4, "g": 1, "hx": 220, "hy": -240 },
+    "PUSH_IN": { "ankle": [200, 0], "hip": [76, -204], "s2": 90, "t2": 30, "ft2": 172, "b": -9, "hd": -6, "g": 1, "hx": 228, "hy": -236 },
+    "T_DOWN": { "dxL": -70, "hip": [-60, -150], "ankle": [200, 0], "s2": 90, "t2": 48, "ft2": 172, "b": 62, "hd": 80, "g": 1, "hx": 236, "hy": 15 },
+    "T_OPEN": { "dxL": -70, "hip": [-60, -158], "ankle": [200, 0], "s2": 90, "t2": 48, "ft2": 172, "b": 58, "hd": -18, "g": 0, "ua": 200, "fa": 0, "g2": 1, "hx2": 226, "hy2": 15 },
+    "QUAD": { "hip": [-40, -231], "s": 90, "t": 0, "s2": 90, "t2": 0, "ft": 172, "ft2": 172, "b": 72, "hd": 100, "g": 1, "hx": 226, "hy": 15 },
+    "PRONE": { "hip": [-30, -8], "s": 90, "t": 90, "s2": 90, "t2": 90, "ft": 175, "ft2": 175, "b": 92, "hd": 72, "g": 1, "hx": 200, "hy": 15, "ed": -1 },
+    "UP_DOG": { "hip": [0, -80], "ankle": [-430, -40], "ft": 175, "b": 55, "hd": 30, "g": 1, "hx": 360, "hy": 15, "ed": 1 },
+    "UP_DOG2": { "hip": [6, -86], "ankle": [-430, -40], "ft": 175, "b": 52, "hd": 24, "g": 1, "hx": 360, "hy": 15, "ed": 1 },
+    "MID": { "hip": [-20, -250], "ankle": [-340, -40], "ft": 150, "b": 82, "hd": 70, "g": 1, "hx": 360, "hy": 15, "ed": 1 },
+    "DOWN_DOG": { "hip": [-50, -440], "ankle": [-250, 0], "ft": 20, "b": 111, "hd": 120, "g": 1, "hx": 360, "hy": 15, "ed": 1 },
+    "DOWN_DOG2": { "hip": [-58, -448], "ankle": [-250, 0], "ft": 10, "b": 114, "hd": 124, "g": 1, "hx": 360, "hy": 15, "ed": 1 },
+    "PUPPY": { "hip": [-120, -231], "s": 90, "t": 0, "s2": 90, "t2": 0, "ft": 172, "ft2": 172, "b": 110, "hd": 118, "g": 1, "hx": 410, "hy": 15, "cv": -14 },
+    "PUPPY_IN": { "hip": [-120, -231], "s": 90, "t": 0, "s2": 90, "t2": 0, "ft": 172, "ft2": 172, "b": 113, "hd": 120, "g": 1, "hx": 430, "hy": 15, "cv": -20 },
+    "SIT_KNEES": { "hip": [-140, 0], "ankle": [150, 0], "b": -22, "hd": -10, "g": 1, "hx": -330, "hy": 15, "ed": -1 },
+    "HOOK": { "hip": [0, -20], "ankle": [300, 0], "b": -90, "hd": -92, "g": 0, "ua": 0, "fa": 0, "al": 0.14 },
+    "TWIST": { "hip": [0, -20], "ankle": [300, 0], "b": -90, "hd": -92, "g": 0, "ua": 0, "fa": 0, "al": 0.14, "lr": 82 },
+    "KNEE_FWD": { "dxL": -160, "hip": [-110, -200], "s": 90, "t": -29, "s2": 90, "t2": 29, "ft": 172, "b": 70, "hd": 100, "g": 1, "hx": 280, "hy": 15 },
+    "PIGEON_UP": { "dxL": -160, "hip": [-110, -120], "s": 90, "t": -57, "s2": 90, "t2": 57, "ft": 172, "b": 15, "hd": 8, "g": 1, "hx": 150, "hy": -60 },
+    "PIGEON_FOLD": { "dxL": -160, "hip": [-110, -110], "s": 90, "t": -60, "s2": 90, "t2": 60, "ft": 172, "b": 82, "hd": 115, "g": 0, "ua": 25, "fa": 65 },
+    "PIGEON_FOLD_IN": { "dxL": -160, "hip": [-110, -106], "s": 90, "t": -61, "s2": 90, "t2": 61, "ft": 172, "b": 87, "hd": 120, "g": 0, "ua": 22, "fa": 62 },
+    "NINETY": { "hip": [-60, 0], "ankle": [110, 95], "b": 0, "hd": 0, "g": 1, "hx": -250, "hy": 15, "ed": -1, "ft": 20, "lr": 80, "s2": 60, "t2": 178 },
+    "NINETY_TALL": { "hip": [-60, 0], "ankle": [110, 95], "b": 6, "hd": 2, "g": 1, "hx": -240, "hy": 15, "ed": -1, "ft": 20, "lr": 80, "s2": 60, "t2": 178 },
+    "N_MID": { "hip": [-60, 0], "ankle": [200, 0], "b": 0, "hd": 0, "g": 1, "hx": -250, "hy": 15, "ed": -1, "ft": 0, "lr": 30 },
+    "KNEES_UP": { "hip": [-60, 0], "ankle": [200, 0], "b": 0, "hd": 0, "g": 1, "hx": -250, "hy": 15, "ed": -1, "ft": 0 },
+    "SEAT_TALL": { "hip": [-230, 0], "ankle": [240, 0], "ankle2": [-40, 28], "ft": -90, "ft2": 0, "b": 3, "hd": 0, "g": 1, "hx": 60, "hy": -40 },
+    "FOLD_LEG": { "hip": [-230, 0], "ankle": [240, 0], "ankle2": [-40, 28], "ft": -90, "ft2": 0, "b": 60, "hd": 76, "g": 1, "hx": 290, "hy": -30 },
+    "FOLD_LEG_IN": { "hip": [-230, 0], "ankle": [240, 0], "ankle2": [-40, 28], "ft": -90, "ft2": 0, "b": 68, "hd": 84, "g": 1, "hx": 310, "hy": -26 },
+    "SQ_HALF": { "hip": [-16, -330], "ankle": [96, 0], "ankle2": [40, 0], "b": 24, "hd": 14, "g": 0, "ua": 70, "fa": 30, "ua2": 64, "fa2": 30 },
+    "SQ_HOLD": { "hip": [-92, -198], "ankle": [96, 0], "ankle2": [40, 0], "b": 28, "hd": 12, "g": 0, "ua": 30, "fa": 52, "ua2": 26, "fa2": 48 },
+    "SQ_BREATHE": { "hip": [-88, -190], "ankle": [96, 0], "ankle2": [40, 0], "b": 26, "hd": 10, "g": 0, "ua": 30, "fa": 52, "ua2": 26, "fa2": 48 },
+    "CROSS": { "hip": [-120, 0], "ankle": [70, 26], "lr": 76, "b": 0, "hd": 0, "g": 0, "ua": 24, "fa": 40, "ft": 10 }
+  },
+  "bloques": [
+    { "tipo": "portada", "dur": 7 },
+    { "tipo": "pausa", "dur": 7 },
+    {
+      "tipo": "ejercicio", "en": "Psoas Stretch", "es": "Estiramiento de psoas", "lado": 1, "dur": 20, "preview": "PUSH",
+      "entrada": [["HALF_KNEEL", 1.8]],
+      "moves": [{ "to": "PUSH", "at": 0.3, "dur": 1.6 }, { "loop": ["PUSH_IN", "PUSH"], "step": 3, "at": 2.2 }],
+      "consejos": [
+        { "en": "Squeeze the glute of the back leg and push your hips forward.", "es": "Apretá el glúteo de la pierna de atrás y llevá la cadera hacia adelante." },
+        { "en": "Chest tall — don't arch your lower back.", "es": "Pecho alto: no arquees la zona lumbar." }
+      ],
+      "voz": { "en": "Psoas stretch", "es": "Estiramiento de psoas, lado uno." }
+    },
+    {
+      "tipo": "ejercicio", "en": "Thoracic Openings", "es": "Aperturas torácicas", "lado": 1, "dur": 35, "reps": 10, "preview": "T_OPEN",
+      "entrada": [["T_DOWN", 1.2]],
+      "rep": [["T_OPEN", 0.5], ["T_DOWN", 0.5]],
+      "consejos": [
+        { "en": "Hands down inside the front foot, then open your chest and reach to the ceiling.", "es": "Manos al piso por dentro del pie de adelante; abrí el pecho y llevá el brazo al techo." },
+        { "en": "Follow your hand with your eyes. Turn from the upper back, not the hips.", "es": "Seguí la mano con la mirada. Girá desde la espalda alta, no desde la cadera." }
+      ],
+      "voz": { "en": "Thoracic openings", "es": "Aperturas torácicas, 10 repeticiones." }
+    },
+    { "tipo": "pausa", "dur": 7 },
+    {
+      "tipo": "ejercicio", "en": "Psoas Stretch", "es": "Estiramiento de psoas", "lado": 2, "dur": 20, "preview": "PUSH@L",
+      "entrada": [["KNEEL_TALL", 1.4], ["HALF_KNEEL@L", 1.8]],
+      "moves": [{ "to": "PUSH@L", "at": 0.3, "dur": 1.6 }, { "loop": ["PUSH_IN@L", "PUSH@L"], "step": 3, "at": 2.2 }],
+      "consejos": [
+        { "en": "Same as before: squeeze the back glute, hips forward.", "es": "Igual que antes: glúteo de atrás apretado y cadera hacia adelante." },
+        { "en": "Breathe slowly. You should feel it at the front of the back hip.", "es": "Respirá lento. Lo tenés que sentir adelante de la cadera de atrás." }
+      ],
+      "voz": { "en": "Psoas stretch", "es": "Psoas, lado dos." }
+    },
+    {
+      "tipo": "ejercicio", "en": "Thoracic Openings", "es": "Aperturas torácicas", "lado": 2, "dur": 35, "reps": 10, "preview": "T_OPEN@L",
+      "entrada": [["T_DOWN@L", 1.2]],
+      "rep": [["T_OPEN@L", 0.5], ["T_DOWN@L", 0.5]],
+      "consejos": [
+        { "en": "Open the chest to the side and reach as high as you can.", "es": "Abrí el pecho hacia el costado y estirá el brazo lo más alto que puedas." },
+        { "en": "Keep the hips low and steady while you rotate.", "es": "La cadera queda baja y quieta mientras girás." }
+      ],
+      "voz": { "en": "Thoracic openings", "es": "Aperturas torácicas, lado dos." }
+    },
+    { "tipo": "pausa", "dur": 12 },
+    {
+      "tipo": "ejercicio", "en": "Upward to Downward Dog", "cam3d": { "tz": -0.25 }, "es": "Perro arriba → perro abajo", "dur": 61, "reps": 6, "preview": "DOWN_DOG",
+      "entrada": [["QUAD", 1.8], ["PRONE", 1.8], ["UP_DOG", 1.6]],
+      "rep": [["MID", 0.1], ["DOWN_DOG", 0.12], ["DOWN_DOG2", 0.33], ["MID", 0.12], ["UP_DOG", 0.12], ["UP_DOG2", 0.21]],
+      "consejos": [
+        { "en": "Up: hips low, chest open, shoulders away from your ears.", "es": "Arriba: cadera baja, pecho abierto, hombros lejos de las orejas." },
+        { "en": "Down: hips high, push the floor away, heels toward the ground.", "es": "Abajo: cadera alta, empujá el piso y llevá los talones hacia abajo." },
+        { "en": "Move slowly and breathe with every change.", "es": "Movete lento y respirá en cada cambio." }
+      ],
+      "voz": { "en": "Upward to downward dog", "es": "Perro arriba y perro abajo, 6 repeticiones." }
+    },
+    { "tipo": "pausa", "dur": 10 },
+    {
+      "tipo": "ejercicio", "en": "Shoulder Stretch", "es": "Estiramiento de hombros (cachorro)", "dur": 40, "preview": "PUPPY_IN",
+      "entrada": [["QUAD", 2.0], ["PUPPY", 2.4]],
+      "moves": [{ "loop": ["PUPPY_IN", "PUPPY"], "step": 4, "at": 0.5 }],
+      "consejos": [
+        { "en": "Hips over the knees, arms long, chest sinks toward the floor.", "es": "Cadera sobre las rodillas, brazos largos y el pecho baja hacia el piso." },
+        { "en": "Relax your neck and breathe into the shoulders.", "es": "Aflojá el cuello y respirá llevando el aire a los hombros." },
+        { "en": "Gentle tension in the shoulders and upper back — never pain.", "es": "Tensión suave en hombros y espalda alta, nunca dolor." }
+      ],
+      "voz": { "en": "Shoulder stretch", "es": "Estiramiento de hombros, 40 segundos." }
+    },
+    { "tipo": "pausa", "dur": 14 },
+    {
+      "tipo": "ejercicio", "en": "Spine Rotations", "es": "Rotaciones de columna acostado", "dur": 46, "reps": 10, "preview": "TWIST",
+      "entrada": [["QUAD", 1.6], ["SIT_KNEES", 0.6, "cut"], ["SIT_KNEES", 1.0], ["HOOK", 2.4]],
+      "repAlt": [[["TWIST", 0.5, 1], ["HOOK", 0.5, 0]], [["TWIST@L", 0.5, -1], ["HOOK", 0.5, 0]]],
+      "cam3d": { "yaw": 0.55, "h": 2.8, "dist": 5.0, "ty": 0.25 },
+      "card": { "tipo": "torsion", "label": { "en": "KNEES SIDE TO SIDE", "es": "rodillas de un lado al otro" } },
+      "consejos": [
+        { "en": "Shoulders stay glued to the floor.", "es": "Los hombros quedan pegados al piso." },
+        { "en": "Let both knees fall to one side, then to the other — slow and controlled.", "es": "Dejá caer las dos rodillas a un lado y después al otro, lento y controlado." }
+      ],
+      "voz": { "en": "Spine rotations", "es": "Rotaciones de columna acostado, 10 repeticiones." }
+    },
+    { "tipo": "pausa", "dur": 14 },
+    {
+      "tipo": "ejercicio", "en": "Glute Stretch", "es": "Estiramiento de glúteo (paloma)", "lado": 1, "dur": 40, "preview": "PIGEON_FOLD",
+      "entrada": [["SIT_KNEES", 1.4], ["QUAD", 0.6, "cut"], ["QUAD", 0.8], ["KNEE_FWD", 1.6], ["PIGEON_UP", 1.8], ["PIGEON_FOLD", 2.4]],
+      "moves": [{ "loop": ["PIGEON_FOLD_IN", "PIGEON_FOLD"], "step": 4, "at": 0.5 }],
+      "consejos": [
+        { "en": "Front shin across the mat, back leg long behind you.", "es": "Canilla de adelante cruzada y la pierna de atrás larga." },
+        { "en": "Keep the hips square and fold over the front leg.", "es": "Cadera derecha y bajá el pecho sobre la pierna de adelante." },
+        { "en": "Breathe out and sink a little deeper each time.", "es": "Soltá el aire y bajá un poco más en cada exhalación." }
+      ],
+      "voz": { "en": "Glute stretch", "es": "Estiramiento de glúteo, lado uno." }
+    },
+    { "tipo": "pausa", "dur": 10 },
+    {
+      "tipo": "ejercicio", "en": "Glute Stretch", "es": "Estiramiento de glúteo (paloma)", "lado": 2, "dur": 40, "preview": "PIGEON_FOLD@L",
+      "entrada": [["PIGEON_UP", 1.4], ["QUAD", 1.2], ["QUAD@L", 1.2], ["KNEE_FWD@L", 1.2], ["PIGEON_UP@L", 1.3], ["PIGEON_FOLD@L", 1.8]],
+      "moves": [{ "loop": ["PIGEON_FOLD_IN@L", "PIGEON_FOLD@L"], "step": 4, "at": 0.5 }],
+      "consejos": [
+        { "en": "Other side: front shin across, back leg long.", "es": "Del otro lado: canilla de adelante cruzada, pierna de atrás larga." },
+        { "en": "If it's too intense, put a cushion under the front hip.", "es": "Si es mucho, poné un almohadón debajo de la cadera de adelante." },
+        { "en": "Relax your shoulders and keep breathing.", "es": "Aflojá los hombros y seguí respirando." }
+      ],
+      "voz": { "en": "Glute stretch", "es": "Glúteo, lado dos." }
+    },
+    { "tipo": "pausa", "dur": 12 },
+    {
+      "tipo": "ejercicio", "en": "90/90 Hip Switches", "es": "90/90 de cadera", "dur": 50, "reps": 10, "preview": "NINETY_TALL",
+      "entrada": [["PIGEON_UP@L", 1.6], ["NINETY", 0.6, "cut"], ["NINETY_TALL", 1.2]],
+      "repAlt": [
+        [["KNEES_UP", 0.42, 0], ["NINETY_TALL@L", 0.38, -1], ["NINETY@L", 0.2, -1]],
+        [["KNEES_UP", 0.42, 0], ["NINETY_TALL", 0.38, 1], ["NINETY", 0.2, 1]]
+      ],
+      "cam3d": { "yaw": 0.35, "h": 2.1, "dist": 5.0, "ty": 0.4 },
+      "card": { "tipo": "9090", "desde": 1, "label": { "en": "SWITCH SIDES", "es": "cambiá de lado" } },
+      "consejos": [
+        { "en": "Both knees bent at 90°: one in front, one to the side.", "es": "Las dos rodillas a 90°: una adelante y la otra al costado." },
+        { "en": "Switch sides turning the knees like windshield wipers. Chest tall.", "es": "Cambiá de lado girando las rodillas como limpiaparabrisas. Pecho alto." }
+      ],
+      "voz": { "en": "Ninety ninety hip switches", "es": "90/90 de cadera, 10 repeticiones." }
+    },
+    { "tipo": "pausa", "dur": 11 },
+    {
+      "tipo": "ejercicio", "en": "Hamstring Stretch", "es": "Isquiotibiales sentado", "lado": 1, "dur": 40, "preview": "FOLD_LEG_IN",
+      "entrada": [["KNEES_UP", 1.4], ["SEAT_TALL", 0.6, "cut"], ["SEAT_TALL", 1.4], ["FOLD_LEG", 2.4]],
+      "moves": [{ "loop": ["FOLD_LEG_IN", "FOLD_LEG"], "step": 4, "at": 0.5 }],
+      "consejos": [
+        { "en": "One leg long, the sole of the other foot against the inner thigh.", "es": "Una pierna estirada y la planta del otro pie contra el muslo." },
+        { "en": "Hinge from the hips and reach toward the foot with a long back.", "es": "Doblate desde la cadera y estirate hacia el pie con la espalda larga." },
+        { "en": "If it pulls too much, bend the knee slightly.", "es": "Si tira mucho, flexioná un poco la rodilla." }
+      ],
+      "voz": { "en": "Hamstring stretch", "es": "Isquiotibiales sentado, lado uno." }
+    },
+    { "tipo": "pausa", "dur": 8 },
+    {
+      "tipo": "ejercicio", "en": "Hamstring Stretch", "es": "Isquiotibiales sentado", "lado": 2, "dur": 40, "preview": "FOLD_LEG_IN@L",
+      "entrada": [["SEAT_TALL", 1.2], ["SEAT_TALL@L", 1.4], ["FOLD_LEG@L", 2.0]],
+      "moves": [{ "loop": ["FOLD_LEG_IN@L", "FOLD_LEG@L"], "step": 4, "at": 0.5 }],
+      "consejos": [
+        { "en": "Other leg: reach long, don't round your back.", "es": "Con la otra pierna: estirate largo, sin redondear la espalda." },
+        { "en": "Toes up toward the ceiling.", "es": "Punta del pie hacia el techo." },
+        { "en": "Breathe out and relax a little more.", "es": "Soltá el aire y aflojá un poco más." }
+      ],
+      "voz": { "en": "Hamstring stretch", "es": "Isquiotibiales, lado dos." }
+    },
+    { "tipo": "pausa", "dur": 8 },
+    {
+      "tipo": "ejercicio", "en": "Deep Squat Hold", "es": "Sentadilla profunda sostenida", "dur": 40, "preview": "SQ_HOLD",
+      "entrada": [["SEAT_TALL@L", 1.2], ["SQ_HALF", 0.6, "cut"], ["SQ_HALF", 0.8], ["SQ_HOLD", 1.6]],
+      "moves": [{ "loop": ["SQ_BREATHE", "SQ_HOLD"], "step": 3, "at": 0.5 }],
+      "consejos": [
+        { "en": "Feet flat, heels down, knees out over the toes.", "es": "Pies apoyados, talones abajo y rodillas hacia afuera." },
+        { "en": "Chest up, hips low — and relax into it.", "es": "Pecho arriba, cadera bien abajo, y relajate." },
+        { "en": "Lost your balance? Hold on to something in front of you.", "es": "¿Perdés el equilibrio? Agarrate de algo adelante tuyo." }
+      ],
+      "voz": { "en": "Deep squat hold", "es": "Sentadilla profunda." }
+    },
+    { "tipo": "cierre", "dur": 9, "entrada": [["CROSS", 0.6, "cut"]] }
+  ],
+  "miniatura": {
+    "pose": "T_OPEN", "badge": "CLASE GUIADA · DÍA 5", "head": ["MOBILITY", "ROUTINE"],
+    "es": "Rutina de movilidad · seguí la clase", "chip": "10 MIN · SIN EQUIPAMIENTO", "size": 190, "zoom": 1.2, "dx": 40, "dy": 40
+  },
+  "youtube": {
+    "titulo": "Mobility Routine Follow Along 🧘 10 min | Rutina de movilidad guiada (Día 5)",
+    "descripcion": "Clase de movilidad de 10 minutos para hacer conmigo, en casa y sin equipamiento: seguí el cronómetro, el contador de repeticiones y los pips. Cadera, columna, hombros e isquiotibiales.\n\n🎬 Clase original: esta rutina reproduce, ejercicio por ejercicio y con los mismos tiempos, la clase «{{FUENTE_TITULO}}» de {{FUENTE_CANAL}} → {{FUENTE_URL}}\nLa animación, los textos, la música y la voz son nuestros.\n\n⏱️ CAPÍTULOS\n{{CAPITULOS}}\n\n📋 QUÉ VAS A HACER\n• Psoas Stretch · estiramiento de psoas (20 s por lado)\n• Thoracic Openings · aperturas torácicas (10 por lado)\n• Upward to Downward Dog · perro arriba y perro abajo (6)\n• Shoulder Stretch · cachorro para hombros (40 s)\n• Spine Rotations · rotaciones de columna acostado (10)\n• Glute Stretch · paloma para glúteo (40 s por lado)\n• 90/90 Hip Switches · 90/90 de cadera (10)\n• Hamstring Stretch · isquiotibiales sentado (40 s por lado)\n• Deep Squat Hold · sentadilla profunda (40 s)\n\n🔔 CÓMO SEGUIRLA\nEl anillo marca los segundos de cada estiramiento y el número grande, la repetición en la que vas. En las pausas ves qué viene y, cuando faltan 3 segundos, suenan 3 pips para arrancar. Abajo tenés un consejo de técnica.\n\n{{DESLINDE}}\n\n#movilidad #mobility #followalong #estiramientos #rutinaencasa #flexibilidad #calistenia",
+    "tags": ["rutina de movilidad", "mobility routine follow along", "movilidad 10 minutos", "estiramientos en casa", "movilidad de cadera", "rutina de estiramiento guiada", "mobility workout", "calistenia principiantes", "flexibilidad", "estiramiento de psoas", "postura de la paloma", "90 90 cadera", "sentadilla profunda", "movilidad sin equipamiento"]
+  }
+}

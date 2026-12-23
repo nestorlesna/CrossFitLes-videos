@@ -1,0 +1,51 @@
+{
+ "01.es": {
+  "sha": "0294102ec87e9ee17d4c678b8c776a5989a0c9c4",
+  "esperado": "La postura del niño, con las manos hacia un costado.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "La postura del niño con las manos hacia un costado."
+ },
+ "02": {
+  "sha": "02502e9227fdfd63909193adc398001de62f5cf8",
+  "esperado": "Arrodillate y sentate sobre los talones.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Arrodillate y sentate sobre los talones."
+ },
+ "03": {
+  "sha": "d87c397e08d83130004ce96815d28bc79c1ef88a",
+  "esperado": "Llevá el pecho hacia abajo y estirá los brazos adelante.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Lleva el pecho hacia abajo y estira los brazos adelante."
+ },
+ "04": {
+  "sha": "e2f8f3907a64e6ddd8da4d425edda6ce45c640ab",
+  "esperado": "Caminá con las manos hacia un lado, quedate ahí y después cambiá.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Camina con las manos hacia un lado, quédate ahí y después cambia."
+ },
+ "05": {
+  "sha": "35d8ab08ae1330a1c84859b26eedc73a8f7a56e4",
+  "esperado": "Si levantás la cadera, el costado deja de estirarse.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Si levantás la cadera, el costado deja de estirarse."
+ },
+ "06": {
+  "sha": "5761750cfca2da107ebe0c7b2dc93afb7517ebf4",
+  "esperado": "Claves: cadera en los talones, brazos largos y aire hacia el costado que se estira.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "claves, cadera en los talones, brazos largos y aire hacia el costado que se estira."
+ },
+ "07": {
+  "sha": "47111a3cf0e77d6d9f37f3e555d6c3d484791a80",
+  "esperado": "Quedate treinta segundos de cada lado.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Quédate 30 segundos de cada lado."
+ }
+}

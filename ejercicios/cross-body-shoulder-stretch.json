@@ -1,0 +1,415 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · VUELTA A LA CALMA",
+      "head": [
+        "CROSS-BODY",
+        "STRETCH"
+      ],
+      "vo": "Cross-Body Shoulder Stretch: el clásico para soltar la parte de atrás del hombro.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "ARM",
+              0.7
+            ],
+            [
+              "HUG",
+              1.0
+            ],
+            [
+              "HUG2",
+              1.0
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ],
+      "topview": {
+        "mode": "libre",
+        "vista": "VISTA DE FRENTE",
+        "label": "CONTRA EL PECHO",
+        "fondo": "<line x1=\"114\" y1=\"180\" x2=\"110\" y2=\"262\" stroke=\"#3F3F9A\" stroke-width=\"18\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"180\" x2=\"142\" y2=\"262\" stroke=\"#3F3F9A\" stroke-width=\"18\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"88\" width=\"52\" height=\"96\" rx=\"18\" fill=\"#2FB3A6\"/><circle cx=\"126\" cy=\"62\" r=\"22\" fill=\"#6B3B1F\"/><path d=\"M106 62 a20 20 0 0 0 40 0 Z\" fill=\"#E8B383\"/>",
+        "encima": "",
+        "grupos": [
+          {
+            "svg": "<line x1=\"104\" y1=\"104\" x2=\"92\" y2=\"176\" stroke=\"#D29A68\" stroke-width=\"14\" stroke-linecap=\"round\"/>",
+            "anim": {
+              "opacity": [
+                1,
+                0,
+                0
+              ],
+              "dur": 0.9,
+              "at": 1.1
+            }
+          },
+          {
+            "svg": "<line x1=\"150\" y1=\"106\" x2=\"52\" y2=\"110\" stroke=\"#E8B383\" stroke-width=\"15\" stroke-linecap=\"round\"/>",
+            "anim": {
+              "scaleX": [
+                0.12,
+                1,
+                1.04
+              ],
+              "dur": 0.9,
+              "at": 1.1,
+              "origin": "150 106"
+            }
+          },
+          {
+            "svg": "<line x1=\"104\" y1=\"104\" x2=\"84\" y2=\"150\" stroke=\"#D29A68\" stroke-width=\"14\" stroke-linecap=\"round\"/><line x1=\"84\" y1=\"150\" x2=\"78\" y2=\"104\" stroke=\"#D29A68\" stroke-width=\"14\" stroke-linecap=\"round\"/>",
+            "anim": {
+              "opacity": [
+                0,
+                1,
+                1
+              ],
+              "dur": 0.9,
+              "at": 1.1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BRAZO",
+        "AL FRENTE"
+      ],
+      "sub": "Parado, hombros bajos",
+      "vo": "Parate derecho y estirá un brazo al frente, a la altura del hombro.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "ARM",
+          "at": 0.8,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "HOMBROS BAJOS",
+          "anchor": "start",
+          "at": 1.6
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "CRUZALO"
+      ],
+      "sub": "Por delante del pecho",
+      "vo": "Cruzalo por delante del cuerpo y abrazalo con el otro brazo.",
+      "moves": [
+        {
+          "cut": "ARM",
+          "at": 0
+        },
+        {
+          "to": "HUG",
+          "at": 0.8,
+          "dur": 0.9
+        }
+      ],
+      "topview": {
+        "mode": "libre",
+        "vista": "VISTA DE FRENTE",
+        "label": "CONTRA EL PECHO",
+        "fondo": "<line x1=\"114\" y1=\"180\" x2=\"110\" y2=\"262\" stroke=\"#3F3F9A\" stroke-width=\"18\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"180\" x2=\"142\" y2=\"262\" stroke=\"#3F3F9A\" stroke-width=\"18\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"88\" width=\"52\" height=\"96\" rx=\"18\" fill=\"#2FB3A6\"/><circle cx=\"126\" cy=\"62\" r=\"22\" fill=\"#6B3B1F\"/><path d=\"M106 62 a20 20 0 0 0 40 0 Z\" fill=\"#E8B383\"/>",
+        "encima": "",
+        "grupos": [
+          {
+            "svg": "<line x1=\"150\" y1=\"106\" x2=\"52\" y2=\"110\" stroke=\"#E8B383\" stroke-width=\"15\" stroke-linecap=\"round\"/><line x1=\"104\" y1=\"104\" x2=\"84\" y2=\"150\" stroke=\"#D29A68\" stroke-width=\"14\" stroke-linecap=\"round\"/><line x1=\"84\" y1=\"150\" x2=\"78\" y2=\"104\" stroke=\"#D29A68\" stroke-width=\"14\" stroke-linecap=\"round\"/>",
+            "anim": {
+              "x": [
+                8,
+                -4
+              ],
+              "dur": 1.2,
+              "at": 0.8
+            }
+          }
+        ]
+      },
+      "numeral": "1"
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "ACERCALO"
+      ],
+      "sub": "Presión suave",
+      "vo": "Acercalo al pecho con una presión suave, sin girar el torso.",
+      "moves": [
+        {
+          "cut": "HUG",
+          "at": 0
+        },
+        {
+          "to": "HUG2",
+          "at": 0.8,
+          "dur": 1.0
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "TORSO QUIETO",
+          "anchor": "start",
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "HOMBRO",
+        "ABAJO"
+      ],
+      "sub": "Lejos de la oreja",
+      "vo": "Si el hombro sube hacia la oreja, bajalo y volvé a empezar.",
+      "moves": [
+        {
+          "cut": "HUG",
+          "at": 0
+        },
+        {
+          "to": "SHRUG_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "HUG",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "HOMBRO ARRIBA NO",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.7,
+      "keys": [
+        "Brazo estirado",
+        "Hombro bajo",
+        "Torso de frente",
+        "Presión suave"
+      ],
+      "vo": "Claves: brazo estirado, hombro bajo, torso de frente y presión suave.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "HUG",
+              1.2
+            ],
+            [
+              "HUG2",
+              1.2
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "30 SEG"
+      ],
+      "sub": "Con cada brazo",
+      "vo": "Quedate treinta segundos con cada brazo.",
+      "chips": [
+        {
+          "label": "1 · ESTIRÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · CRUZÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · ACERCÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "ARM",
+          "at": 0.6,
+          "dur": 0.6
+        },
+        {
+          "seq": [
+            [
+              "HUG",
+              1.2
+            ],
+            [
+              "HUG2",
+              1.3
+            ]
+          ],
+          "at": 1.4,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "cross-body-shoulder-stretch",
+  "name": "Cross-Body Shoulder Stretch",
+  "category": "CROSSFIT · VUELTA A LA CALMA",
+  "tags": [
+    "Hombros",
+    "Espalda alta"
+  ],
+  "descripcion": "Llevar un brazo estirado cruzado por delante del cuerpo y presionarlo hacia el pecho con el otro. Cambiar de brazo.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 380,
+    "y": 1500,
+    "scale": 0.88
+  },
+  "initialPose": "STAND",
+  "props": [],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 4,
+      "fa": 6,
+      "g2": 0
+    },
+    "ARM": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 90,
+      "fa": 0,
+      "ua2": 4,
+      "fa2": 6,
+      "g2": 0
+    },
+    "HUG": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 88,
+      "fa": 0,
+      "ul": 0.5,
+      "fl": 0.3,
+      "g2": 0,
+      "ua2": 8,
+      "fa2": 142
+    },
+    "HUG2": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 88,
+      "fa": 0,
+      "ul": 0.44,
+      "fl": 0.26,
+      "g2": 0,
+      "ua2": 5,
+      "fa2": 142
+    },
+    "SHRUG_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 104,
+      "fa": 0,
+      "ul": 0.5,
+      "fl": 0.3,
+      "sh": 34,
+      "g2": 0,
+      "ua2": 14,
+      "fa2": 142
+    }
+  },
+  "miniatura": {
+    "pose": "HUG",
+    "grip": 0,
+    "zoom": 1.25,
+    "dy": 220
+  },
+  "youtube": {
+    "titulo": "Cross-Body Shoulder Stretch 🔥 Estirar la parte de atrás del hombro paso a paso | CrossFit",
+    "descripcion": "🔥 CROSS-BODY SHOULDER STRETCH — hombros sueltos después de empujar o remar\n\n¿Hombros cargados después del WOD? Este estiramiento lo hacés parado y en cualquier lado. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Parate derecho y estirá un brazo al frente, a la altura del hombro.\n2️⃣ Cruzalo por delante del cuerpo y abrazalo con el otro brazo.\n3️⃣ Acercalo al pecho con una presión suave, sin girar el torso.\n\n✅ CLAVES DE TÉCNICA\n• Brazo estirado\n• Hombro bajo\n• Torso de frente\n• Presión suave\n\n🎯 QUÉ TRABAJA\nDeltoides posterior · Romboides · Deltoides lateral\n\n⏱️ CUÁNTO\n30 segundos por brazo, en la vuelta a la calma.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #VueltaALaCalma #Hombros #CrossBodyShoulderStretch #Entrenamiento",
+    "tags": [
+      "cross-body shoulder stretch",
+      "estirar hombro",
+      "estiramiento de hombro cruzado",
+      "deltoides posterior",
+      "hombros cargados",
+      "vuelta a la calma",
+      "estiramientos en casa",
+      "crossfit",
+      "técnica crossfit",
+      "ejercicios en casa"
+    ]
+  }
+}

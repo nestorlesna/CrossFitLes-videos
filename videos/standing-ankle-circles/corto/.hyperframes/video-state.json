@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "bda108d7-efda-4e25-b9fd-c7501d203178",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "101af7a336a104b09d765f08b4489c5be2ded3a58ab0b0dd1c29ba2f6c10618a",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bda108d7-efda-4e25-b9fd-c7501d203178\\blobs\\10\\101af7a336a104b09d765f08b4489c5be2ded3a58ab0b0dd1c29ba2f6c10618a"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bda108d7-efda-4e25-b9fd-c7501d203178\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "0c76116f2d0e7d5578f16cc611dfe3ca2a1bc137767bc422adf5e5e1567471bd",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bda108d7-efda-4e25-b9fd-c7501d203178\\blobs\\0c\\0c76116f2d0e7d5578f16cc611dfe3ca2a1bc137767bc422adf5e5e1567471bd"
+    },
+    "meta.json": {
+      "hash": "1aefb4070a438e0cc71c060830b011f97bf836e6f00e32cde66d0bcfc018929a",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bda108d7-efda-4e25-b9fd-c7501d203178\\blobs\\1a\\1aefb4070a438e0cc71c060830b011f97bf836e6f00e32cde66d0bcfc018929a"
+    },
+    "package.json": {
+      "hash": "3ca47f2d487f893b616cb8825beb1f31d6ab93695deb6415baddd012b17e8900",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bda108d7-efda-4e25-b9fd-c7501d203178\\blobs\\3c\\3ca47f2d487f893b616cb8825beb1f31d6ab93695deb6415baddd012b17e8900"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "d9423b00-bfe1-4eb5-a394-5ca5b4953adb",
+      "completedAt": 1798018697972,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\standing-ankle-circles\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

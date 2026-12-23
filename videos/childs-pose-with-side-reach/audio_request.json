@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Child's pose with side reach",
+      "text": "La postura del niño, con las manos hacia un costado."
+    },
+    {
+      "id": "02",
+      "text": "Arrodillate y sentate sobre los talones."
+    },
+    {
+      "id": "03",
+      "text": "Llevá el pecho hacia abajo y estirá los brazos adelante."
+    },
+    {
+      "id": "04",
+      "text": "Caminá con las manos hacia un lado, quedate ahí y después cambiá."
+    },
+    {
+      "id": "05",
+      "text": "Si levantás la cadera, el costado deja de estirarse."
+    },
+    {
+      "id": "06",
+      "text": "Claves: cadera en los talones, brazos largos y aire hacia el costado que se estira."
+    },
+    {
+      "id": "07",
+      "text": "Quedate treinta segundos de cada lado."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

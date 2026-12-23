@@ -1,0 +1,963 @@
+{
+  "total": 636,
+  "sfx": [
+    {
+      "tipo": "tick",
+      "t": 8
+    },
+    {
+      "tipo": "tick",
+      "t": 9
+    },
+    {
+      "tipo": "tick",
+      "t": 10
+    },
+    {
+      "tipo": "pip",
+      "t": 11
+    },
+    {
+      "tipo": "pip",
+      "t": 12
+    },
+    {
+      "tipo": "pip",
+      "t": 13
+    },
+    {
+      "tipo": "go",
+      "t": 14
+    },
+    {
+      "tipo": "pip",
+      "t": 31
+    },
+    {
+      "tipo": "pip",
+      "t": 32
+    },
+    {
+      "tipo": "pip",
+      "t": 33
+    },
+    {
+      "tipo": "go",
+      "t": 34
+    },
+    {
+      "tipo": "ding",
+      "t": 69
+    },
+    {
+      "tipo": "tick",
+      "t": 70
+    },
+    {
+      "tipo": "tick",
+      "t": 71
+    },
+    {
+      "tipo": "tick",
+      "t": 72
+    },
+    {
+      "tipo": "pip",
+      "t": 73
+    },
+    {
+      "tipo": "pip",
+      "t": 74
+    },
+    {
+      "tipo": "pip",
+      "t": 75
+    },
+    {
+      "tipo": "go",
+      "t": 76
+    },
+    {
+      "tipo": "pip",
+      "t": 93
+    },
+    {
+      "tipo": "pip",
+      "t": 94
+    },
+    {
+      "tipo": "pip",
+      "t": 95
+    },
+    {
+      "tipo": "go",
+      "t": 96
+    },
+    {
+      "tipo": "ding",
+      "t": 131
+    },
+    {
+      "tipo": "tick",
+      "t": 132
+    },
+    {
+      "tipo": "tick",
+      "t": 133
+    },
+    {
+      "tipo": "tick",
+      "t": 134
+    },
+    {
+      "tipo": "tick",
+      "t": 135
+    },
+    {
+      "tipo": "tick",
+      "t": 136
+    },
+    {
+      "tipo": "tick",
+      "t": 137
+    },
+    {
+      "tipo": "tick",
+      "t": 138
+    },
+    {
+      "tipo": "tick",
+      "t": 139
+    },
+    {
+      "tipo": "pip",
+      "t": 140
+    },
+    {
+      "tipo": "pip",
+      "t": 141
+    },
+    {
+      "tipo": "pip",
+      "t": 142
+    },
+    {
+      "tipo": "go",
+      "t": 143
+    },
+    {
+      "tipo": "ding",
+      "t": 204
+    },
+    {
+      "tipo": "tick",
+      "t": 205
+    },
+    {
+      "tipo": "tick",
+      "t": 206
+    },
+    {
+      "tipo": "tick",
+      "t": 207
+    },
+    {
+      "tipo": "tick",
+      "t": 208
+    },
+    {
+      "tipo": "tick",
+      "t": 209
+    },
+    {
+      "tipo": "tick",
+      "t": 210
+    },
+    {
+      "tipo": "pip",
+      "t": 211
+    },
+    {
+      "tipo": "pip",
+      "t": 212
+    },
+    {
+      "tipo": "pip",
+      "t": 213
+    },
+    {
+      "tipo": "go",
+      "t": 214
+    },
+    {
+      "tipo": "ding",
+      "t": 254
+    },
+    {
+      "tipo": "tick",
+      "t": 255
+    },
+    {
+      "tipo": "tick",
+      "t": 256
+    },
+    {
+      "tipo": "tick",
+      "t": 257
+    },
+    {
+      "tipo": "tick",
+      "t": 258
+    },
+    {
+      "tipo": "tick",
+      "t": 259
+    },
+    {
+      "tipo": "tick",
+      "t": 260
+    },
+    {
+      "tipo": "tick",
+      "t": 261
+    },
+    {
+      "tipo": "tick",
+      "t": 262
+    },
+    {
+      "tipo": "tick",
+      "t": 263
+    },
+    {
+      "tipo": "tick",
+      "t": 264
+    },
+    {
+      "tipo": "pip",
+      "t": 265
+    },
+    {
+      "tipo": "pip",
+      "t": 266
+    },
+    {
+      "tipo": "pip",
+      "t": 267
+    },
+    {
+      "tipo": "go",
+      "t": 268
+    },
+    {
+      "tipo": "ding",
+      "t": 314
+    },
+    {
+      "tipo": "tick",
+      "t": 315
+    },
+    {
+      "tipo": "tick",
+      "t": 316
+    },
+    {
+      "tipo": "tick",
+      "t": 317
+    },
+    {
+      "tipo": "tick",
+      "t": 318
+    },
+    {
+      "tipo": "tick",
+      "t": 319
+    },
+    {
+      "tipo": "tick",
+      "t": 320
+    },
+    {
+      "tipo": "tick",
+      "t": 321
+    },
+    {
+      "tipo": "tick",
+      "t": 322
+    },
+    {
+      "tipo": "tick",
+      "t": 323
+    },
+    {
+      "tipo": "tick",
+      "t": 324
+    },
+    {
+      "tipo": "pip",
+      "t": 325
+    },
+    {
+      "tipo": "pip",
+      "t": 326
+    },
+    {
+      "tipo": "pip",
+      "t": 327
+    },
+    {
+      "tipo": "go",
+      "t": 328
+    },
+    {
+      "tipo": "ding",
+      "t": 368
+    },
+    {
+      "tipo": "tick",
+      "t": 369
+    },
+    {
+      "tipo": "tick",
+      "t": 370
+    },
+    {
+      "tipo": "tick",
+      "t": 371
+    },
+    {
+      "tipo": "tick",
+      "t": 372
+    },
+    {
+      "tipo": "tick",
+      "t": 373
+    },
+    {
+      "tipo": "tick",
+      "t": 374
+    },
+    {
+      "tipo": "pip",
+      "t": 375
+    },
+    {
+      "tipo": "pip",
+      "t": 376
+    },
+    {
+      "tipo": "pip",
+      "t": 377
+    },
+    {
+      "tipo": "go",
+      "t": 378
+    },
+    {
+      "tipo": "ding",
+      "t": 418
+    },
+    {
+      "tipo": "tick",
+      "t": 419
+    },
+    {
+      "tipo": "tick",
+      "t": 420
+    },
+    {
+      "tipo": "tick",
+      "t": 421
+    },
+    {
+      "tipo": "tick",
+      "t": 422
+    },
+    {
+      "tipo": "tick",
+      "t": 423
+    },
+    {
+      "tipo": "tick",
+      "t": 424
+    },
+    {
+      "tipo": "tick",
+      "t": 425
+    },
+    {
+      "tipo": "tick",
+      "t": 426
+    },
+    {
+      "tipo": "pip",
+      "t": 427
+    },
+    {
+      "tipo": "pip",
+      "t": 428
+    },
+    {
+      "tipo": "pip",
+      "t": 429
+    },
+    {
+      "tipo": "go",
+      "t": 430
+    },
+    {
+      "tipo": "ding",
+      "t": 480
+    },
+    {
+      "tipo": "tick",
+      "t": 481
+    },
+    {
+      "tipo": "tick",
+      "t": 482
+    },
+    {
+      "tipo": "tick",
+      "t": 483
+    },
+    {
+      "tipo": "tick",
+      "t": 484
+    },
+    {
+      "tipo": "tick",
+      "t": 485
+    },
+    {
+      "tipo": "tick",
+      "t": 486
+    },
+    {
+      "tipo": "tick",
+      "t": 487
+    },
+    {
+      "tipo": "pip",
+      "t": 488
+    },
+    {
+      "tipo": "pip",
+      "t": 489
+    },
+    {
+      "tipo": "pip",
+      "t": 490
+    },
+    {
+      "tipo": "go",
+      "t": 491
+    },
+    {
+      "tipo": "ding",
+      "t": 531
+    },
+    {
+      "tipo": "tick",
+      "t": 532
+    },
+    {
+      "tipo": "tick",
+      "t": 533
+    },
+    {
+      "tipo": "tick",
+      "t": 534
+    },
+    {
+      "tipo": "tick",
+      "t": 535
+    },
+    {
+      "tipo": "pip",
+      "t": 536
+    },
+    {
+      "tipo": "pip",
+      "t": 537
+    },
+    {
+      "tipo": "pip",
+      "t": 538
+    },
+    {
+      "tipo": "go",
+      "t": 539
+    },
+    {
+      "tipo": "ding",
+      "t": 579
+    },
+    {
+      "tipo": "tick",
+      "t": 580
+    },
+    {
+      "tipo": "tick",
+      "t": 581
+    },
+    {
+      "tipo": "tick",
+      "t": 582
+    },
+    {
+      "tipo": "tick",
+      "t": 583
+    },
+    {
+      "tipo": "pip",
+      "t": 584
+    },
+    {
+      "tipo": "pip",
+      "t": 585
+    },
+    {
+      "tipo": "pip",
+      "t": 586
+    },
+    {
+      "tipo": "go",
+      "t": 587
+    }
+  ],
+  "vo": [
+    {
+      "id": "b03-en",
+      "t": 7.6,
+      "dur": 0.89
+    },
+    {
+      "id": "b04-en",
+      "t": 34.4,
+      "dur": 1.159
+    },
+    {
+      "id": "b06-en",
+      "t": 69.6,
+      "dur": 0.89
+    },
+    {
+      "id": "b06-es",
+      "t": 70.64,
+      "dur": 1.376
+    },
+    {
+      "id": "b07-en",
+      "t": 96.4,
+      "dur": 1.159
+    },
+    {
+      "id": "b07-es",
+      "t": 97.709,
+      "dur": 2.256
+    },
+    {
+      "id": "b09-en",
+      "t": 131.6,
+      "dur": 1.254
+    },
+    {
+      "id": "b09-es",
+      "t": 133.004,
+      "dur": 2.26
+    },
+    {
+      "id": "b11-en",
+      "t": 204.6,
+      "dur": 0.873
+    },
+    {
+      "id": "b11-es",
+      "t": 205.623,
+      "dur": 2.423
+    },
+    {
+      "id": "b13-en",
+      "t": 254.6,
+      "dur": 1.128
+    },
+    {
+      "id": "b13-es",
+      "t": 255.878,
+      "dur": 2.872
+    },
+    {
+      "id": "b15-en",
+      "t": 314.6,
+      "dur": 0.842
+    },
+    {
+      "id": "b15-es",
+      "t": 315.592,
+      "dur": 3.364
+    },
+    {
+      "id": "b17-en",
+      "t": 368.6,
+      "dur": 0.842
+    },
+    {
+      "id": "b17-es",
+      "t": 369.592,
+      "dur": 1.514
+    },
+    {
+      "id": "b19-en",
+      "t": 418.6,
+      "dur": 1.467
+    },
+    {
+      "id": "b19-es",
+      "t": 420.217,
+      "dur": 2.707
+    },
+    {
+      "id": "b21-en",
+      "t": 480.6,
+      "dur": 1.01
+    },
+    {
+      "id": "b21-es",
+      "t": 481.76,
+      "dur": 3.764
+    },
+    {
+      "id": "b23-en",
+      "t": 531.6,
+      "dur": 1.01
+    },
+    {
+      "id": "b23-es",
+      "t": 532.76,
+      "dur": 1.677
+    },
+    {
+      "id": "b25-en",
+      "t": 579.6,
+      "dur": 1.026
+    },
+    {
+      "id": "b25-es",
+      "t": 580.776,
+      "dur": 2.686
+    },
+    {
+      "id": "cierre-es",
+      "t": 627.6,
+      "dur": 3.838
+    }
+  ],
+  "pausas": [
+    {
+      "t0": 7,
+      "t1": 14
+    },
+    {
+      "t0": 69,
+      "t1": 76
+    },
+    {
+      "t0": 131,
+      "t1": 143
+    },
+    {
+      "t0": 204,
+      "t1": 214
+    },
+    {
+      "t0": 254,
+      "t1": 268
+    },
+    {
+      "t0": 314,
+      "t1": 328
+    },
+    {
+      "t0": 368,
+      "t1": 378
+    },
+    {
+      "t0": 418,
+      "t1": 430
+    },
+    {
+      "t0": 480,
+      "t1": 491
+    },
+    {
+      "t0": 531,
+      "t1": 539
+    },
+    {
+      "t0": 579,
+      "t1": 587
+    }
+  ],
+  "chapters": [
+    {
+      "t": 0,
+      "titulo": "Psoas Stretch · Estiramiento de psoas · lado 1 · 20 s"
+    },
+    {
+      "t": 34,
+      "titulo": "Thoracic Openings · Aperturas torácicas · lado 1 · 10 reps"
+    },
+    {
+      "t": 69,
+      "titulo": "Psoas Stretch · Estiramiento de psoas · lado 2 · 20 s"
+    },
+    {
+      "t": 96,
+      "titulo": "Thoracic Openings · Aperturas torácicas · lado 2 · 10 reps"
+    },
+    {
+      "t": 131,
+      "titulo": "Upward to Downward Dog · Perro arriba → perro abajo · 6 reps"
+    },
+    {
+      "t": 204,
+      "titulo": "Shoulder Stretch · Estiramiento de hombros (cachorro) · 40 s"
+    },
+    {
+      "t": 254,
+      "titulo": "Spine Rotations · Rotaciones de columna acostado · 10 reps"
+    },
+    {
+      "t": 314,
+      "titulo": "Glute Stretch · Estiramiento de glúteo (paloma) · lado 1 · 40 s"
+    },
+    {
+      "t": 368,
+      "titulo": "Glute Stretch · Estiramiento de glúteo (paloma) · lado 2 · 40 s"
+    },
+    {
+      "t": 418,
+      "titulo": "90/90 Hip Switches · 90/90 de cadera · 10 reps"
+    },
+    {
+      "t": 480,
+      "titulo": "Hamstring Stretch · Isquiotibiales sentado · lado 1 · 40 s"
+    },
+    {
+      "t": 531,
+      "titulo": "Hamstring Stretch · Isquiotibiales sentado · lado 2 · 40 s"
+    },
+    {
+      "t": 579,
+      "titulo": "Deep Squat Hold · Sentadilla profunda sostenida · 40 s"
+    }
+  ],
+  "bloques": [
+    {
+      "id": "b01",
+      "tipo": "portada",
+      "start": 0,
+      "end": 7
+    },
+    {
+      "id": "b02",
+      "tipo": "pausa",
+      "start": 7,
+      "end": 14
+    },
+    {
+      "id": "b03",
+      "tipo": "ejercicio",
+      "start": 14,
+      "end": 34,
+      "en": "Psoas Stretch",
+      "es": "Estiramiento de psoas",
+      "num": 1
+    },
+    {
+      "id": "b04",
+      "tipo": "ejercicio",
+      "start": 34,
+      "end": 69,
+      "en": "Thoracic Openings",
+      "es": "Aperturas torácicas",
+      "reps": 10,
+      "segPorRep": 3.34,
+      "num": 2
+    },
+    {
+      "id": "b05",
+      "tipo": "pausa",
+      "start": 69,
+      "end": 76
+    },
+    {
+      "id": "b06",
+      "tipo": "ejercicio",
+      "start": 76,
+      "end": 96,
+      "en": "Psoas Stretch",
+      "es": "Estiramiento de psoas",
+      "num": 3
+    },
+    {
+      "id": "b07",
+      "tipo": "ejercicio",
+      "start": 96,
+      "end": 131,
+      "en": "Thoracic Openings",
+      "es": "Aperturas torácicas",
+      "reps": 10,
+      "segPorRep": 3.34,
+      "num": 4
+    },
+    {
+      "id": "b08",
+      "tipo": "pausa",
+      "start": 131,
+      "end": 143
+    },
+    {
+      "id": "b09",
+      "tipo": "ejercicio",
+      "start": 143,
+      "end": 204,
+      "en": "Upward to Downward Dog",
+      "es": "Perro arriba → perro abajo",
+      "reps": 6,
+      "segPorRep": 10.117,
+      "num": 5
+    },
+    {
+      "id": "b10",
+      "tipo": "pausa",
+      "start": 204,
+      "end": 214
+    },
+    {
+      "id": "b11",
+      "tipo": "ejercicio",
+      "start": 214,
+      "end": 254,
+      "en": "Shoulder Stretch",
+      "es": "Estiramiento de hombros (cachorro)",
+      "num": 6
+    },
+    {
+      "id": "b12",
+      "tipo": "pausa",
+      "start": 254,
+      "end": 268
+    },
+    {
+      "id": "b13",
+      "tipo": "ejercicio",
+      "start": 268,
+      "end": 314,
+      "en": "Spine Rotations",
+      "es": "Rotaciones de columna acostado",
+      "reps": 10,
+      "segPorRep": 4.57,
+      "num": 7
+    },
+    {
+      "id": "b14",
+      "tipo": "pausa",
+      "start": 314,
+      "end": 328
+    },
+    {
+      "id": "b15",
+      "tipo": "ejercicio",
+      "start": 328,
+      "end": 368,
+      "en": "Glute Stretch",
+      "es": "Estiramiento de glúteo (paloma)",
+      "num": 8
+    },
+    {
+      "id": "b16",
+      "tipo": "pausa",
+      "start": 368,
+      "end": 378
+    },
+    {
+      "id": "b17",
+      "tipo": "ejercicio",
+      "start": 378,
+      "end": 418,
+      "en": "Glute Stretch",
+      "es": "Estiramiento de glúteo (paloma)",
+      "num": 9
+    },
+    {
+      "id": "b18",
+      "tipo": "pausa",
+      "start": 418,
+      "end": 430
+    },
+    {
+      "id": "b19",
+      "tipo": "ejercicio",
+      "start": 430,
+      "end": 480,
+      "en": "90/90 Hip Switches",
+      "es": "90/90 de cadera",
+      "reps": 10,
+      "segPorRep": 4.97,
+      "num": 10
+    },
+    {
+      "id": "b20",
+      "tipo": "pausa",
+      "start": 480,
+      "end": 491
+    },
+    {
+      "id": "b21",
+      "tipo": "ejercicio",
+      "start": 491,
+      "end": 531,
+      "en": "Hamstring Stretch",
+      "es": "Isquiotibiales sentado",
+      "num": 11
+    },
+    {
+      "id": "b22",
+      "tipo": "pausa",
+      "start": 531,
+      "end": 539
+    },
+    {
+      "id": "b23",
+      "tipo": "ejercicio",
+      "start": 539,
+      "end": 579,
+      "en": "Hamstring Stretch",
+      "es": "Isquiotibiales sentado",
+      "num": 12
+    },
+    {
+      "id": "b24",
+      "tipo": "pausa",
+      "start": 579,
+      "end": 587
+    },
+    {
+      "id": "b25",
+      "tipo": "ejercicio",
+      "start": 587,
+      "end": 627,
+      "en": "Deep Squat Hold",
+      "es": "Sentadilla profunda sostenida",
+      "num": 13
+    },
+    {
+      "id": "b26",
+      "tipo": "cierre",
+      "start": 627,
+      "end": 636
+    }
+  ]
+}

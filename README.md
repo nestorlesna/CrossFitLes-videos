@@ -29,14 +29,19 @@ Todo el contenido (voz TTS, imagen generada) se marca en YouTube como **«conten
 > estiramiento/flexibilidad armadas a partir de un video de YouTube). Es un tercer producto, aparte
 > (`GENERAR_VIDEOS_LARGOS.md`, `videos-largos/README.md`, estado en `videos-largos/LISTA.md`). Cuando en este README o
 > en los registros se dice «largo» sin más, es el `<slug>.mp4` que explica el ejercicio.
+>
+> Y aparte, la carpeta `Clases/`: **clases «seguí la clase» (follow-along) 16:9** que reproducen una clase de YouTube
+> ejercicio por ejercicio, con sus repeticiones y tiempos al segundo, cronómetro, contador, pausas con la miniatura del
+> próximo y pips; sin relato, textos en inglés + castellano. Siempre citan la clase original
+> (`GENERAR_CLASES.md`, estado en `Clases/LISTA.md`).
 
 ### Los tres grandes grupos de ejercicios
 
 | Grupo | Qué es | Lista maestra | Cómo se hace | Estado (2026-12-18, según `CHECKLIST.md`) |
 |---|---|---|---|---|
-| **Normales** | Ejercicios de la app FitLesUY (CrossFit, movilidad, cardio…). | `ejercicios/ejercicios.csv` | `GENERAR_VIDEOS.md` | **342/342** con largo y corto. Pueden aparecer nuevos. |
+| **Normales** | Ejercicios de la app FitLesUY (CrossFit, movilidad, cardio…). | `ejercicios/ejercicios.csv` | `GENERAR_VIDEOS.md` | **379/379** con largo y con corto. Los **37 nuevos** (2026-12-22, voz Chatterbox) ya tienen largo y corto renderizados y **falta que el dueño los revise y subirlos**: lotes N1–N8 en `GENERAR_VIDEOS.md` §4 bis. |
 | **Máquinas** | Ejercicios de máquinas de gimnasio más usadas. Una fila por video. | `ejercicios/maquinas.csv` (`M1, M2…`) | `GENERAR_VIDEOS_MAQUINAS.md` | **36/36 completos.** |
-| **Dataset** | Ejercicios de un proyecto externo público con miles de ejercicios, pasados a video. | `ejercicios/dataset.csv` (`D1, D2…`, lotes `Dxx`) | `GENERAR_VIDEOS_DATASET.md` (usa los dos anteriores según la columna `formato`) | **371/1215 (~31 %)** renderizados; 359 largos y 325 cortos en YouTube. Hay props (implementos) sin dibujar que se listan en el CHECKLIST. |
+| **Dataset** | Ejercicios de un proyecto externo público con miles de ejercicios, pasados a video. | `ejercicios/dataset.csv` (`D1, D2…`, lotes `Dxx`) | `GENERAR_VIDEOS_DATASET.md` (usa los dos anteriores según la columna `formato`) | **371/1211 (~31 %)** renderizados; 359 largos y 325 cortos en YouTube. Hay props (implementos) sin dibujar que se listan en el CHECKLIST. |
 
 Cada ejercicio es un **slug** (ej. `air-squat`, `barbell-bench-press`); es la clave que une todos los archivos y
 registros. Una ficha JSON por ejercicio en `ejercicios/<slug>.json` es lo único que se escribe a mano; el resto se genera.
@@ -47,7 +52,7 @@ registros. Una ficha JSON por ejercicio en `ejercicios/<slug>.json` es lo único
 
 | Herramienta | Uso habitual |
 |---|---|
-| **OpenCode** | **Genera los videos** (largos y cortos, sobre todo del Dataset) con las herramientas locales, gratis en la PC del usuario. Los archivos salen con prefijo si se pide (`OC_`, `OC_2_`). |
+| **OpenCode** | **Genera los videos** (largos y cortos, sobre todo del Dataset) con las herramientas locales, gratis en la PC del usuario. Los archivos salen con prefijo si se pide (`OC_`, `OC_2_`). También **sube y programa a YouTube por Studio con Playwright MCP** (`SUBIR-A-YOUTUBE-OPENCODE.md`). |
 | **Claude Code** | Genera algunos videos (siempre sobre las mismas herramientas locales) y, sobre todo, **sube a YouTube y TikTok** usando la extensión **Claude in Chrome** ya levantada, y registra todo. |
 | **Claude Chat / Cowork / Hermes Agent / otras** | Consulta, planificación, revisión, tareas puntuales. Mismas reglas. |
 | **HyperFrames** (`npx hyperframes …`) | Motor local que renderiza HTML a video. Skills `hyperframes*` en Claude Code. |
@@ -96,6 +101,7 @@ VidesoEjercicios/
 ├─ salida/                    ← resultados: <slug>.mp4, .corto.mp4, .miniatura.png, .youtube.txt, .tiktok.txt
 │  └─ subidos/EnYoutube|EnTikTok  ← archivos ya publicados (EnTikTok/viejos = lotes anteriores)
 ├─ videos-largos/             ← el formato 16:9 de 8–12 min (fichas, fuentes, proyectos, salida, LISTA.md)
+├─ Clases/                    ← clases follow-along 16:9 (fichas, fuentes, proyectos, salida, LISTA.md) — GENERAR_CLASES.md
 ├─ plantilla/                 ← motor: runtime del personaje (runtime.js), scripts .mjs, voces, música, BITACORA.md
 ├─ imagenes/, LogoBanner/     ← recursos gráficos
 └─ BKP/                       ← respaldos
@@ -114,6 +120,7 @@ VidesoEjercicios/
 | `plantilla/BITACORA.md` | **Problemas ya resueltos** al generar videos; leer antes de empezar uno. |
 | `GUIA-PRONUNCIACION-VOZ.md` | Pronunciación de la voz TTS. |
 | `SUBIR-A-YOUTUBE.md` | **Todo lo de YouTube**: skill de subida por API, flujo por Studio con Chrome, cortos, miniaturas (§6 septies), vinculación (§6 quinquies), cuotas y errores. |
+| `SUBIR-A-YOUTUBE-OPENCODE.md` | **Subir y programar a YouTube por Studio con OpenCode + Playwright MCP** (o Claude): `plantilla/studio-server.py` + `plantilla/studio-helpers.js` + `plantilla/largo-programado.mjs`. |
 | `SUBIR-A-TIKTOK.md` | Todo lo de TikTok: reglas, receta con Chrome, descripción, portada, registro de subidas. |
 
 ### Registros (estado y aprendizajes)
@@ -130,6 +137,7 @@ VidesoEjercicios/
 | `videos-youtube-para-app.csv` | Para cada ejercicio, URL del corto y del largo para cargar en la app FitLesUY (ejercicios, máquinas `M…` y dataset `D…`; largos no publicados, vacíos). | `python plantilla/generar-videos-youtube-para-app.py` (ver «Regenerar la planilla para la app»). |
 | `SUBIR-A-TIKTOK.md` → «Registro de subidas» + `salida/subidos/plan-tiktok-*.json` | Qué se subió a TikTok, cuándo, y el plan por día. | Claude Code al subir. |
 | `videos-largos/LISTA.md` | Estado de los videos 16:9. | `node plantilla/largo/make-largo.mjs --lista` |
+| `Clases/LISTA.md` | Estado de las clases follow-along (con link a la clase original). | `node plantilla/clase/make-clase.mjs --lista` |
 | `ejercicios/completados.csv` | Datos que se completaron en la lista maestra (para que el dueño los importe en la app). | A mano/agente. |
 | `plantilla/BITACORA.md` y las secciones de aprendizajes de `SUBIR-A-*.md` | **Limitaciones y trampas de cada herramienta**. | Quien las descubra: **documentarlas** ahí. |
 
@@ -142,6 +150,9 @@ VidesoEjercicios/
     Para cambiar solo un dato en un corto ya registrado (ej. cargaste la miniatura después):
     `node plantilla/corto-subido.mjs <slug> --vis=publico --mini=si`. **Pasá siempre `--vis`**: sin ella, la
     visibilidad se pisa con «privado».
+  - Programaste un largo por Studio (por Playwright o Chrome):
+    `node plantilla/largo-programado.mjs <slug> --fecha=YYYY-MM-DD --hora=HH:MM --id=<videoId> [--mini=si|no] [--tema="…"]`
+    (actualiza `programacion-largos-subidos.csv`, `largos-miniatura-pendiente.csv`, `CALENDARIO-YOUTUBE.md` y `vinculos.csv`).
   - Vinculaste: `node plantilla/vincular.mjs <slug> --largo=<ID> --corto=<ID> --largo-en-corto=si|pendiente --corto-en-largo=si|pendiente --nota="…"`.
     Consultar: `node plantilla/vincular.mjs <slug> --buscar`.
   - Con muchos en fila, poné `NOCHK=1` delante para no regenerar el CHECKLIST en cada uno y regeneralo al final sin esa variable.
@@ -161,6 +172,7 @@ python plantilla/generar-videos-youtube-para-app.py
 
 **Qué incluye** (`serial;clave;nombre;video_corto;video_largo`):
 - Todos los videos subidos, en este orden: **ejercicios** (`ejercicios/ejercicios.csv`, serial = número de fila), **máquinas** (`ejercicios/maquinas.csv`, serial `M1`, `M2`…) y **dataset** (`ejercicios/dataset.csv` + `dataset-equivalencias.csv`, serial `D<id_dataset>`, p. ej. `D0595`). Al final, las filas viejas cuya clave ya no está en ninguna lista (hoy solo `squat-to-stand`, serial vacío). Desde el 2026-12-17.
+- El dueño importa en la app **por nombre**, no por clave (4 claves difieren entre la app y este proyecto, p. ej. `45-degree-back-extension` / `back-extension-45`): no cambiar la columna `nombre`.
 - Los largos **no publicados se dejan vacíos**. Una fila sin corto y sin largo publicado no se lista.
 - Los cortos salen de `cortos-subidos.csv`; los largos de `vinculos.csv`, `programacion-largos-subidos.csv` y `largos-miniatura-pendiente.csv` (solo IDs válidos de 11 caracteres). El script **no mira la columna de visibilidad ni consulta YouTube**.
 
@@ -223,11 +235,13 @@ Es lo esperado. Para no pisarse:
 | Generar videos nuevos | `GENERAR_VIDEOS.md` (+ `_MAQUINAS` / `_DATASET`), `plantilla/README.md`, `plantilla/BITACORA.md` | `Seguí GENERAR_VIDEOS_DATASET.md. CANTIDAD: 5. PREFIJO: OC` |
 | Generar solo los cortos | `GENERAR_VIDEOS_CORTOS.md` | `node plantilla/make-exercise.mjs <slug> --corto` |
 | Subir a YouTube | `SUBIR-A-YOUTUBE.md` | «subí `<slug>` a YouTube» (primero `--dry-run`) |
+| Subir y programar por Studio con OpenCode/Playwright | `SUBIR-A-YOUTUBE-OPENCODE.md` | pedir levantar `plantilla/studio-server.py` y seguir la guía |
 | Poner miniaturas a cortos ya subidos | `SUBIR-A-YOUTUBE.md` §6 septies | `grep ";no$" cortos-subidos.csv` para ver los pendientes |
 | Regenerar la planilla de videos para la app | Este README, «Regenerar la planilla para la app» | `python plantilla/generar-videos-youtube-para-app.py` |
 | Vincular corto ↔ largo | `SUBIR-A-YOUTUBE.md` §6 quinquies, `BITACORA-VINCULOS.md` | `node plantilla/vincular.mjs <slug> --buscar` |
 | Subir a TikTok | `SUBIR-A-TIKTOK.md` | solo largos ya publicados en YouTube |
-| Ver el estado general | `CHECKLIST.md`, `videos-largos/LISTA.md` | — |
+| Hacer una clase follow-along desde un video de YouTube | `GENERAR_CLASES.md` | `node plantilla/clase/make-clase.mjs <slug>` |
+| Ver el estado general | `CHECKLIST.md`, `videos-largos/LISTA.md`, `Clases/LISTA.md` | — |
 | Agregar un ejercicio nuevo de la app | `plantilla/README.md` («Pasos para un ejercicio nuevo») | completar `ejercicios.csv` y seguir `GENERAR_VIDEOS.md` |
 
 ### Comandos útiles (desde la raíz)
@@ -239,24 +253,27 @@ node plantilla/make-exercise.mjs <slug> --render      # render final
 node plantilla/make-exercise.mjs <slug> --corto       # video corto
 node plantilla/make-exercise.mjs --checklist          # regenerar CHECKLIST.md
 node plantilla/corto-youtube.mjs <slug>               # título/descripción/tags del corto
+node plantilla/largo-programado.mjs <slug> --fecha=2027-04-24 --hora=08:00 --id=<ID> --mini=si   # registrar largo programado
 node plantilla/largo/make-largo.mjs --lista           # regenerar videos-largos/LISTA.md
+node plantilla/clase/make-clase.mjs <slug> --render   # clase follow-along → Clases/salida/<slug>.mp4
 ```
 
 ---
 
-## 9. Estado de un vistazo (2026-12-18) y pendientes principales
+## 9. Estado de un vistazo (2026-12-22) y pendientes principales
 
 > Instantánea: los números reales salen de `CHECKLIST.md` y los CSV; actualizá esta sección al cerrar etapas grandes.
 
-**Estado al 2026-12-18:**
+**Estado al 2026-12-22:**
 
-- **Renders:** normales 342/342, máquinas 36/36, dataset 371/1215 (`CHECKLIST.md`). Los nuevos van con voz Chatterbox (ver `AGENTS.md`).
+- **Renders:** normales 379/379 (los 37 nuevos de la app, hechos el 2026-12-22, están sin corto y sin subir: `GENERAR_VIDEOS.md` §4 bis), máquinas 36/36, dataset 371/1211 (`CHECKLIST.md`). Los nuevos van con voz Chatterbox (ver `AGENTS.md`).
 - **Cortos en YouTube:** **703** en `cortos-subidos.csv`, todos públicos y en la lista «Videos cortos de ejercicios» (los 703 archivos en `subidos/EnYoutube/`). El plan de 325 cortos del dataset (`youtube-revision/plan-cortos.json`) quedó **terminado** el 2026-12-18. **103 cortos sin miniatura** (`awk -F';' '$6=="no"' cortos-subidos.csv`): se cargan cuando se renueva el tope diario (~100 cada 24 h móviles).
-- **Largos en YouTube:** **625** en `programacion-largos-subidos.csv` (el último, `barbell-lying-extension`, programado para el **23 abr 2027 20:00**; siguiente franja libre **24 abr 2027 08:00**, 4/día). `largos-miniatura-pendiente.csv`: **539 con miniatura, 0 pendientes**. `CALENDARIO-YOUTUBE.md`: 180 «publicado», 541 «programado».
-- **Largos retenidos por voz dudosa: ninguno.** Los 12 que estaban retenidos se rehicieron con Chatterbox el 2026-12-21 y el dueño los escuchó y **aprobó el 2026-12-22**; están **listos para subir** (todavía no subidos): `barbell-decline-bench-press`, `floor-fly-with-barbell`, `frankenstein-squat`, `kneeling-jump-squat`, `landmine-180`, `landmine-lateral-raise`, `lever-bent-over-row`, `lever-one-arm-bent-over-row`, `olympic-barbell-hammer-curl`, `barbell-decline-wide-grip-pullover`, `barbell-front-raise-and-pullover`, `barbell-glute-bridge-two-legs-on-bench`.
-- **Sin corto todavía:** los largos nuevos del dataset posteriores al plan de cortos (p. ej. los 18 programados el 18-dic, `barbell-bench-front-squat` … `barbell-lying-extension`).
-- **Vinculación:** 737 filas en `vinculos.csv` (todas con ID de largo; 35 sin corto). Corto→largo hecho en 115 y largo→corto en 147; el resto queda `pendiente` porque el largo está programado (Studio solo ofrece videos públicos como «Vídeo relacionado»).
-- **Planilla para la app** (`videos-youtube-para-app.csv`): 703 filas, todas con corto y 233 con largo publicado (los programados aparecen al pasar su fecha).
+- **Largos en YouTube:** **637** en `programacion-largos-subidos.csv` (el último, `olympic-barbell-hammer-curl`, programado para el **26 abr 2027 20:00**; siguiente franja libre **27 abr 2027 08:00**, 4/día). `largos-miniatura-pendiente.csv`: **551 con miniatura, 0 pendientes**. `CALENDARIO-YOUTUBE.md`: 180 «publicado», 553 «programado».
+- **Largos retenidos por voz dudosa: ninguno.** Los 12 que estaban retenidos se rehicieron con Chatterbox el 2026-12-21, el dueño los escuchó y aprobó el 2026-12-22, y se **subieron y programaron** ese mismo día con OpenCode + Playwright (`SUBIR-A-YOUTUBE-OPENCODE.md`), del **24 al 26 abr 2027** (n 626–637, con miniatura): `barbell-decline-bench-press`, `barbell-decline-wide-grip-pullover`, `barbell-front-raise-and-pullover`, `barbell-glute-bridge-two-legs-on-bench`, `floor-fly-with-barbell`, `frankenstein-squat`, `kneeling-jump-squat`, `landmine-180`, `landmine-lateral-raise`, `lever-bent-over-row`, `lever-one-arm-bent-over-row`, `olympic-barbell-hammer-curl`.
+- **Sin corto todavía:** los largos nuevos del dataset posteriores al plan de cortos (p. ej. los 18 programados el 18-dic y los 12 del 22-dic, `barbell-bench-front-squat` … `olympic-barbell-hammer-curl`).
+- **Vinculación:** 749 filas en `vinculos.csv` (todas con ID de largo; 46 sin corto). Corto→largo hecho en 115 y largo→corto en 147; el resto queda `pendiente` porque el largo está programado (Studio solo ofrece videos públicos como «Vídeo relacionado»).
+- **Planilla para la app** (`videos-youtube-para-app.csv`): 703 filas, todas con corto y 248 con largo publicado (los programados aparecen al pasar su fecha). Regenerada el 2026-12-22 a las 16:48; los 248 largos responden en YouTube y son de FitLesUY.
+- **Largos pendientes según la app** (`BKP/videos_largos_pendientes.csv`, 438 ejercicios): todos están subidos. **19 ya son públicos** (están en la planilla) y **419 están programados**, del 22-dic-2026 20:00 al 15-abr-2027. No hay que generar ninguno.
 - Detalle de cada tanda y trampas de Studio: `SUBIR-A-YOUTUBE.md` (§6 duodecies y siguientes). Funciones para pegar en Studio: `youtube-revision/studio-cortos.js` y `studio-largos.js`.
 
 **Instantánea anterior (2026-11-23), como referencia histórica:**

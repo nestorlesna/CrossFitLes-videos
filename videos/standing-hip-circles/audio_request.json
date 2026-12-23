@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Standing Hip Circles",
+      "text": "Círculos de cadera, para arrancar suelto."
+    },
+    {
+      "id": "02",
+      "text": "Parate con las manos en la cintura y los pies separados."
+    },
+    {
+      "id": "03",
+      "text": "Llevá la cadera adelante, al costado y atrás, dibujando un círculo."
+    },
+    {
+      "id": "04",
+      "text": "A la mitad cambiá de sentido. La cabeza casi no se mueve."
+    },
+    {
+      "id": "05",
+      "text": "Si flexionás mucho las rodillas, el círculo se achica."
+    },
+    {
+      "id": "06",
+      "text": "Claves: círculos amplios, cabeza quieta y pies fijos."
+    },
+    {
+      "id": "07",
+      "text": "Hacé diez círculos para cada lado."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

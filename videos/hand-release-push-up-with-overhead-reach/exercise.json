@@ -1,0 +1,475 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · WOD",
+      "head": [
+        "HAND RELEASE",
+        "+ REACH"
+      ],
+      "vo": "Hand Release Push-Up with Overhead Reach: pecho al piso, manos al aire y un brazo adelante.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "TOP",
+              0.4
+            ],
+            [
+              "FLOOR",
+              0.5
+            ],
+            [
+              "RELEASE",
+              0.4
+            ],
+            [
+              "FLOOR",
+              0.3
+            ],
+            [
+              "TOP",
+              0.5
+            ],
+            [
+              "REACH",
+              0.7
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "PLANCHA",
+        "ALTA"
+      ],
+      "sub": "Cuerpo en línea",
+      "vo": "Arrancá en plancha alta, con el cuerpo en línea.",
+      "moves": [
+        {
+          "cut": "TOP",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            960
+          ],
+          "text": "CUERPO EN LÍNEA",
+          "anchor": "middle",
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "PECHO",
+        "AL PISO"
+      ],
+      "sub": "Bajá con control",
+      "vo": "Bajá hasta apoyar el pecho en el piso.",
+      "moves": [
+        {
+          "cut": "TOP",
+          "at": 0
+        },
+        {
+          "to": "FLOOR",
+          "at": 0.7,
+          "dur": 0.9
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            960
+          ],
+          "text": "PECHO AL PISO",
+          "anchor": "middle",
+          "at": 1.5
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "SOLTÁ",
+        "LAS MANOS"
+      ],
+      "sub": "Un instante en el aire",
+      "vo": "Levantá las dos manos del piso un instante y apoyalas otra vez.",
+      "moves": [
+        {
+          "cut": "FLOOR",
+          "at": 0
+        },
+        {
+          "to": "RELEASE",
+          "at": 0.8,
+          "dur": 0.4
+        },
+        {
+          "to": "FLOOR",
+          "at": 2.2,
+          "dur": 0.4
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            960
+          ],
+          "text": "MANOS AL AIRE",
+          "anchor": "middle",
+          "at": 1.1,
+          "out": 2.3
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "SUBÍ Y",
+        "ESTIRÁ"
+      ],
+      "sub": "Un brazo adelante",
+      "vo": "Subí a la plancha y estirá un brazo adelante y arriba. Después, el otro.",
+      "moves": [
+        {
+          "cut": "FLOOR",
+          "at": 0
+        },
+        {
+          "to": "TOP",
+          "at": 0.6,
+          "dur": 0.7
+        },
+        {
+          "to": "REACH",
+          "at": 1.6,
+          "dur": 0.6
+        }
+      ],
+      "numeral": "3",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            960
+          ],
+          "text": "CADERA QUIETA",
+          "anchor": "middle",
+          "at": 2.2
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "SIN SUBIR",
+        "LA CADERA"
+      ],
+      "sub": "Abdomen y glúteos firmes",
+      "vo": "No levantes la cadera: apretá abdomen y glúteos.",
+      "moves": [
+        {
+          "cut": "REACH",
+          "at": 0
+        },
+        {
+          "to": "HIP_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "REACH",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            960
+          ],
+          "text": "CADERA ARRIBA NO",
+          "anchor": "middle",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.85,
+      "keys": [
+        "Cuerpo en línea",
+        "Manos al aire",
+        "Glúteos firmes",
+        "Cadera sin rotar"
+      ],
+      "vo": "Claves: cuerpo en línea, glúteos firmes y cadera sin rotar.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "TOP",
+              0.4
+            ],
+            [
+              "FLOOR",
+              0.5
+            ],
+            [
+              "RELEASE",
+              0.4
+            ],
+            [
+              "FLOOR",
+              0.3
+            ],
+            [
+              "TOP",
+              0.5
+            ],
+            [
+              "REACH",
+              0.7
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "10 REPS"
+      ],
+      "sub": "Alternando el brazo",
+      "vo": "Hacé diez repeticiones, alternando el brazo que se estira.",
+      "chips": [
+        {
+          "label": "1 · PECHO",
+          "at": 0.6
+        },
+        {
+          "label": "2 · SOLTÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · ESTIRÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "TOP",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "FLOOR",
+              0.5
+            ],
+            [
+              "RELEASE",
+              0.4
+            ],
+            [
+              "FLOOR",
+              0.3
+            ],
+            [
+              "TOP",
+              0.5
+            ],
+            [
+              "REACH",
+              0.7
+            ],
+            [
+              "TOP",
+              0.4
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "hand-release-push-up-with-overhead-reach",
+  "name": "Hand Release Push-Up with Overhead Reach",
+  "category": "CROSSFIT · WOD",
+  "tags": [
+    "Pecho",
+    "Hombros",
+    "Core"
+  ],
+  "descripcion": "Flexión de brazos en la que el pecho toca el piso y las manos se despegan un instante del suelo (hand release). Al subir, en la plancha alta, se extiende un brazo hacia adelante y arriba (alcance en Y) antes de apoyarlo y repetir.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 200,
+    "y": 1504,
+    "scale": 0.76
+  },
+  "initialPose": "TOP",
+  "props": [],
+  "poses": {
+    "TOP": {
+      "s": 68.41,
+      "t": 68.41,
+      "rx": -20,
+      "ry": -40,
+      "ft": 118,
+      "b": 68.41,
+      "hd": 78,
+      "g": 1,
+      "ed": 1,
+      "hx": 675,
+      "hy": 15,
+      "g2": 1,
+      "hx2": 675,
+      "hy2": 15,
+      "ed2": 1
+    },
+    "FLOOR": {
+      "hip": [
+        446,
+        -30
+      ],
+      "ankle": [
+        -20,
+        -40
+      ],
+      "ft": 118,
+      "b": 91,
+      "hd": 76,
+      "g": 0,
+      "ua": -115,
+      "fa": 163,
+      "ua2": -113,
+      "fa2": 161,
+      "g2": 0
+    },
+    "RELEASE": {
+      "hip": [
+        446,
+        -30
+      ],
+      "ankle": [
+        -20,
+        -40
+      ],
+      "ft": 118,
+      "b": 91,
+      "hd": 76,
+      "g": 0,
+      "ua": -115,
+      "fa": 192,
+      "ua2": -113,
+      "fa2": 190,
+      "g2": 0
+    },
+    "REACH": {
+      "s": 68.41,
+      "t": 68.41,
+      "rx": -20,
+      "ry": -40,
+      "ft": 118,
+      "b": 68.41,
+      "hd": 66,
+      "g": 1,
+      "ed": 1,
+      "hx": 675,
+      "hy": 15,
+      "g2": 0,
+      "ua2": 112,
+      "fa2": 0,
+      "ed2": 1
+    },
+    "HIP_BAD": {
+      "s": 68.41,
+      "t": 68.41,
+      "rx": -20,
+      "ry": -40,
+      "ft": 118,
+      "b": 108,
+      "hd": 90,
+      "g": 1,
+      "ed": 1,
+      "hx": 675,
+      "hy": 15,
+      "hip": [
+        340,
+        -330
+      ],
+      "ankle": [
+        -20,
+        -40
+      ],
+      "g2": 0,
+      "ua2": 112,
+      "fa2": 0
+    }
+  },
+  "miniatura": {
+    "pose": "REACH",
+    "grip": 1,
+    "zoom": 1.0,
+    "dy": 60
+  },
+  "nombreEnVoz": "Hand release push up with overhead reach",
+  "youtube": {
+    "titulo": "Hand Release Push-Up with Overhead Reach 🔥 Flexión con alcance paso a paso | CrossFit",
+    "descripcion": "🔥 HAND RELEASE PUSH-UP WITH OVERHEAD REACH — pecho, hombros y abdomen en una repetición\n\n¿Tus flexiones se quedan a mitad de camino? Acá el pecho toca el piso siempre. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Arrancá en plancha alta, con el cuerpo en línea.\n2️⃣ Bajá hasta apoyar el pecho en el piso.\n3️⃣ Levantá las dos manos del piso un instante y apoyalas otra vez.\n4️⃣ Subí a la plancha y estirá un brazo adelante y arriba. Después, el otro.\n\n✅ CLAVES DE TÉCNICA\n• Cuerpo en línea\n• Manos al aire\n• Glúteos firmes\n• Cadera sin rotar\n\n🎯 QUÉ TRABAJA\nPectoral mayor · Deltoides anterior · Recto abdominal · Trapecio (inferior) · Tríceps braquial\n\n⏱️ CUÁNTO\n10 repeticiones alternando el brazo, dentro del WOD.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi todavía no te salen las flexiones completas, apoyá las rodillas al subir.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #WOD #Flexiones #HandReleasePushUpWithOverheadReach #Entrenamiento",
+    "tags": [
+      "hand release push-up with overhead reach",
+      "hand release push up",
+      "flexiones de brazos",
+      "flexión con alcance",
+      "lagartijas",
+      "core y pecho",
+      "flexiones en casa",
+      "crossfit",
+      "técnica crossfit",
+      "ejercicios en casa"
+    ]
+  }
+}

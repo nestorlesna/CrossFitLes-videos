@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Standing Calf Stretch",
+      "text": "Gemelos largos, con la ayuda de una pared."
+    },
+    {
+      "id": "02",
+      "text": "Parate frente a una pared y apoyá las dos manos."
+    },
+    {
+      "id": "03",
+      "text": "Llevá un pie bien atrás, con la punta mirando al frente."
+    },
+    {
+      "id": "04",
+      "text": "Pegá el talón al piso, estirá esa rodilla y acercá la cadera a la pared."
+    },
+    {
+      "id": "05",
+      "text": "Si se levanta el talón, acercá un poco el pie."
+    },
+    {
+      "id": "06",
+      "text": "Claves: talón pegado, rodilla estirada, punta al frente y sin rebotes."
+    },
+    {
+      "id": "07",
+      "text": "Quedate treinta segundos con cada pierna."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

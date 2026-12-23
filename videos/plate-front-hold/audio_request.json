@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Plate Front Hold",
+      "text": "Un disco al frente, brazos estirados y a aguantar."
+    },
+    {
+      "id": "02",
+      "text": "Parate derecho y agarrá el disco de los costados, con las dos manos."
+    },
+    {
+      "id": "03",
+      "text": "Subilo con los brazos estirados, hasta la altura del pecho."
+    },
+    {
+      "id": "04",
+      "text": "Quedate firme, con el abdomen apretado y respirando corto."
+    },
+    {
+      "id": "05",
+      "text": "Si te tirás para atrás, usá un disco más liviano."
+    },
+    {
+      "id": "06",
+      "text": "Claves: brazos estirados, hombros bajos y abdomen firme."
+    },
+    {
+      "id": "07",
+      "text": "Aguantá treinta segundos, descansá y repetí tres veces."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

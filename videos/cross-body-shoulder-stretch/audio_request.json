@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Cross-Body Shoulder Stretch",
+      "text": "El clásico para soltar la parte de atrás del hombro."
+    },
+    {
+      "id": "02",
+      "text": "Parate derecho y estirá un brazo al frente, a la altura del hombro."
+    },
+    {
+      "id": "03",
+      "text": "Cruzalo por delante del cuerpo y abrazalo con el otro brazo."
+    },
+    {
+      "id": "04",
+      "text": "Acercalo al pecho con una presión suave, sin girar el torso."
+    },
+    {
+      "id": "05",
+      "text": "Si el hombro sube hacia la oreja, bajalo y volvé a empezar."
+    },
+    {
+      "id": "06",
+      "text": "Claves: brazo estirado, hombro bajo, torso de frente y presión suave."
+    },
+    {
+      "id": "07",
+      "text": "Quedate treinta segundos con cada brazo."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "a5769ed9-696b-499e-8e14-5479aa574cd9",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "1d5cbde5660ff00fbe9d2fe4e8969685b7e1087eeffb5f4d6e3d3afce54616bf",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\a5769ed9-696b-499e-8e14-5479aa574cd9\\blobs\\1d\\1d5cbde5660ff00fbe9d2fe4e8969685b7e1087eeffb5f4d6e3d3afce54616bf"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\a5769ed9-696b-499e-8e14-5479aa574cd9\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "b03511bd284ebd950a757f34b06669a2d8cad5ac19ca75768ba1bb7e06ade59b",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\a5769ed9-696b-499e-8e14-5479aa574cd9\\blobs\\b0\\b03511bd284ebd950a757f34b06669a2d8cad5ac19ca75768ba1bb7e06ade59b"
+    },
+    "meta.json": {
+      "hash": "5c60fdeb1d1f4d55b3619793924daa339f0f8382487e4211536ef06131eb08d2",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\a5769ed9-696b-499e-8e14-5479aa574cd9\\blobs\\5c\\5c60fdeb1d1f4d55b3619793924daa339f0f8382487e4211536ef06131eb08d2"
+    },
+    "package.json": {
+      "hash": "d27eb0ea338a1756f2519d40a520f780e16482787e38df8438333e949a1250e1",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\a5769ed9-696b-499e-8e14-5479aa574cd9\\blobs\\d2\\d27eb0ea338a1756f2519d40a520f780e16482787e38df8438333e949a1250e1"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "bfc579c6-ae55-4cb9-8e3f-d64fb85c5168",
+      "completedAt": 1798018138962,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\barbell-lateral-hop\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

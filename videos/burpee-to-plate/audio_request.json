@@ -1,0 +1,53 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Burpee to Plate",
+      "text": "Un burpee que termina arriba de un disco."
+    },
+    {
+      "id": "02",
+      "text": "Parate frente a un disco apoyado en el piso, a un paso de distancia."
+    },
+    {
+      "id": "03",
+      "text": "Apoyá las manos, llevá los pies atrás y bajá el pecho hasta el piso."
+    },
+    {
+      "id": "04",
+      "text": "Volvé a los pies y saltá al disco con los dos a la vez."
+    },
+    {
+      "id": "05",
+      "text": "Terminá bien parado arriba del disco, con la cadera extendida."
+    },
+    {
+      "id": "06",
+      "text": "Si no te extendés arriba, la repetición no vale."
+    },
+    {
+      "id": "07",
+      "text": "Claves: pecho al piso, pies juntos y bajar del disco con control."
+    },
+    {
+      "id": "08",
+      "text": "Hacé diez repeticiones, a un ritmo que puedas aguantar."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

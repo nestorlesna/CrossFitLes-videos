@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Hang Squat Snatch",
+      "text": "La barra va de las rodillas a arriba de la cabeza, en un solo gesto."
+    },
+    {
+      "id": "02",
+      "text": "Tomá la barra con agarre ancho y bajala hasta las rodillas, con la espalda plana."
+    },
+    {
+      "id": "03",
+      "text": "Subí la barra pegada al muslo, con los hombros por delante."
+    },
+    {
+      "id": "04",
+      "text": "Cuando pasa la mitad del muslo, extendé la cadera con todo."
+    },
+    {
+      "id": "05",
+      "text": "Metete abajo y recibila en sentadilla completa, con los brazos bloqueados."
+    },
+    {
+      "id": "06",
+      "text": "Claves: agarre ancho, espalda plana, acelerar recién en el muslo y brazos bloqueados."
+    },
+    {
+      "id": "07",
+      "text": "Hacé dos repeticiones por serie, con un peso que puedas controlar."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

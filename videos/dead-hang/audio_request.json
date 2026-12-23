@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Dead Hang",
+      "text": "Colgarte de la barra y aguantar. Agarre fuerte y hombros sanos."
+    },
+    {
+      "id": "02",
+      "text": "Agarrá la barra al ancho de los hombros, con las palmas hacia adelante."
+    },
+    {
+      "id": "03",
+      "text": "Despegá los pies y dejá los brazos completamente estirados."
+    },
+    {
+      "id": "04",
+      "text": "Bajá un poco los hombros, lejos de las orejas, y respirá tranquilo."
+    },
+    {
+      "id": "05",
+      "text": "Si te balanceás, frenate: el cuerpo tiene que estar quieto."
+    },
+    {
+      "id": "06",
+      "text": "Claves: brazos estirados, cuerpo quieto, y bajate antes de que falle el agarre."
+    },
+    {
+      "id": "07",
+      "text": "Colgate treinta segundos, descansá y repetí tres veces."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

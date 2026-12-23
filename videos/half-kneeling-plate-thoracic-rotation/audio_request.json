@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Half Kneeling Plate Thoracic Rotation",
+      "text": "Girás la espalda alta con un disco."
+    },
+    {
+      "id": "02",
+      "text": "Apoyá una rodilla en el piso y llevá un disco liviano frente al pecho."
+    },
+    {
+      "id": "03",
+      "text": "Girá el torso hacia el lado de la rodilla que está adelante."
+    },
+    {
+      "id": "04",
+      "text": "Volvé al centro con control. La mirada acompaña al disco."
+    },
+    {
+      "id": "05",
+      "text": "Si se te va la cadera, girá menos: esto es movilidad, no fuerza."
+    },
+    {
+      "id": "06",
+      "text": "Claves: cadera de frente, glúteo firme y disco liviano."
+    },
+    {
+      "id": "07",
+      "text": "Hacé ocho giros, cambiá la rodilla de apoyo y repetí."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

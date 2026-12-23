@@ -1,0 +1,1088 @@
+{
+  "slug": "cuerpo-completo-dia4",
+  "name": "Full Body Workout · Day 4",
+  "nameEs": "Cuerpo completo · Día 4",
+  "badge": "CLASE GUIADA · DÍA 4",
+  "titulo": {
+    "en": [
+      "FULL BODY",
+      "WORKOUT"
+    ],
+    "es": "Rutina de cuerpo completo guiada · seguí la clase"
+  },
+  "cierre": {
+    "titulo": "¡MUY BIEN!",
+    "es": "Terminaste la clase del día 4."
+  },
+  "fuente": {
+    "url": "https://www.youtube.com/watch?v=4L9MV8xRVGg",
+    "canal": "Djanko",
+    "titulo": "CALISTHENICS Program for Beginners | DAY 4 - Full Body Follow Along",
+    "duracion": "15:12",
+    "nota": "Mismo orden y tiempos que el original (40 s de trabajo y 20 s de descanso, medidos al segundo; ver Clases/fuentes/cuerpo-completo-dia4/analisis.md)."
+  },
+  "revisado": false,
+  "notas": "",
+  "initialPose": "STAND",
+  "personaje3d": "calistenia.poses3d.js",
+  "vozCierre": "Muy bien, terminaste la clase.",
+  "capituloIntro": "Intro",
+  "poses": {},
+  "bloques": [
+    {
+      "tipo": "portada",
+      "dur": 7
+    },
+    {
+      "tipo": "pausa",
+      "dur": 7
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Burpees",
+      "es": "Burpees",
+      "dur": 40,
+      "preview": "SQ_HANDS",
+      "entrada": [
+        [
+          "STAND",
+          1,
+          "cut"
+        ],
+        [
+          "STAND",
+          2.4
+        ],
+        [
+          "STAND",
+          1.6,
+          "cut"
+        ]
+      ],
+      "ciclo": [
+        [
+          "SQ_HANDS",
+          0.16
+        ],
+        [
+          "BURPEE_PLANK",
+          0.16
+        ],
+        [
+          "BURPEE_PLANK",
+          0.1
+        ],
+        [
+          "SQ_HANDS",
+          0.16
+        ],
+        [
+          "JUMP",
+          0.14,
+          "power2.out"
+        ],
+        [
+          "STAND",
+          0.28
+        ]
+      ],
+      "segCiclo": 5,
+      "cam3d": {
+        "h": 1.5,
+        "dist": 7.6,
+        "ty": 1
+      },
+      "consejos": [
+        {
+          "en": "Hands down, jump back to a plank, jump in and jump up.",
+          "es": "Manos al piso, saltá atrás a la plancha, volvé y saltá arriba."
+        },
+        {
+          "en": "Land softly with your knees bent.",
+          "es": "Caé suave, con las rodillas flexionadas."
+        }
+      ],
+      "voz": {
+        "en": "Burpees",
+        "es": "Burpees."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Ground Pull Ups",
+      "es": "Dominadas en el piso",
+      "dur": 40,
+      "preview": "GPU_PULL",
+      "entrada": [
+        [
+          "KNEEL_TALL",
+          1,
+          "cut"
+        ],
+        [
+          "KNEEL_TALL",
+          14
+        ],
+        [
+          "SM_DOWN",
+          1.6,
+          "cut"
+        ],
+        [
+          "GPU_REACH",
+          1.4
+        ]
+      ],
+      "ciclo": [
+        [
+          "GPU_PULL",
+          0.5
+        ],
+        [
+          "GPU_REACH",
+          0.5
+        ]
+      ],
+      "segCiclo": 2.6,
+      "consejos": [
+        {
+          "en": "Face down, pull your elbows to your ribs like a pull up.",
+          "es": "Boca abajo, llevá los codos a las costillas como en una dominada."
+        },
+        {
+          "en": "Keep the chest and arms off the floor.",
+          "es": "Pecho y brazos despegados del piso."
+        }
+      ],
+      "voz": {
+        "en": "Ground Pull Ups",
+        "es": "Dominadas en el piso."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Burpees",
+      "es": "Burpees",
+      "dur": 40,
+      "preview": "SQ_HANDS",
+      "entrada": [
+        [
+          "STAND",
+          1,
+          "cut"
+        ],
+        [
+          "STAND",
+          15.4
+        ],
+        [
+          "STAND",
+          1.6,
+          "cut"
+        ]
+      ],
+      "ciclo": [
+        [
+          "SQ_HANDS",
+          0.16
+        ],
+        [
+          "BURPEE_PLANK",
+          0.16
+        ],
+        [
+          "BURPEE_PLANK",
+          0.1
+        ],
+        [
+          "SQ_HANDS",
+          0.16
+        ],
+        [
+          "JUMP",
+          0.14,
+          "power2.out"
+        ],
+        [
+          "STAND",
+          0.28
+        ]
+      ],
+      "segCiclo": 5,
+      "cam3d": {
+        "h": 1.5,
+        "dist": 7.6,
+        "ty": 1
+      },
+      "consejos": [
+        {
+          "en": "Hands down, jump back to a plank, jump in and jump up.",
+          "es": "Manos al piso, saltá atrás a la plancha, volvé y saltá arriba."
+        },
+        {
+          "en": "Land softly with your knees bent.",
+          "es": "Caé suave, con las rodillas flexionadas."
+        }
+      ],
+      "voz": {
+        "en": "Burpees",
+        "es": "Burpees."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Around The World",
+      "es": "Vuelta al mundo",
+      "dur": 40,
+      "preview": "AW_SIDE",
+      "entrada": [
+        [
+          "KNEEL_TALL",
+          1,
+          "cut"
+        ],
+        [
+          "KNEEL_TALL",
+          14
+        ],
+        [
+          "SM_DOWN",
+          1.6,
+          "cut"
+        ],
+        [
+          "GPU_REACH",
+          1.4
+        ]
+      ],
+      "ciclo": [
+        [
+          "AW_SIDE",
+          0.25
+        ],
+        [
+          "AW_BACK",
+          0.25
+        ],
+        [
+          "AW_SIDE",
+          0.25
+        ],
+        [
+          "GPU_REACH",
+          0.25
+        ]
+      ],
+      "segCiclo": 4,
+      "consejos": [
+        {
+          "en": "Sweep your arms from the front to your lower back and back.",
+          "es": "Llevá los brazos de adelante hasta la espalda baja y volvé."
+        },
+        {
+          "en": "Arms off the floor the whole time.",
+          "es": "Los brazos no tocan el piso en todo el recorrido."
+        }
+      ],
+      "voz": {
+        "en": "Around The World",
+        "es": "Vuelta al mundo."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Knees Diamond Push Ups",
+      "es": "Flexiones diamante de rodillas",
+      "dur": 40,
+      "preview": "KNEE_LOW_D",
+      "entrada": [
+        [
+          "KNEEL_TALL",
+          1,
+          "cut"
+        ],
+        [
+          "KNEEL_TALL",
+          15.4
+        ],
+        [
+          "KNEE_HIGH_D",
+          1.6,
+          "cut"
+        ]
+      ],
+      "ciclo": [
+        [
+          "KNEE_LOW_D",
+          0.5
+        ],
+        [
+          "KNEE_HIGH_D",
+          0.5
+        ]
+      ],
+      "segCiclo": 2.6,
+      "consejos": [
+        {
+          "en": "Hands together under your chest, knees down.",
+          "es": "Manos juntas bajo el pecho y rodillas apoyadas."
+        },
+        {
+          "en": "Elbows back, close to your ribs.",
+          "es": "Codos hacia atrás, cerca de las costillas."
+        }
+      ],
+      "voz": {
+        "en": "Knees Diamond Push Ups",
+        "es": "Flexiones diamante de rodillas."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Plank",
+      "es": "Plancha",
+      "dur": 40,
+      "preview": "FPLANK",
+      "entrada": [
+        [
+          "KNEEL_TALL",
+          1,
+          "cut"
+        ],
+        [
+          "KNEEL_TALL",
+          15.4
+        ],
+        [
+          "FPLANK",
+          1.6,
+          "cut"
+        ]
+      ],
+      "moves": [
+        {
+          "loop": [
+            "FPLANK_B",
+            "FPLANK"
+          ],
+          "step": 3,
+          "at": 0.5
+        }
+      ],
+      "consejos": [
+        {
+          "en": "Elbows under shoulders, body in one straight line.",
+          "es": "Codos bajo los hombros y el cuerpo en una sola línea."
+        },
+        {
+          "en": "Squeeze glutes and abs. Keep breathing.",
+          "es": "Apretá glúteos y abdomen. Seguí respirando."
+        }
+      ],
+      "voz": {
+        "en": "Plank",
+        "es": "Plancha."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Knees Push Ups",
+      "es": "Flexiones de rodillas",
+      "dur": 40,
+      "preview": "KNEE_LOW",
+      "entrada": [
+        [
+          "KNEEL_TALL",
+          1,
+          "cut"
+        ],
+        [
+          "KNEEL_TALL",
+          15.4
+        ],
+        [
+          "KNEE_HIGH",
+          1.6,
+          "cut"
+        ]
+      ],
+      "ciclo": [
+        [
+          "KNEE_LOW",
+          0.5
+        ],
+        [
+          "KNEE_HIGH",
+          0.5
+        ]
+      ],
+      "segCiclo": 2.6,
+      "consejos": [
+        {
+          "en": "Knees down, body straight from knees to head.",
+          "es": "Rodillas apoyadas y el cuerpo recto de las rodillas a la cabeza."
+        },
+        {
+          "en": "Chest close to the floor, then push all the way up.",
+          "es": "Bajá el pecho cerca del piso y empujá hasta arriba."
+        }
+      ],
+      "voz": {
+        "en": "Knees Push Ups",
+        "es": "Flexiones de rodillas."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Plank",
+      "es": "Plancha",
+      "dur": 40,
+      "preview": "FPLANK",
+      "entrada": [
+        [
+          "KNEEL_TALL",
+          1,
+          "cut"
+        ],
+        [
+          "KNEEL_TALL",
+          15.4
+        ],
+        [
+          "FPLANK",
+          1.6,
+          "cut"
+        ]
+      ],
+      "moves": [
+        {
+          "loop": [
+            "FPLANK_B",
+            "FPLANK"
+          ],
+          "step": 3,
+          "at": 0.5
+        }
+      ],
+      "consejos": [
+        {
+          "en": "Elbows under shoulders, body in one straight line.",
+          "es": "Codos bajo los hombros y el cuerpo en una sola línea."
+        },
+        {
+          "en": "Squeeze glutes and abs. Keep breathing.",
+          "es": "Apretá glúteos y abdomen. Seguí respirando."
+        }
+      ],
+      "voz": {
+        "en": "Plank",
+        "es": "Plancha."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Pike Walks",
+      "es": "Caminata en pica",
+      "dur": 40,
+      "preview": "PWK450",
+      "entrada": [
+        [
+          "STAND",
+          1,
+          "cut"
+        ],
+        [
+          "STAND",
+          15.4
+        ],
+        [
+          "PWK_STAND",
+          1.6,
+          "cut"
+        ]
+      ],
+      "ciclo": [
+        [
+          "PWK_STAND",
+          0.06
+        ],
+        [
+          "PWK_FOLD",
+          0.07
+        ],
+        [
+          "PWK_S1",
+          0.04
+        ],
+        [
+          "PWK_S2",
+          0.04
+        ],
+        [
+          "PWK_S3",
+          0.04
+        ],
+        [
+          "PWK300",
+          0.04
+        ],
+        [
+          "PWK325",
+          0.02
+        ],
+        [
+          "PWK350",
+          0.02
+        ],
+        [
+          "PWK375",
+          0.02
+        ],
+        [
+          "PWK400",
+          0.02
+        ],
+        [
+          "PWK425",
+          0.02
+        ],
+        [
+          "PWK450",
+          0.02
+        ],
+        [
+          "PWK475",
+          0.02
+        ],
+        [
+          "PWK500",
+          0.02
+        ],
+        [
+          "PWK525",
+          0.02
+        ],
+        [
+          "PWK550",
+          0.02
+        ],
+        [
+          "PWK575",
+          0.02
+        ],
+        [
+          "PWK600",
+          0.02
+        ],
+        [
+          "PWK0",
+          0.04
+        ],
+        [
+          "PWK25",
+          0.02
+        ],
+        [
+          "PWK50",
+          0.02
+        ],
+        [
+          "PWK75",
+          0.02
+        ],
+        [
+          "PWK100",
+          0.02
+        ],
+        [
+          "PWK125",
+          0.02
+        ],
+        [
+          "PWK150",
+          0.02
+        ],
+        [
+          "PWK175",
+          0.02
+        ],
+        [
+          "PWK200",
+          0.02
+        ],
+        [
+          "PWK225",
+          0.02
+        ],
+        [
+          "PWK250",
+          0.02
+        ],
+        [
+          "PWK275",
+          0.02
+        ],
+        [
+          "PWK_S3",
+          0.04
+        ],
+        [
+          "PWK_S2",
+          0.04
+        ],
+        [
+          "PWK_S1",
+          0.04
+        ],
+        [
+          "PWK_FOLD",
+          0.04
+        ],
+        [
+          "PWK_STAND",
+          0.05
+        ]
+      ],
+      "segCiclo": 10,
+      "cam3d": {
+        "h": 1.5,
+        "dist": 6.4,
+        "ty": 0.85,
+        "tz": -0.35
+      },
+      "consejos": [
+        {
+          "en": "Walk your hands out to a plank, then walk them back.",
+          "es": "Caminá con las manos hasta la plancha y volvé caminando."
+        },
+        {
+          "en": "Keep your legs as straight as you can.",
+          "es": "Mantené las piernas lo más estiradas que puedas."
+        }
+      ],
+      "voz": {
+        "en": "Pike Walks",
+        "es": "Caminata en pica."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Squats",
+      "es": "Sentadillas",
+      "dur": 40,
+      "preview": "SQUAT",
+      "entrada": [
+        [
+          "STAND",
+          1,
+          "cut"
+        ],
+        [
+          "STAND",
+          15.4
+        ],
+        [
+          "STAND_C",
+          1.6,
+          "cut"
+        ]
+      ],
+      "ciclo": [
+        [
+          "SQUAT",
+          0.5
+        ],
+        [
+          "STAND_C",
+          0.5
+        ]
+      ],
+      "segCiclo": 2.6,
+      "cam3d": {
+        "h": 1.5,
+        "dist": 6.4,
+        "ty": 0.85
+      },
+      "consejos": [
+        {
+          "en": "Hips back and down, heels on the floor.",
+          "es": "Cadera atrás y abajo, talones apoyados."
+        },
+        {
+          "en": "Knees follow your toes. Chest up.",
+          "es": "Rodillas en la dirección de los pies. Pecho arriba."
+        }
+      ],
+      "voz": {
+        "en": "Squats",
+        "es": "Sentadillas."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Lunges Right Leg",
+      "es": "Estocadas, pierna derecha",
+      "dur": 40,
+      "preview": "FLUNGE",
+      "entrada": [
+        [
+          "STAND",
+          1,
+          "cut"
+        ],
+        [
+          "STAND",
+          15.4
+        ],
+        [
+          "SPLIT_UP",
+          1.6,
+          "cut"
+        ]
+      ],
+      "ciclo": [
+        [
+          "FLUNGE",
+          0.5
+        ],
+        [
+          "SPLIT_UP",
+          0.5
+        ]
+      ],
+      "segCiclo": 2.6,
+      "cam3d": {
+        "h": 1.5,
+        "dist": 6.4,
+        "ty": 0.85
+      },
+      "consejos": [
+        {
+          "en": "Right leg in front, go straight down and up.",
+          "es": "Pierna derecha adelante: bajá y subí derecho."
+        },
+        {
+          "en": "Back knee close to the floor, chest tall.",
+          "es": "Rodilla de atrás cerca del piso y pecho alto."
+        }
+      ],
+      "voz": {
+        "en": "Lunges Right Leg",
+        "es": "Estocadas, pierna derecha."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Lunges Left Leg",
+      "es": "Estocadas, pierna izquierda",
+      "dur": 40,
+      "preview": "FLUNGE@L",
+      "entrada": [
+        [
+          "STAND",
+          1,
+          "cut"
+        ],
+        [
+          "STAND",
+          15.4
+        ],
+        [
+          "SPLIT_UP@L",
+          1.6,
+          "cut"
+        ]
+      ],
+      "ciclo": [
+        [
+          "FLUNGE@L",
+          0.5
+        ],
+        [
+          "SPLIT_UP@L",
+          0.5
+        ]
+      ],
+      "segCiclo": 2.6,
+      "cam3d": {
+        "h": 1.5,
+        "dist": 6.4,
+        "ty": 0.85
+      },
+      "consejos": [
+        {
+          "en": "Now the left leg in front.",
+          "es": "Ahora la pierna izquierda adelante."
+        },
+        {
+          "en": "Push through the front heel to come up.",
+          "es": "Para subir, empujá con el talón de adelante."
+        }
+      ],
+      "voz": {
+        "en": "Lunges Left Leg",
+        "es": "Estocadas, pierna izquierda."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Leg Raises",
+      "es": "Elevación de piernas",
+      "dur": 40,
+      "preview": "LR_UP",
+      "entrada": [
+        [
+          "SIT_REST",
+          1,
+          "cut"
+        ],
+        [
+          "SIT_REST",
+          15.4
+        ],
+        [
+          "LIE",
+          1.6,
+          "cut"
+        ]
+      ],
+      "ciclo": [
+        [
+          "LR_MID",
+          0.22
+        ],
+        [
+          "LR_UP",
+          0.23
+        ],
+        [
+          "LR_MID",
+          0.25
+        ],
+        [
+          "LIE",
+          0.3
+        ]
+      ],
+      "segCiclo": 3.2,
+      "consejos": [
+        {
+          "en": "Legs straight up, then lower them slowly.",
+          "es": "Subí las piernas estiradas y bajalas despacio."
+        },
+        {
+          "en": "Lower back pressed to the floor.",
+          "es": "La zona lumbar pegada al piso."
+        }
+      ],
+      "voz": {
+        "en": "Leg Raises",
+        "es": "Elevación de piernas."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Superman",
+      "es": "Superman",
+      "dur": 40,
+      "preview": "SM_UP",
+      "entrada": [
+        [
+          "KNEEL_TALL",
+          1,
+          "cut"
+        ],
+        [
+          "KNEEL_TALL",
+          14
+        ],
+        [
+          "SM_DOWN",
+          1.6,
+          "cut"
+        ],
+        [
+          "SM_UP",
+          1.4
+        ]
+      ],
+      "moves": [
+        {
+          "loop": [
+            "SM_UP2",
+            "SM_UP"
+          ],
+          "step": 3,
+          "at": 0.5
+        }
+      ],
+      "consejos": [
+        {
+          "en": "Lift arms, chest and legs off the floor and hold.",
+          "es": "Levantá brazos, pecho y piernas del piso y sostené."
+        },
+        {
+          "en": "Look at the floor, neck long.",
+          "es": "Mirá al piso, con el cuello largo."
+        }
+      ],
+      "voz": {
+        "en": "Superman",
+        "es": "Superman."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Hollow Tucked",
+      "es": "Hollow con rodillas recogidas",
+      "dur": 40,
+      "preview": "HOLLOW",
+      "entrada": [
+        [
+          "SIT_REST",
+          1,
+          "cut"
+        ],
+        [
+          "SIT_REST",
+          14
+        ],
+        [
+          "HOOK",
+          1.6,
+          "cut"
+        ],
+        [
+          "HOLLOW",
+          1.4
+        ]
+      ],
+      "moves": [
+        {
+          "loop": [
+            "HOLLOW_B",
+            "HOLLOW"
+          ],
+          "step": 3,
+          "at": 0.5
+        }
+      ],
+      "consejos": [
+        {
+          "en": "Knees in, shoulders off the floor, arms long.",
+          "es": "Rodillas recogidas, hombros despegados y brazos largos."
+        },
+        {
+          "en": "Lower back on the floor. Hold it.",
+          "es": "La zona lumbar apoyada. Sostené."
+        }
+      ],
+      "voz": {
+        "en": "Hollow Tucked",
+        "es": "Hollow con rodillas recogidas."
+      }
+    },
+    {
+      "tipo": "cierre",
+      "dur": 18,
+      "entrada": [
+        [
+          "KNEEL_TALL",
+          0.6,
+          "cut"
+        ]
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "SQ_HANDS",
+    "badge": "CLASE GUIADA · DÍA 4",
+    "head": [
+      "FULL BODY",
+      "WORKOUT"
+    ],
+    "es": "Cuerpo completo · seguí la clase",
+    "chip": "15 MIN · SIN EQUIPAMIENTO",
+    "size": 190,
+    "zoom": 1.2,
+    "dx": 40,
+    "dy": 40,
+    "cam3d": {
+      "h": 1.5,
+      "dist": 6.4,
+      "ty": 0.85
+    }
+  },
+  "youtube": {
+    "titulo": "Full Body Workout Follow Along 🔥 15 min | Rutina de cuerpo completo en casa (Día 4)",
+    "descripcion": "Rutina de cuerpo completo de 15 minutos para hacer conmigo, en casa y sin equipamiento: burpees, flexiones, plancha, caminata en pica, sentadillas, estocadas y abdomen. Día 4 de un programa de calistenia para principiantes.\n\n🎬 Clase original: esta rutina reproduce, ejercicio por ejercicio y con los mismos tiempos, la clase «{{FUENTE_TITULO}}» de {{FUENTE_CANAL}} → {{FUENTE_URL}}\nLa animación, los textos, la música y la voz son nuestros.\n\n⏱️ CAPÍTULOS\n{{CAPITULOS}}\n\n📋 QUÉ VAS A HACER\n• Burpees · burpees\n• Ground Pull Ups · dominadas en el piso\n• Around The World · vuelta al mundo\n• Knees Diamond Push Ups · flexiones diamante de rodillas\n• Plank · plancha\n• Knees Push Ups · flexiones de rodillas\n• Pike Walks · caminata en pica\n• Squats · sentadillas\n• Lunges Right Leg · estocadas, pierna derecha\n• Lunges Left Leg · estocadas, pierna izquierda\n• Leg Raises · elevación de piernas\n• Superman · superman\n• Hollow Tucked · hollow con rodillas recogidas\n\n🔔 CÓMO SEGUIRLA\n40 segundos de trabajo y 20 de descanso: el anillo marca los segundos. En los descansos ves qué viene y, cuando faltan 3 segundos, suenan 3 pips para arrancar. Abajo tenés un consejo de técnica.\n\n{{DESLINDE}}\n\n#calistenia #followalong #fullbody #rutinaencasa #principiantes #burpees",
+    "tags": [
+      "rutina cuerpo completo en casa",
+      "full body workout follow along",
+      "calistenia principiantes",
+      "burpees",
+      "flexiones de rodillas",
+      "sentadillas",
+      "estocadas",
+      "rutina sin equipamiento",
+      "entrenamiento en casa 15 minutos",
+      "calisthenics beginners"
+    ]
+  }
+}

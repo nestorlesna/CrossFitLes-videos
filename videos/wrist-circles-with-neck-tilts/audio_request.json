@@ -1,0 +1,53 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Wrist Circles with Neck Tilts",
+      "text": "Muñecas y cuello, dos calentamientos en uno."
+    },
+    {
+      "id": "02",
+      "text": "Entrelazá los dedos frente al pecho y bajá los hombros."
+    },
+    {
+      "id": "03",
+      "text": "Empezá a girar las muñecas y no pares."
+    },
+    {
+      "id": "04",
+      "text": "Mientras tanto, llevá la cabeza a un lado y al otro, bien lento."
+    },
+    {
+      "id": "05",
+      "text": "Después, adelante y atrás. Hacia atrás, muy suave."
+    },
+    {
+      "id": "06",
+      "text": "No tires la cabeza hasta el fondo: quedate en lo cómodo."
+    },
+    {
+      "id": "07",
+      "text": "Claves: hombros abajo, cuello lento y muñecas sin parar."
+    },
+    {
+      "id": "08",
+      "text": "Hacelo treinta segundos y cambiá el sentido de las muñecas."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

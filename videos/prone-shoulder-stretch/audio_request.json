@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Prone Shoulder Stretch",
+      "text": "Boca abajo, para abrir el pecho y el hombro."
+    },
+    {
+      "id": "02",
+      "text": "Acostate boca abajo, con un brazo estirado hacia el costado."
+    },
+    {
+      "id": "03",
+      "text": "Apoyá la otra mano cerca del pecho y empujá suave."
+    },
+    {
+      "id": "04",
+      "text": "Girá el cuerpo hacia el brazo estirado y pasá la pierna por atrás."
+    },
+    {
+      "id": "05",
+      "text": "Quedate donde sientas el estiramiento, nunca dolor."
+    },
+    {
+      "id": "06",
+      "text": "Claves: giro lento, respiración honda, y pará si duele adelante del hombro."
+    },
+    {
+      "id": "07",
+      "text": "Quedate treinta segundos con cada brazo."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

@@ -1,0 +1,485 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · FUERZA",
+      "head": [
+        "HIGH HANG",
+        "SQUAT SNATCH"
+      ],
+      "vo": "Barbell High Hang Squat Snatch: el arranque más corto, todo sale de la cadera.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "HANG_H",
+              0.6
+            ],
+            [
+              "DIP",
+              0.4
+            ],
+            [
+              "EXT",
+              0.3
+            ],
+            [
+              "PULL",
+              0.3
+            ],
+            [
+              "RECEIVE",
+              0.7
+            ],
+            [
+              "LOCK",
+              0.8
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA EN",
+        "LA CADERA"
+      ],
+      "sub": "Agarre ancho",
+      "vo": "Parate con agarre ancho y la barra apoyada en el pliegue de la cadera.",
+      "moves": [
+        {
+          "cut": "STAND_BAR",
+          "at": 0
+        },
+        {
+          "to": "HANG_H",
+          "at": 0.8,
+          "dur": 0.6
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "EN LA CADERA",
+          "anchor": "start",
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "CARGÁ",
+        "PIERNAS"
+      ],
+      "sub": "Torso derecho",
+      "vo": "Flexioná un poco las rodillas, con el torso derecho y los brazos largos.",
+      "moves": [
+        {
+          "cut": "HANG_H",
+          "at": 0
+        },
+        {
+          "to": "DIP",
+          "at": 0.8,
+          "dur": 0.6
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "BRAZOS LARGOS",
+          "anchor": "start",
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "EXPLOTÁ"
+      ],
+      "sub": "Cadera a fondo",
+      "vo": "Extendé la cadera con fuerza: eso es lo que hace volar la barra.",
+      "moves": [
+        {
+          "cut": "DIP",
+          "at": 0
+        },
+        {
+          "to": "EXT",
+          "at": 0.7,
+          "dur": 0.3
+        },
+        {
+          "to": "PULL",
+          "at": 1.15,
+          "dur": 0.35
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "CADERA A FONDO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "RÁPIDO",
+        "ABAJO"
+      ],
+      "sub": "Codos bloqueados",
+      "vo": "Metete rápido bajo la barra y recibila con los codos bloqueados.",
+      "moves": [
+        {
+          "cut": "PULL",
+          "at": 0
+        },
+        {
+          "to": "RECEIVE",
+          "at": 0.6,
+          "dur": 0.4
+        },
+        {
+          "to": "LOCK",
+          "at": 3.0,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "3",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "CODOS BLOQUEADOS",
+          "anchor": "start",
+          "at": 1.3
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "SIN CODOS",
+        "FLOJOS"
+      ],
+      "sub": "Empujá la barra arriba",
+      "vo": "Si los codos quedan flojos, la barra se te viene encima.",
+      "moves": [
+        {
+          "cut": "RECEIVE",
+          "at": 0
+        },
+        {
+          "to": "ELBOW_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "RECEIVE",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "CODOS FLOJOS NO",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.62,
+      "keys": [
+        "Barra en la cadera",
+        "Brazos largos",
+        "Cadera explosiva",
+        "Codos bloqueados"
+      ],
+      "vo": "Claves: brazos largos, cadera explosiva y codos bloqueados al recibir.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "HANG_H",
+              0.5
+            ],
+            [
+              "DIP",
+              0.4
+            ],
+            [
+              "EXT",
+              0.3
+            ],
+            [
+              "PULL",
+              0.3
+            ],
+            [
+              "RECEIVE",
+              0.7
+            ],
+            [
+              "LOCK",
+              0.7
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3 REPS"
+      ],
+      "sub": "Peso liviano, bien rápido",
+      "vo": "Hacé tres repeticiones livianas, buscando velocidad.",
+      "chips": [
+        {
+          "label": "1 · CARGÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · EXPLOTÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · ABAJO",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "HANG_H",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "DIP",
+              0.4
+            ],
+            [
+              "EXT",
+              0.3
+            ],
+            [
+              "PULL",
+              0.3
+            ],
+            [
+              "RECEIVE",
+              0.7
+            ],
+            [
+              "LOCK",
+              0.7
+            ],
+            [
+              "HANG_H",
+              0.8
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "barbell-high-hang-squat-snatch",
+  "name": "Barbell High Hang Squat Snatch",
+  "category": "CROSSFIT · FUERZA",
+  "tags": [
+    "Piernas",
+    "Hombros",
+    "Espalda"
+  ],
+  "descripcion": "Arrancada desde el hang alto: la barra arranca en la cadera con agarre ancho, se extiende la cadera con fuerza y se recibe sobre la cabeza en sentadilla completa, terminando de pie.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 450,
+    "y": 1509,
+    "scale": 0.74
+  },
+  "initialPose": "STAND_BAR",
+  "props": [
+    {
+      "type": "barbell",
+      "r": 74
+    }
+  ],
+  "poses": {
+    "STAND_BAR": {
+      "g": 1,
+      "ed": 1,
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "hx": 30,
+      "hy": -424
+    },
+    "HANG_H": {
+      "g": 1,
+      "ed": 1,
+      "s": 8,
+      "t": -16,
+      "b": 10,
+      "hd": 4,
+      "hx": 40,
+      "hy": -425
+    },
+    "DIP": {
+      "s": 16,
+      "t": -34,
+      "b": 16,
+      "hd": 8,
+      "g": 0,
+      "ua": 2,
+      "fa": 0,
+      "ua2": 2,
+      "fa2": 0
+    },
+    "EXT": {
+      "s": -4,
+      "t": 4,
+      "b": -8,
+      "hd": -6,
+      "ft": -22,
+      "ft2": -22,
+      "g": 0,
+      "ua": 6,
+      "fa": 0,
+      "ua2": 6,
+      "fa2": 0
+    },
+    "PULL": {
+      "s": -2,
+      "t": 2,
+      "b": -4,
+      "hd": -4,
+      "ft": -16,
+      "ft2": -16,
+      "g": 0,
+      "ua": 100,
+      "fa": -106,
+      "ua2": 100,
+      "fa2": -106
+    },
+    "RECEIVE": {
+      "hip": [
+        -135,
+        -212
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 32,
+      "hd": 16,
+      "ua": 172,
+      "fa": 6,
+      "ua2": 170,
+      "fa2": 6
+    },
+    "LOCK": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 2,
+      "ua": 178,
+      "fa": 2,
+      "ua2": 176,
+      "fa2": 2
+    },
+    "ELBOW_BAD": {
+      "hip": [
+        -135,
+        -212
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 36,
+      "hd": 18,
+      "ua": 150,
+      "fa": 40,
+      "ua2": 148,
+      "fa2": 44
+    }
+  },
+  "miniatura": {
+    "pose": "RECEIVE",
+    "grip": 0,
+    "zoom": 1.12,
+    "dy": 170
+  },
+  "youtube": {
+    "titulo": "Barbell High Hang Squat Snatch 🔥 Arranque desde la cadera paso a paso | CrossFit",
+    "descripcion": "🔥 BARBELL HIGH HANG SQUAT SNATCH — velocidad para meterte abajo de la barra\n\n¿Te falta velocidad para meterte bajo la barra? Desde la cadera no hay margen: o sos rápido o no sale. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Parate con agarre ancho y la barra apoyada en el pliegue de la cadera.\n2️⃣ Flexioná un poco las rodillas, con el torso derecho y los brazos largos.\n3️⃣ Extendé la cadera con fuerza: eso es lo que hace volar la barra.\n4️⃣ Metete rápido bajo la barra y recibila con los codos bloqueados.\n\n✅ CLAVES DE TÉCNICA\n• Barra en la cadera\n• Brazos largos\n• Cadera explosiva\n• Codos bloqueados\n\n🎯 QUÉ TRABAJA\nRecto femoral · Deltoides anterior · Bíceps femoral · Recto abdominal · Trapecio (superior) · Glúteo mayor · Erectores espinales\n\n⏱️ CUÁNTO\n3 repeticiones por serie con peso liviano, en activación o habilidad.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi nunca hiciste levantamientos olímpicos, empezá con un palo o la barra vacía y con un coach al lado.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #Fuerza #Snatch #BarbellHighHangSquatSnatch #Entrenamiento",
+    "tags": [
+      "barbell high hang squat snatch",
+      "high hang snatch",
+      "arranque desde la cadera",
+      "snatch técnica",
+      "halterofilia",
+      "arranque olímpico",
+      "levantamiento olímpico",
+      "crossfit",
+      "técnica crossfit",
+      "entrenamiento funcional"
+    ]
+  }
+}

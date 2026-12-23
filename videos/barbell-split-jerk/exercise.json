@@ -1,0 +1,502 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · FUERZA",
+      "head": [
+        "BARBELL",
+        "SPLIT JERK"
+      ],
+      "vo": "Barbell Split Jerk: la forma más estable de llevar mucho peso arriba de la cabeza.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "RACK",
+              0.6
+            ],
+            [
+              "DIP",
+              0.4
+            ],
+            [
+              "DRIVE",
+              0.25
+            ],
+            [
+              "SPLIT",
+              0.8
+            ],
+            [
+              "OH_ST",
+              0.8
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "BARRA EN",
+        "HOMBROS"
+      ],
+      "sub": "Codos adelante",
+      "vo": "Sacá la barra del rack y apoyala en los hombros, con los codos adelante.",
+      "moves": [
+        {
+          "cut": "RACK",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "CODOS ADELANTE",
+          "anchor": "start",
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "DIP",
+        "CORTO"
+      ],
+      "sub": "Vertical, torso derecho",
+      "vo": "Flexioná apenas las rodillas, con el torso bien derecho.",
+      "moves": [
+        {
+          "cut": "RACK",
+          "at": 0
+        },
+        {
+          "to": "DIP",
+          "at": 0.8,
+          "dur": 0.6
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "TORSO DERECHO",
+          "anchor": "start",
+          "at": 1.4
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "EMPUJÁ",
+        "Y TIJERA"
+      ],
+      "sub": "Una adelante, otra atrás",
+      "vo": "Empujá fuerte con las piernas y caé en tijera, con los brazos bloqueados.",
+      "moves": [
+        {
+          "cut": "DIP",
+          "at": 0
+        },
+        {
+          "to": "DRIVE",
+          "at": 0.6,
+          "dur": 0.25
+        },
+        {
+          "to": "SPLIT",
+          "at": 0.95,
+          "dur": 0.4
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "BRAZOS BLOQUEADOS",
+          "anchor": "start",
+          "at": 1.6
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "JUNTÁ",
+        "LOS PIES"
+      ],
+      "sub": "Primero el de adelante",
+      "vo": "Para terminar, juntá primero el pie de adelante y después el de atrás.",
+      "moves": [
+        {
+          "cut": "SPLIT",
+          "at": 0
+        },
+        {
+          "to": "FRONT_IN",
+          "at": 1.0,
+          "dur": 0.7
+        },
+        {
+          "to": "OH_ST",
+          "at": 2.4,
+          "dur": 0.7
+        }
+      ],
+      "numeral": "3",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "1º ADELANTE",
+          "anchor": "start",
+          "at": 1.3,
+          "out": 2.4
+        },
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "2º ATRÁS",
+          "anchor": "start",
+          "at": 2.7
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "SIN CAERTE",
+        "ADELANTE"
+      ],
+      "sub": "El dip es vertical",
+      "vo": "Ojo: si el pecho cae en el dip, la barra se te va para adelante.",
+      "moves": [
+        {
+          "cut": "DIP",
+          "at": 0
+        },
+        {
+          "to": "DIP_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "DIP",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "PECHO CAÍDO NO",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.62,
+      "keys": [
+        "Dip corto y vertical",
+        "Empuje con las piernas",
+        "Brazos bloqueados",
+        "Primero vuelve el de adelante"
+      ],
+      "vo": "Claves: dip corto, empuje de piernas y brazos bloqueados.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "RACK",
+              0.6
+            ],
+            [
+              "DIP",
+              0.4
+            ],
+            [
+              "DRIVE",
+              0.25
+            ],
+            [
+              "SPLIT",
+              0.8
+            ],
+            [
+              "OH_ST",
+              0.7
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "3-3-2-2-1-1"
+      ],
+      "sub": "Subí el peso de a poco",
+      "vo": "Hacé series de tres, dos y una repetición, subiendo el peso de a poco.",
+      "chips": [
+        {
+          "label": "1 · DIP",
+          "at": 0.6
+        },
+        {
+          "label": "2 · TIJERA",
+          "at": 1.1
+        },
+        {
+          "label": "3 · JUNTÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "RACK",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "DIP",
+              0.4
+            ],
+            [
+              "DRIVE",
+              0.25
+            ],
+            [
+              "SPLIT",
+              0.8
+            ],
+            [
+              "FRONT_IN",
+              0.5
+            ],
+            [
+              "OH_ST",
+              0.6
+            ],
+            [
+              "RACK",
+              0.7
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "barbell-split-jerk",
+  "name": "Barbell Split Jerk",
+  "category": "CROSSFIT · FUERZA",
+  "tags": [
+    "Hombros",
+    "Piernas",
+    "Core"
+  ],
+  "descripcion": "Con la barra en front rack sobre los hombros (sacada del rack), hacer un dip corto de piernas y empujar de forma explosiva con piernas y cadera para llevar la barra por encima de la cabeza, metiéndose abajo con las piernas en tijera (una adelante y otra atrás) y recibiéndola con los brazos bloqueados. Para terminar se junta primero el pie de adelante y después el de atrás, con la barra arriba.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 450,
+    "y": 1509,
+    "scale": 0.7
+  },
+  "initialPose": "RACK",
+  "props": [
+    {
+      "type": "barbell",
+      "torso": [
+        64,
+        36
+      ],
+      "r": 74,
+      "blend": true
+    }
+  ],
+  "poses": {
+    "RACK": {
+      "s": 0,
+      "t": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 90,
+      "fa": 176,
+      "ua2": 94,
+      "fa2": 172,
+      "bf": 1,
+      "b": 0
+    },
+    "DIP": {
+      "s": 14,
+      "t": -30,
+      "hd": 2,
+      "g": 0,
+      "ua": 88,
+      "fa": 176,
+      "ua2": 92,
+      "fa2": 172,
+      "bf": 1,
+      "b": 2
+    },
+    "DRIVE": {
+      "s": -4,
+      "t": 4,
+      "hd": -2,
+      "ft": -16,
+      "ft2": -16,
+      "g": 0,
+      "ua": 92,
+      "fa": 176,
+      "ua2": 96,
+      "fa2": 172,
+      "bf": 1,
+      "b": -2
+    },
+    "SPLIT": {
+      "hip": [
+        -10,
+        -410
+      ],
+      "ankle": [
+        170,
+        0
+      ],
+      "ankle2": [
+        -200,
+        -40
+      ],
+      "b": 0,
+      "hd": 6,
+      "ft2": 35,
+      "g": 0,
+      "ua": 182,
+      "fa": 0,
+      "ua2": 182,
+      "fa2": 0,
+      "bf": 0
+    },
+    "OH_ST": {
+      "hip": [
+        0,
+        -470
+      ],
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 6,
+      "g": 0,
+      "ua": 182,
+      "fa": 0,
+      "ua2": 182,
+      "fa2": 0,
+      "bf": 0
+    },
+    "FRONT_IN": {
+      "hip": [
+        -60,
+        -448
+      ],
+      "ankle": [
+        20,
+        0
+      ],
+      "ankle2": [
+        -190,
+        -30
+      ],
+      "b": 0,
+      "hd": 6,
+      "ft2": 35,
+      "g": 0,
+      "ua": 182,
+      "fa": 0,
+      "ua2": 182,
+      "fa2": 0,
+      "bf": 0
+    },
+    "DIP_BAD": {
+      "s": 20,
+      "t": -44,
+      "hd": 16,
+      "g": 0,
+      "ua": 88,
+      "fa": 176,
+      "ua2": 92,
+      "fa2": 172,
+      "bf": 1,
+      "b": 22
+    }
+  },
+  "miniatura": {
+    "pose": "SPLIT",
+    "grip": 0,
+    "zoom": 1.05,
+    "dy": 170
+  },
+  "youtube": {
+    "titulo": "Barbell Split Jerk 🔥 Envión en tijera paso a paso | CrossFit",
+    "descripcion": "🔥 BARBELL SPLIT JERK — más peso arriba de la cabeza, con base firme\n\n¿La barra se te va para adelante cuando la empujás? La tijera te da una base larga y estable. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Sacá la barra del rack y apoyala en los hombros, con los codos adelante.\n2️⃣ Flexioná apenas las rodillas, con el torso bien derecho.\n3️⃣ Empujá fuerte con las piernas y caé en tijera, con los brazos bloqueados.\n4️⃣ Para terminar, juntá primero el pie de adelante y después el de atrás.\n\n✅ CLAVES DE TÉCNICA\n• Dip corto y vertical\n• Empuje con las piernas\n• Brazos bloqueados\n• Primero vuelve el de adelante\n\n🎯 QUÉ TRABAJA\nDeltoides anterior · Recto femoral · Recto abdominal · Trapecio (superior) · Glúteo mayor · Tríceps braquial\n\n⏱️ CUÁNTO\n3-3-2-2-1-1 repeticiones con 30 a 35 kg, en la parte de fuerza.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi nunca hiciste levantamientos olímpicos, empezá con un palo o la barra vacía y con un coach al lado.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #Fuerza #SplitJerk #BarbellSplitJerk #Entrenamiento",
+    "tags": [
+      "barbell split jerk",
+      "split jerk técnica",
+      "envión en tijera",
+      "jerk crossfit",
+      "halterofilia",
+      "clean and jerk",
+      "levantamiento olímpico",
+      "crossfit",
+      "técnica crossfit",
+      "entrenamiento funcional"
+    ]
+  }
+}

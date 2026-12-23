@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "72b87a81-1624-4777-aa94-8d324ad6ac36",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\72b87a81-1624-4777-aa94-8d324ad6ac36\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\72b87a81-1624-4777-aa94-8d324ad6ac36\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "cef5d938edcc2b52119664d53acb3e570a4f1f0b931534fa5cb7cab45196cb10",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\72b87a81-1624-4777-aa94-8d324ad6ac36\\blobs\\ce\\cef5d938edcc2b52119664d53acb3e570a4f1f0b931534fa5cb7cab45196cb10"
+    },
+    "meta.json": {
+      "hash": "b7c82f904d5e272b790a367790012a9d1f99104a03b82662bc75fa73c4b22265",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\72b87a81-1624-4777-aa94-8d324ad6ac36\\blobs\\b7\\b7c82f904d5e272b790a367790012a9d1f99104a03b82662bc75fa73c4b22265"
+    },
+    "package.json": {
+      "hash": "dd4e43e271d3ad1843bb70d891a79ea5716eb8020b688eac41b9850828c0c153",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\72b87a81-1624-4777-aa94-8d324ad6ac36\\blobs\\dd\\dd4e43e271d3ad1843bb70d891a79ea5716eb8020b688eac41b9850828c0c153"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "c7bbbb72-c56e-4e40-8d4b-42931a20757b",
+      "completedAt": 1798018436159,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\dumbbell-zottman-curl\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

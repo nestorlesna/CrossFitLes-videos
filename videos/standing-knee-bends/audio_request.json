@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Standing Knee Bends",
+      "text": "Flexiones suaves, para calentar las rodillas."
+    },
+    {
+      "id": "02",
+      "text": "Parate con los pies separados y apoyá las manos en los muslos."
+    },
+    {
+      "id": "03",
+      "text": "Flexioná un poco las rodillas, sin llegar a la sentadilla."
+    },
+    {
+      "id": "04",
+      "text": "Volvé a estirar, sin trabarlas, y seguí a ritmo suave."
+    },
+    {
+      "id": "05",
+      "text": "Esto no es una sentadilla: quedate en la parte de arriba."
+    },
+    {
+      "id": "06",
+      "text": "Claves: talones apoyados, rodillas en la línea de los pies y sin rebotes."
+    },
+    {
+      "id": "07",
+      "text": "Hacé quince repeticiones suaves."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

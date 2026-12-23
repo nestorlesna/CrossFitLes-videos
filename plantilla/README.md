@@ -77,7 +77,7 @@ Página única y autocontenida (datos embebidos, abre con doble clic, sin servid
 1. `node plantilla/make-exercise.mjs --checklist` (actualiza `CHECKLIST.md`).
 2. `node plantilla/make-informacion.mjs` (escribe `informacion.html` en la raíz).
 
-**Fuentes que lee** (si cambia el formato de alguna, ajustar `plantilla/make-informacion.mjs`): `CHECKLIST.md` (las 3 tablas: ejercicios, máquinas, dataset; 22 columnas, o 19 en filas pendientes), `vinculos.csv` (id largo/corto), `cortos-subidos.csv`, `programacion-largos-subidos.csv` (fecha/hora programada), `largos-miniatura-pendiente.csv` y `ejercicios/{ejercicios,maquinas,dataset}.csv` (grupo muscular y slug de las filas sin video).
+**Fuentes que lee** (si cambia el formato de alguna, ajustar `plantilla/make-informacion.mjs`): `CHECKLIST.md` (las 3 tablas: ejercicios, máquinas, dataset; 22 columnas, o 19 en filas pendientes), `vinculos.csv` (id largo/corto), `cortos-subidos.csv`, `programacion-largos-subidos.csv` (fecha/hora programada), `largos-miniatura-pendiente.csv`, `ejercicios/{ejercicios,maquinas,dataset}.csv` (grupo muscular y slug de las filas sin video), `Clases/LISTA.md` (clases follow-along 16:9) y `videos-largos/LISTA.md` (videos largos 16:9). Las dos últimas son secciones aparte en el buscador («Clases» y «Videos largos») con sus propios estados: voz, check, render, miniatura, texto de YouTube, en YouTube (largos) y revisado; el link al original y el título de la ficha salen de la primera columna.
 **Archivos del generador:** `plantilla/make-informacion.mjs` (parsea y arma el JSON) + `plantilla/informacion.template.html` (diseño y buscador; el marcador `/*__DATA__*/null` se reemplaza por los datos). El diseño se cambia en la plantilla, nunca en `informacion.html` (se pisa).
 
 Flags: `--force-tts`, `--no-check`, `--no-snapshot`, `--prefijo=OC` o `--prefijo=OC_2` (con `--render`: el video sale como `salida/OC_<slug>.mp4` / `salida/OC_2_<slug>.mp4`; el `_` final lo agrega el script; el nombre queda en `.pipeline.json` → `archivo` y el CHECKLIST lo encuentra).
@@ -179,6 +179,7 @@ del ejercicio (no la de pie). Se arma en `videos/<slug>/miniatura/` con `buildIn
 | `scroll` | velocidad del piso que se desplaza en esa escena (px/s; negativa = camina para atrás, 0 = quieto). Pisa a `floorScroll` |
 | `topview` con `"mode": "bar"` | tarjeta "vista de arriba" con la barra y el atleta al costado; `at` = salta al otro lado, `at: null` = quieta (burpee lateral) |
 | `topview` con `"mode": "9090"` | tarjeta "vista de arriba" sentado en 90/90; `at` = momento en que las piernas cambian de lado (espejo), `from: -1` arranca espejado, `at: null` = quieta |
+| `topview` con `"mode": "libre"` | tarjeta dibujada en la ficha (viewBox 252×300, texto en y 294): `vista`, `fondo` y `encima` (SVG quieto) y `grupos: [{ "svg", "anim": { rotation\|x\|y\|scaleX\|scaleY\|opacity: [v0, v1…], "origin": "126 178", "dur", "at", "ease" } }]` (cada grupo se anima en ciclo), `label`. Para giros y círculos que de perfil no se ven. Ayudas en `plantilla/normales/base.py` (`card`, `an`, `ln`, `ci`, `rc`); ejemplos: `elbow-circles`, `standing-hip-circles`, `butterfly-stretch` |
 | `topview` | tarjeta "vista de arriba" acostado boca arriba, brazos en T, piernas que giran al costado: `{ "angle": -62, "at", "dur", "back"?, "label" }` (`back` = vuelve y cae al otro lado). Torsiones en el piso |
 | `keys` | lista de claves (strings, o `{ "text", "at" }`) |
 | `chips` | `[{ "label": "1 · FLEXIONÁ", "at": 2.6 }]` se iluminan a ese tiempo |
@@ -265,6 +266,7 @@ devuelve cuánto subió. Usarlo en toda máquina con pila (ver `GENERAR_VIDEOS_M
 | `kettlebell` + `hand: "far"` | igual que `kettlebell` | segunda pesa en la mano lejana, detrás del cuerpo (farmer carry: dos props, ver `kettlebell-farmer-carry`) |
 | `dumbbell` | `off`, `r` | mancuerna vista de punta en la mano que diga la pose: `dh 0` cercana (bajo el brazo cercano), `dh 1` lejana (atrás). Con `bf 1` queda suelta en el piso en `bx, by`. Cambio de mano: las dos manos en la mancuerna (`g 1` + `g2 1`) y recién ahí `dh` (ver `alternating-single-arm-dumbbell-power-snatch`) |
 | `dumbbell` + `hand` + `side` | `hand: "near"/"far"`, `side: true` | mancuerna fija en una mano (ignora `dh`) y vista de costado (manija hacia adelante): dos props para una en cada mano (ver `weighted-lunge`) |
+| `dumbbell` + `swing: true` | — | mancuerna agarrada de una punta, colgando en línea con el brazo (ver `american-dumbbell-swing`) |
 | `wallball` + `wall: false` + `depth: true` | | balón medicinal sin pared; con `depth` pasa por delante (`pz 1`) o por detrás (`pz 0`) del cuerpo (ver `russian-twist`) |
 | `barbell` + `blend: true` | con `torso` | `bf 1` = barra en el rack (fija al tronco), `bf 0` = en las manos: del rack frontal a arriba de la cabeza (ver `barbell-thruster`) |
 | `sled` | `len`, `post` | trineo en `x = bx` de la pose (cerca para empujar, lejos para tirar); `rp 1` muestra la soga del gancho a la mano cercana (ver `sled-push-pull`) |
@@ -274,6 +276,8 @@ devuelve cuánto subió. Usarlo en toda máquina con pila (ver `GENERAR_VIDEOS_M
 | `jumprope` | `c [dx,dy]`, `rx`, `ry` | cuerda que gira alrededor de la cadera (+c) en una elipse; fase `rp` (0 = bajo los pies, 0.5 = arriba). Ciclo: `seq [[AIR(rp 0), 0.01], [LAND(rp .5), t], [AIR2(rp 1), t]]` (el salto de 1 a 0 no se ve). Ver `jump-rope` |
 | `wall` | `x`, `h` | pared fija (escenario, fuera del rig). Ojo con `h`: si es muy alta cruza la portada y la lista de claves (≈ 880). Ver `wall-shoulder-stretch` |
 | `band` | `anchor [x,y]`, `hand` (`near`/`both`), `post [x,h]`, `layer` (`mid`/`back`), `color` | banda elástica del ancla a la(s) mano(s); `post` dibuja el parante (escenario, se atenúa en claves). Ancla alta adelante = pushdown; ancla a la altura de la mano con `layer: "mid"` = rotación externa. Ver `band-triceps-pushdown`, `band-external-rotation` |
+| `band` + `hand: "knee"` / `"kneeFar"` | `anchor`, `post` | la banda termina en un aro alrededor de la rodilla (ver `banded-90-90-hip-internal-rotation`) |
+| `plate` + `flat: true` | `x`, `r`, `h` | disco acostado en el piso, quieto, para subirse (ver `burpee-to-plate`) |
 | `partner` | `x` | compañero frente a frente: copia espejada del atleta (`<use>`) alrededor de x (rig px); hace el mismo movimiento a la vez. Con `shadow: false`. Ver `partner-wall-ball-sit-up` |
 | `wallball` + `mirror: x` | `arc` | balón que se pasan con el `partner`: bf 0 = mis manos, 1 = las del compañero (con arco al cruzar); se dibuja encima de los dos |
 | `floorbar` | `x0`, `x1`, `r` | barra en el piso paralela al cuerpo (larga, discos de canto). `pz 0` = detrás del atleta, `pz 1` = delante: el salto lateral por encima se lee con el cambio de profundidad (ver `burpee-over-the-bar`) |

@@ -1,0 +1,410 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · ENTRADA EN CALOR",
+      "head": [
+        "DIAGONAL",
+        "RAISE"
+      ],
+      "vo": "Band Single-Arm Diagonal Raise: como desenvainar una espada, para despertar los hombros.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "LOW",
+              0.7
+            ],
+            [
+              "MID",
+              0.4
+            ],
+            [
+              "HIGH",
+              0.8
+            ],
+            [
+              "MID",
+              0.4
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "PISÁ",
+        "LA BANDA"
+      ],
+      "sub": "Mano en la cadera contraria",
+      "vo": "Pisá la banda y agarrá la otra punta frente a la cadera contraria.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "LOW",
+          "at": 0.8,
+          "dur": 0.7
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "CADERA OPUESTA",
+          "anchor": "start",
+          "at": 1.6
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "CRUZÁ EN",
+        "DIAGONAL"
+      ],
+      "sub": "Hacia arriba y afuera",
+      "vo": "Llevá el brazo en diagonal, cruzando el cuerpo hacia arriba y afuera.",
+      "moves": [
+        {
+          "cut": "LOW",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.8,
+          "dur": 0.7
+        },
+        {
+          "to": "HIGH",
+          "at": 1.6,
+          "dur": 0.8
+        },
+        {
+          "to": "LOW",
+          "at": 4.2,
+          "dur": 0.8
+        }
+      ],
+      "topview": {
+        "mode": "libre",
+        "vista": "VISTA DE FRENTE",
+        "label": "EN DIAGONAL",
+        "fondo": "<line x1=\"114\" y1=\"180\" x2=\"110\" y2=\"262\" stroke=\"#3F3F9A\" stroke-width=\"18\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"180\" x2=\"142\" y2=\"262\" stroke=\"#3F3F9A\" stroke-width=\"18\" stroke-linecap=\"round\"/><line x1=\"104\" y1=\"100\" x2=\"94\" y2=\"172\" stroke=\"#D29A68\" stroke-width=\"13\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"88\" width=\"52\" height=\"96\" rx=\"18\" fill=\"#2FB3A6\"/><circle cx=\"126\" cy=\"62\" r=\"22\" fill=\"#6B3B1F\"/><path d=\"M106 62 a20 20 0 0 0 40 0 Z\" fill=\"#E8B383\"/>",
+        "encima": "",
+        "grupos": [
+          {
+            "svg": "<line x1=\"152\" y1=\"100\" x2=\"152\" y2=\"186\" stroke=\"#E8B383\" stroke-width=\"14\" stroke-linecap=\"round\"/><circle cx=\"152\" cy=\"190\" r=\"10\" fill=\"#E8B383\"/>",
+            "anim": {
+              "rotation": [
+                38,
+                -140
+              ],
+              "dur": 1.5,
+              "at": 0.8,
+              "origin": "152 100"
+            }
+          }
+        ]
+      },
+      "numeral": "1"
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "BRAZO",
+        "LARGO"
+      ],
+      "sub": "Pulgar arriba al final",
+      "vo": "Terminá con el brazo largo arriba de la cabeza y el pulgar hacia atrás.",
+      "moves": [
+        {
+          "cut": "MID",
+          "at": 0
+        },
+        {
+          "to": "HIGH",
+          "at": 0.7,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "BRAZO LARGO",
+          "anchor": "start",
+          "at": 1.5
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "SIN ARQUEAR"
+      ],
+      "sub": "Costillas abajo",
+      "vo": "Si arqueás la espalda para llegar, usá menos tensión.",
+      "moves": [
+        {
+          "cut": "HIGH",
+          "at": 0
+        },
+        {
+          "to": "ARCH_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "HIGH",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "ESPALDA ARQUEADA",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.7,
+      "keys": [
+        "Brazo extendido",
+        "Costillas abajo",
+        "Hombro lejos de la oreja",
+        "Bajar con control"
+      ],
+      "vo": "Claves: brazo extendido, costillas abajo y bajar siempre con control.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "LOW",
+              0.7
+            ],
+            [
+              "MID",
+              0.4
+            ],
+            [
+              "HIGH",
+              0.8
+            ],
+            [
+              "MID",
+              0.4
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "10 REPS"
+      ],
+      "sub": "Con cada brazo",
+      "vo": "Hacé diez repeticiones con cada brazo, lentas y sin tirones.",
+      "chips": [
+        {
+          "label": "1 · CADERA",
+          "at": 0.6
+        },
+        {
+          "label": "2 · DIAGONAL",
+          "at": 1.1
+        },
+        {
+          "label": "3 · ARRIBA",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "LOW",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MID",
+              0.5
+            ],
+            [
+              "HIGH",
+              0.7
+            ],
+            [
+              "MID",
+              0.5
+            ],
+            [
+              "LOW",
+              0.6
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "band-single-arm-diagonal-raise",
+  "name": "Band Single-Arm Diagonal Raise",
+  "category": "CROSSFIT · ENTRADA EN CALOR",
+  "tags": [
+    "Hombros",
+    "Espalda alta",
+    "Core"
+  ],
+  "descripcion": "De pie, con una banda elástica pisada bajo un pie y el otro extremo tomado con la mano contraria, frente a la cadera opuesta. Llevar el brazo extendido en diagonal, cruzando el cuerpo hacia arriba y afuera hasta quedar por encima de la cabeza, y bajar con control al punto de partida.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 480,
+    "y": 1500,
+    "scale": 0.78
+  },
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "band",
+      "anchor": [
+        10,
+        26
+      ],
+      "hand": "near",
+      "ring": false
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 4,
+      "fa": 6,
+      "ua2": -4
+    },
+    "LOW": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 6,
+      "g": 0,
+      "ua": 20,
+      "fa": 22,
+      "ul": 0.8,
+      "ua2": -4,
+      "fa2": 6
+    },
+    "MID": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 92,
+      "fa": 4,
+      "al": 0.8,
+      "ua2": -4,
+      "fa2": 6
+    },
+    "HIGH": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": -6,
+      "g": 0,
+      "ua": 158,
+      "fa": 4,
+      "ua2": -4,
+      "fa2": 6
+    },
+    "ARCH_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": -14,
+      "hd": -10,
+      "g": 0,
+      "ua": 160,
+      "fa": 4,
+      "cv": -20,
+      "ua2": -4,
+      "fa2": 6
+    },
+    "ELBOW_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 120,
+      "fa": 60,
+      "ua2": -4,
+      "fa2": 6
+    }
+  },
+  "miniatura": {
+    "pose": "HIGH",
+    "grip": 0,
+    "zoom": 1.1,
+    "dy": 170
+  },
+  "youtube": {
+    "titulo": "Band Single-Arm Diagonal Raise 🔥 Hombros listos con banda paso a paso | CrossFit",
+    "descripcion": "🔥 BAND SINGLE-ARM DIAGONAL RAISE — manguito rotador y hombro fuerte\n\n¿Hombros duros antes de empujar o colgarte? Este patrón los activa en todo el recorrido. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Pisá la banda y agarrá la otra punta frente a la cadera contraria.\n2️⃣ Llevá el brazo en diagonal, cruzando el cuerpo hacia arriba y afuera.\n3️⃣ Terminá con el brazo largo arriba de la cabeza y el pulgar hacia atrás.\n\n✅ CLAVES DE TÉCNICA\n• Brazo extendido\n• Costillas abajo\n• Hombro lejos de la oreja\n• Bajar con control\n\n🎯 QUÉ TRABAJA\nDeltoides lateral · Deltoides anterior · Trapecio (superior) · Deltoides posterior · Trapecio (inferior)\n\n⏱️ CUÁNTO\n10 repeticiones por brazo, en la entrada en calor o la activación.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi te molesta el hombro, usá una banda más liviana o hacé menos recorrido.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #EntradaEnCalor #Hombros #BandSingleArmDiagonalRaise #Entrenamiento",
+    "tags": [
+      "band single-arm diagonal raise",
+      "band d2 flexion",
+      "draw the sword",
+      "activación de hombro con banda",
+      "manguito rotador",
+      "banda elástica hombros",
+      "movilidad de hombro",
+      "crossfit",
+      "técnica crossfit",
+      "entrenamiento funcional"
+    ]
+  }
+}

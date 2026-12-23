@@ -1,0 +1,396 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · ACTIVACIÓN",
+      "head": [
+        "DEAD",
+        "HANG"
+      ],
+      "vo": "Dead Hang: colgarte de la barra y aguantar. Agarre fuerte y hombros sanos.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "HANG",
+              1.0
+            ],
+            [
+              "HANG2",
+              1.0
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "AGARRE AL",
+        "ANCHO"
+      ],
+      "sub": "Palmas hacia adelante",
+      "vo": "Agarrá la barra al ancho de los hombros, con las palmas hacia adelante.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HANG",
+          "at": 1.4,
+          "dur": 0.6
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            720
+          ],
+          "text": "ANCHO DE HOMBROS",
+          "anchor": "start",
+          "at": 2.0
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "BRAZOS",
+        "ESTIRADOS"
+      ],
+      "sub": "Pies en el aire",
+      "vo": "Despegá los pies y dejá los brazos completamente estirados.",
+      "moves": [
+        {
+          "cut": "HANG",
+          "at": 0
+        },
+        {
+          "to": "HANG2",
+          "at": 1.0,
+          "dur": 1.0
+        },
+        {
+          "to": "HANG",
+          "at": 2.2,
+          "dur": 1.0
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            720
+          ],
+          "text": "BRAZOS LARGOS",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "HOMBROS",
+        "ACTIVOS"
+      ],
+      "sub": "Lejos de las orejas",
+      "vo": "Bajá un poco los hombros, lejos de las orejas, y respirá tranquilo.",
+      "moves": [
+        {
+          "cut": "RELAX",
+          "at": 0
+        },
+        {
+          "to": "HANG",
+          "at": 1.0,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            720
+          ],
+          "text": "HOMBROS ABAJO",
+          "anchor": "start",
+          "at": 1.6
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "SIN",
+        "BALANCEO"
+      ],
+      "sub": "Cuerpo quieto",
+      "vo": "Si te balanceás, frenate: el cuerpo tiene que estar quieto.",
+      "moves": [
+        {
+          "cut": "HANG",
+          "at": 0
+        },
+        {
+          "to": "SWING_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "HANG",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            720
+          ],
+          "text": "BALANCEO NO",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.62,
+      "keys": [
+        "Brazos estirados",
+        "Hombros activos",
+        "Cuerpo quieto",
+        "Bajar antes de soltarte"
+      ],
+      "vo": "Claves: brazos estirados, cuerpo quieto, y bajate antes de que falle el agarre.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "HANG",
+              1.0
+            ],
+            [
+              "HANG2",
+              1.0
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "30 SEG"
+      ],
+      "sub": "Tres veces",
+      "vo": "Colgate treinta segundos, descansá y repetí tres veces.",
+      "chips": [
+        {
+          "label": "1 · AGARRÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · COLGATE",
+          "at": 1.1
+        },
+        {
+          "label": "3 · AGUANTÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HANG",
+          "at": 0.7,
+          "dur": 0.6
+        },
+        {
+          "seq": [
+            [
+              "HANG2",
+              1.0
+            ],
+            [
+              "HANG",
+              1.0
+            ]
+          ],
+          "at": 1.6,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "dead-hang",
+  "name": "Dead Hang",
+  "category": "CROSSFIT · ACTIVACIÓN",
+  "tags": [
+    "Agarre",
+    "Hombros",
+    "Espalda"
+  ],
+  "descripcion": "Colgarse de la barra (o del rack) con agarre prono a la altura de los hombros y los brazos completamente estirados, sin apoyar los pies, y mantener la posición quieto durante el tiempo indicado.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 590,
+    "y": 1504,
+    "scale": 0.66
+  },
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "pullupbar",
+      "bar": [
+        0,
+        -1170
+      ],
+      "postX": -430
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 6,
+      "fa": 6,
+      "rx": 0,
+      "ry": 0
+    },
+    "HANG": {
+      "hip": [
+        0.0,
+        -562.0
+      ],
+      "b": 0,
+      "t": 0,
+      "s": 0,
+      "hd": 0,
+      "g": 1,
+      "hx": 0,
+      "hy": -1170,
+      "ed": 1,
+      "ft": 40
+    },
+    "HANG2": {
+      "hip": [
+        3,
+        -561
+      ],
+      "b": 0,
+      "t": 1.5,
+      "s": 1.5,
+      "hd": 0,
+      "g": 1,
+      "hx": 0,
+      "hy": -1170,
+      "ed": 1,
+      "ft": 40
+    },
+    "RELAX": {
+      "hip": [
+        0,
+        -536
+      ],
+      "b": 0,
+      "t": 0,
+      "s": 0,
+      "hd": 6,
+      "g": 1,
+      "hx": 0,
+      "hy": -1170,
+      "ed": 1,
+      "ft": 40,
+      "sh": 22
+    },
+    "SWING_BAD": {
+      "hip": [
+        -27.7,
+        -574.3
+      ],
+      "b": 14,
+      "t": 22,
+      "s": 30,
+      "hd": 12,
+      "g": 1,
+      "hx": 0,
+      "hy": -1170,
+      "ed": 1,
+      "ft": 40
+    },
+    "BENT_BAD": {
+      "hip": [
+        0,
+        -640
+      ],
+      "b": 0,
+      "t": 0,
+      "s": 0,
+      "hd": 0,
+      "g": 1,
+      "hx": 0,
+      "hy": -1170,
+      "ed": 1,
+      "ft": 40
+    }
+  },
+  "miniatura": {
+    "pose": "HANG",
+    "grip": 1,
+    "zoom": 1.0,
+    "dy": 160
+  },
+  "youtube": {
+    "titulo": "Dead Hang 🔥 Colgarse de la barra paso a paso | CrossFit",
+    "descripcion": "🔥 DEAD HANG — agarre de acero y hombros descomprimidos\n\n¿Se te abren las manos en las dominadas? Todo empieza por aguantar colgado. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Agarrá la barra al ancho de los hombros, con las palmas hacia adelante.\n2️⃣ Despegá los pies y dejá los brazos completamente estirados.\n3️⃣ Bajá un poco los hombros, lejos de las orejas, y respirá tranquilo.\n\n✅ CLAVES DE TÉCNICA\n• Brazos estirados\n• Hombros activos\n• Cuerpo quieto\n• Bajar antes de soltarte\n\n🎯 QUÉ TRABAJA\nFlexores antebrazo · Braquiorradial · Recto abdominal · Dorsal ancho · Trapecio (inferior)\n\n⏱️ CUÁNTO\n30 segundos, tres veces, en la activación o la movilidad.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi nunca te colgaste, empezá con los pies apoyados en un cajón y con un coach al lado.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #Activacion #Agarre #DeadHang #Entrenamiento",
+    "tags": [
+      "dead hang",
+      "colgarse de la barra",
+      "mejorar agarre",
+      "fuerza de agarre",
+      "descomprimir columna",
+      "dominadas principiantes",
+      "barra fija",
+      "crossfit",
+      "técnica crossfit",
+      "entrenamiento funcional"
+    ]
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · MOVILIDAD",
+      "head": [
+        "PLATE",
+        "T-ROTATION"
+      ],
+      "vo": "Half Kneeling Plate Thoracic Rotation: girás la espalda alta con un disco.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "CENTER",
+              0.8
+            ],
+            [
+              "TURN",
+              1.0
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ],
+      "topview": {
+        "mode": "libre",
+        "vista": "VISTA DE ARRIBA",
+        "label": "HACIA LA RODILLA",
+        "fondo": "<line x1=\"142\" y1=\"160\" x2=\"150\" y2=\"74\" stroke=\"#3F3F9A\" stroke-width=\"26\" stroke-linecap=\"round\"/><rect x=\"138\" y=\"40\" width=\"26\" height=\"44\" rx=\"12\" fill=\"#3B3FA3\"/><line x1=\"110\" y1=\"164\" x2=\"104\" y2=\"236\" stroke=\"#3F3F9A\" stroke-width=\"26\" stroke-linecap=\"round\"/>",
+        "encima": "",
+        "grupos": [
+          {
+            "svg": "<line x1=\"98\" y1=\"146\" x2=\"118\" y2=\"84\" stroke=\"#E8B383\" stroke-width=\"15\" stroke-linecap=\"round\"/><line x1=\"154\" y1=\"146\" x2=\"134\" y2=\"84\" stroke=\"#D29A68\" stroke-width=\"15\" stroke-linecap=\"round\"/><rect x=\"98\" y=\"66\" width=\"56\" height=\"22\" rx=\"8\" fill=\"#5E6168\"/><rect x=\"78\" y=\"130\" width=\"96\" height=\"44\" rx=\"18\" fill=\"#2FB3A6\"/><circle cx=\"126\" cy=\"150\" r=\"22\" fill=\"#6B3B1F\"/>",
+            "anim": {
+              "rotation": [
+                0,
+                52
+              ],
+              "dur": 0.9,
+              "at": 1.2,
+              "origin": "126 152"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "MEDIA",
+        "RODILLA"
+      ],
+      "sub": "Disco frente al pecho",
+      "vo": "Apoyá una rodilla en el piso y llevá un disco liviano frente al pecho.",
+      "moves": [
+        {
+          "cut": "CENTER",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "DISCO AL FRENTE",
+          "anchor": "start",
+          "at": 0.9
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "GIRÁ",
+        "EL TORSO"
+      ],
+      "sub": "Hacia la rodilla de adelante",
+      "vo": "Girá el torso hacia el lado de la rodilla que está adelante.",
+      "moves": [
+        {
+          "cut": "CENTER",
+          "at": 0
+        },
+        {
+          "to": "TURN",
+          "at": 0.8,
+          "dur": 1.2
+        },
+        {
+          "to": "CENTER",
+          "at": 2.0,
+          "dur": 1.2
+        }
+      ],
+      "topview": {
+        "mode": "libre",
+        "vista": "VISTA DE ARRIBA",
+        "label": "HACIA LA RODILLA",
+        "fondo": "<line x1=\"142\" y1=\"160\" x2=\"150\" y2=\"74\" stroke=\"#3F3F9A\" stroke-width=\"26\" stroke-linecap=\"round\"/><rect x=\"138\" y=\"40\" width=\"26\" height=\"44\" rx=\"12\" fill=\"#3B3FA3\"/><line x1=\"110\" y1=\"164\" x2=\"104\" y2=\"236\" stroke=\"#3F3F9A\" stroke-width=\"26\" stroke-linecap=\"round\"/>",
+        "encima": "",
+        "grupos": [
+          {
+            "svg": "<line x1=\"98\" y1=\"146\" x2=\"118\" y2=\"84\" stroke=\"#E8B383\" stroke-width=\"15\" stroke-linecap=\"round\"/><line x1=\"154\" y1=\"146\" x2=\"134\" y2=\"84\" stroke=\"#D29A68\" stroke-width=\"15\" stroke-linecap=\"round\"/><rect x=\"98\" y=\"66\" width=\"56\" height=\"22\" rx=\"8\" fill=\"#5E6168\"/><rect x=\"78\" y=\"130\" width=\"96\" height=\"44\" rx=\"18\" fill=\"#2FB3A6\"/><circle cx=\"126\" cy=\"150\" r=\"22\" fill=\"#6B3B1F\"/>",
+            "anim": {
+              "rotation": [
+                0,
+                52
+              ],
+              "dur": 1.2,
+              "at": 0.8,
+              "origin": "126 152"
+            }
+          }
+        ]
+      },
+      "numeral": "1"
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "VOLVÉ AL",
+        "CENTRO"
+      ],
+      "sub": "La mirada sigue al disco",
+      "vo": "Volvé al centro con control. La mirada acompaña al disco.",
+      "moves": [
+        {
+          "cut": "TURN",
+          "at": 0
+        },
+        {
+          "to": "CENTER",
+          "at": 0.8,
+          "dur": 1.0
+        },
+        {
+          "to": "TURN",
+          "at": 2.4,
+          "dur": 1.0
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "MIRÁ EL DISCO",
+          "anchor": "start",
+          "at": 1.3
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "CADERA",
+        "QUIETA"
+      ],
+      "sub": "Gira la espalda alta",
+      "vo": "Si se te va la cadera, girá menos: esto es movilidad, no fuerza.",
+      "moves": [
+        {
+          "cut": "CENTER",
+          "at": 0
+        },
+        {
+          "to": "HIP_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "CENTER",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "CADERA CORRIDA NO",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.75,
+      "keys": [
+        "Cadera de frente",
+        "Glúteo firme",
+        "Brazos quietos",
+        "Disco liviano"
+      ],
+      "vo": "Claves: cadera de frente, glúteo firme y disco liviano.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "CENTER",
+              0.8
+            ],
+            [
+              "TURN",
+              1.0
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "8 POR LADO"
+      ],
+      "sub": "Y cambiás de rodilla",
+      "vo": "Hacé ocho giros, cambiá la rodilla de apoyo y repetí.",
+      "chips": [
+        {
+          "label": "1 · CENTRO",
+          "at": 0.6
+        },
+        {
+          "label": "2 · GIRÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · VOLVÉ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "CENTER",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "TURN",
+              1.0
+            ],
+            [
+              "CENTER",
+              0.9
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "half-kneeling-plate-thoracic-rotation",
+  "name": "Half Kneeling Plate Thoracic Rotation",
+  "category": "CROSSFIT · MOVILIDAD",
+  "tags": [
+    "Espalda alta",
+    "Core",
+    "Cadera"
+  ],
+  "descripcion": "Con una rodilla en el suelo y la otra pierna adelante con la rodilla a 90°, sostener un disco con las dos manos frente al pecho. Girar el torso hacia el lado de la rodilla levantada llevando el disco hacia ese lado, volver al centro y repetir; a mitad del tiempo se cambia la rodilla de apoyo y se gira hacia el otro lado.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 410,
+    "y": 1504,
+    "scale": 0.84
+  },
+  "initialPose": "CENTER",
+  "props": [
+    {
+      "type": "plate",
+      "hand": "near",
+      "r": 70,
+      "off": [
+        12,
+        -6
+      ]
+    }
+  ],
+  "poses": {
+    "CENTER": {
+      "ankle": [
+        200,
+        0
+      ],
+      "hip": [
+        0,
+        -230
+      ],
+      "s2": 90,
+      "t2": 5,
+      "ft2": 172,
+      "b": -3,
+      "hd": 0,
+      "g": 0,
+      "ua": 34,
+      "fa": 62
+    },
+    "TURN": {
+      "ankle": [
+        200,
+        0
+      ],
+      "hip": [
+        0,
+        -230
+      ],
+      "s2": 90,
+      "t2": 5,
+      "ft2": 172,
+      "b": -3,
+      "hd": -8,
+      "g": 0,
+      "ua": 34,
+      "fa": 62,
+      "al": 0.5
+    },
+    "HIP_BAD": {
+      "ankle": [
+        200,
+        0
+      ],
+      "hip": [
+        60,
+        -212
+      ],
+      "s2": 90,
+      "t2": 22,
+      "ft2": 172,
+      "b": 16,
+      "hd": 8,
+      "g": 0,
+      "ua": 34,
+      "fa": 62,
+      "al": 0.6
+    }
+  },
+  "miniatura": {
+    "pose": "CENTER",
+    "grip": 0,
+    "zoom": 1.12,
+    "dy": 180
+  },
+  "youtube": {
+    "titulo": "Half Kneeling Plate Thoracic Rotation 🔥 Rotación torácica con disco paso a paso | CrossFit",
+    "descripcion": "🔥 HALF KNEELING PLATE THORACIC ROTATION — una espalda alta que gira de verdad\n\n¿Espalda dura para el overhead o el front rack? Este giro suma movilidad con un poco de carga. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Apoyá una rodilla en el piso y llevá un disco liviano frente al pecho.\n2️⃣ Girá el torso hacia el lado de la rodilla que está adelante.\n3️⃣ Volvé al centro con control. La mirada acompaña al disco.\n\n✅ CLAVES DE TÉCNICA\n• Cadera de frente\n• Glúteo firme\n• Brazos quietos\n• Disco liviano\n\n🎯 QUÉ TRABAJA\nOblicuo externo · Deltoides anterior · Oblicuo interno · Recto abdominal · Erectores espinales\n\n⏱️ CUÁNTO\n8 giros por lado con un disco liviano, en la entrada en calor.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #Movilidad #EspaldaAlta #HalfKneelingPlateThoracicRotation #Entrenamiento",
+    "tags": [
+      "half kneeling plate thoracic rotation",
+      "rotación torácica",
+      "movilidad torácica",
+      "espalda alta rígida",
+      "movilidad con disco",
+      "media rodilla",
+      "movilidad de espalda",
+      "crossfit",
+      "técnica crossfit",
+      "entrenamiento funcional"
+    ]
+  }
+}

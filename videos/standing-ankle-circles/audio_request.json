@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Standing Ankle Circles",
+      "text": "Círculos de tobillo, antes de correr o saltar."
+    },
+    {
+      "id": "02",
+      "text": "Parado, apoyá la punta de un pie en el piso y despegá el talón."
+    },
+    {
+      "id": "03",
+      "text": "Dibujá círculos con el tobillo, sin mover la punta."
+    },
+    {
+      "id": "04",
+      "text": "A la mitad, cambiá de sentido. Lento y bien amplio."
+    },
+    {
+      "id": "05",
+      "text": "Si solo se mueve la rodilla, hacelo más chico y más lento."
+    },
+    {
+      "id": "06",
+      "text": "Claves: punta apoyada, círculos amplios y peso en la otra pierna."
+    },
+    {
+      "id": "07",
+      "text": "Hacé diez círculos por sentido y cambiá de pie."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

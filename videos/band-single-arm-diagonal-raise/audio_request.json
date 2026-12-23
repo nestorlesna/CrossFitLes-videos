@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Band Single-Arm Diagonal Raise",
+      "text": "Como desenvainar una espada, para despertar los hombros."
+    },
+    {
+      "id": "02",
+      "text": "Pisá la banda y agarrá la otra punta frente a la cadera contraria."
+    },
+    {
+      "id": "03",
+      "text": "Llevá el brazo en diagonal, cruzando el cuerpo hacia arriba y afuera."
+    },
+    {
+      "id": "04",
+      "text": "Terminá con el brazo largo arriba de la cabeza y el pulgar hacia atrás."
+    },
+    {
+      "id": "05",
+      "text": "Si arqueás la espalda para llegar, usá menos tensión."
+    },
+    {
+      "id": "06",
+      "text": "Claves: brazo extendido, costillas abajo y bajar siempre con control."
+    },
+    {
+      "id": "07",
+      "text": "Hacé diez repeticiones con cada brazo, lentas y sin tirones."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

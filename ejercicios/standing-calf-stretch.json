@@ -1,0 +1,367 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · VUELTA A LA CALMA",
+      "head": [
+        "STANDING",
+        "CALF STRETCH"
+      ],
+      "vo": "Standing Calf Stretch: gemelos largos, con la ayuda de una pared.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "STRETCH",
+              1.1
+            ],
+            [
+              "STRETCH2",
+              1.1
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "MANOS EN",
+        "LA PARED"
+      ],
+      "sub": "A la altura del pecho",
+      "vo": "Parate frente a una pared y apoyá las dos manos.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            775
+          ],
+          "text": "BRAZOS LARGOS",
+          "anchor": "start",
+          "at": 0.9
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "UN PIE",
+        "ATRÁS"
+      ],
+      "sub": "Punta al frente",
+      "vo": "Llevá un pie bien atrás, con la punta mirando al frente.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "STRETCH",
+          "at": 0.8,
+          "dur": 1.0
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            775
+          ],
+          "text": "PUNTA AL FRENTE",
+          "anchor": "start",
+          "at": 1.6
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "TALÓN",
+        "AL PISO"
+      ],
+      "sub": "Rodilla de atrás estirada",
+      "vo": "Pegá el talón al piso, estirá esa rodilla y acercá la cadera a la pared.",
+      "moves": [
+        {
+          "cut": "STRETCH",
+          "at": 0
+        },
+        {
+          "to": "STRETCH2",
+          "at": 0.8,
+          "dur": 1.2
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            775
+          ],
+          "text": "TALÓN PEGADO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "SIN DESPEGAR",
+        "EL TALÓN"
+      ],
+      "sub": "Acercá el pie",
+      "vo": "Si se levanta el talón, acercá un poco el pie.",
+      "moves": [
+        {
+          "cut": "STRETCH",
+          "at": 0
+        },
+        {
+          "to": "HEEL_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "STRETCH",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            775
+          ],
+          "text": "TALÓN ARRIBA NO",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.75,
+      "keys": [
+        "Talón pegado al piso",
+        "Rodilla estirada",
+        "Punta al frente",
+        "Sin rebotes"
+      ],
+      "vo": "Claves: talón pegado, rodilla estirada, punta al frente y sin rebotes.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "STRETCH",
+              1.2
+            ],
+            [
+              "STRETCH2",
+              1.2
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "30 SEG"
+      ],
+      "sub": "Con cada pierna",
+      "vo": "Quedate treinta segundos con cada pierna.",
+      "chips": [
+        {
+          "label": "1 · PIE ATRÁS",
+          "at": 0.6
+        },
+        {
+          "label": "2 · TALÓN",
+          "at": 1.1
+        },
+        {
+          "label": "3 · CADERA",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "STRETCH",
+          "at": 0.6,
+          "dur": 0.9
+        },
+        {
+          "seq": [
+            [
+              "STRETCH2",
+              1.2
+            ],
+            [
+              "STRETCH",
+              1.2
+            ]
+          ],
+          "at": 1.7,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "standing-calf-stretch",
+  "name": "Standing Calf Stretch",
+  "category": "CROSSFIT · VUELTA A LA CALMA",
+  "tags": [
+    "Gemelos",
+    "Tobillos"
+  ],
+  "descripcion": "De pie con las manos en la pared, llevar un pie atrás y apoyar el talón en el suelo hasta sentir el estiramiento del gemelo. Cambiar de pierna.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 470,
+    "y": 1500,
+    "scale": 0.84
+  },
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "wall",
+      "x": 356,
+      "h": 900
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 4,
+      "hd": 0,
+      "rx": 10,
+      "ry": 0,
+      "g": 1,
+      "hx": 335,
+      "hy": -650
+    },
+    "STRETCH": {
+      "ankle": [
+        130,
+        0
+      ],
+      "ankle2": [
+        -230,
+        0
+      ],
+      "b": 14,
+      "hd": 8,
+      "g": 1,
+      "hx": 335,
+      "hy": -650,
+      "ed": 1,
+      "hip": [
+        -10,
+        -414
+      ]
+    },
+    "STRETCH2": {
+      "ankle": [
+        130,
+        0
+      ],
+      "ankle2": [
+        -230,
+        0
+      ],
+      "b": 12,
+      "hd": 8,
+      "g": 1,
+      "hx": 335,
+      "hy": -650,
+      "ed": 1,
+      "hip": [
+        8,
+        -404
+      ]
+    },
+    "HEEL_BAD": {
+      "ankle": [
+        130,
+        0
+      ],
+      "ankle2": [
+        -200,
+        -44
+      ],
+      "b": 14,
+      "hd": 8,
+      "g": 1,
+      "hx": 335,
+      "hy": -650,
+      "ed": 1,
+      "hip": [
+        30,
+        -420
+      ],
+      "ft2": 34
+    }
+  },
+  "miniatura": {
+    "pose": "STRETCH",
+    "grip": 1,
+    "zoom": 1.15,
+    "dy": 190
+  },
+  "youtube": {
+    "titulo": "Standing Calf Stretch 🔥 Estirar gemelos en la pared paso a paso | CrossFit",
+    "descripcion": "🔥 STANDING CALF STRETCH — gemelos sueltos después de correr o saltar\n\n¿Gemelos duros después de correr o saltar la cuerda? Solo necesitás una pared. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Parate frente a una pared y apoyá las dos manos.\n2️⃣ Llevá un pie bien atrás, con la punta mirando al frente.\n3️⃣ Pegá el talón al piso, estirá esa rodilla y acercá la cadera a la pared.\n\n✅ CLAVES DE TÉCNICA\n• Talón pegado al piso\n• Rodilla estirada\n• Punta al frente\n• Sin rebotes\n\n🎯 QUÉ TRABAJA\nGastrocnemio (gemelos) · Tibial anterior · Sóleo\n\n⏱️ CUÁNTO\n30 segundos por pierna, en la vuelta a la calma.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #VueltaALaCalma #Gemelos #StandingCalfStretch #Entrenamiento",
+    "tags": [
+      "standing calf stretch",
+      "estirar gemelos",
+      "estiramiento de gemelos en pared",
+      "pantorrillas tensas",
+      "estirar pantorrilla",
+      "vuelta a la calma",
+      "estiramientos en casa",
+      "crossfit",
+      "técnica crossfit",
+      "ejercicios en casa"
+    ]
+  }
+}

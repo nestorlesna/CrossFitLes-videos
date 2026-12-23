@@ -1,0 +1,193 @@
+{
+  "tts_provider": "chatterbox",
+  "voice_id": "chatterbox-daniela",
+  "enVoice": "kokoro:af_heart",
+  "voices": [
+    {
+      "id": "b03-en",
+      "path": "assets/voice/561d8d053a23fe.wav",
+      "duration_s": 0.652,
+      "words": []
+    },
+    {
+      "id": "b05-en",
+      "path": "assets/voice/c24026c7aae7fe.wav",
+      "duration_s": 0.933,
+      "words": []
+    },
+    {
+      "id": "b07-en",
+      "path": "assets/voice/561d8d053a23fe.wav",
+      "duration_s": 0.652,
+      "words": []
+    },
+    {
+      "id": "b09-en",
+      "path": "assets/voice/c4a3091aad568f.wav",
+      "duration_s": 0.882,
+      "words": []
+    },
+    {
+      "id": "b11-en",
+      "path": "assets/voice/896b25d91bfd63.wav",
+      "duration_s": 1.365,
+      "words": []
+    },
+    {
+      "id": "b13-en",
+      "path": "assets/voice/4ee68d3e28cd47.wav",
+      "duration_s": 0.483,
+      "words": []
+    },
+    {
+      "id": "b15-en",
+      "path": "assets/voice/9ebe42e76607b6.wav",
+      "duration_s": 0.953,
+      "words": []
+    },
+    {
+      "id": "b17-en",
+      "path": "assets/voice/4ee68d3e28cd47.wav",
+      "duration_s": 0.483,
+      "words": []
+    },
+    {
+      "id": "b19-en",
+      "path": "assets/voice/d1b0862af8ce29.wav",
+      "duration_s": 0.748,
+      "words": []
+    },
+    {
+      "id": "b21-en",
+      "path": "assets/voice/7d8c19d2925ddb.wav",
+      "duration_s": 0.587,
+      "words": []
+    },
+    {
+      "id": "b23-en",
+      "path": "assets/voice/5633cdf41fe6ae.wav",
+      "duration_s": 1.206,
+      "words": []
+    },
+    {
+      "id": "b25-en",
+      "path": "assets/voice/0df9851577870e.wav",
+      "duration_s": 1.153,
+      "words": []
+    },
+    {
+      "id": "b27-en",
+      "path": "assets/voice/f4f8e397bce2d1.wav",
+      "duration_s": 0.843,
+      "words": []
+    },
+    {
+      "id": "b29-en",
+      "path": "assets/voice/13df693a0ac1bc.wav",
+      "duration_s": 0.666,
+      "words": []
+    },
+    {
+      "id": "b31-en",
+      "path": "assets/voice/08a3921d638ba5.wav",
+      "duration_s": 0.795,
+      "words": []
+    },
+    {
+      "id": "b03-es",
+      "path": "assets/voice/6bf08e7ad08706.wav",
+      "duration_s": 0.916,
+      "words": []
+    },
+    {
+      "id": "b05-es",
+      "path": "assets/voice/e5223d1fcf5490.wav",
+      "duration_s": 3.191,
+      "words": []
+    },
+    {
+      "id": "b07-es",
+      "path": "assets/voice/6bf08e7ad08706.wav",
+      "duration_s": 0.916,
+      "words": []
+    },
+    {
+      "id": "b09-es",
+      "path": "assets/voice/4abb79e6457251.wav",
+      "duration_s": 0.89,
+      "words": []
+    },
+    {
+      "id": "b11-es",
+      "path": "assets/voice/042f97cd323b6c.wav",
+      "duration_s": 3.017,
+      "words": []
+    },
+    {
+      "id": "b13-es",
+      "path": "assets/voice/568e5d1378e4ea.wav",
+      "duration_s": 0.79,
+      "words": []
+    },
+    {
+      "id": "b15-es",
+      "path": "assets/voice/98079c7c600a08.wav",
+      "duration_s": 2.421,
+      "words": []
+    },
+    {
+      "id": "b17-es",
+      "path": "assets/voice/568e5d1378e4ea.wav",
+      "duration_s": 0.79,
+      "words": []
+    },
+    {
+      "id": "b19-es",
+      "path": "assets/voice/4161baf792e337.wav",
+      "duration_s": 2.828,
+      "words": []
+    },
+    {
+      "id": "b21-es",
+      "path": "assets/voice/3235a4e8cff9b5.wav",
+      "duration_s": 0.951,
+      "words": []
+    },
+    {
+      "id": "b23-es",
+      "path": "assets/voice/b7953ba671adab.wav",
+      "duration_s": 3.447,
+      "words": []
+    },
+    {
+      "id": "b25-es",
+      "path": "assets/voice/1dacdef130fe16.wav",
+      "duration_s": 3.759,
+      "words": []
+    },
+    {
+      "id": "b27-es",
+      "path": "assets/voice/03d864c260ee1c.wav",
+      "duration_s": 1.282,
+      "words": []
+    },
+    {
+      "id": "b29-es",
+      "path": "assets/voice/ae0d2a60bb8fd8.wav",
+      "duration_s": 2.693,
+      "words": []
+    },
+    {
+      "id": "b31-es",
+      "path": "assets/voice/e0fa8c1c8f309a.wav",
+      "duration_s": 3.402,
+      "words": []
+    },
+    {
+      "id": "cierre-es",
+      "path": "assets/voice/13d52a565a8653.wav",
+      "duration_s": 1.645,
+      "words": []
+    }
+  ]
+}

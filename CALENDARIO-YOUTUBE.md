@@ -740,3 +740,15 @@ Horario Uruguay: 08:00 · 11:00 · 14:00 · 17:00 · 20:00. Subidos por Studio c
 | 2027-04-23 | 12:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-lying-back-of-the-head-tricep-extension | rKrKlW-ziYw | programado |
 | 2027-04-23 | 16:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-lying-close-grip-triceps-extension | xMGkPI22E1c | programado |
 | 2027-04-23 | 20:00 | Largos del dataset (4/día, sin miniatura propia aún) | barbell-lying-extension | j-Wyy0eB8Bg | programado |
+| 2027-04-24 | 08:00 | Largos del dataset (4/día) | barbell-decline-bench-press | H5ImzscfZS8 | programado |
+| 2027-04-24 | 12:00 | Largos del dataset (4/día) | barbell-decline-wide-grip-pullover | CAKeihxQxM0 | programado |
+| 2027-04-24 | 16:00 | Largos del dataset (4/día) | barbell-front-raise-and-pullover | _Wq9sgSwqN4 | programado |
+| 2027-04-24 | 20:00 | Largos del dataset (4/día) | barbell-glute-bridge-two-legs-on-bench | hL1XQGPrMjY | programado |
+| 2027-04-25 | 08:00 | Largos del dataset (4/día) | floor-fly-with-barbell | 2RYV25FakkY | programado |
+| 2027-04-25 | 12:00 | Largos del dataset (4/día) | frankenstein-squat | X4VSxFPOSnc | programado |
+| 2027-04-25 | 16:00 | Largos del dataset (4/día) | kneeling-jump-squat | EQ0ACehgdpQ | programado |
+| 2027-04-25 | 20:00 | Largos del dataset (4/día) | landmine-180 | a09TLeMjYCk | programado |
+| 2027-04-26 | 08:00 | Largos del dataset (4/día) | landmine-lateral-raise | BFg6GYn6LBc | programado |
+| 2027-04-26 | 12:00 | Largos del dataset (4/día) | lever-bent-over-row | kjM5tGlhDa4 | programado |
+| 2027-04-26 | 16:00 | Largos del dataset (4/día) | lever-one-arm-bent-over-row | 7zbS_tP__sE | programado |
+| 2027-04-26 | 20:00 | Largos del dataset (4/día) | olympic-barbell-hammer-curl | VapNiCo0gD0 | programado |

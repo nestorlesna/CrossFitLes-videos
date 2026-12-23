@@ -1,0 +1,53 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Split Jerk",
+      "text": "La forma más estable de llevar mucho peso arriba de la cabeza."
+    },
+    {
+      "id": "02",
+      "text": "Sacá la barra del rack y apoyala en los hombros, con los codos adelante."
+    },
+    {
+      "id": "03",
+      "text": "Flexioná apenas las rodillas, con el torso bien derecho."
+    },
+    {
+      "id": "04",
+      "text": "Empujá fuerte con las piernas y caé en tijera, con los brazos bloqueados."
+    },
+    {
+      "id": "05",
+      "text": "Para terminar, juntá primero el pie de adelante y después el de atrás."
+    },
+    {
+      "id": "06",
+      "text": "Ojo: si el pecho cae en el dip, la barra se te va para adelante."
+    },
+    {
+      "id": "07",
+      "text": "Claves: dip corto, empuje de piernas y brazos bloqueados."
+    },
+    {
+      "id": "08",
+      "text": "Hacé series de tres, dos y una repetición, subiendo el peso de a poco."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

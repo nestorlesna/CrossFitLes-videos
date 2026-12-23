@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "historyId": "9fe4d13d-56ff-4ea5-8901-78f452c87d66",
+  "currentRevision": "9f0b4829-1201-4164-91fb-5bd6066e386e",
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "e1fc53d22732c0a5fc1c89d27084eb90b67868c18305600ce41a8efcb208bbfe",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\9fe4d13d-56ff-4ea5-8901-78f452c87d66\\blobs\\e1\\e1fc53d22732c0a5fc1c89d27084eb90b67868c18305600ce41a8efcb208bbfe"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\9fe4d13d-56ff-4ea5-8901-78f452c87d66\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "50746bd88634f983bafa04e45dddcf0241d5a0b150e197cc31c7b98069993213",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\9fe4d13d-56ff-4ea5-8901-78f452c87d66\\blobs\\50\\50746bd88634f983bafa04e45dddcf0241d5a0b150e197cc31c7b98069993213"
+    },
+    "meta.json": {
+      "hash": "a7e03e4640c8192be94c852e3ff5eb0850560aa186736fcd2eacff747e4e901c",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\9fe4d13d-56ff-4ea5-8901-78f452c87d66\\blobs\\a7\\a7e03e4640c8192be94c852e3ff5eb0850560aa186736fcd2eacff747e4e901c"
+    },
+    "package.json": {
+      "hash": "732358f23dcba45452d27c0655937afa9578fec04818791037ba4fa3117119aa",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\9fe4d13d-56ff-4ea5-8901-78f452c87d66\\blobs\\73\\732358f23dcba45452d27c0655937afa9578fec04818791037ba4fa3117119aa"
+    }
+  },
+  "revisions": {
+    "30f54d64-b738-4702-85c4-777901c2b8bf": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798056873848,
+      "endedAt": 1798056873850,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\9fe4d13d-56ff-4ea5-8901-78f452c87d66\\blobs\\23\\2330dacc1af58e2b38c7c9a8a4f1d5c72144b952cc3f8f3d7c263d17197f034d",
+          "after": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\9fe4d13d-56ff-4ea5-8901-78f452c87d66\\blobs\\f8\\f8b82c1c5a61bb166ffc8e4c1dc0431449c2937f65edddfa57cb60bcbbb99d59"
+        }
+      }
+    },
+    "9f0b4829-1201-4164-91fb-5bd6066e386e": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798057069356,
+      "endedAt": 1798057069376,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\9fe4d13d-56ff-4ea5-8901-78f452c87d66\\blobs\\f8\\f8b82c1c5a61bb166ffc8e4c1dc0431449c2937f65edddfa57cb60bcbbb99d59",
+          "after": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\9fe4d13d-56ff-4ea5-8901-78f452c87d66\\blobs\\50\\50746bd88634f983bafa04e45dddcf0241d5a0b150e197cc31c7b98069993213"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "f047ab40-3d50-4d90-b9d4-ff166797fa39",
+      "completedAt": 1798057107833,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\elbow-circles\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": "9f0b4829-1201-4164-91fb-5bd6066e386e"
+    },
+    "retainedRevisions": [
+      "9f0b4829-1201-4164-91fb-5bd6066e386e",
+      "30f54d64-b738-4702-85c4-777901c2b8bf"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

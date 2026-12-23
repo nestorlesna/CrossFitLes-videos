@@ -1,0 +1,84 @@
+{
+  "version": 1,
+  "historyId": "b893cb4d-8f32-417c-83e1-db4f7e12bd49",
+  "currentRevision": "4c45b522-dec6-4619-b189-22a0d2625e65",
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "54608cc0aa4c3e1332acc5bfca86b5d820057e7fab47b698db17f67ef563a3e9",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\b893cb4d-8f32-417c-83e1-db4f7e12bd49\\blobs\\54\\54608cc0aa4c3e1332acc5bfca86b5d820057e7fab47b698db17f67ef563a3e9"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\b893cb4d-8f32-417c-83e1-db4f7e12bd49\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "618765b64b16741156791744d513d4ea42331fe5afe45b580f54ad753aa6953a",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\b893cb4d-8f32-417c-83e1-db4f7e12bd49\\blobs\\61\\618765b64b16741156791744d513d4ea42331fe5afe45b580f54ad753aa6953a"
+    },
+    "meta.json": {
+      "hash": "556f607b5d5d8e7bfbd0f9a87a9de471050300967dfd08e827cda47e60c1c6eb",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\b893cb4d-8f32-417c-83e1-db4f7e12bd49\\blobs\\55\\556f607b5d5d8e7bfbd0f9a87a9de471050300967dfd08e827cda47e60c1c6eb"
+    },
+    "package.json": {
+      "hash": "0762073e4de933fb8e962a680d41d7536126de04f9561d5e2b41929d0fe8992f",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\b893cb4d-8f32-417c-83e1-db4f7e12bd49\\blobs\\07\\0762073e4de933fb8e962a680d41d7536126de04f9561d5e2b41929d0fe8992f"
+    }
+  },
+  "revisions": {
+    "845e518e-486c-4718-a32e-e5cac9c6f988": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798056921629,
+      "endedAt": 1798056921645,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\b893cb4d-8f32-417c-83e1-db4f7e12bd49\\blobs\\f0\\f0b5d565e3a2c550518bcdac31e182e06891f75ae8f983477586711368cf4671",
+          "after": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\b893cb4d-8f32-417c-83e1-db4f7e12bd49\\blobs\\96\\96cbda67f37de026cff29367fd2d0d5168c5716715254578e9c602ed2a9959a1"
+        }
+      }
+    },
+    "4c45b522-dec6-4619-b189-22a0d2625e65": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1798057069506,
+      "endedAt": 1798057069517,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\b893cb4d-8f32-417c-83e1-db4f7e12bd49\\blobs\\96\\96cbda67f37de026cff29367fd2d0d5168c5716715254578e9c602ed2a9959a1",
+          "after": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\b893cb4d-8f32-417c-83e1-db4f7e12bd49\\blobs\\61\\618765b64b16741156791744d513d4ea42331fe5afe45b580f54ad753aa6953a"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "f8b6fc38-907b-48d3-8ec9-ffd6c61e6467",
+      "completedAt": 1798057109193,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\cross-body-shoulder-stretch\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": "4c45b522-dec6-4619-b189-22a0d2625e65"
+    },
+    "retainedRevisions": [
+      "4c45b522-dec6-4619-b189-22a0d2625e65",
+      "845e518e-486c-4718-a32e-e5cac9c6f988"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

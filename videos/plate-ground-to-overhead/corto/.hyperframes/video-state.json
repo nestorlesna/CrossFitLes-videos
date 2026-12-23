@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "716cab49-88ef-470f-8588-fc183527c160",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\716cab49-88ef-470f-8588-fc183527c160\\blobs\\2f\\2f5c5707835ff5ee136f2a87da31dbaeebc298b0114b510067570c2d11c80cca"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\716cab49-88ef-470f-8588-fc183527c160\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "3389dee04f9e1cb6939f0e948e1985076f062beefd0df0294efbea15e2dda639",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\716cab49-88ef-470f-8588-fc183527c160\\blobs\\33\\3389dee04f9e1cb6939f0e948e1985076f062beefd0df0294efbea15e2dda639"
+    },
+    "meta.json": {
+      "hash": "32de164f4df17efa1e53e104a6db4bdb8064a869473838db9010e646adf5d175",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\716cab49-88ef-470f-8588-fc183527c160\\blobs\\32\\32de164f4df17efa1e53e104a6db4bdb8064a869473838db9010e646adf5d175"
+    },
+    "package.json": {
+      "hash": "d579b8b64f10f8ba3532c21455a688347d68ee80f7b259b11beed25414aafc94",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\716cab49-88ef-470f-8588-fc183527c160\\blobs\\d5\\d579b8b64f10f8ba3532c21455a688347d68ee80f7b259b11beed25414aafc94"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "9e89f042-454c-414c-89a1-2cf03f67c10a",
+      "completedAt": 1798018570614,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\plate-ground-to-overhead\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

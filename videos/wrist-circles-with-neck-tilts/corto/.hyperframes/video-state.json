@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "4514ec33-71c6-4b09-9c84-f155d49541cc",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "4b1fd92902b8cf8c08594bf99b34b4ca7e54314f2782d43a8fa1472380efeff5",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\4514ec33-71c6-4b09-9c84-f155d49541cc\\blobs\\4b\\4b1fd92902b8cf8c08594bf99b34b4ca7e54314f2782d43a8fa1472380efeff5"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\4514ec33-71c6-4b09-9c84-f155d49541cc\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "7b87da53e5373bb72d5f5047a2f74db93846539ba5bb39455a636e404694f629",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\4514ec33-71c6-4b09-9c84-f155d49541cc\\blobs\\7b\\7b87da53e5373bb72d5f5047a2f74db93846539ba5bb39455a636e404694f629"
+    },
+    "meta.json": {
+      "hash": "b9258f30ec4a6313b924532c6666153d04bf7bbcd0a7bd65f4a1351bf8b786c9",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\4514ec33-71c6-4b09-9c84-f155d49541cc\\blobs\\b9\\b9258f30ec4a6313b924532c6666153d04bf7bbcd0a7bd65f4a1351bf8b786c9"
+    },
+    "package.json": {
+      "hash": "59cad6f1e35a477f7980e1e349a356550528c985ac182402276eb87dca2f266e",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\4514ec33-71c6-4b09-9c84-f155d49541cc\\blobs\\59\\59cad6f1e35a477f7980e1e349a356550528c985ac182402276eb87dca2f266e"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "7cda767e-19ea-46aa-b8fb-72f845ab2968",
+      "completedAt": 1798018834020,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\wrist-circles-with-neck-tilts\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

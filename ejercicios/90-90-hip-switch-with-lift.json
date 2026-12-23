@@ -1,0 +1,406 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · MOVILIDAD",
+      "head": [
+        "90/90",
+        "CON DESPEGUE"
+      ],
+      "vo": "90/90 Hip Switch with Lift: cambiás de lado y despegás la pierna de atrás.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "NINETY",
+              0.7
+            ],
+            [
+              "MID",
+              0.6
+            ],
+            [
+              "NINETY_B",
+              0.6
+            ],
+            [
+              "LIFT",
+              0.9
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "SENTATE",
+        "EN 90/90"
+      ],
+      "sub": "Una adelante, otra al costado",
+      "vo": "Sentate con una pierna adelante y la otra al costado, las dos rodillas a noventa grados.",
+      "moves": [
+        {
+          "cut": "NINETY",
+          "at": 0
+        }
+      ],
+      "topview": {
+        "mode": "9090",
+        "at": null,
+        "label": "RODILLAS A 90°"
+      }
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "CAMBIÁ",
+        "DE LADO"
+      ],
+      "sub": "Rotando la cadera",
+      "vo": "Pasá las rodillas al otro lado, rotando desde la cadera.",
+      "moves": [
+        {
+          "cut": "NINETY",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.8,
+          "dur": 0.9
+        },
+        {
+          "to": "NINETY_B",
+          "at": 1.7,
+          "dur": 0.9
+        }
+      ],
+      "topview": {
+        "mode": "9090",
+        "at": 0.8,
+        "dur": 1.8,
+        "label": "CAMBIO DE LADO"
+      },
+      "numeral": "1"
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "DESPEGÁ",
+        "LA DE ATRÁS"
+      ],
+      "sub": "Rodilla y pie juntos",
+      "vo": "Al llegar, despegá del piso la pierna de atrás y aguantá dos segundos.",
+      "moves": [
+        {
+          "cut": "NINETY_B",
+          "at": 0
+        },
+        {
+          "to": "LIFT",
+          "at": 0.8,
+          "dur": 0.8
+        },
+        {
+          "to": "NINETY_B",
+          "at": 3.6,
+          "dur": 0.9
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            960
+          ],
+          "text": "2 SEGUNDOS ARRIBA",
+          "anchor": "middle",
+          "at": 1.6,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "TORSO",
+        "ALTO"
+      ],
+      "sub": "Las manos ayudan poco",
+      "vo": "Si te tirás para atrás, la cadera deja de trabajar.",
+      "moves": [
+        {
+          "cut": "NINETY",
+          "at": 0
+        },
+        {
+          "to": "LEAN_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "NINETY",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            960
+          ],
+          "text": "TORSO ATRÁS NO",
+          "anchor": "middle",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.8,
+      "keys": [
+        "Torso alto",
+        "Rodillas a 90°",
+        "Aguantar arriba",
+        "Lento, sin impulso"
+      ],
+      "vo": "Claves: torso alto, aguantar arriba, y todo lento y sin impulso.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "NINETY",
+              0.7
+            ],
+            [
+              "MID",
+              0.6
+            ],
+            [
+              "NINETY_B",
+              0.6
+            ],
+            [
+              "LIFT",
+              0.9
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "5 POR LADO"
+      ],
+      "sub": "Alternando",
+      "vo": "Hacé cinco despegues por lado, alternando.",
+      "chips": [
+        {
+          "label": "1 · CAMBIÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · DESPEGÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · AGUANTÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "NINETY",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MID",
+              0.6
+            ],
+            [
+              "NINETY_B",
+              0.6
+            ],
+            [
+              "LIFT",
+              0.9
+            ],
+            [
+              "NINETY_B",
+              0.5
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "90-90-hip-switch-with-lift",
+  "name": "90/90 Hip Switch with Lift",
+  "category": "CROSSFIT · MOVILIDAD",
+  "tags": [
+    "Cadera",
+    "Glúteos",
+    "Core"
+  ],
+  "descripcion": "Sentado en el piso en posición 90/90 (una pierna adelante y la otra al costado, las dos rodillas a 90°), pasar las rodillas al otro lado rotando la cadera y, al llegar, despegar del piso la pierna de atrás (rodilla y pie juntos) con rotación interna de cadera. Volver a cambiar de lado y repetir.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 520,
+    "y": 1504,
+    "scale": 0.84
+  },
+  "initialPose": "NINETY",
+  "props": [],
+  "poses": {
+    "NINETY": {
+      "hip": [
+        -60,
+        0
+      ],
+      "ankle": [
+        110,
+        95
+      ],
+      "b": 6,
+      "hd": 2,
+      "g": 1,
+      "hx": -240,
+      "hy": 15,
+      "ed": -1,
+      "ft": 20,
+      "lr": 80,
+      "s2": 60,
+      "t2": -182
+    },
+    "MID": {
+      "hip": [
+        -60,
+        0
+      ],
+      "ankle": [
+        200,
+        0
+      ],
+      "b": 0,
+      "hd": 0,
+      "g": 1,
+      "hx": -250,
+      "hy": 15,
+      "ed": -1,
+      "ft": 0
+    },
+    "NINETY_B": {
+      "hip": [
+        -60,
+        0
+      ],
+      "ankle": [
+        110,
+        95
+      ],
+      "b": 6,
+      "hd": -6,
+      "g": 1,
+      "hx": -240,
+      "hy": 15,
+      "ed": -1,
+      "ft": 20,
+      "lr": 80,
+      "s2": 60,
+      "t2": -182
+    },
+    "LIFT": {
+      "hip": [
+        -60,
+        0
+      ],
+      "ankle": [
+        110,
+        60
+      ],
+      "b": 6,
+      "hd": 2,
+      "g": 1,
+      "hx": -240,
+      "hy": 15,
+      "ed": -1,
+      "ft": 20,
+      "lr": 62,
+      "s2": 48,
+      "t2": -210,
+      "ll2": 0.95
+    },
+    "LEAN_BAD": {
+      "hip": [
+        -60,
+        0
+      ],
+      "ankle": [
+        110,
+        95
+      ],
+      "b": -30,
+      "hd": -20,
+      "g": 1,
+      "hx": -320,
+      "hy": 15,
+      "ed": -1,
+      "ft": 20,
+      "lr": 80,
+      "s2": 60,
+      "t2": -182
+    }
+  },
+  "miniatura": {
+    "pose": "MID",
+    "grip": 1,
+    "zoom": 1.1,
+    "dy": 120
+  },
+  "nombreEnVoz": "Ninety ninety hip switch with lift",
+  "youtube": {
+    "titulo": "90/90 Hip Switch with Lift 🔥 Movilidad de cadera paso a paso | CrossFit",
+    "descripcion": "🔥 90/90 HIP SWITCH WITH LIFT — rotación de cadera con fuerza, no solo flexibilidad\n\n¿Hacés el 90/90 y ya te queda fácil? Sumale el despegue: ahí aparece el control de verdad. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Sentate con una pierna adelante y la otra al costado, las dos rodillas a noventa grados.\n2️⃣ Pasá las rodillas al otro lado, rotando desde la cadera.\n3️⃣ Al llegar, despegá del piso la pierna de atrás y aguantá dos segundos.\n\n✅ CLAVES DE TÉCNICA\n• Torso alto\n• Rodillas a 90°\n• Aguantar arriba\n• Lento, sin impulso\n\n🎯 QUÉ TRABAJA\nGlúteo medio · Aductores · Recto abdominal · Glúteo mayor\n\n⏱️ CUÁNTO\n5 despegues por lado, en la entrada en calor o la movilidad.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi te duele la rodilla, separá un poco más los pies o hacelo sin despegar.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #Movilidad #Cadera #9090HipSwitchWithLift #Entrenamiento",
+    "tags": [
+      "90/90 hip switch with lift",
+      "90/90 cadera",
+      "movilidad de cadera",
+      "rotación interna de cadera",
+      "hip switch",
+      "cadera trabada",
+      "ejercicios de cadera en casa",
+      "crossfit",
+      "técnica crossfit",
+      "ejercicios en casa"
+    ]
+  }
+}

@@ -1,0 +1,458 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · FUERZA",
+      "head": [
+        "HANG SQUAT",
+        "SNATCH"
+      ],
+      "vo": "Barbell Hang Squat Snatch: la barra va de las rodillas a arriba de la cabeza, en un solo gesto.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "HANG",
+              0.7
+            ],
+            [
+              "HIP",
+              0.4
+            ],
+            [
+              "EXT",
+              0.3
+            ],
+            [
+              "PULL",
+              0.3
+            ],
+            [
+              "RECEIVE",
+              0.7
+            ],
+            [
+              "LOCK",
+              0.8
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "AGARRE",
+        "ANCHO"
+      ],
+      "sub": "Barra a la altura de las rodillas",
+      "vo": "Tomá la barra con agarre ancho y bajala hasta las rodillas, con la espalda plana.",
+      "moves": [
+        {
+          "cut": "STAND_BAR",
+          "at": 0
+        },
+        {
+          "to": "HANG",
+          "at": 0.9,
+          "dur": 0.9
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "ESPALDA PLANA",
+          "anchor": "start",
+          "at": 1.9
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "BARRA",
+        "PEGADA"
+      ],
+      "sub": "Hombros por delante",
+      "vo": "Subí la barra pegada al muslo, con los hombros por delante.",
+      "moves": [
+        {
+          "cut": "HANG",
+          "at": 0
+        },
+        {
+          "to": "HIP",
+          "at": 0.8,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "PEGADA AL MUSLO",
+          "anchor": "start",
+          "at": 1.5
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "EXPLOTÁ"
+      ],
+      "sub": "Tobillo, rodilla y cadera",
+      "vo": "Cuando pasa la mitad del muslo, extendé la cadera con todo.",
+      "moves": [
+        {
+          "cut": "HIP",
+          "at": 0
+        },
+        {
+          "to": "EXT",
+          "at": 0.7,
+          "dur": 0.35
+        },
+        {
+          "to": "PULL",
+          "at": 1.2,
+          "dur": 0.35
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "CADERA A FONDO",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "METETE",
+        "ABAJO"
+      ],
+      "sub": "Brazos bloqueados",
+      "vo": "Metete abajo y recibila en sentadilla completa, con los brazos bloqueados.",
+      "moves": [
+        {
+          "cut": "PULL",
+          "at": 0
+        },
+        {
+          "to": "RECEIVE",
+          "at": 0.7,
+          "dur": 0.4
+        },
+        {
+          "to": "LOCK",
+          "at": 3.0,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "3",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "PESO EN EL MEDIO",
+          "anchor": "start",
+          "at": 1.4,
+          "out": 2.9
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.62,
+      "keys": [
+        "Agarre ancho",
+        "Espalda plana",
+        "Acelerar en el muslo",
+        "Brazos bloqueados"
+      ],
+      "vo": "Claves: agarre ancho, espalda plana, acelerar recién en el muslo y brazos bloqueados.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "HANG",
+              0.6
+            ],
+            [
+              "HIP",
+              0.4
+            ],
+            [
+              "EXT",
+              0.3
+            ],
+            [
+              "PULL",
+              0.3
+            ],
+            [
+              "RECEIVE",
+              0.7
+            ],
+            [
+              "LOCK",
+              0.7
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "2 REPS"
+      ],
+      "sub": "Con 30 kilos o menos",
+      "vo": "Hacé dos repeticiones por serie, con un peso que puedas controlar.",
+      "chips": [
+        {
+          "label": "1 · EXTENDÉ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · METETE",
+          "at": 1.1
+        },
+        {
+          "label": "3 · PARATE",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "HANG",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "HIP",
+              0.4
+            ],
+            [
+              "EXT",
+              0.3
+            ],
+            [
+              "PULL",
+              0.3
+            ],
+            [
+              "RECEIVE",
+              0.7
+            ],
+            [
+              "LOCK",
+              0.7
+            ],
+            [
+              "HANG",
+              0.8
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "barbell-hang-squat-snatch",
+  "name": "Barbell Hang Squat Snatch",
+  "category": "CROSSFIT · FUERZA",
+  "tags": [
+    "Piernas",
+    "Hombros",
+    "Espalda"
+  ],
+  "descripcion": "Arrancada desde el hang a la altura de las rodillas: con agarre ancho, llevar la barra hasta la cadera, extender con fuerza y recibirla sobre la cabeza en sentadilla completa, terminando de pie.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 450,
+    "y": 1509,
+    "scale": 0.74
+  },
+  "initialPose": "STAND_BAR",
+  "props": [
+    {
+      "type": "barbell",
+      "r": 74
+    }
+  ],
+  "poses": {
+    "STAND_BAR": {
+      "g": 1,
+      "ed": 1,
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "hx": 30,
+      "hy": -424
+    },
+    "HANG": {
+      "g": 1,
+      "ed": 1,
+      "s": 5,
+      "t": -55,
+      "b": 52,
+      "hd": 40,
+      "hx": 30,
+      "hy": -215
+    },
+    "HIP": {
+      "s": 18,
+      "t": -38,
+      "b": 18,
+      "hd": 10,
+      "g": 0,
+      "ua": 2,
+      "fa": 0,
+      "ua2": 2,
+      "fa2": 0
+    },
+    "EXT": {
+      "s": -4,
+      "t": 4,
+      "b": -8,
+      "hd": -6,
+      "ft": -22,
+      "ft2": -22,
+      "g": 0,
+      "ua": 6,
+      "fa": 0,
+      "ua2": 6,
+      "fa2": 0
+    },
+    "PULL": {
+      "s": -2,
+      "t": 2,
+      "b": -4,
+      "hd": -4,
+      "ft": -16,
+      "ft2": -16,
+      "g": 0,
+      "ua": 100,
+      "fa": -106,
+      "ua2": 100,
+      "fa2": -106
+    },
+    "RECEIVE": {
+      "hip": [
+        -135,
+        -212
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 32,
+      "hd": 16,
+      "ua": 172,
+      "fa": 6,
+      "ua2": 170,
+      "fa2": 6
+    },
+    "LOCK": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 2,
+      "ua": 178,
+      "fa": 2,
+      "ua2": 176,
+      "fa2": 2
+    },
+    "ELBOW_BAD": {
+      "hip": [
+        -135,
+        -212
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 36,
+      "hd": 18,
+      "ua": 150,
+      "fa": 40,
+      "ua2": 148,
+      "fa2": 44
+    },
+    "ROUND_BAD": {
+      "g": 1,
+      "ed": 1,
+      "s": 5,
+      "t": -55,
+      "b": 60,
+      "hd": 66,
+      "hx": 30,
+      "hy": -215,
+      "cv": 36
+    }
+  },
+  "miniatura": {
+    "pose": "RECEIVE",
+    "grip": 0,
+    "zoom": 1.12,
+    "dy": 170
+  },
+  "youtube": {
+    "titulo": "Barbell Hang Squat Snatch 🔥 Arranque desde las rodillas paso a paso | CrossFit",
+    "descripcion": "🔥 BARBELL HANG SQUAT SNATCH — potencia de cadera y recepción profunda\n\n¿Tirás la barra con los brazos y te cuesta meterte abajo? Desde el hang aprendés a usar la cadera. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Tomá la barra con agarre ancho y bajala hasta las rodillas, con la espalda plana.\n2️⃣ Subí la barra pegada al muslo, con los hombros por delante.\n3️⃣ Cuando pasa la mitad del muslo, extendé la cadera con todo.\n4️⃣ Metete abajo y recibila en sentadilla completa, con los brazos bloqueados.\n\n✅ CLAVES DE TÉCNICA\n• Agarre ancho\n• Espalda plana\n• Acelerar en el muslo\n• Brazos bloqueados\n\n🎯 QUÉ TRABAJA\nGlúteo mayor · Recto femoral · Deltoides anterior · Bíceps femoral · Recto abdominal · Trapecio (superior) · Erectores espinales\n\n⏱️ CUÁNTO\n2 repeticiones por serie con 30 kg o menos, en la parte de fuerza o habilidad.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi nunca hiciste levantamientos olímpicos, empezá con un palo o la barra vacía y con un coach al lado.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #Fuerza #Snatch #BarbellHangSquatSnatch #Entrenamiento",
+    "tags": [
+      "barbell hang squat snatch",
+      "hang snatch",
+      "arranque desde hang",
+      "arranque olímpico",
+      "halterofilia",
+      "snatch técnica",
+      "levantamiento olímpico",
+      "crossfit",
+      "técnica crossfit",
+      "entrenamiento funcional"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "5438bda5-7566-456d-8c5d-904fc8c316d5",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "3da01a417192e1e6e4130561d9a687c09329032e9961a3586e951e9498a8a6a8",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\5438bda5-7566-456d-8c5d-904fc8c316d5\\blobs\\3d\\3da01a417192e1e6e4130561d9a687c09329032e9961a3586e951e9498a8a6a8"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\5438bda5-7566-456d-8c5d-904fc8c316d5\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "8981d8086cf0ca614de32f2ae639b07815a91b7683c4a44c94585c64ef0b424d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\5438bda5-7566-456d-8c5d-904fc8c316d5\\blobs\\89\\8981d8086cf0ca614de32f2ae639b07815a91b7683c4a44c94585c64ef0b424d"
+    },
+    "meta.json": {
+      "hash": "dcb9445d7ee067628abfef59cfd5a47ef684f741d96e264ebdd958d2c72e2808",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\5438bda5-7566-456d-8c5d-904fc8c316d5\\blobs\\dc\\dcb9445d7ee067628abfef59cfd5a47ef684f741d96e264ebdd958d2c72e2808"
+    },
+    "package.json": {
+      "hash": "836e10dcd45cbc79db4187a58cea76d942df597d80f82d0e0354d7c67be725d4",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\5438bda5-7566-456d-8c5d-904fc8c316d5\\blobs\\83\\836e10dcd45cbc79db4187a58cea76d942df597d80f82d0e0354d7c67be725d4"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "75cf63e8-76dc-4036-b1c1-6394522ad37b",
+      "completedAt": 1798018522289,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\kettlebell-calf-raise\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

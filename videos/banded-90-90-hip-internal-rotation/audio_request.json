@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Banded ninety ninety hip internal rotation",
+      "text": "Rotación interna de cadera, contra una banda."
+    },
+    {
+      "id": "02",
+      "text": "Sentate con las dos rodillas a noventa grados y la banda tensa en una rodilla."
+    },
+    {
+      "id": "03",
+      "text": "Dejá que la banda te lleve la rodilla, sin perder la postura."
+    },
+    {
+      "id": "04",
+      "text": "Ahora llevá la rodilla hacia adentro, contra la banda, y aguantá un segundo."
+    },
+    {
+      "id": "05",
+      "text": "No te tires para atrás: el movimiento sale de la cadera."
+    },
+    {
+      "id": "06",
+      "text": "Claves: torso alto, movimiento lento, y frená si pincha la ingle o la rodilla."
+    },
+    {
+      "id": "07",
+      "text": "Hacé diez repeticiones con una pierna y después cambiá."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

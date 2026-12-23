@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "81af946f-915f-4d31-bab2-f710b88446cc",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "3da01a417192e1e6e4130561d9a687c09329032e9961a3586e951e9498a8a6a8",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\81af946f-915f-4d31-bab2-f710b88446cc\\blobs\\3d\\3da01a417192e1e6e4130561d9a687c09329032e9961a3586e951e9498a8a6a8"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\81af946f-915f-4d31-bab2-f710b88446cc\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "e443bfd463b2acd999f3ad0efdf9822654038a008104195d6d3b07552988ef63",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\81af946f-915f-4d31-bab2-f710b88446cc\\blobs\\e4\\e443bfd463b2acd999f3ad0efdf9822654038a008104195d6d3b07552988ef63"
+    },
+    "meta.json": {
+      "hash": "3f58bebb9513e2dd20146b9cd27fcbfe83137e559110eff83ee21ef238bf5315",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\81af946f-915f-4d31-bab2-f710b88446cc\\blobs\\3f\\3f58bebb9513e2dd20146b9cd27fcbfe83137e559110eff83ee21ef238bf5315"
+    },
+    "package.json": {
+      "hash": "faa067270e0b837b6b94553f069be852ff3cac503c2771ea37122bf856972edc",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\81af946f-915f-4d31-bab2-f710b88446cc\\blobs\\fa\\faa067270e0b837b6b94553f069be852ff3cac503c2771ea37122bf856972edc"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "5774449f-0b4c-4446-bf45-2f79f77fb94d",
+      "completedAt": 1798018140679,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\plate-squat-to-overhead-press\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

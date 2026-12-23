@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "5a4e90ec-86b2-45d6-852f-02a2d6ef5303",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "a2b3d089fa3b2346e5c939dd64445ef19aea7a8b6addcdd5f1d48ece415bc13e",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\5a4e90ec-86b2-45d6-852f-02a2d6ef5303\\blobs\\a2\\a2b3d089fa3b2346e5c939dd64445ef19aea7a8b6addcdd5f1d48ece415bc13e"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\5a4e90ec-86b2-45d6-852f-02a2d6ef5303\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "5599bd8db46862531cab395087ff799ed32fa68dae9d66fffebfc1457ee8476a",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\5a4e90ec-86b2-45d6-852f-02a2d6ef5303\\blobs\\55\\5599bd8db46862531cab395087ff799ed32fa68dae9d66fffebfc1457ee8476a"
+    },
+    "meta.json": {
+      "hash": "613cd3aa1dbb2105ce29dfc733e96e99a10ac35e8d5fe3a590abc196774dd6cb",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\5a4e90ec-86b2-45d6-852f-02a2d6ef5303\\blobs\\61\\613cd3aa1dbb2105ce29dfc733e96e99a10ac35e8d5fe3a590abc196774dd6cb"
+    },
+    "package.json": {
+      "hash": "0082eb89f45f7d8a6de12b39996bdf22401fb730d7b7c2a7d7f72db8411c1b0b",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\5a4e90ec-86b2-45d6-852f-02a2d6ef5303\\blobs\\00\\0082eb89f45f7d8a6de12b39996bdf22401fb730d7b7c2a7d7f72db8411c1b0b"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "462ab502-095d-4281-8268-543e2cd18457",
+      "completedAt": 1798018034131,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\barbell-split-jerk\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

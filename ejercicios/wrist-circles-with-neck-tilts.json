@@ -1,0 +1,539 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · ENTRADA EN CALOR",
+      "head": [
+        "WRISTS",
+        "+ NECK TILTS"
+      ],
+      "vo": "Wrist Circles with Neck Tilts: muñecas y cuello, dos calentamientos en uno.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "W0",
+              0.35
+            ],
+            [
+              "FRONT",
+              0.5
+            ],
+            [
+              "MIDB",
+              0.35
+            ],
+            [
+              "BACK",
+              0.5
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "ENTRELAZÁ",
+        "LOS DEDOS"
+      ],
+      "sub": "Hombros abajo",
+      "vo": "Entrelazá los dedos frente al pecho y bajá los hombros.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "CLASP",
+          "at": 0.8,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "HOMBROS ABAJO",
+          "anchor": "start",
+          "at": 1.5
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "GIRÁ LAS",
+        "MUÑECAS"
+      ],
+      "sub": "Sin parar",
+      "vo": "Empezá a girar las muñecas y no pares.",
+      "moves": [
+        {
+          "cut": "CLASP",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "W0",
+              0.3
+            ],
+            [
+              "W1",
+              0.3
+            ],
+            [
+              "W2",
+              0.3
+            ],
+            [
+              "W3",
+              0.3
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "SIN PARAR",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "CABEZA A",
+        "LOS LADOS"
+      ],
+      "sub": "Lento",
+      "vo": "Mientras tanto, llevá la cabeza a un lado y al otro, bien lento.",
+      "moves": [
+        {
+          "cut": "CLASP",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "W0",
+              0.3
+            ],
+            [
+              "W1",
+              0.3
+            ],
+            [
+              "W2",
+              0.3
+            ],
+            [
+              "W3",
+              0.3
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ],
+      "topview": {
+        "mode": "libre",
+        "vista": "VISTA DE FRENTE",
+        "label": "OREJA AL HOMBRO",
+        "fondo": "<line x1=\"114\" y1=\"180\" x2=\"110\" y2=\"262\" stroke=\"#3F3F9A\" stroke-width=\"18\" stroke-linecap=\"round\"/><line x1=\"138\" y1=\"180\" x2=\"142\" y2=\"262\" stroke=\"#3F3F9A\" stroke-width=\"18\" stroke-linecap=\"round\"/><rect x=\"100\" y=\"88\" width=\"52\" height=\"96\" rx=\"18\" fill=\"#2FB3A6\"/>",
+        "encima": "",
+        "grupos": [
+          {
+            "svg": "<line x1=\"126\" y1=\"90\" x2=\"126\" y2=\"72\" stroke=\"#D29A68\" stroke-width=\"16\" stroke-linecap=\"round\"/><circle cx=\"126\" cy=\"62\" r=\"22\" fill=\"#6B3B1F\"/><path d=\"M106 62 a20 20 0 0 0 40 0 Z\" fill=\"#E8B383\"/>",
+            "anim": {
+              "rotation": [
+                0,
+                -26,
+                0,
+                26
+              ],
+              "dur": 1.1,
+              "at": 0.8,
+              "origin": "126 92"
+            }
+          },
+          {
+            "svg": "<line x1=\"104\" y1=\"104\" x2=\"78\" y2=\"158\" stroke=\"#D29A68\" stroke-width=\"14\" stroke-linecap=\"round\"/><line x1=\"148\" y1=\"104\" x2=\"174\" y2=\"158\" stroke=\"#D29A68\" stroke-width=\"14\" stroke-linecap=\"round\"/>",
+            "anim": null
+          },
+          {
+            "svg": "<line x1=\"78\" y1=\"158\" x2=\"118\" y2=\"142\" stroke=\"#E8B383\" stroke-width=\"13\" stroke-linecap=\"round\"/><line x1=\"174\" y1=\"158\" x2=\"134\" y2=\"142\" stroke=\"#E8B383\" stroke-width=\"13\" stroke-linecap=\"round\"/><circle cx=\"126\" cy=\"140\" r=\"17\" fill=\"#E8B383\"/>",
+            "anim": {
+              "x": [
+                0,
+                10,
+                14,
+                10,
+                0,
+                -10,
+                -14,
+                -10
+              ],
+              "y": [
+                -13,
+                -9,
+                0,
+                9,
+                13,
+                9,
+                0,
+                -9
+              ],
+              "dur": 0.4,
+              "at": 0.8,
+              "ease": "none"
+            }
+          }
+        ]
+      },
+      "numeral": "2"
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "ADELANTE",
+        "Y ATRÁS"
+      ],
+      "sub": "Atrás, muy suave",
+      "vo": "Después, adelante y atrás. Hacia atrás, muy suave.",
+      "moves": [
+        {
+          "cut": "CLASP",
+          "at": 0
+        },
+        {
+          "to": "FRONT",
+          "at": 0.6,
+          "dur": 0.9
+        },
+        {
+          "to": "MIDF",
+          "at": 1.6,
+          "dur": 0.6
+        },
+        {
+          "to": "BACK",
+          "at": 2.3,
+          "dur": 0.9
+        },
+        {
+          "to": "MIDB",
+          "at": 3.4,
+          "dur": 0.6
+        }
+      ],
+      "numeral": "3",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "MUY SUAVE",
+          "anchor": "start",
+          "at": 2.4
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "SIN",
+        "FORZAR"
+      ],
+      "sub": "Recorrido cómodo",
+      "vo": "No tires la cabeza hasta el fondo: quedate en lo cómodo.",
+      "moves": [
+        {
+          "cut": "CLASP",
+          "at": 0
+        },
+        {
+          "to": "BACK_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "CLASP",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "CUELLO FORZADO NO",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.7,
+      "keys": [
+        "Hombros abajo",
+        "Cuello lento",
+        "Muñecas sin parar",
+        "Recorrido cómodo"
+      ],
+      "vo": "Claves: hombros abajo, cuello lento y muñecas sin parar.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "W0",
+              0.35
+            ],
+            [
+              "FRONT",
+              0.5
+            ],
+            [
+              "MIDB",
+              0.35
+            ],
+            [
+              "BACK",
+              0.5
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "30 SEG"
+      ],
+      "sub": "Y cambiás el sentido",
+      "vo": "Hacelo treinta segundos y cambiá el sentido de las muñecas.",
+      "chips": [
+        {
+          "label": "1 · MUÑECAS",
+          "at": 0.6
+        },
+        {
+          "label": "2 · COSTADOS",
+          "at": 1.1
+        },
+        {
+          "label": "3 · ADELANTE",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "CLASP",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "W0",
+              0.35
+            ],
+            [
+              "FRONT",
+              0.5
+            ],
+            [
+              "MIDB",
+              0.35
+            ],
+            [
+              "BACK",
+              0.5
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "wrist-circles-with-neck-tilts",
+  "name": "Wrist Circles with Neck Tilts",
+  "category": "CROSSFIT · ENTRADA EN CALOR",
+  "tags": [
+    "Muñecas",
+    "Cuello"
+  ],
+  "descripcion": "Girar las muñecas con las manos entrelazadas mientras la cabeza acompaña: a un lado, al otro, hacia adelante y hacia atrás.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 420,
+    "y": 1500,
+    "scale": 0.88
+  },
+  "initialPose": "STAND",
+  "props": [],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 4,
+      "fa": 6
+    },
+    "CLASP": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 12,
+      "fa": 104
+    },
+    "W0": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 21,
+      "fa": 104
+    },
+    "W1": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 12,
+      "fa": 118
+    },
+    "W2": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 3,
+      "fa": 104
+    },
+    "W3": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 12,
+      "fa": 90
+    },
+    "FRONT": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 34,
+      "g": 0,
+      "ua": 12,
+      "fa": 118
+    },
+    "BACK": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": -24,
+      "g": 0,
+      "ua": 12,
+      "fa": 90
+    },
+    "MIDF": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 6,
+      "g": 0,
+      "ua": 21,
+      "fa": 104
+    },
+    "MIDB": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 3,
+      "fa": 104
+    },
+    "BACK_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": -8,
+      "hd": -52,
+      "g": 0,
+      "ua": 12,
+      "fa": 104,
+      "cv": -12
+    }
+  },
+  "miniatura": {
+    "pose": "FRONT",
+    "grip": 0,
+    "zoom": 1.25,
+    "dy": 220
+  },
+  "youtube": {
+    "titulo": "Wrist Circles with Neck Tilts 🔥 Muñecas y cuello en calor paso a paso | CrossFit",
+    "descripcion": "🔥 WRIST CIRCLES WITH NECK TILTS — dos zonas olvidadas, en medio minuto\n\n¿Cuello duro de la computadora y muñecas frías? Resolvé las dos juntas. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Entrelazá los dedos frente al pecho y bajá los hombros.\n2️⃣ Empezá a girar las muñecas y no pares.\n3️⃣ Mientras tanto, llevá la cabeza a un lado y al otro, bien lento.\n4️⃣ Después, adelante y atrás. Hacia atrás, muy suave.\n\n✅ CLAVES DE TÉCNICA\n• Hombros abajo\n• Cuello lento\n• Muñecas sin parar\n• Recorrido cómodo\n\n🎯 QUÉ TRABAJA\nTrapecio (superior) · Esternocleidomastoideo · Flexores antebrazo · Extensores antebrazo\n\n⏱️ CUÁNTO\n30 segundos por sentido, en la entrada en calor.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi te mareás o te duele el cuello, dejá quieta la cabeza y hacé solo las muñecas.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #EntradaEnCalor #Cuello #WristCirclesWithNeckTilts #Entrenamiento",
+    "tags": [
+      "wrist circles with neck tilts",
+      "calentar cuello",
+      "calentar muñecas",
+      "movilidad de cuello",
+      "cuello tenso",
+      "entrada en calor",
+      "calentamiento en casa",
+      "crossfit",
+      "técnica crossfit",
+      "ejercicios en casa"
+    ]
+  }
+}

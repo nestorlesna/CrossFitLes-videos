@@ -1,0 +1,51 @@
+{
+ "01.es": {
+  "sha": "66f3adab730b315962c664dbb7056849230e0483",
+  "esperado": "Girás la espalda alta con un disco.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Girás la espalda alta con un disco."
+ },
+ "02": {
+  "sha": "e2ccc400571803fe93d181f4936f0a72156eb6e3",
+  "esperado": "Apoyá una rodilla en el piso y llevá un disco liviano frente al pecho.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Apoya una rodilla en el piso y lleva un disco liviano frente al pecho."
+ },
+ "03": {
+  "sha": "7f9d538419bcceea1cd37e080839d6ed6a08ad69",
+  "esperado": "Girá el torso hacia el lado de la rodilla que está adelante.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Girá el torso hacia el lado de la rodilla que está adelante."
+ },
+ "04": {
+  "sha": "051ec2ccc5bc68636d00a99eff63a7acb0a47a09",
+  "esperado": "Volvé al centro con control. La mirada acompaña al disco.",
+  "score": 0.9,
+  "faltan": [],
+  "oido": "Volvé al centro con control. La mirada acompaña el disco."
+ },
+ "05": {
+  "sha": "c2cb5ddfbdd676fa102b6ceedb601b424561b31e",
+  "esperado": "Si se te va la cadera, girá menos: esto es movilidad, no fuerza.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Si se te va la cadera, gira menos. Esto es movilidad, no fuerza."
+ },
+ "06": {
+  "sha": "f791e9783b64d172ea199aa75ec4fd19abfbfa8d",
+  "esperado": "Claves: cadera de frente, glúteo firme y disco liviano.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Claves, cadera de frente, glúteo firme y disco liviano."
+ },
+ "07": {
+  "sha": "2b5eb31e9bffc89919d797f8acd464fd58be78db",
+  "esperado": "Hacé ocho giros, cambiá la rodilla de apoyo y repetí.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Hace ocho giros, cambiá la rodilla de apoyo y repetí."
+ }
+}

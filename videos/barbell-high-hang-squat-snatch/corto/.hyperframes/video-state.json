@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "a93d3bd6-b32c-4c74-915b-4d6d63a3ff0a",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "d9dc83bc613642ac1208a075b8219272389c8ca44fbf158a676d19ba7acf913a",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\a93d3bd6-b32c-4c74-915b-4d6d63a3ff0a\\blobs\\d9\\d9dc83bc613642ac1208a075b8219272389c8ca44fbf158a676d19ba7acf913a"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\a93d3bd6-b32c-4c74-915b-4d6d63a3ff0a\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "928fc039c1a4258063fa0ccab6c00d75a43e05a74bd0bca75bc4b33f41b30e0d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\a93d3bd6-b32c-4c74-915b-4d6d63a3ff0a\\blobs\\92\\928fc039c1a4258063fa0ccab6c00d75a43e05a74bd0bca75bc4b33f41b30e0d"
+    },
+    "meta.json": {
+      "hash": "7a4962e87ab60dd9abdf8ffab3bdf42a559e95401ea6f09aa25d9f3104218a1d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\a93d3bd6-b32c-4c74-915b-4d6d63a3ff0a\\blobs\\7a\\7a4962e87ab60dd9abdf8ffab3bdf42a559e95401ea6f09aa25d9f3104218a1d"
+    },
+    "package.json": {
+      "hash": "fac69206db968ea06114b4c8aae927a652bd70c26c607812da8d07463eb95efc",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\a93d3bd6-b32c-4c74-915b-4d6d63a3ff0a\\blobs\\fa\\fac69206db968ea06114b4c8aae927a652bd70c26c607812da8d07463eb95efc"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "d263a7d5-9dfc-48d4-9fc7-b20c270932a3",
+      "completedAt": 1798018087886,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\barbell-high-hang-squat-snatch\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

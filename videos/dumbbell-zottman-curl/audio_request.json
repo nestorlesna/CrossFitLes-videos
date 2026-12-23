@@ -1,0 +1,53 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Dumbbell Zottman Curl",
+      "text": "Bíceps al subir y antebrazo al bajar."
+    },
+    {
+      "id": "02",
+      "text": "Parate con una mancuerna en cada mano y las palmas hacia adelante."
+    },
+    {
+      "id": "03",
+      "text": "Flexioná los codos y subí las mancuernas, como en un curl común."
+    },
+    {
+      "id": "04",
+      "text": "Arriba, girá las muñecas hasta que las palmas miren al piso."
+    },
+    {
+      "id": "05",
+      "text": "Bajá en tres segundos, hasta estirar los brazos. Abajo, volvé a girar."
+    },
+    {
+      "id": "06",
+      "text": "Si el codo se adelanta, el hombro le roba trabajo al bíceps."
+    },
+    {
+      "id": "07",
+      "text": "Claves: codos pegados, girar arriba y bajar lento."
+    },
+    {
+      "id": "08",
+      "text": "Hacé diez repeticiones con un peso moderado."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

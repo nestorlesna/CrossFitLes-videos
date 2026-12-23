@@ -53,3 +53,13 @@ consola: «✓ voz verificada con Whisper» o «⚠ VOZ: …» (en ese caso deci
   (`~/.claude/skills/youtube-upload/uploads_log.csv`); si `make-largo --lista` los borra, `git checkout` de la LISTA.
 - Si `npx hyperframes` falla con ETARGET (versión «latest» que el registro no sirve), renderizar con
   `HF_PKG=hyperframes@<versión del package.json del video>`.
+
+## Subir y programar a YouTube por Studio (Playwright / OpenCode)
+
+- Guía: `SUBIR-A-YOUTUBE-OPENCODE.md` (sirve para OpenCode y Claude Code con Playwright MCP; para Claude in Chrome
+  sigue valiendo `SUBIR-A-YOUTUBE.md` §6 quater y siguientes).
+- Herramientas: `python plantilla/studio-server.py <slugs…>` (127.0.0.1:8765), `plantilla/studio-helpers.js`
+  (inyectar en Studio) y `node plantilla/largo-programado.mjs` para registrar un largo programado.
+- **Verificar siempre el canal FitLesUY** (`/channel/UCn5-2weRP2H5zfqb1OlYkHg/`); avisar al dueño antes de subir o
+  programar. Registrar: cortos con `plantilla/corto-subido.mjs`, largos programados con `plantilla/largo-programado.mjs`.
+

@@ -1,0 +1,407 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · ENTRADA EN CALOR",
+      "head": [
+        "TORSO TWIST",
+        "+ ARM SWING"
+      ],
+      "vo": "Standing Torso Twist with Arm Swing: girás el tronco y los brazos acompañan.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "SIDE_A",
+              0.6
+            ],
+            [
+              "LOW",
+              0.35
+            ],
+            [
+              "SIDE_B",
+              0.6
+            ],
+            [
+              "LOW",
+              0.35
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "PARATE",
+        "SUELTO"
+      ],
+      "sub": "Pies al ancho de hombros",
+      "vo": "Parate con los pies separados y los brazos sueltos.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ],
+      "stance": true,
+      "stanceLabel": "ANCHO DE HOMBROS"
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "GIRÁ Y",
+        "BALANCEÁ"
+      ],
+      "sub": "Los dos brazos juntos",
+      "vo": "Girá el tronco y llevá los dos brazos hacia ese lado, un poco arriba.",
+      "moves": [
+        {
+          "cut": "LOW",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "SIDE_A",
+              0.6
+            ],
+            [
+              "LOW",
+              0.35
+            ],
+            [
+              "SIDE_B",
+              0.6
+            ],
+            [
+              "LOW",
+              0.35
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ],
+      "topview": {
+        "mode": "libre",
+        "vista": "VISTA DE ARRIBA",
+        "label": "TODO EL TORSO GIRA",
+        "fondo": "<rect x=\"88\" y=\"150\" width=\"28\" height=\"84\" rx=\"13\" fill=\"#3B3FA3\"/><rect x=\"136\" y=\"150\" width=\"28\" height=\"84\" rx=\"13\" fill=\"#3B3FA3\"/>",
+        "encima": "",
+        "grupos": [
+          {
+            "svg": "<line x1=\"92\" y1=\"150\" x2=\"104\" y2=\"60\" stroke=\"#E8B383\" stroke-width=\"15\" stroke-linecap=\"round\"/><line x1=\"160\" y1=\"150\" x2=\"146\" y2=\"60\" stroke=\"#D29A68\" stroke-width=\"15\" stroke-linecap=\"round\"/><rect x=\"78\" y=\"132\" width=\"96\" height=\"44\" rx=\"18\" fill=\"#2FB3A6\"/><circle cx=\"126\" cy=\"154\" r=\"22\" fill=\"#6B3B1F\"/>",
+            "anim": {
+              "rotation": [
+                -52,
+                52
+              ],
+              "dur": 1.0,
+              "at": 0.8,
+              "origin": "126 154"
+            }
+          }
+        ]
+      },
+      "numeral": "1"
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "SOLTÁ",
+        "EL TALÓN"
+      ],
+      "sub": "El del lado contrario",
+      "vo": "Despegá el talón contrario, así la rodilla no se tuerce.",
+      "moves": [
+        {
+          "cut": "LOW",
+          "at": 0
+        },
+        {
+          "to": "SIDE_B",
+          "at": 0.7,
+          "dur": 0.7
+        },
+        {
+          "to": "LOW",
+          "at": 2.4,
+          "dur": 0.6
+        },
+        {
+          "to": "SIDE_A",
+          "at": 3.2,
+          "dur": 0.6
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "TALÓN ARRIBA",
+          "anchor": "start",
+          "at": 1.3
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "SIN ARQUEAR"
+      ],
+      "sub": "Girá, no te tires atrás",
+      "vo": "Si te tirás para atrás, bajá un poco los brazos.",
+      "moves": [
+        {
+          "cut": "LOW",
+          "at": 0
+        },
+        {
+          "to": "FLAT_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "LOW",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "ESPALDA ARQUEADA",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.7,
+      "keys": [
+        "Giro controlado",
+        "Talón que acompaña",
+        "Mirada con las manos",
+        "Brazos sueltos"
+      ],
+      "vo": "Claves: giro controlado, el talón acompaña y la mirada sigue a las manos.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "SIDE_A",
+              0.6
+            ],
+            [
+              "LOW",
+              0.35
+            ],
+            [
+              "SIDE_B",
+              0.6
+            ],
+            [
+              "LOW",
+              0.35
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "20 GIROS"
+      ],
+      "sub": "10 para cada lado",
+      "vo": "Hacé diez giros para cada lado, con ritmo.",
+      "chips": [
+        {
+          "label": "1 · GIRÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · TALÓN",
+          "at": 1.1
+        },
+        {
+          "label": "3 · CAMBIÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "SIDE_A",
+              0.6
+            ],
+            [
+              "LOW",
+              0.35
+            ],
+            [
+              "SIDE_B",
+              0.6
+            ],
+            [
+              "LOW",
+              0.35
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "standing-torso-twist-with-arm-swing",
+  "name": "Standing Torso Twist with Arm Swing",
+  "category": "CROSSFIT · ENTRADA EN CALOR",
+  "tags": [
+    "Core",
+    "Espalda",
+    "Hombros"
+  ],
+  "descripcion": "De pie, llevar los dos brazos hacia un lado y algo arriba girando el tronco, mientras se levanta el talón del pie contrario. Alternar lados.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 420,
+    "y": 1500,
+    "scale": 0.84
+  },
+  "initialPose": "STAND",
+  "props": [],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 4,
+      "fa": 6,
+      "al": 1
+    },
+    "LOW": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "g": 0,
+      "hd": 0,
+      "ua": 20,
+      "fa": 10,
+      "al": 0.8,
+      "s2": 0,
+      "t2": 0,
+      "ft2": 0
+    },
+    "SIDE_A": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "g": 0,
+      "hd": -6,
+      "ua": 128,
+      "fa": 8,
+      "ua2": 118,
+      "fa2": 8,
+      "al": 0.72,
+      "s2": 14,
+      "t2": -8,
+      "ft2": 34
+    },
+    "SIDE_B": {
+      "hip": [
+        0,
+        -470
+      ],
+      "ankle": [
+        16,
+        -40
+      ],
+      "ankle2": [
+        0,
+        0
+      ],
+      "ft": 34,
+      "ft2": 0,
+      "b": 0,
+      "hd": 6,
+      "g": 0,
+      "ua": 128,
+      "fa": 8,
+      "ua2": 118,
+      "fa2": 8,
+      "al": 0.9
+    },
+    "FLAT_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": -12,
+      "g": 0,
+      "hd": -6,
+      "ua": 120,
+      "fa": 8,
+      "al": 0.72,
+      "cv": -16
+    }
+  },
+  "miniatura": {
+    "pose": "SIDE_B",
+    "grip": 0,
+    "zoom": 1.15,
+    "dy": 200
+  },
+  "youtube": {
+    "titulo": "Standing Torso Twist with Arm Swing 🔥 Giros de tronco para entrar en calor paso a paso | CrossFit",
+    "descripcion": "🔥 STANDING TORSO TWIST WITH ARM SWING — columna, hombros y cadera en movimiento\n\n¿Querés despertar todo el cuerpo en menos de un minuto? Girá con ritmo. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Parate con los pies separados y los brazos sueltos.\n2️⃣ Girá el tronco y llevá los dos brazos hacia ese lado, un poco arriba.\n3️⃣ Despegá el talón contrario, así la rodilla no se tuerce.\n\n✅ CLAVES DE TÉCNICA\n• Giro controlado\n• Talón que acompaña\n• Mirada con las manos\n• Brazos sueltos\n\n🎯 QUÉ TRABAJA\nOblicuo externo · Deltoides anterior · Oblicuo interno · Erectores espinales\n\n⏱️ CUÁNTO\n10 giros por lado, en la entrada en calor.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi tenés dolor lumbar, hacé el giro más chico y lento.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #EntradaEnCalor #Core #StandingTorsoTwistWithArmSwing #Entrenamiento",
+    "tags": [
+      "standing torso twist with arm swing",
+      "giros de tronco",
+      "rotación de torso",
+      "entrada en calor",
+      "calentar columna",
+      "movilidad de espalda",
+      "calentamiento en casa",
+      "crossfit",
+      "técnica crossfit",
+      "ejercicios en casa"
+    ]
+  }
+}

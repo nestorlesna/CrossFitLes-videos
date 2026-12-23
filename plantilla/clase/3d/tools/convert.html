@@ -1,0 +1,25 @@
+<!doctype html><html><head>
+<script type="importmap">{ "imports": { "three": "../lib/three/build/three.module.js", "three/addons/": "../lib/three/examples/jsm/" } }</script>
+</head><body><script type="module">
+import * as THREE from "three";
+import { FBXLoader } from "three/addons/loaders/FBXLoader.js";
+import { GLTFExporter } from "three/addons/exporters/GLTFExporter.js";
+const params = new URLSearchParams(location.search);
+const files = params.get("files").split(",");          // el primero aporta el personaje
+const names = params.get("names").split(",");
+const manager = new THREE.LoadingManager();
+const done = new Promise((r) => { manager.onLoad = r; });
+const loader = new FBXLoader(manager);
+const load = (u) => new Promise((res, rej) => loader.load(u, res, undefined, rej));
+window.__result = (async () => {
+  const objs = await Promise.all(files.map((f) => load("../assets/" + f)));
+  await done;
+  const hero = objs[0];
+  const clips = objs.map((o, i) => { const c = o.animations[0]; c.name = names[i]; return c; });
+  const info = clips.map((c) => `${c.name} ${c.duration.toFixed(3)}s ${c.tracks.length} tracks`);
+  const glb = await new GLTFExporter().parseAsync(hero, { binary: true, animations: clips, maxTextureSize: 1024, onlyVisible: true });
+  const b = new Uint8Array(glb); let s = "";
+  for (let i = 0; i < b.length; i += 0x8000) s += String.fromCharCode.apply(null, b.subarray(i, i + 0x8000));
+  return { info, b64: btoa(s) };
+})();
+</script></body></html>

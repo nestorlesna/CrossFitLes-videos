@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Plate Squat to Overhead Press",
+      "text": "Te quedás en la sentadilla y empujás un disco."
+    },
+    {
+      "id": "02",
+      "text": "Agarrá un disco liviano de los costados, frente al pecho."
+    },
+    {
+      "id": "03",
+      "text": "Bajá a la sentadilla y quedate ahí, con los talones apoyados."
+    },
+    {
+      "id": "04",
+      "text": "Empujá el disco hacia arriba, hasta estirar los brazos sobre los hombros."
+    },
+    {
+      "id": "05",
+      "text": "Si el disco se va adelante, el pecho se cae."
+    },
+    {
+      "id": "06",
+      "text": "Claves: talones apoyados, pecho alto, disco en línea recta y poco peso."
+    },
+    {
+      "id": "07",
+      "text": "Hacé diez repeticiones sin salir de la sentadilla."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

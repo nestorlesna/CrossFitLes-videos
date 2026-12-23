@@ -1,0 +1,107 @@
+      /* Clases follow-along 16:9 (1920×1080), pensadas para mirar en una tablet: todo grande.
+         Mismo preset Coral que los shorts y los largos (crema, coral, Bebas Neue + Inter).
+         Izquierda = panel (ejercicio / pausa); derecha = personaje; abajo = consejo (inglés grande, castellano chico). */
+      :root { --coral: #E85D5D; --coral-dark: #D44A4A; --cream: #F5F0E8; --cream-dark: #E8E0D4; --ink: #1A1A1A; --gray: #5E5E5E; --teal: #2FB3A6; --teal-dark: #23897F; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1920px; height: 1080px; overflow: hidden; background: var(--cream); }
+      #root { width: 100%; height: 100%; position: relative; overflow: hidden; background: var(--cream); font-family: "Inter", sans-serif; color: var(--ink); }
+      .clip { position: absolute; }
+      #bg { inset: 0; background: var(--cream); }
+      #hatch { position: absolute; left: 1000px; top: 110px; width: 780px; height: 780px; border-radius: 50%;
+        background: repeating-linear-gradient(45deg, rgba(232,93,93,0.13) 0 6px, transparent 6px 26px); }
+      #floor { position: absolute; left: 860px; right: 50px; top: 880px; height: 6px; background: var(--ink); }
+      #floor-shadow { position: absolute; left: 1130px; top: 862px; width: 540px; height: 30px; border-radius: 50%; background: rgba(26,26,26,0.10); }
+      #stage, #txt-all, #sub-all { inset: 0; }
+      #txt-all, #sub-all { pointer-events: none; }
+      #stage svg { position: absolute; inset: 0; width: 1920px; height: 1080px; overflow: visible; }
+
+      #topbar { left: 80px; top: 34px; width: 1760px; height: 36px; }
+      #topbar .inner { display: flex; justify-content: space-between; font-weight: 700; font-size: 24px; letter-spacing: 4px; color: var(--gray); }
+      #topbar .inner b { color: var(--coral); font-weight: 800; }
+      #clock { font-variant-numeric: tabular-nums; color: var(--ink); }
+
+      /* Panel izquierdo */
+      .panel { left: 80px; top: 92px; width: 790px; height: 790px; }
+      .badge { display: inline-block; background: var(--ink); color: var(--cream); font-weight: 800; font-size: 26px; letter-spacing: 5px; padding: 11px 20px; }
+      .name-en { margin-top: 16px; font-family: "Bebas Neue", sans-serif; font-weight: 400; font-size: 118px; line-height: 0.9; letter-spacing: 2px; }
+      .name-es { margin-top: 8px; font-size: 36px; font-weight: 600; color: var(--coral-dark); }
+      .chips { margin-top: 22px; display: flex; gap: 16px; flex-wrap: wrap; }
+      .chips > div { border: 4px solid var(--ink); background: #fff; padding: 8px 18px; display: flex; flex-direction: column; }
+      .chips b { font-weight: 800; font-size: 30px; letter-spacing: 2px; }
+      .chips span { font-size: 20px; color: var(--gray); font-weight: 600; }
+      .chips .side { background: var(--coral); border-color: var(--coral); color: #fff; }
+      .chips .side span { color: #FBE3E3; }
+
+      .hold, .reps { margin-top: 26px; display: flex; align-items: center; gap: 28px; }
+      .ring { display: block; width: 300px; height: 300px; }
+      .ring.small { width: 210px; height: 210px; }
+      .ring-bg { fill: #fff; stroke: var(--cream-dark); stroke-width: 18; }
+      .ring-fg { fill: none; stroke: var(--coral); stroke-width: 18; stroke-linecap: round; }
+      .pausa .ring-fg { stroke: var(--teal); }
+      .ring-num { font-family: "Bebas Neue", sans-serif; font-size: 120px; fill: var(--ink); }
+      .ring.small .ring-num { font-size: 110px; }
+      .lbl b { display: block; font-family: "Bebas Neue", sans-serif; font-weight: 400; font-size: 64px; letter-spacing: 3px; line-height: 1; }
+      .lbl { font-size: 24px; font-weight: 600; color: var(--gray); }
+      .reps-n { font-family: "Bebas Neue", sans-serif; font-size: 250px; line-height: 0.85; color: var(--coral); font-variant-numeric: tabular-nums; min-width: 300px; }
+      .reps-n small { font-size: 110px; color: var(--ink); }
+
+      /* Pausa: descanso + a continuación con la miniatura del próximo */
+      .rest-row { display: flex; align-items: center; justify-content: space-between; }
+      .rest-en { font-family: "Bebas Neue", sans-serif; font-size: 128px; line-height: 0.85; color: var(--teal-dark); letter-spacing: 3px; }
+      .rest-es { font-size: 34px; font-weight: 600; color: var(--gray); }
+      .next-lbl { margin-top: 8px; font-size: 22px; font-weight: 600; color: var(--gray); letter-spacing: 2px; }
+      .next-lbl b { color: var(--ink); font-weight: 800; letter-spacing: 4px; }
+      .preview { margin-top: 10px; width: 560px; height: 336px; border: 4px solid var(--ink); background: #fff; overflow: hidden; }
+      .preview img { display: block; width: 100%; height: 100%; object-fit: cover; }
+      .next-en { margin-top: 12px; font-family: "Bebas Neue", sans-serif; font-size: 66px; line-height: 0.95; letter-spacing: 2px; }
+      .next-es { font-size: 28px; font-weight: 600; color: var(--coral-dark); }
+      .next-q { margin-top: 6px; font-size: 26px; font-weight: 800; letter-spacing: 3px; }
+
+      /* 3-2-1 grande sobre el escenario */
+      .countdown { left: 640px; top: 400px; width: 250px; height: 300px; }
+      .countdown .inner { position: relative; width: 100%; height: 100%; }
+      .countdown span { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: "Bebas Neue", sans-serif;
+        font-size: 300px; color: var(--coral); opacity: 0; }
+
+      /* Portada y cierre */
+      .portada .hero-en { margin-top: 20px; font-family: "Bebas Neue", sans-serif; font-weight: 400; font-size: 150px; line-height: 0.88; letter-spacing: 2px; }
+      .portada .hero-en span { display: block; }
+      .portada .hero-en span:last-child { color: var(--coral); }
+      .portada .hero-es { margin-top: 12px; font-size: 38px; font-weight: 600; color: var(--gray); }
+      .portada .first { margin-top: 28px; font-size: 30px; font-weight: 700; }
+      .portada .first span { color: var(--gray); font-weight: 600; font-size: 24px; }
+      .portada .credit { margin-top: 26px; font-size: 22px; color: var(--gray); font-weight: 600; max-width: 760px; }
+
+      /* Consejo de técnica (sin voz): inglés grande, castellano chico */
+      .tip { left: 80px; top: 906px; width: 1760px; height: 134px; }
+      .tip .inner { display: flex; align-items: stretch; height: 120px; background: var(--ink); border-left: 14px solid var(--coral); }
+      .tip.prep .inner { border-left-color: var(--teal); }
+      .tip-lbl { flex: none; width: 190px; display: flex; align-items: center; justify-content: center; text-align: center; font-weight: 800; font-size: 20px;
+        letter-spacing: 3px; color: var(--coral); border-right: 2px solid #333; }
+      .tip.prep .tip-lbl { color: var(--teal); }
+      .tip-txt { padding: 12px 28px; display: flex; flex-direction: column; justify-content: center; }
+      .tip-txt .en { color: var(--cream); font-size: 36px; font-weight: 700; line-height: 1.15; }
+      .tip-txt .es { margin-top: 4px; color: #B9B2A6; font-size: 24px; font-weight: 500; line-height: 1.2; }
+
+      #progress { left: 80px; top: 1056px; width: 1760px; height: 8px; background: var(--cream-dark); }
+      #progress-fill { width: 100%; height: 100%; background: var(--coral); transform-origin: 0 50%; }
+      .tick-cap { position: absolute; top: -4px; width: 4px; height: 16px; background: var(--ink); }
+
+      /* Tarjeta «vista de arriba» */
+      .card { left: 1530px; top: 96px; width: 320px; height: 410px; background: #fff; border: 4px solid var(--ink); padding: 14px; }
+      .card .lbl { font-weight: 800; font-size: 18px; letter-spacing: 2px; color: var(--ink); }
+      .card .lbl span { color: var(--gray); font-weight: 600; letter-spacing: 0; }
+      .card svg { display: block; margin-top: 6px; width: 286px; height: 300px; }
+      .card-en { font-family: "Inter"; font-weight: 800; font-size: 22px; fill: var(--ink); }
+      .card-es { text-align: center; font-size: 18px; font-weight: 600; color: var(--gray); margin-top: 2px; }
+
+      /* Miniatura de YouTube y laboratorio */
+      #thumb { left: 80px; top: 120px; width: 1000px; height: 860px; }
+      #thumb .t-en { margin-top: 22px; font-family: "Bebas Neue", sans-serif; font-weight: 400; line-height: 0.86; letter-spacing: 2px; }
+      #thumb .t-en span { display: block; }
+      #thumb .t-en span:last-child { color: var(--coral); }
+      #thumb .t-es { margin-top: 14px; font-size: 50px; font-weight: 700; color: var(--gray); }
+      #thumb .t-chip { margin-top: 26px; display: inline-block; border: 6px solid var(--ink); background: #fff; font-weight: 800; font-size: 52px; padding: 10px 28px; letter-spacing: 2px; }
+      #thumb .badge { font-size: 36px; padding: 14px 26px; }
+      .lab-name { left: 80px; top: 120px; width: 700px; height: 100px; font-family: "Bebas Neue"; font-size: 90px; }
+      .is-lab #floor-shadow, .is-lab #hatch { display: none; }

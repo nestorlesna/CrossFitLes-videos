@@ -1,0 +1,382 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · VUELTA A LA CALMA",
+      "head": [
+        "BUTTERFLY",
+        "STRETCH"
+      ],
+      "vo": "Butterfly Stretch: la mariposa, para aflojar aductores y cadera.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "SIT",
+              1.0
+            ],
+            [
+              "FOLD",
+              1.2
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "PLANTAS",
+        "JUNTAS"
+      ],
+      "sub": "Sentado, espalda larga",
+      "vo": "Sentate y juntá las plantas de los pies, con la espalda larga.",
+      "moves": [
+        {
+          "cut": "SIT",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            60,
+            775
+          ],
+          "text": "ESPALDA LARGA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "SOLTÁ LAS",
+        "RODILLAS"
+      ],
+      "sub": "Que caigan por su peso",
+      "vo": "Dejá caer las rodillas por su propio peso, sin empujarlas.",
+      "moves": [
+        {
+          "cut": "SIT",
+          "at": 0
+        }
+      ],
+      "topview": {
+        "mode": "libre",
+        "vista": "VISTA DE FRENTE",
+        "label": "RODILLAS AL PISO",
+        "fondo": "<rect x=\"100\" y=\"88\" width=\"52\" height=\"96\" rx=\"18\" fill=\"#2FB3A6\"/><circle cx=\"126\" cy=\"62\" r=\"22\" fill=\"#6B3B1F\"/><path d=\"M106 62 a20 20 0 0 0 40 0 Z\" fill=\"#E8B383\"/>",
+        "encima": "<line x1=\"106\" y1=\"106\" x2=\"116\" y2=\"222\" stroke=\"#D29A68\" stroke-width=\"12\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"106\" x2=\"136\" y2=\"222\" stroke=\"#D29A68\" stroke-width=\"12\" stroke-linecap=\"round\"/><rect x=\"106\" y=\"224\" width=\"40\" height=\"24\" rx=\"10\" fill=\"#3B3FA3\"/>",
+        "grupos": [
+          {
+            "svg": "<line x1=\"112\" y1=\"186\" x2=\"44\" y2=\"178\" stroke=\"#3F3F9A\" stroke-width=\"24\" stroke-linecap=\"round\"/><line x1=\"44\" y1=\"178\" x2=\"118\" y2=\"232\" stroke=\"#E8B383\" stroke-width=\"17\" stroke-linecap=\"round\"/>",
+            "anim": {
+              "rotation": [
+                14,
+                -4
+              ],
+              "dur": 1.4,
+              "at": 0.8,
+              "origin": "112 186"
+            }
+          },
+          {
+            "svg": "<line x1=\"140\" y1=\"186\" x2=\"208\" y2=\"178\" stroke=\"#3F3F9A\" stroke-width=\"24\" stroke-linecap=\"round\"/><line x1=\"208\" y1=\"178\" x2=\"134\" y2=\"232\" stroke=\"#E8B383\" stroke-width=\"17\" stroke-linecap=\"round\"/>",
+            "anim": {
+              "rotation": [
+                -14,
+                4
+              ],
+              "dur": 1.4,
+              "at": 0.8,
+              "origin": "140 186"
+            }
+          }
+        ]
+      },
+      "numeral": "1"
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "INCLINATE",
+        "ADELANTE"
+      ],
+      "sub": "Desde la cadera",
+      "vo": "Incliná el torso desde la cadera y respirá hondo.",
+      "moves": [
+        {
+          "cut": "SIT",
+          "at": 0
+        },
+        {
+          "to": "FOLD",
+          "at": 0.8,
+          "dur": 1.3
+        },
+        {
+          "to": "FOLD2",
+          "at": 2.6,
+          "dur": 1.2
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            960
+          ],
+          "text": "DESDE LA CADERA",
+          "anchor": "middle",
+          "at": 1.9
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "NO TE",
+        "ENCORVES"
+      ],
+      "sub": "Pecho hacia adelante",
+      "vo": "Si redondeás la espalda, el estiramiento se pierde.",
+      "moves": [
+        {
+          "cut": "FOLD",
+          "at": 0
+        },
+        {
+          "to": "ROUND_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "FOLD",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            960
+          ],
+          "text": "ESPALDA REDONDA NO",
+          "anchor": "middle",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.8,
+      "keys": [
+        "Plantas juntas",
+        "Espalda larga",
+        "Sin rebotes",
+        "Respiración lenta"
+      ],
+      "vo": "Claves: plantas juntas, espalda larga, sin rebotes y respirando lento.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "FOLD",
+              1.3
+            ],
+            [
+              "FOLD2",
+              1.3
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "30 SEG"
+      ],
+      "sub": "Dos veces",
+      "vo": "Quedate treinta segundos, descansá y repetí una vez más.",
+      "chips": [
+        {
+          "label": "1 · SENTATE",
+          "at": 0.6
+        },
+        {
+          "label": "2 · SOLTÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · INCLINATE",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "SIT",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "FOLD",
+              1.4
+            ],
+            [
+              "FOLD2",
+              1.6
+            ],
+            [
+              "FOLD",
+              1.4
+            ]
+          ],
+          "at": 0.6,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "butterfly-stretch",
+  "name": "Butterfly Stretch",
+  "category": "CROSSFIT · VUELTA A LA CALMA",
+  "tags": [
+    "Aductores",
+    "Cadera"
+  ],
+  "descripcion": "Sentado, juntar las plantas de los pies, dejar caer las rodillas hacia el suelo e inclinar el tronco hacia adelante.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 440,
+    "y": 1500,
+    "scale": 0.92
+  },
+  "initialPose": "SIT",
+  "props": [],
+  "poses": {
+    "SIT": {
+      "hip": [
+        0,
+        -12
+      ],
+      "s": -28.6,
+      "t": -147.3,
+      "s2": -31,
+      "t2": -145,
+      "ft": 0,
+      "ft2": 0,
+      "b": 8,
+      "hd": 0,
+      "g": 1,
+      "hx": 190,
+      "hy": -8,
+      "lr": 62
+    },
+    "FOLD": {
+      "hip": [
+        0,
+        -12
+      ],
+      "s": -28.6,
+      "t": -147.3,
+      "s2": -31,
+      "t2": -145,
+      "ft": 0,
+      "ft2": 0,
+      "b": 34,
+      "hd": 36,
+      "g": 1,
+      "hx": 228,
+      "hy": -8,
+      "lr": 64
+    },
+    "FOLD2": {
+      "hip": [
+        0,
+        -12
+      ],
+      "s": -28.6,
+      "t": -147.3,
+      "s2": -31,
+      "t2": -145,
+      "ft": 0,
+      "ft2": 0,
+      "b": 40,
+      "hd": 42,
+      "g": 1,
+      "hx": 232,
+      "hy": -8,
+      "lr": 66
+    },
+    "ROUND_BAD": {
+      "hip": [
+        0,
+        -12
+      ],
+      "s": -28.6,
+      "t": -147.3,
+      "s2": -31,
+      "t2": -145,
+      "ft": 0,
+      "ft2": 0,
+      "b": 40,
+      "hd": 78,
+      "cv": 38,
+      "g": 1,
+      "hx": 228,
+      "hy": -8,
+      "lr": 60
+    }
+  },
+  "miniatura": {
+    "pose": "FOLD",
+    "grip": 1,
+    "zoom": 1.15,
+    "dy": 120
+  },
+  "youtube": {
+    "titulo": "Butterfly Stretch 🔥 Mariposa para aductores paso a paso | CrossFit",
+    "descripcion": "🔥 BUTTERFLY STRETCH — aductores y cadera más sueltos\n\n¿Terminás el entrenamiento con la ingle dura? Medio minuto de mariposa ayuda a soltarla. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Sentate y juntá las plantas de los pies, con la espalda larga.\n2️⃣ Dejá caer las rodillas por su propio peso, sin empujarlas.\n3️⃣ Incliná el torso desde la cadera y respirá hondo.\n\n✅ CLAVES DE TÉCNICA\n• Plantas juntas\n• Espalda larga\n• Sin rebotes\n• Respiración lenta\n\n🎯 QUÉ TRABAJA\nAductores · Glúteo medio · Erectores espinales\n\n⏱️ CUÁNTO\n30 segundos, dos veces, en la vuelta a la calma.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi sentís dolor en la ingle o la rodilla, alejá los talones del cuerpo.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #VueltaALaCalma #Aductores #ButterflyStretch #Entrenamiento",
+    "tags": [
+      "butterfly stretch",
+      "estiramiento mariposa",
+      "estirar aductores",
+      "estirar ingle",
+      "flexibilidad de cadera",
+      "vuelta a la calma",
+      "estiramientos en casa",
+      "crossfit",
+      "técnica crossfit",
+      "ejercicios en casa"
+    ]
+  }
+}

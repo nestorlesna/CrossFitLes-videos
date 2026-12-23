@@ -40,7 +40,7 @@ a.b:hover{filter:brightness(1.3)}.b.yt.ok{background:rgba(255,59,59,.15);color:v
 <div class="stats" id="stats"></div>
 <div class="tools">
  <div class="row"><input type="search" id="q" placeholder="Buscar por nombre, slug, id de YouTube, músculo, nota…  (ej: squat, 4SzP3PEkNXA, glúteo)" autofocus>
- <select id="sec"><option value="">Todas las secciones</option><option>Ejercicios</option><option>Máquinas</option><option>Dataset</option></select>
+ <select id="sec"><option value="">Todas las secciones</option><option>Ejercicios</option><option>Máquinas</option><option>Dataset</option><option>Clases</option><option>Videos largos</option></select>
  <select id="grp"><option value="">Todo grupo muscular</option></select>
  <select id="ord"><option value="n">Orden de lista</option><option value="a">A-Z</option><option value="f">Fecha de render</option><option value="m">Más faltantes</option></select>
  <button class="chip" id="th">☀/☾</button></div>
@@ -53,13 +53,13 @@ a.b:hover{filter:brightness(1.3)}.b.yt.ok{background:rgba(255,59,59,.15);color:v
 </main>
 <script>
 const D=/*__DATA__*/null;
-const FILT=[["falta_render","Sin renderizar",r=>!r.render],["falta_largo","Falta largo en YouTube",r=>!r.pendiente&&!r.idLargo],["falta_corto","Falta corto",r=>!r.pendiente&&!r.corto],["falta_cyt","Corto sin subir a YouTube",r=>r.corto&&!r.idCorto],["falta_tt","Falta TikTok",r=>!r.pendiente&&r.tiktok==="no"],["tt_borr","TikTok borrador",r=>r.tiktok==="borrador"],["falta_mini","Falta miniatura",r=>!r.pendiente&&!r.mini],["falta_minil","Largo sin miniatura",r=>r.falta.includes("miniatura del largo")],["prog","Largo programado",r=>!!r.progLargo],["completo","Completos",r=>!r.pendiente&&!r.falta.length],["incompleto","Con faltantes",r=>r.falta.length>0]];
+const FILT=[["falta_render","Sin renderizar",r=>!r.render],["falta_largo","Falta largo en YouTube",r=>!r.tipo&&!r.pendiente&&!r.idLargo],["falta_corto","Falta corto",r=>!r.tipo&&!r.pendiente&&!r.corto],["falta_cyt","Corto sin subir a YouTube",r=>!r.tipo&&r.corto&&!r.idCorto],["falta_tt","Falta TikTok",r=>!r.tipo&&!r.pendiente&&r.tiktok==="no"],["tt_borr","TikTok borrador",r=>r.tiktok==="borrador"],["falta_mini","Falta miniatura",r=>!r.pendiente&&!r.mini],["falta_minil","Largo sin miniatura",r=>r.falta.includes("miniatura del largo")],["falta_txt16","Falta texto YouTube (clases/largos)",r=>!!r.tipo&&!r.desc],["sin_revisar","Sin revisar (clases/largos)",r=>!!r.tipo&&!r.revisado],["prog","Largo programado",r=>!!r.progLargo],["completo","Completos",r=>!r.pendiente&&!r.falta.length],["incompleto","Con faltantes",r=>r.falta.length>0]];
 const $=s=>document.querySelector(s),on=new Set();let lim=60,list=[];
 const norm=s=>(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
-D.rows.forEach(r=>{r._t=norm([r.nombre,r.slug,r.idLargo,r.idCorto,r.zona,r.grupo,r.impl,r.notas,r.sec,r.n].join(" "))});
-$("#gen").textContent="Generado "+D.gen+" · desde CHECKLIST.md y los CSV de vínculos · regenerar: node plantilla/make-informacion.mjs";
+D.rows.forEach(r=>{r._t=norm([r.nombre,r.slug,r.idLargo,r.idCorto,r.zona,r.grupo,r.impl,r.notas,r.sec,r.n,r.originalCanal,r.originalTitulo,r.detalle].join(" "))});
+$("#gen").textContent="Generado "+D.gen+" · desde CHECKLIST.md, los CSV de vínculos, Clases/LISTA.md y videos-largos/LISTA.md · regenerar: node plantilla/make-informacion.mjs";
 [...new Set(D.rows.map(r=>r.grupo).filter(Boolean))].sort().forEach(g=>$("#grp").add(new Option(g,g)));
-$("#stats").innerHTML=Object.entries(D.stats).map(([k,s])=>{const bar=(l,v)=>`<div class="bar">${l}: ${v}/${s.total}<i><b style="width:${s.total?100*v/s.total:0}%"></b></i></div>`;return `<div class="st"><h3>${k} · ${s.total}</h3>${bar("Renderizados",s.render)}${bar("Largo en YouTube",s.largo)}${bar("Corto en YouTube",s.corto)}${bar("En TikTok",s.tiktok)}</div>`}).join("");
+$("#stats").innerHTML=Object.entries(D.stats).map(([k,s])=>{const bar=(l,v)=>`<div class="bar">${l}: ${v}/${s.total}<i><b style="width:${s.total?100*v/s.total:0}%"></b></i></div>`;return `<div class="st"><h3>${k} · ${s.total}</h3>${(s.bars||[]).map(([l,v])=>bar(l,v)).join("")}</div>`}).join("");
 $("#chips").innerHTML=FILT.map(f=>`<button class="chip" data-k="${f[0]}">${f[1]}</button>`).join("");
 $("#chips").onclick=e=>{const k=e.target.dataset.k;if(!k)return;on.has(k)?on.delete(k):on.add(k);e.target.classList.toggle("on");lim=60;draw()};
 ["q","sec","grp","ord"].forEach(i=>$("#"+i).oninput=()=>{lim=60;draw()});
@@ -68,6 +68,16 @@ $("#th").onclick=()=>{const d=document.documentElement,l=d.dataset.theme==="ligh
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function badge(t,cls,href,title){const tg=href?"a":"span",at=(href?` href="${esc(href)}" target="_blank" rel="noopener"`:"")+(title?` title="${esc(title)}"`:"");return `<${tg} class="b ${cls}"${at}>${t}</${tg}>`}
 function card(r){
+ if(r.tipo){
+  const lg=r.tipo==="largo16";
+  const yl=r.idLargo?badge("▶ YouTube","yt ok","https://www.youtube.com/watch?v="+r.idLargo,r.idLargo):(lg?badge("YouTube","no"):"");
+  const og=r.originalUrl?badge("↗ Original","",r.originalUrl,"Original: "+[r.originalCanal,r.originalTitulo].filter(Boolean).join(" — ")):"";
+  const loc=r.archivo?badge("📁 "+esc(r.archivo.replace(/^(salida|Clases\/salida|videos-largos\/salida)\//,"")),"",r.archivo,"Archivo local"):"";
+  return `<div class="card"><div class="top"><div><div class="nm">${esc(r.nombre)}</div><div class="sl">${esc(r.slug||"(sin slug)")}</div></div><span class="tag">${esc(r.sec)}${r.fecha?" · "+esc(r.fecha):""}</span></div>
+  <div class="bd">${badge(r.renderStale?"⚠ Render":"Render",r.render?(r.renderStale?"warn":"ok"):"no")}${badge("Miniatura",r.mini?"ok":"no")}${badge(r.vozDudas?"⚠ Voz":"Voz",r.voz?(r.vozDudas?"warn":"ok"):"no",null,r.vozDudas?r.notas:"")}${badge("Check",r.check?"ok":"no")}${badge("Texto YT",r.desc?"ok":"no")}${yl}${badge("Revisado",r.revisado?"ok":"warn")}${og}${r.dur?badge("⏱ "+esc(r.dur),""):""}</div>
+  ${loc?`<div class="bd">${loc}</div>`:""}
+  ${r.falta.length?`<div class="fl">Falta: ${esc(r.falta.join(" · "))}</div>`:'<div class="fl done">✔ Todo completo</div>'}
+  ${r.detalle?`<div class="nt">${esc(r.detalle)}</div>`:""}${r.originalCanal||r.originalTitulo?`<div class="nt">Original: ${esc([r.originalCanal,r.originalTitulo].filter(Boolean).join(" — "))}</div>`:""}${r.notas?`<div class="nt">${esc(r.notas)}</div>`:""}</div>`}
  const yl=r.idLargo?badge("▶ Largo","yt ok","https://www.youtube.com/watch?v="+r.idLargo,r.idLargo):badge("Largo","no");
  const yc=r.idCorto?badge("▶ Corto","yt ok","https://www.youtube.com/shorts/"+r.idCorto,r.idCorto):badge("Corto YT","no");
  const tt={ok:["♪ TikTok","tt ok"],borrador:["♪ Borrador","warn"],resubir:["♪ Re-subir","warn"],no:["♪ TikTok","no"]}[r.tiktok]||["♪ TikTok","no"];

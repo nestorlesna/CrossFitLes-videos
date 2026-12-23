@@ -1,0 +1,53 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Broad Jump",
+      "text": "Un salto en largo desde parado, para ganar potencia de piernas."
+    },
+    {
+      "id": "02",
+      "text": "Parate con los pies al ancho de la cadera."
+    },
+    {
+      "id": "03",
+      "text": "Llevá la cadera atrás y balanceá los brazos hacia atrás."
+    },
+    {
+      "id": "04",
+      "text": "Extendé todo el cuerpo y saltá hacia adelante, lo más lejos que puedas."
+    },
+    {
+      "id": "05",
+      "text": "Caé con los dos pies a la vez, cadera atrás, y quedate quieto un segundo."
+    },
+    {
+      "id": "06",
+      "text": "Si caés con las piernas duras, sufren las rodillas."
+    },
+    {
+      "id": "07",
+      "text": "Claves: brazos, extensión completa y una caída silenciosa."
+    },
+    {
+      "id": "08",
+      "text": "Hacé cinco saltos con descanso. Importa la calidad, no la cantidad."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

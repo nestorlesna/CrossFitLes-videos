@@ -1,0 +1,376 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · ENTRADA EN CALOR",
+      "head": [
+        "STANDING",
+        "KNEE BENDS"
+      ],
+      "vo": "Standing Knee Bends: flexiones suaves, para calentar las rodillas.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "UP",
+              0.7
+            ],
+            [
+              "BEND",
+              0.8
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "MANOS EN",
+        "LOS MUSLOS"
+      ],
+      "sub": "Pies al ancho de cadera",
+      "vo": "Parate con los pies separados y apoyá las manos en los muslos.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HANDS",
+          "at": 0.8,
+          "dur": 0.8
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "MANOS APOYADAS",
+          "anchor": "start",
+          "at": 1.6
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "FLEXIONÁ",
+        "SUAVE"
+      ],
+      "sub": "Recorrido corto",
+      "vo": "Flexioná un poco las rodillas, sin llegar a la sentadilla.",
+      "moves": [
+        {
+          "cut": "UP",
+          "at": 0
+        },
+        {
+          "to": "BEND",
+          "at": 0.8,
+          "dur": 0.9
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "RECORRIDO CORTO",
+          "anchor": "start",
+          "at": 1.5
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "ESTIRÁ",
+        "Y REPETÍ"
+      ],
+      "sub": "Sin trabar la rodilla",
+      "vo": "Volvé a estirar, sin trabarlas, y seguí a ritmo suave.",
+      "moves": [
+        {
+          "cut": "BEND",
+          "at": 0
+        },
+        {
+          "to": "UP",
+          "at": 0.6,
+          "dur": 0.8
+        },
+        {
+          "seq": [
+            [
+              "BEND",
+              0.8
+            ],
+            [
+              "UP",
+              0.7
+            ]
+          ],
+          "at": 1.6,
+          "until": "end"
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "RITMO SUAVE",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "NO BAJES",
+        "DE MÁS"
+      ],
+      "sub": "No es una sentadilla",
+      "vo": "Esto no es una sentadilla: quedate en la parte de arriba.",
+      "moves": [
+        {
+          "cut": "BEND",
+          "at": 0
+        },
+        {
+          "to": "DEEP_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "BEND",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "TAN ABAJO NO",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.7,
+      "keys": [
+        "Talones apoyados",
+        "Rodillas hacia los pies",
+        "Sin rebotes",
+        "Recorrido corto"
+      ],
+      "vo": "Claves: talones apoyados, rodillas en la línea de los pies y sin rebotes.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "UP",
+              0.7
+            ],
+            [
+              "BEND",
+              0.8
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "15 REPS"
+      ],
+      "sub": "Ritmo suave",
+      "vo": "Hacé quince repeticiones suaves.",
+      "chips": [
+        {
+          "label": "1 · FLEXIONÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · ESTIRÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · REPETÍ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "HANDS",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "BEND",
+              0.8
+            ],
+            [
+              "UP",
+              0.7
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "standing-knee-bends",
+  "name": "Standing Knee Bends",
+  "category": "CROSSFIT · ENTRADA EN CALOR",
+  "tags": [
+    "Rodillas",
+    "Cuádriceps"
+  ],
+  "descripcion": "De pie, flexionar y extender las rodillas bajando y subiendo de forma suave para entrar en calor la articulación.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 420,
+    "y": 1500,
+    "scale": 0.88
+  },
+  "initialPose": "STAND",
+  "props": [],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 4,
+      "fa": 6
+    },
+    "HANDS": {
+      "ankle": [
+        0,
+        0
+      ],
+      "g": 1,
+      "ed": 1,
+      "hip": [
+        -60,
+        -440
+      ],
+      "b": 42,
+      "hd": 22,
+      "hx": 25,
+      "hy": -335
+    },
+    "BEND": {
+      "ankle": [
+        0,
+        0
+      ],
+      "g": 1,
+      "ed": 1,
+      "hip": [
+        -86,
+        -372
+      ],
+      "b": 44,
+      "hd": 24,
+      "hx": 40,
+      "hy": -290
+    },
+    "UP": {
+      "ankle": [
+        0,
+        0
+      ],
+      "g": 1,
+      "ed": 1,
+      "hip": [
+        -40,
+        -458
+      ],
+      "b": 40,
+      "hd": 20,
+      "hx": 30,
+      "hy": -365
+    },
+    "DEEP_BAD": {
+      "ankle": [
+        0,
+        0
+      ],
+      "g": 1,
+      "ed": 1,
+      "hip": [
+        -150,
+        -190
+      ],
+      "b": 44,
+      "hd": 26,
+      "hx": 60,
+      "hy": -250
+    }
+  },
+  "miniatura": {
+    "pose": "BEND",
+    "grip": 1,
+    "zoom": 1.2,
+    "dy": 230
+  },
+  "youtube": {
+    "titulo": "Standing Knee Bends 🔥 Calentar las rodillas paso a paso | CrossFit",
+    "descripcion": "🔥 STANDING KNEE BENDS — rodillas listas antes de sentadillas y saltos\n\n¿Te crujen las rodillas al arrancar? Dales un minuto antes de cargar. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Parate con los pies separados y apoyá las manos en los muslos.\n2️⃣ Flexioná un poco las rodillas, sin llegar a la sentadilla.\n3️⃣ Volvé a estirar, sin trabarlas, y seguí a ritmo suave.\n\n✅ CLAVES DE TÉCNICA\n• Talones apoyados\n• Rodillas hacia los pies\n• Sin rebotes\n• Recorrido corto\n\n🎯 QUÉ TRABAJA\nRecto femoral · Vasto lateral · Vasto medial\n\n⏱️ CUÁNTO\n15 repeticiones suaves, al empezar la entrada en calor.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #EntradaEnCalor #Rodillas #StandingKneeBends #Entrenamiento",
+    "tags": [
+      "standing knee bends",
+      "calentar rodillas",
+      "flexión de rodillas suave",
+      "movilidad de rodilla",
+      "entrada en calor piernas",
+      "rodillas frías",
+      "calentamiento en casa",
+      "crossfit",
+      "técnica crossfit",
+      "ejercicios en casa"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+ "01.es": {
+  "sha": "c849f2c4506c94f766f507a1c088fa57fc9eca01",
+  "esperado": "Isquiotibiales, de a una pierna.",
+  "score": 0.889,
+  "faltan": [],
+  "oido": "isquiotibiales de una pierna."
+ },
+ "02": {
+  "sha": "6af38b6171843966e59c414afddeae609cfd3c4c",
+  "esperado": "Sentate con una pierna estirada y la planta del otro pie contra el muslo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Sentate con una pierna estirada y la planta del otro pie contra el muslo."
+ },
+ "03": {
+  "sha": "6a42c1c66abc318b6e501b19f8dc512f41dbc1e4",
+  "esperado": "Subí los brazos y alargá la espalda.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Subí los brazos y alargá la espalda."
+ },
+ "04": {
+  "sha": "1235fab8e511d2f3109cfa2a410cc45b257076e5",
+  "esperado": "Incliná el torso desde la cadera, buscando la punta del pie.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Inclina el torso desde la cadera buscando la punta del pie."
+ },
+ "05": {
+  "sha": "11d10f302360af67f8485dbb4a78839c2c69222a",
+  "esperado": "No tires de la espalda: mejor bajá menos y con el pecho largo.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "No tires de la espalda, mejor baja menos y con el pecho largo."
+ },
+ "06": {
+  "sha": "d59a4558cda6b9d19e65e9802b9f52286acc8188",
+  "esperado": "Claves: espalda larga, bisagra de cadera y sin rebotes.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "claves, espalda larga, bisagra de cadera y sin rebotes."
+ },
+ "07": {
+  "sha": "713aff6b2e7c91b46f14133e06180dbdbf45ae78",
+  "esperado": "Quedate treinta segundos con cada pierna.",
+  "score": 1.0,
+  "faltan": [],
+  "oido": "Quédate 30 segundos con cada pierna."
+ }
+}

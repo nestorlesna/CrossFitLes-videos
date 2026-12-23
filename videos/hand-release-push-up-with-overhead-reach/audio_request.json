@@ -1,0 +1,53 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Hand release push up with overhead reach",
+      "text": "Pecho al piso, manos al aire y un brazo adelante."
+    },
+    {
+      "id": "02",
+      "text": "Arrancá en plancha alta, con el cuerpo en línea."
+    },
+    {
+      "id": "03",
+      "text": "Bajá hasta apoyar el pecho en el piso."
+    },
+    {
+      "id": "04",
+      "text": "Levantá las dos manos del piso un instante y apoyalas otra vez."
+    },
+    {
+      "id": "05",
+      "text": "Subí a la plancha y estirá un brazo adelante y arriba. Después, el otro."
+    },
+    {
+      "id": "06",
+      "text": "No levantes la cadera: apretá abdomen y glúteos."
+    },
+    {
+      "id": "07",
+      "text": "Claves: cuerpo en línea, glúteos firmes y cadera sin rotar."
+    },
+    {
+      "id": "08",
+      "text": "Hacé diez repeticiones, alternando el brazo que se estira."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

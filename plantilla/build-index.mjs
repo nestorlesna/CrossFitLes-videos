@@ -221,7 +221,7 @@ export function buildIndex(projectDir, { thumb = false, corto = false } = {}) {
 
   const runtimeFrames = frames.map((f) => {
     const rf = { id: f.id, start: f.start, dur: f.dur, kind: f.kind || "step", numeral: f.numeral || null, stance: !!f.stance, shrink: f.shrink, scroll: thumb ? 0 : f.scroll ?? null };
-    if (f.topview) rf.topview = { angle: f.topview.angle ?? -62, at: f.topview.at === null ? null : f.topview.at ?? 1.0, dur: f.topview.dur ?? 1.6, back: f.topview.back ?? null, mode: f.topview.mode || null, from: f.topview.from ?? 1, plates: !!f.topview.plates, pads: f.topview.pads || null, cable: !!f.topview.cable };
+    if (f.topview) rf.topview = { angle: f.topview.angle ?? -62, at: f.topview.at === null ? null : f.topview.at ?? 1.0, dur: f.topview.dur ?? 1.6, back: f.topview.back ?? null, mode: f.topview.mode || null, from: f.topview.from ?? 1, plates: !!f.topview.plates, pads: f.topview.pads || null, cable: !!f.topview.cable, ...(f.topview.mode === "libre" ? { grupos: (f.topview.grupos || []).map((g) => ({ anim: g.anim || null })) } : {}) };
     if (f.keys) {
       const v = voice[f.id];
       rf.keyTimes = f.keys.map((k, i) => {
@@ -367,6 +367,19 @@ export function buildIndex(projectDir, { thumb = false, corto = false } = {}) {
             <line id="erf-${f.id}" stroke="#E8B383" stroke-width="14" stroke-linecap="round"/>
             <circle id="erh-${f.id}" r="10" fill="#E8B383"/>
             <text x="126" y="294" text-anchor="middle" font-family="Inter" font-weight="800" font-size="20" fill="#1A1A1A">${esc(f.topview.label || "CODO PEGADO")}</text>
+          </svg>
+        </div>
+      </div>`);
+    else if (f.topview?.mode === "libre")
+      // Tarjeta libre: el dibujo (SVG 252×300) viene en la ficha. `fondo` y `encima` quedan quietos; cada item de `grupos`
+      // ({ svg, anim }) se mueve en ciclo (ver runtime.js). `vista` = rótulo de arriba.
+      extras.push(`<div id="fx-${f.id}" class="clip" data-start="${f.start}" data-duration="${f.dur}" data-track-index="4">
+        <div id="topcard-${f.id}" class="feetcard topcard"><div class="lbl">${esc(f.topview.vista || "VISTA DE ARRIBA")}</div>
+          <svg viewBox="0 0 252 300">
+            ${f.topview.fondo || ""}
+            ${(f.topview.grupos || []).map((g, i) => `<g id="tvg${i}-${f.id}">${g.svg}</g>`).join("")}
+            ${f.topview.encima || ""}
+            <text x="126" y="294" text-anchor="middle" font-family="Inter" font-weight="800" font-size="20" fill="#1A1A1A">${esc(f.topview.label || "")}</text>
           </svg>
         </div>
       </div>`);

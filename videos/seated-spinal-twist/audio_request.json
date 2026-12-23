@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Seated Spinal Twist",
+      "text": "Un giro sentado, para aflojar espalda y glúteo."
+    },
+    {
+      "id": "02",
+      "text": "Sentate con las piernas estiradas y la espalda derecha."
+    },
+    {
+      "id": "03",
+      "text": "Pasá una pierna por encima de la otra y abrazá la rodilla."
+    },
+    {
+      "id": "04",
+      "text": "Apoyá una mano atrás y girá el torso, soltando el aire."
+    },
+    {
+      "id": "05",
+      "text": "Si te hundís, volvé a crecer antes de girar."
+    },
+    {
+      "id": "06",
+      "text": "Claves: crecer antes de girar, glúteos apoyados y soltar el aire en el giro."
+    },
+    {
+      "id": "07",
+      "text": "Quedate treinta segundos de cada lado."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

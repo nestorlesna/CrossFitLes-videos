@@ -1,0 +1,485 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · ACTIVACIÓN",
+      "head": [
+        "INCHWORM",
+        "PUSH-UP"
+      ],
+      "vo": "Inchworm Push-Up: caminás con las manos, hacés una flexión y volvés.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "STAND",
+              0.5
+            ],
+            [
+              "HANDS",
+              0.6
+            ],
+            [
+              "FOLD",
+              0.5
+            ],
+            [
+              "PLANK",
+              0.5
+            ],
+            [
+              "DOWN",
+              0.4
+            ],
+            [
+              "PLANK",
+              0.4
+            ],
+            [
+              "FOLD",
+              0.5
+            ],
+            [
+              "HANDS",
+              0.5
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "MANOS",
+        "AL PISO"
+      ],
+      "sub": "Cerca de los pies",
+      "vo": "Parado, bajá y apoyá las manos cerca de los pies.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "HANDS",
+          "at": 0.8,
+          "dur": 1.1
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "RODILLAS BLANDAS",
+          "anchor": "start",
+          "at": 1.8
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "CAMINÁ CON",
+        "LAS MANOS"
+      ],
+      "sub": "Hasta la plancha",
+      "vo": "Caminá con las manos hacia adelante, hasta la plancha alta.",
+      "moves": [
+        {
+          "cut": "HANDS",
+          "at": 0
+        },
+        {
+          "to": "FOLD",
+          "at": 0.7,
+          "dur": 0.9
+        },
+        {
+          "to": "PLANK",
+          "at": 1.7,
+          "dur": 0.9
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "PASOS CORTOS",
+          "anchor": "start",
+          "at": 1.2
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "UNA",
+        "FLEXIÓN"
+      ],
+      "sub": "Cuerpo alineado",
+      "vo": "Hacé una flexión, con el cuerpo bien alineado.",
+      "moves": [
+        {
+          "cut": "PLANK",
+          "at": 0
+        },
+        {
+          "to": "DOWN",
+          "at": 0.7,
+          "dur": 0.7
+        },
+        {
+          "to": "PLANK",
+          "at": 1.9,
+          "dur": 0.7
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "CUERPO EN LÍNEA",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "VOLVÉ",
+        "Y PARATE"
+      ],
+      "sub": "Manos hacia los pies",
+      "vo": "Caminá con las manos hacia los pies y parate.",
+      "moves": [
+        {
+          "cut": "PLANK",
+          "at": 0
+        },
+        {
+          "to": "FOLD",
+          "at": 0.6,
+          "dur": 0.8
+        },
+        {
+          "to": "HANDS",
+          "at": 1.5,
+          "dur": 0.8
+        },
+        {
+          "to": "STAND",
+          "at": 2.6,
+          "dur": 0.9
+        }
+      ],
+      "numeral": "3",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "HACIA LOS PIES",
+          "anchor": "start",
+          "at": 1.0
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "NO HUNDAS",
+        "LA CADERA"
+      ],
+      "sub": "Abdomen firme",
+      "vo": "No dejes caer la cadera: abdomen firme todo el tiempo.",
+      "moves": [
+        {
+          "cut": "PLANK",
+          "at": 0
+        },
+        {
+          "to": "SAG_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "PLANK",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "CADERA HUNDIDA NO",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.75,
+      "keys": [
+        "Pasos cortos",
+        "Cuerpo alineado",
+        "Abdomen firme",
+        "Rodillas apenas flexionadas"
+      ],
+      "vo": "Claves: pasos cortos, cuerpo alineado y abdomen firme.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "HANDS",
+              0.6
+            ],
+            [
+              "FOLD",
+              0.5
+            ],
+            [
+              "PLANK",
+              0.5
+            ],
+            [
+              "DOWN",
+              0.4
+            ],
+            [
+              "PLANK",
+              0.4
+            ],
+            [
+              "FOLD",
+              0.5
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "8 REPS"
+      ],
+      "sub": "Sin apuro",
+      "vo": "Hacé ocho repeticiones, sin apuro.",
+      "chips": [
+        {
+          "label": "1 · CAMINÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · FLEXIÓN",
+          "at": 1.1
+        },
+        {
+          "label": "3 · VOLVÉ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "HANDS",
+              0.6
+            ],
+            [
+              "FOLD",
+              0.5
+            ],
+            [
+              "PLANK",
+              0.5
+            ],
+            [
+              "DOWN",
+              0.4
+            ],
+            [
+              "PLANK",
+              0.4
+            ],
+            [
+              "FOLD",
+              0.5
+            ],
+            [
+              "HANDS",
+              0.5
+            ],
+            [
+              "STAND",
+              0.6
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "inchworm-push-up",
+  "name": "Inchworm Push-Up",
+  "category": "CROSSFIT · ACTIVACIÓN",
+  "tags": [
+    "Pecho",
+    "Core",
+    "Isquios"
+  ],
+  "descripcion": "De pie, apoyar las manos cerca de los pies, caminar con ellas hasta la plancha alta, hacer una flexión, volver caminando con las manos hacia los pies e incorporarse.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 330,
+    "y": 1504,
+    "scale": 0.74
+  },
+  "initialPose": "STAND",
+  "props": [],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "ua": 6,
+      "fa": 6
+    },
+    "FOLD": {
+      "s": 30.0,
+      "t": 30.0,
+      "rx": 0,
+      "ry": 0,
+      "b": 133.77,
+      "hd": 161.8,
+      "g": 1,
+      "hx": 675,
+      "hy": 15,
+      "ft": 0
+    },
+    "HANDS": {
+      "s": 6,
+      "t": 0,
+      "rx": 0,
+      "ry": 0,
+      "b": 136,
+      "hd": 160,
+      "g": 1,
+      "hx": 290,
+      "hy": 15
+    },
+    "PLANK": {
+      "s": 68.41,
+      "t": 68.41,
+      "rx": -20,
+      "ry": -40,
+      "b": 68.41,
+      "g": 1,
+      "hx": 675,
+      "hy": 15,
+      "hd": 78,
+      "ft": 118
+    },
+    "DOWN": {
+      "hip": [
+        400,
+        -165
+      ],
+      "ankle": [
+        -20,
+        -40
+      ],
+      "ft": 118,
+      "b": 84,
+      "hd": 96,
+      "g": 1,
+      "ed": 1,
+      "hx": 675,
+      "hy": 15
+    },
+    "SAG_BAD": {
+      "hip": [
+        430,
+        -150
+      ],
+      "ankle": [
+        -20,
+        -40
+      ],
+      "ft": 118,
+      "b": 55,
+      "hd": 70,
+      "g": 1,
+      "ed": 1,
+      "hx": 675,
+      "hy": 15
+    }
+  },
+  "miniatura": {
+    "pose": "FOLD",
+    "grip": 1,
+    "zoom": 1.05,
+    "dy": 120
+  },
+  "youtube": {
+    "titulo": "Inchworm Push-Up 🔥 La oruga con flexión paso a paso | CrossFit",
+    "descripcion": "🔥 INCHWORM PUSH-UP — calienta todo el cuerpo de una\n\n¿Querés entrar en calor sin nada de equipo? La oruga prende hombros, core e isquios juntos. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Parado, bajá y apoyá las manos cerca de los pies.\n2️⃣ Caminá con las manos hacia adelante, hasta la plancha alta.\n3️⃣ Hacé una flexión, con el cuerpo bien alineado.\n4️⃣ Caminá con las manos hacia los pies y parate.\n\n✅ CLAVES DE TÉCNICA\n• Pasos cortos\n• Cuerpo alineado\n• Abdomen firme\n• Rodillas apenas flexionadas\n\n🎯 QUÉ TRABAJA\nPectoral mayor · Deltoides anterior · Bíceps femoral · Recto abdominal · Tríceps braquial\n\n⏱️ CUÁNTO\n8 repeticiones, en la activación o dentro del WOD.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi los isquios te frenan, flexioná más las rodillas.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #Activacion #CuerpoCompleto #InchwormPushUp #Entrenamiento",
+    "tags": [
+      "inchworm push-up",
+      "inchworm",
+      "oruga ejercicio",
+      "caminata con manos",
+      "flexiones de brazos",
+      "entrada en calor completa",
+      "calentamiento en casa",
+      "crossfit",
+      "técnica crossfit",
+      "ejercicios en casa"
+    ]
+  }
+}

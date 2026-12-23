@@ -1,0 +1,53 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Plate Ground to Overhead",
+      "text": "El disco va del piso a arriba de la cabeza."
+    },
+    {
+      "id": "02",
+      "text": "Bajá con la espalda plana y agarrá el disco con las dos manos."
+    },
+    {
+      "id": "03",
+      "text": "Empujá el piso y subí el disco hasta el pecho."
+    },
+    {
+      "id": "04",
+      "text": "Sin frenar, empujalo arriba de la cabeza hasta bloquear los codos."
+    },
+    {
+      "id": "05",
+      "text": "Bajalo con control: al pecho, a los muslos y al piso."
+    },
+    {
+      "id": "06",
+      "text": "Si redondeás la espalda, bajá más la cadera."
+    },
+    {
+      "id": "07",
+      "text": "Claves: espalda plana, empuje de piernas y costillas abajo."
+    },
+    {
+      "id": "08",
+      "text": "Hacé quince repeticiones a ritmo constante."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Barbell Lateral Hop",
+      "text": "Saltos de costado sobre la barra, puro ritmo y pulmones."
+    },
+    {
+      "id": "02",
+      "text": "Parate al costado de la barra, con los pies juntos."
+    },
+    {
+      "id": "03",
+      "text": "Flexioná un poco y saltá de costado con los dos pies a la vez."
+    },
+    {
+      "id": "04",
+      "text": "Caé suave, en la punta de los pies y con las rodillas blandas."
+    },
+    {
+      "id": "05",
+      "text": "Con las piernas duras, el golpe se lo llevan las rodillas."
+    },
+    {
+      "id": "06",
+      "text": "Claves: pies juntos, salto bajo, rodillas blandas y mirada en la barra."
+    },
+    {
+      "id": "07",
+      "text": "Hacé veinte saltos. Cada cruce cuenta como una repetición."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

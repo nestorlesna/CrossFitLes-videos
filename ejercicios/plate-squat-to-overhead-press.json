@@ -1,0 +1,399 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · MOVILIDAD",
+      "head": [
+        "SQUAT CON",
+        "PRESS"
+      ],
+      "vo": "Plate Squat to Overhead Press: te quedás en la sentadilla y empujás un disco.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "SQUAT",
+              0.8
+            ],
+            [
+              "MID",
+              0.4
+            ],
+            [
+              "PRESS",
+              0.9
+            ],
+            [
+              "MID",
+              0.4
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "DISCO",
+        "AL PECHO"
+      ],
+      "sub": "Agarralo de los costados",
+      "vo": "Agarrá un disco liviano de los costados, frente al pecho.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "DISCO LIVIANO",
+          "anchor": "start",
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "BAJÁ",
+        "Y QUEDATE"
+      ],
+      "sub": "Talones apoyados",
+      "vo": "Bajá a la sentadilla y quedate ahí, con los talones apoyados.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "SQUAT",
+          "at": 0.7,
+          "dur": 1.1
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "QUEDATE ABAJO",
+          "anchor": "start",
+          "at": 1.8
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "EMPUJÁ",
+        "ARRIBA"
+      ],
+      "sub": "En línea recta",
+      "vo": "Empujá el disco hacia arriba, hasta estirar los brazos sobre los hombros.",
+      "moves": [
+        {
+          "cut": "SQUAT",
+          "at": 0
+        },
+        {
+          "to": "MID",
+          "at": 0.8,
+          "dur": 0.5
+        },
+        {
+          "to": "PRESS",
+          "at": 1.3,
+          "dur": 0.6
+        },
+        {
+          "to": "SQUAT",
+          "at": 3.8,
+          "dur": 0.9
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "SOBRE LOS HOMBROS",
+          "anchor": "start",
+          "at": 1.9,
+          "out": 3.8
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "SIN IRTE",
+        "ADELANTE"
+      ],
+      "sub": "Pecho alto",
+      "vo": "Si el disco se va adelante, el pecho se cae.",
+      "moves": [
+        {
+          "cut": "PRESS",
+          "at": 0
+        },
+        {
+          "to": "FWD_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "PRESS",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "DISCO ADELANTE NO",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.7,
+      "keys": [
+        "Talones apoyados",
+        "Pecho alto",
+        "Disco en línea recta",
+        "Poco peso"
+      ],
+      "vo": "Claves: talones apoyados, pecho alto, disco en línea recta y poco peso.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "SQUAT",
+              0.8
+            ],
+            [
+              "MID",
+              0.4
+            ],
+            [
+              "PRESS",
+              0.9
+            ],
+            [
+              "MID",
+              0.4
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "10 REPS"
+      ],
+      "sub": "Sin salir de la sentadilla",
+      "vo": "Hacé diez repeticiones sin salir de la sentadilla.",
+      "chips": [
+        {
+          "label": "1 · ABAJO",
+          "at": 0.6
+        },
+        {
+          "label": "2 · EMPUJÁ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · AL PECHO",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "SQUAT",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "MID",
+              0.4
+            ],
+            [
+              "PRESS",
+              0.8
+            ],
+            [
+              "MID",
+              0.4
+            ],
+            [
+              "SQUAT",
+              0.7
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "plate-squat-to-overhead-press",
+  "name": "Plate Squat to Overhead Press",
+  "category": "CROSSFIT · MOVILIDAD",
+  "tags": [
+    "Hombros",
+    "Piernas",
+    "Movilidad"
+  ],
+  "descripcion": "Manteniendo la posición de sentadilla, con un disco sostenido con las dos manos frente al pecho, empujarlo por encima de la cabeza hasta extender los brazos y volver al pecho.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 490,
+    "y": 1506,
+    "scale": 0.76
+  },
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "plate",
+      "hand": "near",
+      "r": 78,
+      "off": [
+        14,
+        -8
+      ]
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 24,
+      "fa": 122
+    },
+    "SQUAT": {
+      "hip": [
+        -135,
+        -230
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 26,
+      "hd": 10,
+      "g": 0,
+      "ua": 8,
+      "fa": 118
+    },
+    "PRESS": {
+      "hip": [
+        -135,
+        -230
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 20,
+      "hd": 10,
+      "g": 0,
+      "ua": 172,
+      "fa": 4
+    },
+    "MID": {
+      "hip": [
+        -135,
+        -230
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 23,
+      "hd": 10,
+      "g": 0,
+      "ua": 92,
+      "fa": 76
+    },
+    "FWD_BAD": {
+      "hip": [
+        -135,
+        -230
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 38,
+      "hd": 24,
+      "g": 0,
+      "ua": 112,
+      "fa": 4
+    }
+  },
+  "miniatura": {
+    "pose": "PRESS",
+    "grip": 0,
+    "zoom": 1.12,
+    "dy": 170
+  },
+  "youtube": {
+    "titulo": "Plate Squat to Overhead Press 🔥 Movilidad de sentadilla con disco paso a paso | CrossFit",
+    "descripcion": "🔥 PLATE SQUAT TO OVERHEAD PRESS — tobillos, cadera y espalda alta en un solo ejercicio\n\n¿Se te cae el pecho en el overhead squat? Acá practicás la posición con poco peso. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Agarrá un disco liviano de los costados, frente al pecho.\n2️⃣ Bajá a la sentadilla y quedate ahí, con los talones apoyados.\n3️⃣ Empujá el disco hacia arriba, hasta estirar los brazos sobre los hombros.\n\n✅ CLAVES DE TÉCNICA\n• Talones apoyados\n• Pecho alto\n• Disco en línea recta\n• Poco peso\n\n🎯 QUÉ TRABAJA\nDeltoides anterior · Recto femoral · Recto abdominal · Glúteo mayor · Erectores espinales · Tríceps braquial\n\n⏱️ CUÁNTO\n10 repeticiones con un disco liviano, en la activación o la movilidad.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #Movilidad #Sentadilla #PlateSquatToOverheadPress #Entrenamiento",
+    "tags": [
+      "plate squat to overhead press",
+      "sotts press con disco",
+      "movilidad sentadilla",
+      "press en sentadilla",
+      "overhead squat movilidad",
+      "disco crossfit",
+      "movilidad de hombros",
+      "crossfit",
+      "técnica crossfit",
+      "entrenamiento funcional"
+    ]
+  }
+}

@@ -1,0 +1,376 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · MOVILIDAD",
+      "head": [
+        "90/90 CON",
+        "BANDA"
+      ],
+      "vo": "Banded 90/90 Hip Internal Rotation: rotación interna de cadera, contra una banda.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "OPEN",
+              0.9
+            ],
+            [
+              "IN",
+              1.0
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "SENTATE",
+        "EN 90/90"
+      ],
+      "sub": "Banda al rack y a la rodilla",
+      "vo": "Sentate con las dos rodillas a noventa grados y la banda tensa en una rodilla.",
+      "moves": [
+        {
+          "cut": "SIT",
+          "at": 0
+        }
+      ],
+      "topview": {
+        "mode": "9090",
+        "at": null,
+        "label": "RODILLAS A 90°"
+      }
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "DEJÁ",
+        "ABRIR"
+      ],
+      "sub": "La banda tira de la rodilla",
+      "vo": "Dejá que la banda te lleve la rodilla, sin perder la postura.",
+      "moves": [
+        {
+          "cut": "SIT",
+          "at": 0
+        },
+        {
+          "to": "OPEN",
+          "at": 0.8,
+          "dur": 1.0
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            600,
+            1130
+          ],
+          "text": "LA BANDA TIRA",
+          "anchor": "start",
+          "at": 1.6
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "RODILLA",
+        "ADENTRO"
+      ],
+      "sub": "Contra la banda",
+      "vo": "Ahora llevá la rodilla hacia adentro, contra la banda, y aguantá un segundo.",
+      "moves": [
+        {
+          "cut": "OPEN",
+          "at": 0
+        },
+        {
+          "to": "IN",
+          "at": 0.8,
+          "dur": 0.9
+        },
+        {
+          "to": "OPEN",
+          "at": 3.6,
+          "dur": 1.0
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            600,
+            1130
+          ],
+          "text": "HACIA ADENTRO",
+          "anchor": "start",
+          "at": 1.5
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "TORSO",
+        "ALTO"
+      ],
+      "sub": "No te tires para atrás",
+      "vo": "No te tires para atrás: el movimiento sale de la cadera.",
+      "moves": [
+        {
+          "cut": "SIT",
+          "at": 0
+        },
+        {
+          "to": "LEAN_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "SIT",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            960
+          ],
+          "text": "TORSO ATRÁS NO",
+          "anchor": "middle",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.8,
+      "keys": [
+        "Torso alto",
+        "Movimiento lento",
+        "Sale de la cadera",
+        "Sin dolor de rodilla"
+      ],
+      "vo": "Claves: torso alto, movimiento lento, y frená si pincha la ingle o la rodilla.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "OPEN",
+              0.9
+            ],
+            [
+              "IN",
+              1.0
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "10 REPS"
+      ],
+      "sub": "Y cambiás de pierna",
+      "vo": "Hacé diez repeticiones con una pierna y después cambiá.",
+      "chips": [
+        {
+          "label": "1 · SOLTÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · ADENTRO",
+          "at": 1.1
+        },
+        {
+          "label": "3 · AGUANTÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "SIT",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "OPEN",
+              0.9
+            ],
+            [
+              "IN",
+              1.0
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "banded-90-90-hip-internal-rotation",
+  "name": "Banded 90/90 Hip Internal Rotation",
+  "category": "CROSSFIT · MOVILIDAD",
+  "tags": [
+    "Cadera",
+    "Glúteos"
+  ],
+  "descripcion": "Sentado en el piso en posición 90/90, con una banda fijada al rack y tensa alrededor de la rodilla. Llevar la rodilla hacia adentro (rotación interna de cadera) contra la tensión de la banda y volver con control.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 500,
+    "y": 1504,
+    "scale": 0.84
+  },
+  "initialPose": "SIT",
+  "props": [
+    {
+      "type": "band",
+      "anchor": [
+        560,
+        -60
+      ],
+      "post": [
+        580,
+        900
+      ],
+      "hand": "knee"
+    }
+  ],
+  "poses": {
+    "SIT": {
+      "hip": [
+        -60,
+        0
+      ],
+      "ankle": [
+        110,
+        95
+      ],
+      "b": 6,
+      "hd": 2,
+      "g": 1,
+      "hx": -240,
+      "hy": 15,
+      "ed": -1,
+      "ft": 20,
+      "lr": 80,
+      "s2": 60,
+      "t2": 178
+    },
+    "OPEN": {
+      "hip": [
+        -60,
+        0
+      ],
+      "ankle": [
+        110,
+        45
+      ],
+      "b": 6,
+      "hd": 2,
+      "g": 1,
+      "hx": -240,
+      "hy": 15,
+      "ed": -1,
+      "ft": 20,
+      "lr": 52,
+      "s2": 60,
+      "t2": 178
+    },
+    "IN": {
+      "hip": [
+        -60,
+        0
+      ],
+      "ankle": [
+        110,
+        95
+      ],
+      "b": 6,
+      "hd": 2,
+      "g": 1,
+      "hx": -240,
+      "hy": 15,
+      "ed": -1,
+      "ft": 20,
+      "lr": 84,
+      "s2": 60,
+      "t2": 178
+    },
+    "LEAN_BAD": {
+      "hip": [
+        -60,
+        0
+      ],
+      "ankle": [
+        110,
+        95
+      ],
+      "b": -26,
+      "hd": -16,
+      "g": 1,
+      "hx": -300,
+      "hy": 15,
+      "ed": -1,
+      "ft": 20,
+      "lr": 80,
+      "s2": 60,
+      "t2": 178
+    }
+  },
+  "miniatura": {
+    "pose": "OPEN",
+    "grip": 1,
+    "zoom": 1.05,
+    "dy": 120
+  },
+  "nombreEnVoz": "Banded ninety ninety hip internal rotation",
+  "youtube": {
+    "titulo": "Banded 90/90 Hip Internal Rotation 🔥 Rotación interna de cadera paso a paso | CrossFit",
+    "descripcion": "🔥 BANDED 90/90 HIP INTERNAL ROTATION — caderas que rotan mejor para una sentadilla más cómoda\n\n¿Sentís la cadera trabada en la sentadilla? La banda te ayuda a ganar rotación con control. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Sentate con las dos rodillas a noventa grados y la banda tensa en una rodilla.\n2️⃣ Dejá que la banda te lleve la rodilla, sin perder la postura.\n3️⃣ Ahora llevá la rodilla hacia adentro, contra la banda, y aguantá un segundo.\n\n✅ CLAVES DE TÉCNICA\n• Torso alto\n• Movimiento lento\n• Sale de la cadera\n• Sin dolor de rodilla\n\n🎯 QUÉ TRABAJA\nGlúteo medio · Aductores · Recto abdominal · Glúteo mayor\n\n⏱️ CUÁNTO\n10 repeticiones por pierna, en la entrada en calor o en una sesión de movilidad.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi aparece un pinchazo en la ingle o la rodilla, cortá el ejercicio.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #Movilidad #Cadera #Banded9090HipInternalRotation #Entrenamiento",
+    "tags": [
+      "banded 90/90 hip internal rotation",
+      "rotación interna de cadera",
+      "movilidad de cadera",
+      "90/90 cadera",
+      "cadera trabada",
+      "banda elástica cadera",
+      "mejorar sentadilla",
+      "crossfit",
+      "técnica crossfit",
+      "entrenamiento funcional"
+    ]
+  }
+}

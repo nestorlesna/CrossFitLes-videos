@@ -16,7 +16,7 @@
 //        --no-whisper (sin control de voz: SOLO para pruebas, nunca para publicar)
 import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildIndex, collectShots } from "./build-index.mjs";
@@ -96,7 +96,7 @@ function tiktokLog() {
   if (!existsSync(f)) return o;
   const rank = { "↻ re-subir": 4, "📝 borrador": 3, "⬜ plan": 2, "✅": 1 };
   for (const l of readFileSync(f, "utf8").split(String.fromCharCode(10))) {
-    if (!/^\| 2026-/.test(l)) continue;
+    if (!/^\| 20\d\d-/.test(l)) continue;
     const c = l.split("|").map((x) => x.trim());
     if (c.length < 10) continue;
     const nota = c[c.length - 2];
@@ -348,9 +348,22 @@ function miniatura(dir, slug) {
   return true;
 }
 
+// Duraciones ya medidas (clave = archivo + tamaño + fecha): el checklist mide ~750 mp4 y sin esto tardaba ~2 min por video.
+const DUR_CACHE = join(ROOT, "videos", "_logs", "duraciones.json");
+let durs = null, dursNuevas = false;
 function mp4Duration(file) {
+  if (!durs) { try { durs = JSON.parse(readFileSync(DUR_CACHE, "utf8")); } catch { durs = {}; } }
+  const st = statSync(file), clave = `${file.slice(ROOT.length + 1)}|${st.size}|${Math.round(st.mtimeMs)}`;
+  if (durs[clave] != null) return durs[clave];
   const r = spawnSync("ffprobe", ["-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", file], { encoding: "utf8" });
-  return r.status === 0 ? Number(r.stdout.trim()) : null;
+  if (r.status !== 0) return null;
+  dursNuevas = true;
+  return (durs[clave] = Number(r.stdout.trim()));
+}
+function guardarDuraciones() {
+  if (!dursNuevas) return;
+  const tmp = `${DUR_CACHE}.${process.pid}`;
+  try { mkdirSync(dirname(DUR_CACHE), { recursive: true }); writeFileSync(tmp, JSON.stringify(durs)); renameSync(tmp, DUR_CACHE); } catch { rmSync(tmp, { force: true }); }
 }
 
 // 🎧 en Notas: la voz tiene líneas que Whisper no entendió (videos/<slug>/voz-dudosas.txt) o se generó sin control.
@@ -498,6 +511,7 @@ Implemento distinto de "Ninguno": el personaje todavía no lo tiene; hay que agr
 ${plan}${tablaMaq}${tablaDs}`;
   writeFileSync(join(ROOT, "CHECKLIST.md"), md);
   console.log(`✓ CHECKLIST.md (${cf.done}/${cf.total} renderizados, ${cf.fichas} fichas, ${cf.yts} con descripción YouTube · máquinas ${mq.done}/${mq.total} · dataset ${dc.done}/${dc.total})`);
+  guardarDuraciones();
 }
 
 // Video corto sin voz: la portada (título + tags) con 2–3 repeticiones del ejercicio y la música de siempre.
@@ -524,7 +538,7 @@ function cortoVideo() {
   copyFileSync(join(b.dir, "renders", "corto.mp4"), join(ROOT, "salida", file));
   writeStatus(dir, { corto: file, cortoHash: contentHash(spec), cortoFecha: today(), cortoReps: b.reps, cortoDuracion: b.total });
   console.log(`✓ salida/${file}`);
-  checklist();
+  if (!has("--sin-checklist")) checklist(); // en tanda: --sin-checklist y al final un solo --checklist
 }
 
 function main() {
@@ -595,7 +609,7 @@ function main() {
     writeStatus(dir, { renderizado: today(), renderHash: contentHash(spec), archivo: mp4Name(slug), renderVozEn: readStatus(dir).vozEn || null });
     console.log(`✓ salida/${mp4Name(slug)}`);
   }
-  checklist();
+  if (!has("--sin-checklist")) checklist();
   if (aviso) console.log(`\n${aviso}`);
 }
 

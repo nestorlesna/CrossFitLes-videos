@@ -1,0 +1,886 @@
+{
+  "slug": "tren-superior-dia1",
+  "name": "Upper Body Workout · Day 1",
+  "nameEs": "Tren superior · Día 1",
+  "badge": "CLASE GUIADA · DÍA 1",
+  "titulo": {
+    "en": [
+      "UPPER BODY",
+      "WORKOUT"
+    ],
+    "es": "Rutina de tren superior guiada · seguí la clase"
+  },
+  "cierre": {
+    "titulo": "¡MUY BIEN!",
+    "es": "Terminaste la clase del día 1."
+  },
+  "fuente": {
+    "url": "https://www.youtube.com/watch?v=IT70PQmVXTE",
+    "canal": "Djanko",
+    "titulo": "CALISTHENICS Weekly Program for Beginners | DAY 1 - Upper Body Follow Along",
+    "duracion": "10:36",
+    "nota": "Mismo orden y tiempos que el original (40 s de trabajo y 20 s de descanso, medidos al segundo; ver Clases/fuentes/tren-superior-dia1/analisis.md)."
+  },
+  "revisado": false,
+  "notas": "",
+  "initialPose": "KNEEL_TALL",
+  "personaje3d": "calistenia.poses3d.js",
+  "vozCierre": "Muy bien, terminaste la clase.",
+  "capituloIntro": "Intro",
+  "poses": {},
+  "bloques": [
+    {
+      "tipo": "portada",
+      "dur": 7
+    },
+    {
+      "tipo": "pausa",
+      "dur": 7
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Push Ups Negatives",
+      "es": "Flexiones negativas",
+      "dur": 40,
+      "preview": "PU_LOW",
+      "entrada": [
+        [
+          "KNEEL_TALL",
+          1,
+          "cut"
+        ],
+        [
+          "KNEEL_TALL",
+          2.4
+        ],
+        [
+          "PLANK",
+          1.6,
+          "cut"
+        ]
+      ],
+      "ciclo": [
+        [
+          "PLANK",
+          0.08
+        ],
+        [
+          "PU_LOW",
+          0.42
+        ],
+        [
+          "PU_FLOOR",
+          0.1
+        ],
+        [
+          "KNEE_HIGH",
+          0.22
+        ],
+        [
+          "PLANK",
+          0.18
+        ]
+      ],
+      "segCiclo": 5,
+      "consejos": [
+        {
+          "en": "Lower yourself as slowly as you can, body in one line.",
+          "es": "Bajá lo más lento que puedas, con el cuerpo en una sola línea."
+        },
+        {
+          "en": "At the bottom, knees down and push back up.",
+          "es": "Abajo, apoyá las rodillas y volvé a subir."
+        }
+      ],
+      "voz": {
+        "en": "Push Ups Negatives",
+        "es": "Flexiones negativas."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Shoulders Tap",
+      "es": "Toques de hombro",
+      "dur": 40,
+      "preview": "TAP_SH",
+      "entrada": [
+        [
+          "KNEEL_TALL",
+          1,
+          "cut"
+        ],
+        [
+          "KNEEL_TALL",
+          15.4
+        ],
+        [
+          "PLANK_W",
+          1.6,
+          "cut"
+        ]
+      ],
+      "cicloAlt": [
+        [
+          [
+            "TAP_SH",
+            0.5
+          ],
+          [
+            "PLANK_W",
+            0.5
+          ]
+        ],
+        [
+          [
+            "TAP_SH@L",
+            0.5
+          ],
+          [
+            "PLANK_W",
+            0.5
+          ]
+        ]
+      ],
+      "segCiclo": 1.8,
+      "cam3d": {
+        "yaw": 0.15,
+        "h": 2.4,
+        "dist": 5,
+        "ty": 0.4
+      },
+      "consejos": [
+        {
+          "en": "Feet wide and hips still while you tap.",
+          "es": "Pies separados y cadera quieta mientras tocás."
+        },
+        {
+          "en": "Touch the opposite shoulder, one hand at a time.",
+          "es": "Tocá el hombro contrario, una mano por vez."
+        }
+      ],
+      "voz": {
+        "en": "Shoulders Tap",
+        "es": "Toques de hombro."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Diamond Push Ups Negatives",
+      "es": "Flexiones diamante negativas",
+      "dur": 40,
+      "preview": "PU_LOW_D",
+      "entrada": [
+        [
+          "KNEEL_TALL",
+          1,
+          "cut"
+        ],
+        [
+          "KNEEL_TALL",
+          15.4
+        ],
+        [
+          "PLANK_D",
+          1.6,
+          "cut"
+        ]
+      ],
+      "ciclo": [
+        [
+          "PLANK_D",
+          0.08
+        ],
+        [
+          "PU_LOW_D",
+          0.42
+        ],
+        [
+          "PU_FLOOR_D",
+          0.1
+        ],
+        [
+          "KNEE_HIGH_D",
+          0.22
+        ],
+        [
+          "PLANK_D",
+          0.18
+        ]
+      ],
+      "segCiclo": 5,
+      "consejos": [
+        {
+          "en": "Hands together under your chest, elbows close to the body.",
+          "es": "Manos juntas bajo el pecho y codos pegados al cuerpo."
+        },
+        {
+          "en": "Go down slowly, then knees down to come back up.",
+          "es": "Bajá despacio; para subir, apoyá las rodillas."
+        }
+      ],
+      "voz": {
+        "en": "Diamond Push Ups Negatives",
+        "es": "Flexiones diamante negativas."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Knees Tap",
+      "es": "Toques de rodilla",
+      "dur": 40,
+      "preview": "TAP_KN",
+      "entrada": [
+        [
+          "KNEEL_TALL",
+          1,
+          "cut"
+        ],
+        [
+          "KNEEL_TALL",
+          15.4
+        ],
+        [
+          "PLANK",
+          1.6,
+          "cut"
+        ]
+      ],
+      "cicloAlt": [
+        [
+          [
+            "TAP_KN",
+            0.5
+          ],
+          [
+            "PLANK",
+            0.5
+          ]
+        ],
+        [
+          [
+            "TAP_KN@L",
+            0.5
+          ],
+          [
+            "PLANK",
+            0.5
+          ]
+        ]
+      ],
+      "segCiclo": 2.2,
+      "consejos": [
+        {
+          "en": "Bring the knee under your body and tap it with the opposite hand.",
+          "es": "Llevá la rodilla bajo el cuerpo y tocala con la mano contraria."
+        },
+        {
+          "en": "Back to the plank between taps.",
+          "es": "Entre toque y toque, volvé a la plancha."
+        }
+      ],
+      "voz": {
+        "en": "Knees Tap",
+        "es": "Toques de rodilla."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Wide Push Ups Negatives",
+      "es": "Flexiones abiertas negativas",
+      "dur": 40,
+      "preview": "PU_LOW_WIDE",
+      "entrada": [
+        [
+          "KNEEL_TALL",
+          1,
+          "cut"
+        ],
+        [
+          "KNEEL_TALL",
+          15.4
+        ],
+        [
+          "PLANK_WIDE",
+          1.6,
+          "cut"
+        ]
+      ],
+      "ciclo": [
+        [
+          "PLANK_WIDE",
+          0.08
+        ],
+        [
+          "PU_LOW_WIDE",
+          0.42
+        ],
+        [
+          "PU_FLOOR_WIDE",
+          0.1
+        ],
+        [
+          "KNEE_HIGH_WIDE",
+          0.22
+        ],
+        [
+          "PLANK_WIDE",
+          0.18
+        ]
+      ],
+      "segCiclo": 5,
+      "consejos": [
+        {
+          "en": "Hands wider than your shoulders, lower slowly.",
+          "es": "Manos más abiertas que los hombros y bajá despacio."
+        },
+        {
+          "en": "Keep your core tight: hips don't sag.",
+          "es": "Abdomen firme: que la cadera no se caiga."
+        }
+      ],
+      "voz": {
+        "en": "Wide Push Ups Negatives",
+        "es": "Flexiones abiertas negativas."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Shoulders Tap",
+      "es": "Toques de hombro",
+      "dur": 40,
+      "preview": "TAP_SH",
+      "entrada": [
+        [
+          "KNEEL_TALL",
+          1,
+          "cut"
+        ],
+        [
+          "KNEEL_TALL",
+          15.4
+        ],
+        [
+          "PLANK_W",
+          1.6,
+          "cut"
+        ]
+      ],
+      "cicloAlt": [
+        [
+          [
+            "TAP_SH",
+            0.5
+          ],
+          [
+            "PLANK_W",
+            0.5
+          ]
+        ],
+        [
+          [
+            "TAP_SH@L",
+            0.5
+          ],
+          [
+            "PLANK_W",
+            0.5
+          ]
+        ]
+      ],
+      "segCiclo": 1.8,
+      "cam3d": {
+        "yaw": 0.15,
+        "h": 2.4,
+        "dist": 5,
+        "ty": 0.4
+      },
+      "consejos": [
+        {
+          "en": "Feet wide and hips still while you tap.",
+          "es": "Pies separados y cadera quieta mientras tocás."
+        },
+        {
+          "en": "Touch the opposite shoulder, one hand at a time.",
+          "es": "Tocá el hombro contrario, una mano por vez."
+        }
+      ],
+      "voz": {
+        "en": "Shoulders Tap",
+        "es": "Toques de hombro."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Knees Push Ups",
+      "es": "Flexiones de rodillas",
+      "dur": 40,
+      "preview": "KNEE_LOW",
+      "entrada": [
+        [
+          "KNEEL_TALL",
+          1,
+          "cut"
+        ],
+        [
+          "KNEEL_TALL",
+          15.4
+        ],
+        [
+          "KNEE_HIGH",
+          1.6,
+          "cut"
+        ]
+      ],
+      "ciclo": [
+        [
+          "KNEE_LOW",
+          0.5
+        ],
+        [
+          "KNEE_HIGH",
+          0.5
+        ]
+      ],
+      "segCiclo": 2.6,
+      "consejos": [
+        {
+          "en": "Knees down, body straight from knees to head.",
+          "es": "Rodillas apoyadas y el cuerpo recto de las rodillas a la cabeza."
+        },
+        {
+          "en": "Chest close to the floor, then push all the way up.",
+          "es": "Bajá el pecho cerca del piso y empujá hasta arriba."
+        }
+      ],
+      "voz": {
+        "en": "Knees Push Ups",
+        "es": "Flexiones de rodillas."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Pike Walks",
+      "es": "Caminata en pica",
+      "dur": 40,
+      "preview": "PWK450",
+      "entrada": [
+        [
+          "STAND",
+          1,
+          "cut"
+        ],
+        [
+          "STAND",
+          15.4
+        ],
+        [
+          "PWK_STAND",
+          1.6,
+          "cut"
+        ]
+      ],
+      "ciclo": [
+        [
+          "PWK_STAND",
+          0.06
+        ],
+        [
+          "PWK_FOLD",
+          0.07
+        ],
+        [
+          "PWK_S1",
+          0.04
+        ],
+        [
+          "PWK_S2",
+          0.04
+        ],
+        [
+          "PWK_S3",
+          0.04
+        ],
+        [
+          "PWK300",
+          0.04
+        ],
+        [
+          "PWK325",
+          0.02
+        ],
+        [
+          "PWK350",
+          0.02
+        ],
+        [
+          "PWK375",
+          0.02
+        ],
+        [
+          "PWK400",
+          0.02
+        ],
+        [
+          "PWK425",
+          0.02
+        ],
+        [
+          "PWK450",
+          0.02
+        ],
+        [
+          "PWK475",
+          0.02
+        ],
+        [
+          "PWK500",
+          0.02
+        ],
+        [
+          "PWK525",
+          0.02
+        ],
+        [
+          "PWK550",
+          0.02
+        ],
+        [
+          "PWK575",
+          0.02
+        ],
+        [
+          "PWK600",
+          0.02
+        ],
+        [
+          "PWK0",
+          0.04
+        ],
+        [
+          "PWK25",
+          0.02
+        ],
+        [
+          "PWK50",
+          0.02
+        ],
+        [
+          "PWK75",
+          0.02
+        ],
+        [
+          "PWK100",
+          0.02
+        ],
+        [
+          "PWK125",
+          0.02
+        ],
+        [
+          "PWK150",
+          0.02
+        ],
+        [
+          "PWK175",
+          0.02
+        ],
+        [
+          "PWK200",
+          0.02
+        ],
+        [
+          "PWK225",
+          0.02
+        ],
+        [
+          "PWK250",
+          0.02
+        ],
+        [
+          "PWK275",
+          0.02
+        ],
+        [
+          "PWK_S3",
+          0.04
+        ],
+        [
+          "PWK_S2",
+          0.04
+        ],
+        [
+          "PWK_S1",
+          0.04
+        ],
+        [
+          "PWK_FOLD",
+          0.04
+        ],
+        [
+          "PWK_STAND",
+          0.05
+        ]
+      ],
+      "segCiclo": 10,
+      "cam3d": {
+        "h": 1.5,
+        "dist": 6.4,
+        "ty": 0.85,
+        "tz": -0.35
+      },
+      "consejos": [
+        {
+          "en": "Walk your hands out to a plank, then walk them back.",
+          "es": "Caminá con las manos hasta la plancha y volvé caminando."
+        },
+        {
+          "en": "Keep your legs as straight as you can.",
+          "es": "Mantené las piernas lo más estiradas que puedas."
+        }
+      ],
+      "voz": {
+        "en": "Pike Walks",
+        "es": "Caminata en pica."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Plank",
+      "es": "Plancha",
+      "dur": 30,
+      "preview": "FPLANK",
+      "entrada": [
+        [
+          "KNEEL_TALL",
+          1,
+          "cut"
+        ],
+        [
+          "KNEEL_TALL",
+          15.4
+        ],
+        [
+          "FPLANK",
+          1.6,
+          "cut"
+        ]
+      ],
+      "moves": [
+        {
+          "loop": [
+            "FPLANK_B",
+            "FPLANK"
+          ],
+          "step": 3,
+          "at": 0.5
+        }
+      ],
+      "consejos": [
+        {
+          "en": "Elbows under shoulders, body in one straight line.",
+          "es": "Codos bajo los hombros y el cuerpo en una sola línea."
+        },
+        {
+          "en": "Squeeze glutes and abs. Keep breathing.",
+          "es": "Apretá glúteos y abdomen. Seguí respirando."
+        }
+      ],
+      "voz": {
+        "en": "Plank",
+        "es": "Plancha."
+      }
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Superman",
+      "es": "Superman",
+      "dur": 30,
+      "preview": "SM_UP",
+      "entrada": [
+        [
+          "SM_DOWN",
+          1.4
+        ],
+        [
+          "SM_UP",
+          1.2
+        ]
+      ],
+      "moves": [
+        {
+          "loop": [
+            "SM_UP2",
+            "SM_UP"
+          ],
+          "step": 3,
+          "at": 0.5
+        }
+      ],
+      "consejos": [
+        {
+          "en": "Lift arms, chest and legs off the floor and hold.",
+          "es": "Levantá brazos, pecho y piernas del piso y sostené."
+        },
+        {
+          "en": "Look at the floor, neck long.",
+          "es": "Mirá al piso, con el cuello largo."
+        }
+      ],
+      "voz": {
+        "en": "Superman",
+        "es": "Superman."
+      }
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Plank",
+      "es": "Plancha",
+      "dur": 30,
+      "preview": "FPLANK",
+      "entrada": [
+        [
+          "FPLANK",
+          1.4
+        ]
+      ],
+      "moves": [
+        {
+          "loop": [
+            "FPLANK_B",
+            "FPLANK"
+          ],
+          "step": 3,
+          "at": 0.5
+        }
+      ],
+      "consejos": [
+        {
+          "en": "Elbows under shoulders, body in one straight line.",
+          "es": "Codos bajo los hombros y el cuerpo en una sola línea."
+        },
+        {
+          "en": "Squeeze glutes and abs. Keep breathing.",
+          "es": "Apretá glúteos y abdomen. Seguí respirando."
+        }
+      ],
+      "voz": {
+        "en": "Plank",
+        "es": "Plancha."
+      }
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Superman",
+      "es": "Superman",
+      "dur": 30,
+      "preview": "SM_UP",
+      "entrada": [
+        [
+          "SM_DOWN",
+          1.4
+        ],
+        [
+          "SM_UP",
+          1.2
+        ]
+      ],
+      "moves": [
+        {
+          "loop": [
+            "SM_UP2",
+            "SM_UP"
+          ],
+          "step": 3,
+          "at": 0.5
+        }
+      ],
+      "consejos": [
+        {
+          "en": "Lift arms, chest and legs off the floor and hold.",
+          "es": "Levantá brazos, pecho y piernas del piso y sostené."
+        },
+        {
+          "en": "Look at the floor, neck long.",
+          "es": "Mirá al piso, con el cuello largo."
+        }
+      ],
+      "voz": {
+        "en": "Superman",
+        "es": "Superman."
+      }
+    },
+    {
+      "tipo": "cierre",
+      "dur": 22,
+      "entrada": [
+        [
+          "KNEEL_TALL",
+          0.6,
+          "cut"
+        ]
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "PU_LOW",
+    "badge": "CLASE GUIADA · DÍA 1",
+    "head": [
+      "UPPER BODY",
+      "WORKOUT"
+    ],
+    "es": "Tren superior · seguí la clase",
+    "chip": "11 MIN · SIN EQUIPAMIENTO",
+    "size": 190,
+    "zoom": 1.2,
+    "dx": 40,
+    "dy": 40
+  },
+  "youtube": {
+    "titulo": "Upper Body Workout Follow Along 💪 10 min | Rutina de tren superior en casa (Día 1)",
+    "descripcion": "Rutina de tren superior de 10 minutos para hacer conmigo, en casa y sin equipamiento: flexiones negativas, toques de hombro, caminata en pica, plancha y superman. Día 1 de un programa de calistenia para principiantes.\n\n🎬 Clase original: esta rutina reproduce, ejercicio por ejercicio y con los mismos tiempos, la clase «{{FUENTE_TITULO}}» de {{FUENTE_CANAL}} → {{FUENTE_URL}}\nLa animación, los textos, la música y la voz son nuestros.\n\n⏱️ CAPÍTULOS\n{{CAPITULOS}}\n\n📋 QUÉ VAS A HACER\n• Push Ups Negatives · flexiones negativas\n• Shoulders Tap · toques de hombro\n• Diamond Push Ups Negatives · flexiones diamante negativas\n• Knees Tap · toques de rodilla\n• Wide Push Ups Negatives · flexiones abiertas negativas\n• Knees Push Ups · flexiones de rodillas\n• Pike Walks · caminata en pica\n• Plank · plancha\n• Superman · superman\n\n🔔 CÓMO SEGUIRLA\n40 segundos de trabajo y 20 de descanso: el anillo marca los segundos. En los descansos ves qué viene y, cuando faltan 3 segundos, suenan 3 pips para arrancar. Abajo tenés un consejo de técnica.\n\n{{DESLINDE}}\n\n#calistenia #followalong #flexiones #rutinaencasa #principiantes #trensuperior",
+    "tags": [
+      "rutina tren superior en casa",
+      "upper body workout follow along",
+      "calistenia principiantes",
+      "flexiones negativas",
+      "rutina sin equipamiento",
+      "entrenamiento en casa 10 minutos",
+      "flexiones de rodillas",
+      "plancha",
+      "superman ejercicio",
+      "calisthenics beginners"
+    ]
+  }
+}

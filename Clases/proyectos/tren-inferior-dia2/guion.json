@@ -1,0 +1,719 @@
+{
+  "slug": "tren-inferior-dia2",
+  "name": "Lower Body Workout · Day 2",
+  "nameEs": "Tren inferior · Día 2",
+  "badge": "CLASE GUIADA · DÍA 2",
+  "titulo": {
+    "en": [
+      "LOWER BODY",
+      "WORKOUT"
+    ],
+    "es": "Rutina de tren inferior guiada · seguí la clase"
+  },
+  "cierre": {
+    "titulo": "¡MUY BIEN!",
+    "es": "Terminaste la clase del día 2."
+  },
+  "fuente": {
+    "url": "https://www.youtube.com/watch?v=MQbG09sSp6g",
+    "canal": "Djanko",
+    "titulo": "CALISTHENICS Program for Beginners | DAY 2 - Lower Body Follow Along",
+    "duracion": "11:11",
+    "nota": "Mismo orden y tiempos que el original (40 s de trabajo y 20 s de descanso, medidos al segundo; ver Clases/fuentes/tren-inferior-dia2/analisis.md)."
+  },
+  "revisado": false,
+  "notas": "",
+  "initialPose": "STAND",
+  "personaje3d": "calistenia.poses3d.js",
+  "vozCierre": "Muy bien, terminaste la clase.",
+  "capituloIntro": "Intro",
+  "poses": {},
+  "bloques": [
+    {
+      "tipo": "portada",
+      "dur": 7
+    },
+    {
+      "tipo": "pausa",
+      "dur": 7
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Reverse Lunges",
+      "es": "Estocadas atrás",
+      "dur": 40,
+      "preview": "RLUNGE",
+      "entrada": [
+        [
+          "STAND",
+          1,
+          "cut"
+        ],
+        [
+          "STAND",
+          2.4
+        ],
+        [
+          "STAND_C",
+          1.6,
+          "cut"
+        ]
+      ],
+      "cicloAlt": [
+        [
+          [
+            "RLUNGE",
+            0.5
+          ],
+          [
+            "STAND_C",
+            0.5
+          ]
+        ],
+        [
+          [
+            "RLUNGE@L",
+            0.5
+          ],
+          [
+            "STAND_C",
+            0.5
+          ]
+        ]
+      ],
+      "segCiclo": 2.8,
+      "cam3d": {
+        "h": 1.5,
+        "dist": 6.4,
+        "ty": 0.85
+      },
+      "consejos": [
+        {
+          "en": "Step back and lower the back knee close to the floor.",
+          "es": "Da un paso atrás y bajá la rodilla de atrás cerca del piso."
+        },
+        {
+          "en": "Front knee over the ankle. Switch legs.",
+          "es": "Rodilla de adelante sobre el tobillo. Alterná las piernas."
+        }
+      ],
+      "voz": {
+        "en": "Reverse Lunges",
+        "es": "Estocadas atrás."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Plank",
+      "es": "Plancha",
+      "dur": 40,
+      "preview": "FPLANK",
+      "entrada": [
+        [
+          "KNEEL_TALL",
+          1,
+          "cut"
+        ],
+        [
+          "KNEEL_TALL",
+          15.4
+        ],
+        [
+          "FPLANK",
+          1.6,
+          "cut"
+        ]
+      ],
+      "moves": [
+        {
+          "loop": [
+            "FPLANK_B",
+            "FPLANK"
+          ],
+          "step": 3,
+          "at": 0.5
+        }
+      ],
+      "consejos": [
+        {
+          "en": "Elbows under shoulders, body in one straight line.",
+          "es": "Codos bajo los hombros y el cuerpo en una sola línea."
+        },
+        {
+          "en": "Squeeze glutes and abs. Keep breathing.",
+          "es": "Apretá glúteos y abdomen. Seguí respirando."
+        }
+      ],
+      "voz": {
+        "en": "Plank",
+        "es": "Plancha."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Squats",
+      "es": "Sentadillas",
+      "dur": 40,
+      "preview": "SQUAT",
+      "entrada": [
+        [
+          "STAND",
+          1,
+          "cut"
+        ],
+        [
+          "STAND",
+          15.4
+        ],
+        [
+          "STAND_C",
+          1.6,
+          "cut"
+        ]
+      ],
+      "ciclo": [
+        [
+          "SQUAT",
+          0.5
+        ],
+        [
+          "STAND_C",
+          0.5
+        ]
+      ],
+      "segCiclo": 2.6,
+      "cam3d": {
+        "h": 1.5,
+        "dist": 6.4,
+        "ty": 0.85
+      },
+      "consejos": [
+        {
+          "en": "Hips back and down, heels on the floor.",
+          "es": "Cadera atrás y abajo, talones apoyados."
+        },
+        {
+          "en": "Knees follow your toes. Chest up.",
+          "es": "Rodillas en la dirección de los pies. Pecho arriba."
+        }
+      ],
+      "voz": {
+        "en": "Squats",
+        "es": "Sentadillas."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Side Plank Left",
+      "es": "Plancha lateral izquierda",
+      "dur": 40,
+      "preview": "SIDE_PLANK",
+      "entrada": [
+        [
+          "SIT_REST",
+          1,
+          "cut"
+        ],
+        [
+          "SIT_REST",
+          15.4
+        ],
+        [
+          "SIDE_PLANK",
+          1.6,
+          "cut"
+        ]
+      ],
+      "moves": [
+        {
+          "loop": [
+            "SIDE_PLANK_B",
+            "SIDE_PLANK"
+          ],
+          "step": 3,
+          "at": 0.5
+        }
+      ],
+      "cam3d": {
+        "yaw": -1.35
+      },
+      "consejos": [
+        {
+          "en": "Elbow under the shoulder, hips up.",
+          "es": "Codo bajo el hombro y la cadera arriba."
+        },
+        {
+          "en": "Body in one line, don't let the hips drop.",
+          "es": "El cuerpo en línea: que la cadera no baje."
+        }
+      ],
+      "voz": {
+        "en": "Side Plank Left",
+        "es": "Plancha lateral izquierda."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Glute Bridges",
+      "es": "Puente de glúteos",
+      "dur": 40,
+      "preview": "BRIDGE",
+      "entrada": [
+        [
+          "SIT_REST",
+          1,
+          "cut"
+        ],
+        [
+          "SIT_REST",
+          15.4
+        ],
+        [
+          "HOOK",
+          1.6,
+          "cut"
+        ]
+      ],
+      "ciclo": [
+        [
+          "BRIDGE",
+          0.5
+        ],
+        [
+          "HOOK",
+          0.5
+        ]
+      ],
+      "segCiclo": 2.6,
+      "consejos": [
+        {
+          "en": "Push through your heels and lift your hips.",
+          "es": "Empujá con los talones y subí la cadera."
+        },
+        {
+          "en": "Squeeze your glutes at the top.",
+          "es": "Arriba, apretá los glúteos."
+        }
+      ],
+      "voz": {
+        "en": "Glute Bridges",
+        "es": "Puente de glúteos."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Side Plank Right",
+      "es": "Plancha lateral derecha",
+      "dur": 40,
+      "preview": "SIDE_PLANK@L",
+      "entrada": [
+        [
+          "SIT_REST",
+          1,
+          "cut"
+        ],
+        [
+          "SIT_REST",
+          15.4
+        ],
+        [
+          "SIDE_PLANK@L",
+          1.6,
+          "cut"
+        ]
+      ],
+      "moves": [
+        {
+          "loop": [
+            "SIDE_PLANK_B@L",
+            "SIDE_PLANK@L"
+          ],
+          "step": 3,
+          "at": 0.5
+        }
+      ],
+      "cam3d": {
+        "yaw": 1.35
+      },
+      "consejos": [
+        {
+          "en": "Now on the right elbow.",
+          "es": "Ahora sobre el codo derecho."
+        },
+        {
+          "en": "Push the floor away and lift the hips.",
+          "es": "Empujá el piso y subí la cadera."
+        }
+      ],
+      "voz": {
+        "en": "Side Plank Right",
+        "es": "Plancha lateral derecha."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Lunges",
+      "es": "Estocadas",
+      "dur": 40,
+      "preview": "FLUNGE",
+      "entrada": [
+        [
+          "STAND",
+          1,
+          "cut"
+        ],
+        [
+          "STAND",
+          15.4
+        ],
+        [
+          "STAND_C",
+          1.6,
+          "cut"
+        ]
+      ],
+      "cicloAlt": [
+        [
+          [
+            "FLUNGE",
+            0.5
+          ],
+          [
+            "STAND_C",
+            0.5
+          ]
+        ],
+        [
+          [
+            "FLUNGE@L",
+            0.5
+          ],
+          [
+            "STAND_C",
+            0.5
+          ]
+        ]
+      ],
+      "segCiclo": 2.8,
+      "cam3d": {
+        "h": 1.5,
+        "dist": 6.4,
+        "ty": 0.85
+      },
+      "consejos": [
+        {
+          "en": "Step forward and bend both knees.",
+          "es": "Da un paso adelante y flexioná las dos rodillas."
+        },
+        {
+          "en": "Push back up with the front leg. Switch legs.",
+          "es": "Volvé empujando con la pierna de adelante. Alterná."
+        }
+      ],
+      "voz": {
+        "en": "Lunges",
+        "es": "Estocadas."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Calf Raises",
+      "es": "Elevación de talones",
+      "dur": 40,
+      "preview": "CALF_UP",
+      "entrada": [
+        [
+          "STAND",
+          1,
+          "cut"
+        ],
+        [
+          "STAND",
+          15.4
+        ],
+        [
+          "STAND",
+          1.6,
+          "cut"
+        ]
+      ],
+      "ciclo": [
+        [
+          "CALF_UP",
+          0.5
+        ],
+        [
+          "STAND",
+          0.5
+        ]
+      ],
+      "segCiclo": 1.6,
+      "cam3d": {
+        "h": 1.5,
+        "dist": 6.4,
+        "ty": 0.85
+      },
+      "consejos": [
+        {
+          "en": "Rise on your toes as high as you can.",
+          "es": "Subí en puntas de pie lo más alto que puedas."
+        },
+        {
+          "en": "Lower the heels slowly.",
+          "es": "Bajá los talones despacio."
+        }
+      ],
+      "voz": {
+        "en": "Calf Raises",
+        "es": "Elevación de talones."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Lunges",
+      "es": "Estocadas",
+      "dur": 40,
+      "preview": "FLUNGE",
+      "entrada": [
+        [
+          "STAND",
+          1,
+          "cut"
+        ],
+        [
+          "STAND",
+          15.4
+        ],
+        [
+          "STAND_C",
+          1.6,
+          "cut"
+        ]
+      ],
+      "cicloAlt": [
+        [
+          [
+            "FLUNGE",
+            0.5
+          ],
+          [
+            "STAND_C",
+            0.5
+          ]
+        ],
+        [
+          [
+            "FLUNGE@L",
+            0.5
+          ],
+          [
+            "STAND_C",
+            0.5
+          ]
+        ]
+      ],
+      "segCiclo": 2.8,
+      "cam3d": {
+        "h": 1.5,
+        "dist": 6.4,
+        "ty": 0.85
+      },
+      "consejos": [
+        {
+          "en": "Step forward and bend both knees.",
+          "es": "Da un paso adelante y flexioná las dos rodillas."
+        },
+        {
+          "en": "Push back up with the front leg. Switch legs.",
+          "es": "Volvé empujando con la pierna de adelante. Alterná."
+        }
+      ],
+      "voz": {
+        "en": "Lunges",
+        "es": "Estocadas."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Glute Bridges",
+      "es": "Puente de glúteos",
+      "dur": 40,
+      "preview": "BRIDGE",
+      "entrada": [
+        [
+          "SIT_REST",
+          1,
+          "cut"
+        ],
+        [
+          "SIT_REST",
+          15.4
+        ],
+        [
+          "HOOK",
+          1.6,
+          "cut"
+        ]
+      ],
+      "ciclo": [
+        [
+          "BRIDGE",
+          0.5
+        ],
+        [
+          "HOOK",
+          0.5
+        ]
+      ],
+      "segCiclo": 2.6,
+      "consejos": [
+        {
+          "en": "Push through your heels and lift your hips.",
+          "es": "Empujá con los talones y subí la cadera."
+        },
+        {
+          "en": "Squeeze your glutes at the top.",
+          "es": "Arriba, apretá los glúteos."
+        }
+      ],
+      "voz": {
+        "en": "Glute Bridges",
+        "es": "Puente de glúteos."
+      }
+    },
+    {
+      "tipo": "pausa",
+      "dur": 20
+    },
+    {
+      "tipo": "ejercicio",
+      "en": "Legs Compression",
+      "es": "Compresión de piernas",
+      "dur": 40,
+      "preview": "LC_UP",
+      "entrada": [
+        [
+          "SIT_REST",
+          1,
+          "cut"
+        ],
+        [
+          "SIT_REST",
+          15.4
+        ],
+        [
+          "SEAT_LONG",
+          1.6,
+          "cut"
+        ]
+      ],
+      "ciclo": [
+        [
+          "LC_UP",
+          0.5
+        ],
+        [
+          "SEAT_LONG",
+          0.5
+        ]
+      ],
+      "segCiclo": 2.6,
+      "consejos": [
+        {
+          "en": "Sit tall and lift both straight legs, slow and controlled.",
+          "es": "Levantá las dos piernas estiradas, despacio, sin despegar la cola del piso."
+        },
+        {
+          "en": "Hands on the floor by your hips.",
+          "es": "Manos en el piso al lado de la cadera."
+        }
+      ],
+      "voz": {
+        "en": "Legs Compression",
+        "es": "Compresión de piernas."
+      }
+    },
+    {
+      "tipo": "cierre",
+      "dur": 17,
+      "entrada": [
+        [
+          "KNEEL_TALL",
+          0.6,
+          "cut"
+        ]
+      ]
+    }
+  ],
+  "miniatura": {
+    "pose": "RLUNGE",
+    "badge": "CLASE GUIADA · DÍA 2",
+    "head": [
+      "LOWER BODY",
+      "WORKOUT"
+    ],
+    "es": "Tren inferior · seguí la clase",
+    "chip": "11 MIN · SIN EQUIPAMIENTO",
+    "size": 190,
+    "zoom": 1.2,
+    "dx": 40,
+    "dy": 40,
+    "cam3d": {
+      "h": 1.5,
+      "dist": 6.4,
+      "ty": 0.85
+    }
+  },
+  "youtube": {
+    "titulo": "Lower Body Workout Follow Along 🦵 11 min | Rutina de piernas en casa (Día 2)",
+    "descripcion": "Rutina de piernas y glúteos de 11 minutos para hacer conmigo, en casa y sin equipamiento: estocadas, sentadillas, puente de glúteos, gemelos y planchas. Día 2 de un programa de calistenia para principiantes.\n\n🎬 Clase original: esta rutina reproduce, ejercicio por ejercicio y con los mismos tiempos, la clase «{{FUENTE_TITULO}}» de {{FUENTE_CANAL}} → {{FUENTE_URL}}\nLa animación, los textos, la música y la voz son nuestros.\n\n⏱️ CAPÍTULOS\n{{CAPITULOS}}\n\n📋 QUÉ VAS A HACER\n• Reverse Lunges · estocadas atrás\n• Plank · plancha\n• Squats · sentadillas\n• Side Plank Left · plancha lateral izquierda\n• Glute Bridges · puente de glúteos\n• Side Plank Right · plancha lateral derecha\n• Lunges · estocadas\n• Calf Raises · elevación de talones\n• Legs Compression · compresión de piernas\n\n🔔 CÓMO SEGUIRLA\n40 segundos de trabajo y 20 de descanso: el anillo marca los segundos. En los descansos ves qué viene y, cuando faltan 3 segundos, suenan 3 pips para arrancar. Abajo tenés un consejo de técnica.\n\n{{DESLINDE}}\n\n#calistenia #followalong #piernas #gluteos #rutinaencasa #principiantes",
+    "tags": [
+      "rutina de piernas en casa",
+      "lower body workout follow along",
+      "calistenia principiantes",
+      "estocadas",
+      "sentadillas",
+      "puente de glúteos",
+      "rutina sin equipamiento",
+      "entrenamiento en casa",
+      "plancha lateral",
+      "calisthenics beginners"
+    ]
+  }
+}

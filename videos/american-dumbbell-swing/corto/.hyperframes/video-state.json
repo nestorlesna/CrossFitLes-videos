@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "historyId": "bc8dc42e-8d7c-4b58-824f-db2120706ef9",
+  "currentRevision": null,
+  "pendingChanges": false,
+  "files": {
+    "assets/bgm/track-long.wav": {
+      "hash": "1d5cbde5660ff00fbe9d2fe4e8969685b7e1087eeffb5f4d6e3d3afce54616bf",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bc8dc42e-8d7c-4b58-824f-db2120706ef9\\blobs\\1d\\1d5cbde5660ff00fbe9d2fe4e8969685b7e1087eeffb5f4d6e3d3afce54616bf"
+    },
+    "hyperframes.json": {
+      "hash": "9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bc8dc42e-8d7c-4b58-824f-db2120706ef9\\blobs\\93\\9313260261b6e431830877ee35083331270bc6b9a32d50650abe2bd58bdf558d"
+    },
+    "index.html": {
+      "hash": "e78da9ba316f4d047feda736c7cc893bb7f7915b865d5306f6d7bfee7d1eb133",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bc8dc42e-8d7c-4b58-824f-db2120706ef9\\blobs\\e7\\e78da9ba316f4d047feda736c7cc893bb7f7915b865d5306f6d7bfee7d1eb133"
+    },
+    "meta.json": {
+      "hash": "f8517f2a495727f9dfc39278dd1d90d39a43c77e03348c905b081e6fe9177aeb",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bc8dc42e-8d7c-4b58-824f-db2120706ef9\\blobs\\f8\\f8517f2a495727f9dfc39278dd1d90d39a43c77e03348c905b081e6fe9177aeb"
+    },
+    "package.json": {
+      "hash": "c65dd483dd56b368d6650594ba85aed4d248c73be44392cb20927cec857ba09e",
+      "content": "C:\\Users\\nestor\\.cache\\hyperframes\\history\\bc8dc42e-8d7c-4b58-824f-db2120706ef9\\blobs\\c6\\c65dd483dd56b368d6650594ba85aed4d248c73be44392cb20927cec857ba09e"
+    }
+  },
+  "revisions": {},
+  "checks": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "snapshots": {
+    "latest": null,
+    "revisions": {},
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "3ad79ab9-5fff-4f5c-95cd-63088b7d8c65",
+      "completedAt": 1798018264626,
+      "output": "C:\\DATOS\\DESARROLLO\\Hyperframes\\VidesoEjercicios\\videos\\american-dumbbell-swing\\corto\\renders\\corto.mp4",
+      "status": "completed",
+      "revision": null
+    },
+    "retainedRevisions": []
+  },
+  "pendingArtifactCleanup": []
+}

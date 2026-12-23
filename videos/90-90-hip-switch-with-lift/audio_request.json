@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Ninety ninety hip switch with lift",
+      "text": "Cambiás de lado y despegás la pierna de atrás."
+    },
+    {
+      "id": "02",
+      "text": "Sentate con una pierna adelante y la otra al costado, las dos rodillas a noventa grados."
+    },
+    {
+      "id": "03",
+      "text": "Pasá las rodillas al otro lado, rotando desde la cadera."
+    },
+    {
+      "id": "04",
+      "text": "Al llegar, despegá del piso la pierna de atrás y aguantá dos segundos."
+    },
+    {
+      "id": "05",
+      "text": "Si te tirás para atrás, la cadera deja de trabajar."
+    },
+    {
+      "id": "06",
+      "text": "Claves: torso alto, aguantar arriba, y todo lento y sin impulso."
+    },
+    {
+      "id": "07",
+      "text": "Hacé cinco despegues por lado, alternando."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

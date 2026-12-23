@@ -1,0 +1,420 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · VUELTA A LA CALMA",
+      "head": [
+        "SEATED",
+        "SPINAL TWIST"
+      ],
+      "vo": "Seated Spinal Twist: un giro sentado, para aflojar espalda y glúteo.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "CROSS",
+              1.0
+            ],
+            [
+              "TWIST",
+              1.2
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "ESPALDA",
+        "DERECHA"
+      ],
+      "sub": "Piernas estiradas",
+      "vo": "Sentate con las piernas estiradas y la espalda derecha.",
+      "moves": [
+        {
+          "cut": "SIT",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            960
+          ],
+          "text": "ESPALDA DERECHA",
+          "anchor": "middle",
+          "at": 0.9
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "CRUZÁ",
+        "UNA PIERNA"
+      ],
+      "sub": "Pie apoyado del otro lado",
+      "vo": "Pasá una pierna por encima de la otra y abrazá la rodilla.",
+      "moves": [
+        {
+          "cut": "SIT",
+          "at": 0
+        },
+        {
+          "to": "CROSS",
+          "at": 0.8,
+          "dur": 1.0
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            960
+          ],
+          "text": "ABRAZÁ LA RODILLA",
+          "anchor": "middle",
+          "at": 1.6
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "GIRÁ"
+      ],
+      "sub": "Hacia la pierna cruzada",
+      "vo": "Apoyá una mano atrás y girá el torso, soltando el aire.",
+      "moves": [
+        {
+          "cut": "CROSS",
+          "at": 0
+        },
+        {
+          "to": "TWIST",
+          "at": 0.8,
+          "dur": 1.0
+        },
+        {
+          "to": "TWIST2",
+          "at": 2.2,
+          "dur": 1.0
+        }
+      ],
+      "topview": {
+        "mode": "libre",
+        "vista": "VISTA DE ARRIBA",
+        "label": "GIRÁ EL TORSO",
+        "fondo": "<line x1=\"114\" y1=\"200\" x2=\"112\" y2=\"60\" stroke=\"#3F3F9A\" stroke-width=\"25\" stroke-linecap=\"round\"/><rect x=\"98\" y=\"30\" width=\"27\" height=\"34\" rx=\"12\" fill=\"#3B3FA3\"/><line x1=\"140\" y1=\"200\" x2=\"130\" y2=\"138\" stroke=\"#3F3F9A\" stroke-width=\"27\" stroke-linecap=\"round\"/><line x1=\"130\" y1=\"138\" x2=\"88\" y2=\"128\" stroke=\"#E8B383\" stroke-width=\"18\" stroke-linecap=\"round\"/>",
+        "encima": "",
+        "grupos": [
+          {
+            "svg": "<rect x=\"78\" y=\"178\" width=\"96\" height=\"42\" rx=\"18\" fill=\"#2FB3A6\"/><line x1=\"86\" y1=\"196\" x2=\"132\" y2=\"146\" stroke=\"#D29A68\" stroke-width=\"13\" stroke-linecap=\"round\"/><line x1=\"166\" y1=\"200\" x2=\"196\" y2=\"246\" stroke=\"#E8B383\" stroke-width=\"13\" stroke-linecap=\"round\"/><circle cx=\"126\" cy=\"198\" r=\"22\" fill=\"#6B3B1F\"/>",
+            "anim": {
+              "rotation": [
+                -6,
+                40
+              ],
+              "dur": 1.5,
+              "at": 0.8,
+              "origin": "126 200"
+            }
+          }
+        ]
+      },
+      "numeral": "2"
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "NO TE",
+        "HUNDAS"
+      ],
+      "sub": "Primero crecé, después girá",
+      "vo": "Si te hundís, volvé a crecer antes de girar.",
+      "moves": [
+        {
+          "cut": "TWIST",
+          "at": 0
+        },
+        {
+          "to": "SLUMP_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "TWIST",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            540,
+            960
+          ],
+          "text": "ESPALDA HUNDIDA NO",
+          "anchor": "middle",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.8,
+      "keys": [
+        "Crecer antes de girar",
+        "Glúteos apoyados",
+        "Soltar el aire al girar",
+        "Sin forzar el cuello"
+      ],
+      "vo": "Claves: crecer antes de girar, glúteos apoyados y soltar el aire en el giro.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "TWIST",
+              1.2
+            ],
+            [
+              "TWIST2",
+              1.2
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "30 SEG"
+      ],
+      "sub": "De cada lado",
+      "vo": "Quedate treinta segundos de cada lado.",
+      "chips": [
+        {
+          "label": "1 · CRUZÁ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · CRECÉ",
+          "at": 1.1
+        },
+        {
+          "label": "3 · GIRÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "SIT",
+          "at": 0
+        },
+        {
+          "to": "CROSS",
+          "at": 0.6,
+          "dur": 0.8
+        },
+        {
+          "seq": [
+            [
+              "TWIST",
+              1.3
+            ],
+            [
+              "TWIST2",
+              1.3
+            ]
+          ],
+          "at": 1.6,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "seated-spinal-twist",
+  "name": "Seated Spinal Twist",
+  "category": "CROSSFIT · VUELTA A LA CALMA",
+  "tags": [
+    "Espalda",
+    "Glúteos",
+    "Oblicuos"
+  ],
+  "descripcion": "Sentado, pasar una pierna por encima de la otra, abrazar la rodilla y girar el tronco hacia el lado contrario. Cambiar de lado.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 480,
+    "y": 1504,
+    "scale": 0.86
+  },
+  "initialPose": "SIT",
+  "props": [],
+  "poses": {
+    "SIT": {
+      "hip": [
+        -120,
+        0
+      ],
+      "ankle": [
+        340,
+        0
+      ],
+      "ankle2": [
+        340,
+        0
+      ],
+      "ft2": -80,
+      "ft": -80,
+      "b": 0,
+      "hd": 0,
+      "g": 1,
+      "hx": -190,
+      "hy": 15,
+      "ed": -1
+    },
+    "CROSS": {
+      "hip": [
+        -120,
+        0
+      ],
+      "ankle": [
+        110,
+        0
+      ],
+      "ankle2": [
+        340,
+        0
+      ],
+      "ft2": -80,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "hx": 60,
+      "hy": -150,
+      "ua": 38,
+      "fa": 50
+    },
+    "TWIST": {
+      "hip": [
+        -120,
+        0
+      ],
+      "ankle": [
+        110,
+        0
+      ],
+      "ankle2": [
+        340,
+        0
+      ],
+      "ft2": -80,
+      "b": 2,
+      "hd": 0,
+      "g": 1,
+      "hx": -240,
+      "hy": 15,
+      "ed": -1,
+      "g2": 0,
+      "ua2": 36,
+      "fa2": 54
+    },
+    "TWIST2": {
+      "hip": [
+        -120,
+        0
+      ],
+      "ankle": [
+        110,
+        0
+      ],
+      "ankle2": [
+        340,
+        0
+      ],
+      "ft2": -80,
+      "b": 0,
+      "hd": -2,
+      "g": 1,
+      "hx": -240,
+      "hy": 15,
+      "ed": -1,
+      "g2": 0,
+      "ua2": 36,
+      "fa2": 54
+    },
+    "SLUMP_BAD": {
+      "hip": [
+        -120,
+        0
+      ],
+      "ankle": [
+        110,
+        0
+      ],
+      "ankle2": [
+        340,
+        0
+      ],
+      "ft2": -80,
+      "b": -24,
+      "hd": 10,
+      "cv": 34,
+      "g": 1,
+      "hx": -300,
+      "hy": 15,
+      "ed": -1,
+      "g2": 0,
+      "ua2": 36,
+      "fa2": 54
+    }
+  },
+  "miniatura": {
+    "pose": "TWIST",
+    "grip": 1,
+    "zoom": 1.15,
+    "dy": 120
+  },
+  "youtube": {
+    "titulo": "Seated Spinal Twist 🔥 Torsión sentado paso a paso | CrossFit",
+    "descripcion": "🔥 SEATED SPINAL TWIST — espalda y glúteos sueltos después de entrenar\n\n¿Espalda dura después de la barra? Un giro suave y respirar. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Sentate con las piernas estiradas y la espalda derecha.\n2️⃣ Pasá una pierna por encima de la otra y abrazá la rodilla.\n3️⃣ Apoyá una mano atrás y girá el torso, soltando el aire.\n\n✅ CLAVES DE TÉCNICA\n• Crecer antes de girar\n• Glúteos apoyados\n• Soltar el aire al girar\n• Sin forzar el cuello\n\n🎯 QUÉ TRABAJA\nGlúteo medio · Glúteo mayor · Oblicuo externo · Erectores espinales\n\n⏱️ CUÁNTO\n30 segundos por lado, en la vuelta a la calma.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi tenés una hernia de disco o dolor lumbar, consultá antes de hacer torsiones.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #VueltaALaCalma #Espalda #SeatedSpinalTwist #Entrenamiento",
+    "tags": [
+      "seated spinal twist",
+      "torsión sentado",
+      "estirar espalda",
+      "estirar glúteo",
+      "giro de columna",
+      "vuelta a la calma",
+      "estiramientos en casa",
+      "crossfit",
+      "técnica crossfit",
+      "ejercicios en casa"
+    ]
+  }
+}

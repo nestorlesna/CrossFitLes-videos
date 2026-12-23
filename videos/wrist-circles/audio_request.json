@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Wrist Circles",
+      "text": "Círculos de muñeca, antes de agarrar la barra."
+    },
+    {
+      "id": "02",
+      "text": "Entrelazá los dedos y llevá las manos frente al pecho."
+    },
+    {
+      "id": "03",
+      "text": "Girá las muñecas dibujando círculos completos."
+    },
+    {
+      "id": "04",
+      "text": "A la mitad, cambiá de sentido."
+    },
+    {
+      "id": "05",
+      "text": "Si estirás los brazos, mueve el hombro y no la muñeca."
+    },
+    {
+      "id": "06",
+      "text": "Claves: hombros relajados, codos cerca y círculos amplios, sin dolor."
+    },
+    {
+      "id": "07",
+      "text": "Hacé diez círculos para cada lado."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

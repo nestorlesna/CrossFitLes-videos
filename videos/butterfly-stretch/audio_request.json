@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Butterfly Stretch",
+      "text": "La mariposa, para aflojar aductores y cadera."
+    },
+    {
+      "id": "02",
+      "text": "Sentate y juntá las plantas de los pies, con la espalda larga."
+    },
+    {
+      "id": "03",
+      "text": "Dejá caer las rodillas por su propio peso, sin empujarlas."
+    },
+    {
+      "id": "04",
+      "text": "Incliná el torso desde la cadera y respirá hondo."
+    },
+    {
+      "id": "05",
+      "text": "Si redondeás la espalda, el estiramiento se pierde."
+    },
+    {
+      "id": "06",
+      "text": "Claves: plantas juntas, espalda larga, sin rebotes y respirando lento."
+    },
+    {
+      "id": "07",
+      "text": "Quedate treinta segundos, descansá y repetí una vez más."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}

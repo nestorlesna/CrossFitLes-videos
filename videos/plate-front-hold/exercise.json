@@ -1,0 +1,355 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · ACTIVACIÓN",
+      "head": [
+        "PLATE",
+        "FRONT HOLD"
+      ],
+      "vo": "Plate Front Hold: un disco al frente, brazos estirados y a aguantar.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "HOLD",
+              1.0
+            ],
+            [
+              "HOLD2",
+              1.0
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "AGARRÁ",
+        "EL DISCO"
+      ],
+      "sub": "De los costados",
+      "vo": "Parate derecho y agarrá el disco de los costados, con las dos manos.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "DOS MANOS",
+          "anchor": "start",
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 2",
+      "head": [
+        "LLEVALO",
+        "AL FRENTE"
+      ],
+      "sub": "A la altura del pecho",
+      "vo": "Subilo con los brazos estirados, hasta la altura del pecho.",
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "HOLD",
+          "at": 0.8,
+          "dur": 1.0
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            560,
+            695
+          ],
+          "text": "ALTURA DEL PECHO",
+          "anchor": "start",
+          "at": 1.7
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 2",
+      "head": [
+        "AGUANTÁ"
+      ],
+      "sub": "Sin moverte",
+      "vo": "Quedate firme, con el abdomen apretado y respirando corto.",
+      "moves": [
+        {
+          "cut": "HOLD",
+          "at": 0
+        },
+        {
+          "to": "HOLD2",
+          "at": 0.6,
+          "dur": 1.0
+        },
+        {
+          "to": "HOLD",
+          "at": 1.8,
+          "dur": 1.0
+        },
+        {
+          "to": "HOLD2",
+          "at": 3.0,
+          "dur": 1.0
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            560,
+            695
+          ],
+          "text": "ABDOMEN FIRME",
+          "anchor": "start",
+          "at": 0.8
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "ERROR COMÚN",
+      "head": [
+        "NO TE TIRES",
+        "ATRÁS"
+      ],
+      "sub": "Costillas abajo",
+      "vo": "Si te tirás para atrás, usá un disco más liviano.",
+      "moves": [
+        {
+          "cut": "HOLD",
+          "at": 0
+        },
+        {
+          "to": "LEAN_BAD",
+          "at": 1.0,
+          "dur": 0.5
+        },
+        {
+          "to": "HOLD",
+          "at": 3.6,
+          "dur": 0.5
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            560,
+            695
+          ],
+          "text": "TORSO ATRÁS NO",
+          "anchor": "start",
+          "at": 1.5,
+          "out": 3.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.7,
+      "keys": [
+        "Brazos estirados",
+        "Hombros bajos",
+        "Abdomen firme",
+        "Respiración corta"
+      ],
+      "vo": "Claves: brazos estirados, hombros bajos y abdomen firme.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "HOLD",
+              1.0
+            ],
+            [
+              "HOLD2",
+              1.0
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "30 SEG"
+      ],
+      "sub": "Tres veces",
+      "vo": "Aguantá treinta segundos, descansá y repetí tres veces.",
+      "chips": [
+        {
+          "label": "1 · SUBÍ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · FIRME",
+          "at": 1.1
+        },
+        {
+          "label": "3 · RESPIRÁ",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "DOWN",
+          "at": 0
+        },
+        {
+          "to": "HOLD",
+          "at": 0.6,
+          "dur": 0.9
+        },
+        {
+          "seq": [
+            [
+              "HOLD2",
+              1.0
+            ],
+            [
+              "HOLD",
+              1.0
+            ]
+          ],
+          "at": 1.6,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "plate-front-hold",
+  "name": "Plate Front Hold",
+  "category": "CROSSFIT · ACTIVACIÓN",
+  "tags": [
+    "Hombros",
+    "Core",
+    "Agarre"
+  ],
+  "descripcion": "De pie, sosteniendo un disco con las dos manos, llevar los brazos extendidos al frente a la altura del pecho y mantener la posición, firme y sin moverse, durante el tiempo indicado.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 368,
+    "y": 1500,
+    "scale": 0.88
+  },
+  "initialPose": "DOWN",
+  "props": [
+    {
+      "type": "plate",
+      "hand": "near",
+      "r": 92,
+      "off": [
+        24,
+        0
+      ]
+    }
+  ],
+  "poses": {
+    "DOWN": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 16,
+      "fa": 4
+    },
+    "HOLD": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 90,
+      "fa": 0
+    },
+    "HOLD2": {
+      "s": 0,
+      "t": 0,
+      "b": 0.6,
+      "hd": 0,
+      "g": 0,
+      "ua": 88.5,
+      "fa": 0
+    },
+    "LEAN_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": -15,
+      "hd": -6,
+      "g": 0,
+      "ua": 84,
+      "fa": 0,
+      "cv": -18
+    },
+    "DROP_BAD": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 62,
+      "fa": 0
+    }
+  },
+  "miniatura": {
+    "pose": "HOLD",
+    "grip": 0,
+    "zoom": 1.15,
+    "dy": 200
+  },
+  "youtube": {
+    "titulo": "Plate Front Hold 🔥 Aguante con disco al frente paso a paso | CrossFit",
+    "descripcion": "🔥 PLATE FRONT HOLD — hombros resistentes y core firme\n\n¿Se te caen los brazos en los wall balls? Este aguante los prepara. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Parate derecho y agarrá el disco de los costados, con las dos manos.\n2️⃣ Subilo con los brazos estirados, hasta la altura del pecho.\n3️⃣ Quedate firme, con el abdomen apretado y respirando corto.\n\n✅ CLAVES DE TÉCNICA\n• Brazos estirados\n• Hombros bajos\n• Abdomen firme\n• Respiración corta\n\n🎯 QUÉ TRABAJA\nDeltoides anterior · Recto abdominal · Trapecio (superior) · Flexores antebrazo · Erectores espinales · Deltoides lateral\n\n⏱️ CUÁNTO\n30 segundos, tres veces, en la activación o como accesorio.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #Activacion #Hombros #PlateFrontHold #Entrenamiento",
+    "tags": [
+      "plate front hold",
+      "plate hold",
+      "isométrico de hombros",
+      "aguante con disco",
+      "resistencia de hombros",
+      "core y hombros",
+      "disco crossfit",
+      "crossfit",
+      "técnica crossfit",
+      "entrenamiento funcional"
+    ]
+  }
+}

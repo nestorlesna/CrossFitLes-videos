@@ -529,6 +529,89 @@ Problemas encontrados al generar videos, cómo se resolvieron y qué conviene ha
 - **GIF manda sobre CSV** (documentado en `notas`): D364 agarre cerrado, D365 agarre supino y D371/D372 diferencias de agarre no se ven de perfil; se marcan en voz, texto y disco, con poses de press o skull crusher según el GIF. D366: el GIF es remo con pecho apoyado en banco inclinado (el `similar_a` del CSV no aplica).
 - **Whisper (Chatterbox)**: imperativos voseo agudos tipo «sostené», «mantené» y formas como «movés» se oyeron como «sostén», «mantén», «mueve»; se reescribieron las líneas («agarrá», «dejá», «mover los codos…») y quedaron 7/7. Cuando la voz tarda mucho (>9 min) suele ser por GPU compartida con VideosCripto; conviene mirar `nvidia-smi` antes de lanzar.
 
+## Clases follow-along 16:9 (2026-12-19, `movilidad-dia5`)
+
+Formato nuevo (`GENERAR_CLASES.md`, `plantilla/clase/`): reproduce una clase de YouTube con los tiempos del original.
+- **Medir al segundo:** hojas de 1 fotograma por segundo alrededor de cada cambio; el ejercicio empieza cuando aparece
+  el cartel o el cronómetro del original. Lo del medio son las pausas (mismo largo que en el original, aunque sean 5–7 s).
+- **Lado 2 = pose espejada `X@L`:** el runtime espeja alrededor de la cadera, así que el builder corre `rx` **y también
+  `hx`/`hx2`** (los agarres son absolutos; si no, las manos quedan en el aire). Poses no centradas en x = 0 (paloma,
+  estocada) necesitan `dxL` para no salirse de cuadro.
+- **sonidos.py:** suavizar el volumen con `np.convolve` sobre 28 M muestras colgó el proceso (> 10 min) → media móvil
+  con `cumsum`. Sumar tonos de distinto largo → helper `mix`. Consola de Windows: `print` con «✓» rompe en cp1252 →
+  stdout UTF-8.
+- **Escala grande (tablet):** rig `{x:1410, y:848, scale:0.95}`; con 1,05 la paloma y la estocada invadían el panel.
+- El 3-2-1 gigante sobre el escenario tapaba al personaje → va chico, al costado del panel.
+
+### Personaje 3D (Mixamo + Three.js) en las clases (2026-12-19)
+
+El dueño vio la clase 2D y pidió algo «más nítido» (referencia: clases con personajes 3D por captura de movimiento).
+Personaje de Mixamo (FBX → un GLB con GLTFExporter en Chrome headless), Three.js dentro de HyperFrames (`hf-seek` +
+`window.__hf.buildReady`). Trampas que costaron:
+- **Huesos `mixamorig7…` y nodos duplicados** en el GLB: limpiar el prefijo con `/^mixamorig\d*:?/` y quedarse con el
+  primer `isBone`. Mixamo trabaja en cm → escala 0,01.
+- **AnimationMixer no reescribe un hueso si su valor no cambió** → los ajustes de una postura quedaban pegados en la
+  siguiente. Muestreo propio de los clips (`createInterpolant`).
+- **Pies que se hundían en la colchoneta:** el tobillo iba a una altura fija sin medir la suela; además **las
+  zapatillas son otra malla con huesos `LeftFoot_1`…** que no entraban en la medición. Ahora se mide la malla real
+  (vértices por hueso dominante) y se apoya suela / palma sobre el piso (`FLOOR` = 6 mm, la colchoneta).
+- **El control «nada bajo el piso» no tiene que contar manos ni pies apoyados** (si no, levanta el cuerpo entero:
+  manos en el aire, espalda despegada).
+- **Palma hacia arriba:** aplanar la mano por el giro más corto puede dejarla al revés → comprobar el lado del índice
+  y dar vuelta 180°.
+- **Brazo que no llega al piso** (aperturas torácicas): con el hombro alto la cinemática inversa estira el brazo y la
+  mano queda a 20 cm del piso, contra la pierna. Medir con números (`probe2.mjs` + distancia mano–pierna) antes de
+  tocar recorridos.
+- Sin `window.__timelines` (el muñeco 2D lo registraba) el reloj, la barra y los cronómetros quedan quietos:
+  `clase-runtime.js` crea la línea de tiempo si no existe.
+
+**Revisión del dueño (2026-12-20).**
+- **90/90:** los pies no se mueven; giran en el lugar mientras rodillas, cadera y tronco van de un lado al otro.
+  Antes cada lado tenía otros pies (pasaban por 3 lugares) y la postura del medio pegaba los muslos al tronco.
+  Ahora: pies fijos y separados (`N_FOOT_R/L`), `KNEES_UP` en el medio, cadera girada unos 40° hacia la
+  rodilla de adelante, pie de adelante `side` y pie de atrás `inner`. Las manos quedan fijas atrás.
+- **Isquios sentado:** las manos agarran el pie por los costados (afuera e adentro), sin ir encima: si van
+  sobre la línea de la pierna, se mezclan con el pie y desaparecen.
+- **Textos:** en pantalla, todo en castellano salvo el nombre de la clase, el de cada ejercicio (inglés arriba,
+  castellano abajo) y REPS / HOLD. Ya no va el crédito de la clase original en el video, solo en la
+  descripción de YouTube.
+
+
+## 2026-12-20 — Clases días 1–4 (calistenia de Djanko) en 3D
+
+- Cuatro clases nuevas, solo 3D: `tren-superior-dia1` (10:36), `tren-inferior-dia2` (11:11), `tren-superior-dia3`
+  (10:10) y `cuerpo-completo-dia4` (15:12). Misma estructura que el original: arranque en 0:14, 40 s de trabajo y 20 s
+  de descanso; en el día 1 los cuatro últimos van de 30 s encadenados. Tiempos en `Clases/fuentes/<slug>/analisis.md`.
+- Todos los ejercicios son por tiempo: bloque nuevo `ciclo` / `cicloAlt` + `segCiclo` (el muñeco repite el movimiento
+  al ritmo estimado del original mientras el anillo cuenta), rótulo «TIME · seguí el ritmo».
+- Poses compartidas en `Clases/fichas/calistenia.poses3d.js` (61 poses). No hizo falta bajar nada nuevo de Mixamo:
+  todo sale de las animaciones `idle` y `plank` + poses con IK.
+- Trampas: la plancha lateral necesita `rot [80,-90,0]` y la cámara con yaw negativo (positivo en `@L`); el salto del
+  burpee pide la cámara de pie más lejos (`dist 7.6`), si no se corta la cabeza.
+- Revisión del dueño (días 1–3) y arreglos en `calistenia.poses3d.js`: toques de hombro con cámara casi de frente (de
+  costado la cabeza tapa el hombro y la mano parece meterse en el cuerpo); caminata en pica mano por mano con una pose
+  intermedia (`PW_HALF`) para que las rodillas no se doblen al bajar a la plancha; estocadas con el pie de atrás en punta
+  (sin `toes`: el pie sigue a la canilla); gemelos con `post` negativo (talón arriba); puente con hombros en el piso
+  (`hip.rot -114`, cuello flexionado); boca abajo, pecho y cadera en el piso: con los antebrazos apoyados el piso
+  «levantaba» todo el cuerpo (el control de piso cuenta los brazos). Modo nuevo `palmsAir`: palma hacia abajo sin apoyar.
+  Giro ruso con pose intermedia frente al abdomen: si no, las manos pasan entre las rodillas.
+
+### 2026-12-20 — Calistenia días 1–4, segunda revisión (saltito, toques de hombro, plancha, superman)
+- Saltito al llegar al piso en las flexiones negativas: al pasar del pie en puntas al pie estirado, la punta se metía
+  en el piso a mitad de la transición y el control de piso subía todo el cuerpo ~9 cm. `blendPoses` ahora levanta solo
+  ese pie / esa mano. Además `PU_FLOOR*` usan `floorP` (misma base `plank` que la bajada).
+- Superman «volando»: boca abajo la punta del pie quedaba 19 cm bajo el piso. Nuevo apoyo `pointAir` en `prone()`.
+- Toque de hombro: la mano iba 14 cm delante del hombro (parecía empujar al costado); ahora llega al hombro y la
+  cámara mira desde más arriba (`h 2.4`). Plancha alta con la cadera en 0,40 y rodillas con el torso horizontal: las
+  manos tocan el piso (antes quedaban 3–6 cm en el aire). Plancha de antebrazos con el pie casi vertical (`FP_FEET`).
+
+### 2026-12-20 — Tercera revisión: toque de hombro, caminata en pica con clip, sin pelo
+- Toque de hombro: la palma apoya arriba del hombro contrario (`palmsAir`), ya no se mete en el cuerpo.
+- Caminata en pica con el clip de Mixamo «Pike Walk» (lo bajó el dueño): pies quietos y manos que caminan de a una.
+  Se agregó al modelo con `tools/agregar-clips.mjs` (nuevo; no pierde los clips anteriores). De pie → agachado → dos
+  pasos de mano (IK) → clip hasta la plancha y de vuelta.
+- El pelo del personaje (`Ch08_Hair`) ya no se dibuja: los brazos pasaban por el «casco» de pelo.
+
 ### 2026-12-22 — 12 largos retenidos por voz, rehechos con Chatterbox (aprobados por el dueño)
 - 8 pasaron de Piper a Chatterbox (a pedido del dueño: la «r» y la «rr» no se entendían); en los otros 4 se rehicieron solo las líneas dudosas.
 - **Reescribir una línea y conservar las demás:** `tomas-voz.py` en modo `retomar` con solo esas líneas y el mismo texto en
@@ -538,3 +621,18 @@ Problemas encontrados al generar videos, cómo se resolvieron y qué conviene ha
 - **Barra que no se mueve:** con `g: 1` la mano queda atada a `hx/hy` y se ignoran `ua/fa` (landmine): usar `g: 0`. En el remo a un brazo
   el disco sigue a la mano **cercana**: el que tira tiene que ser ese brazo. `barbell-one-arm-bent-over-row` tiene las mismas poses viejas: revisar.
 - `miniatura.grip` pisa el `g` de la pose: tiene que coincidir con él, si no la miniatura muestra los brazos en otra posición.
+
+### 2026-12-22 — 37 ejercicios nuevos de la app (filas 339–375)
+- Se escriben en dos archivos: poses en `plantilla/normales/n_poses.py` y escenas + voz + YouTube en `n_frames.py` (ayudas en `base.py`).
+  Para cambiar algo, editar ahí y correr los dos, en ese orden: regeneran `ejercicios/<slug>.json`.
+- Motor: tarjeta `topview mode libre`, `dumbbell swing`, `plate flat` y `band hand knee` (ver `README.md`). No cambian los videos anteriores.
+- **Crear un proyecto tardaba ~4,5 min** porque `hyperframes init` reinstala sus skills desde GitHub (y las pisa en `~/.claude/skills`):
+  con `HYPERFRAMES_SKIP_SKILLS=1` tarda segundos. `--skip-skills` hoy no hace nada.
+- **El checklist tardaba ~2 min por video** (un `ffprobe` por mp4): las duraciones quedan en `videos/_logs/duraciones.json`, por
+  tamaño y fecha. Se puede borrar: se arma de nuevo.
+- Voz de a uno, y el check con las capturas del video anterior a la vez: no usan la misma GPU.
+- En saltos y planchas usar `hip` + `ankle` (no `s`/`t`): con ángulos el pie quedaba en el aire.
+- 2026-12-23: los 37 cortos, de a dos, con `--corto --sin-checklist` (opción nueva) y un solo `--checklist` al final.
+- 2026-12-23: tarjeta también en la portada (`E.hook(…, topview=…)`, con `ritmo()` para que acompañe al muñeco) en
+  `half-kneeling-plate-thoracic-rotation`, `elbow-circles`, `cross-body-shoulder-stretch`, `standing-hip-circles` y
+  `childs-pose-with-side-reach`: de perfil, el corto solo no se entendía. `--sin-checklist` vale también con `--render`.

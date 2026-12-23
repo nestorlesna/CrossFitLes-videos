@@ -1451,7 +1451,9 @@
       const farD = make(propBack, true), nearD = make(propMid, false);
       propUpdates.push((n, f, st) => {
         const k = fixed ?? (st.dh || 0), h = lerp(n.W, f.W, k), w = lerp({ x: h.x + off[0], y: h.y + off[1] }, { x: st.bx, y: st.by }, st.bf || 0);
-        const tr = `translate(${f2(w.x)},${f2(w.y)})`; // bf: 1 = suelta en el piso en (bx, by)
+        // swing: tomada de una punta, cuelga en línea con el brazo (american dumbbell swing)
+        const aS = pr.swing ? (Math.atan2(-(n.W.x - n.S.x), n.W.y - n.S.y) * 180) / Math.PI : 0;
+        const tr = `translate(${f2(w.x)},${f2(w.y)})` + (pr.swing ? ` rotate(${f2(aS)}) translate(0,46) rotate(90)` : ""); // bf: 1 = suelta en el piso en (bx, by)
         farD.setAttribute("transform", tr); nearD.setAttribute("transform", tr);
         farD.setAttribute("opacity", k >= 0.5 ? 1 : 0); nearD.setAttribute("opacity", k >= 0.5 ? 0 : 1);
       });
@@ -1550,12 +1552,16 @@
       const farB = both ? el("line", { stroke: col, "stroke-width": bw - 2, "stroke-linecap": "round" }, propBack) : null;
       const nearB = el("line", { stroke: col, "stroke-width": bw, "stroke-linecap": "round" }, pr.layer === "back" ? propBack : propMid);
       const cuff = toAnkle ? el("circle", { r: bw * 1.1, fill: "none", stroke: col, "stroke-width": bw * 0.7 }, propMid) : null;
+      const kneeCuff = /^knee/.test(pr.hand || "") ? el("circle", { r: 34, fill: "none", stroke: col, "stroke-width": bw * 0.8 }, pr.hand === "knee" ? propMid : propBack) : null;
       if (pr.ring !== false) el("circle", { cx: an[0], cy: an[1], r: 14, fill: METAL }, propBack);
       propUpdates.push((n, f) => {
         const a = { x: an[0], y: an[1] };
         if (toAnkle) {
           setL(nearB, a, n.A);
           cuff.setAttribute("cx", f2(n.A.x)); cuff.setAttribute("cy", f2(n.A.y));
+        } else if (pr.hand === "knee" || pr.hand === "kneeFar") { // banda alrededor de la rodilla (90/90 con banda)
+          const kn = pr.hand === "knee" ? n.K : f.K; setL(nearB, a, kn);
+          kneeCuff.setAttribute("cx", f2(kn.x)); kneeCuff.setAttribute("cy", f2(kn.y));
         } else setL(nearB, a, n.W);
         if (farB) setL(farB, { x: a.x + FAR.dx, y: a.y + FAR.dy }, f.W);
       });
@@ -1596,6 +1602,13 @@
         });
       } else {
         const cx = pr.x ?? 0, cy = pr.y ?? 34 - r;
+        if (pr.flat) {
+          // Disco acostado en el piso (subirse encima): se ve de canto. Fuera del rig: no desaparece en los cut.
+          const h = pr.h ?? 40, gf = el("g", {}, propStatic);
+          el("rect", { x: cx - r, y: 34 - h, width: r * 2, height: h, rx: 10, fill: PLATE_D }, gf);
+          el("rect", { x: cx - r, y: 34 - h, width: r * 2, height: 11, rx: 5, fill: PLATE_L }, gf);
+          return;
+        }
         const g = el("g", {}, pr.layer === "back" ? propBack : propMid);
         el("circle", { cx, cy, r, fill: PLATE }, g);
         el("circle", { cx, cy, r: r * 0.72, fill: "none", stroke: PLATE_D, "stroke-width": 7 }, g);
@@ -2035,6 +2048,21 @@
       fadeIn(`#topcard-${f.id}`, f.start + 0.4, { x: 60 }, { x: 0 });
       if (tv.mode === "front" || tv.mode === "er" || tv.mode === "cossack" || tv.mode === "fly" || tv.mode === "abd" || tv.mode === "hip") {
         fadeIn(`#topcard-${f.id}`, f.start + 0.4, { x: 60 }, { x: 0 });
+        tl.to(`#topcard-${f.id}`, { opacity: 0, duration: 0.3 }, f.start + f.dur - 0.35);
+        return;
+      }
+      if (tv.mode === "libre") {
+        // Tarjeta libre: cada grupo recorre en ciclo los valores de anim ({ rotation|x|y|scaleX|scaleY: [v0, v1, …], origin, dur
+        // por tramo, at, ease }) hasta el final de la escena; al terminar la lista vuelve al primero.
+        (tv.grupos || []).forEach((gr, gi) => {
+          const an = gr.anim; if (!an) return;
+          const id = `#tvg${gi}-${f.id}`, ks = ["rotation", "x", "y", "scaleX", "scaleY", "opacity"].filter((k) => an[k]);
+          const len = Math.max(...ks.map((k) => an[k].length)), d = an.dur ?? 1, base = an.origin ? { svgOrigin: an.origin } : {};
+          const val = (i) => ks.reduce((o, k) => ((o[k] = an[k][i % an[k].length]), o), Object.assign({}, base));
+          tl.set(id, val(0), f.start);
+          for (let i = 1, t = an.at ?? 0.8; t + d <= f.dur - 0.35; i++, t += d)
+            tl.fromTo(id, val((i - 1) % len), Object.assign(val(i % len), { duration: d, ease: an.ease || "sine.inOut", immediateRender: false }), f.start + t);
+        });
         tl.to(`#topcard-${f.id}`, { opacity: 0, duration: 0.3 }, f.start + f.dur - 0.35);
         return;
       }

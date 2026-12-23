@@ -1,0 +1,492 @@
+{
+  "frames": [
+    {
+      "kind": "hook",
+      "min": 4.6,
+      "badge": "CROSSFIT · ACTIVACIÓN",
+      "head": [
+        "SHOULDER",
+        "COMPLEX"
+      ],
+      "vo": "Bent-Over Dumbbell Shoulder Complex: tres ejercicios de hombro en una sola repetición.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "BENT",
+              0.4
+            ],
+            [
+              "OPEN",
+              0.6
+            ],
+            [
+              "BENT",
+              0.4
+            ],
+            [
+              "FRONT",
+              0.6
+            ],
+            [
+              "BENT",
+              0.4
+            ],
+            [
+              "ELBOWS",
+              0.4
+            ],
+            [
+              "KICK",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "POSICIÓN INICIAL",
+      "head": [
+        "TORSO",
+        "INCLINADO"
+      ],
+      "sub": "Rodillas apenas flexionadas",
+      "vo": "Con una mancuerna en cada mano, llevá la cadera atrás e incliná el torso.",
+      "moves": [
+        {
+          "cut": "STAND",
+          "at": 0
+        },
+        {
+          "to": "BENT",
+          "at": 0.7,
+          "dur": 1.0
+        }
+      ],
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "ESPALDA NEUTRA",
+          "anchor": "start",
+          "at": 1.7
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 1 / 3",
+      "head": [
+        "UNO:",
+        "ABRÍ"
+      ],
+      "sub": "Vuelo hacia los costados",
+      "vo": "Abrí los dos brazos hacia los costados, hasta la altura de los hombros.",
+      "moves": [
+        {
+          "cut": "BENT",
+          "at": 0
+        },
+        {
+          "to": "OPEN",
+          "at": 0.8,
+          "dur": 0.6
+        },
+        {
+          "to": "BENT",
+          "at": 3.0,
+          "dur": 0.7
+        }
+      ],
+      "numeral": "1",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "A LOS COSTADOS",
+          "anchor": "start",
+          "at": 1.3,
+          "out": 3.2
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 2 / 3",
+      "head": [
+        "DOS:",
+        "AL FRENTE"
+      ],
+      "sub": "En la línea del torso",
+      "vo": "Llevá las mancuernas al frente, siguiendo la línea del torso.",
+      "moves": [
+        {
+          "cut": "BENT",
+          "at": 0
+        },
+        {
+          "to": "FRONT",
+          "at": 0.8,
+          "dur": 0.7
+        },
+        {
+          "to": "BENT",
+          "at": 3.2,
+          "dur": 0.8
+        }
+      ],
+      "numeral": "2",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "LÍNEA DEL TORSO",
+          "anchor": "start",
+          "at": 1.4,
+          "out": 3.2
+        }
+      ]
+    },
+    {
+      "min": 4.8,
+      "badge": "PASO 3 / 3",
+      "head": [
+        "TRES:",
+        "ATRÁS"
+      ],
+      "sub": "Patada de tríceps",
+      "vo": "Pegá los codos al cuerpo y llevá las manos hacia atrás, hasta estirar los brazos.",
+      "moves": [
+        {
+          "cut": "BENT",
+          "at": 0
+        },
+        {
+          "to": "ELBOWS",
+          "at": 0.6,
+          "dur": 0.6
+        },
+        {
+          "to": "KICK",
+          "at": 1.4,
+          "dur": 0.5
+        }
+      ],
+      "numeral": "3",
+      "overlays": [
+        {
+          "type": "label",
+          "pos": [
+            640,
+            775
+          ],
+          "text": "CODOS PEGADOS",
+          "anchor": "start",
+          "at": 1.6
+        }
+      ]
+    },
+    {
+      "kind": "keys",
+      "min": 7,
+      "badge": "CLAVES",
+      "head": [
+        "TÉCNICA"
+      ],
+      "shrink": 0.7,
+      "keys": [
+        "Torso quieto",
+        "Espalda neutra",
+        "Poco peso",
+        "Sin balanceo"
+      ],
+      "vo": "Claves: torso quieto, espalda neutra y poco peso, sin balanceo.",
+      "moves": [
+        {
+          "seq": [
+            [
+              "BENT",
+              0.4
+            ],
+            [
+              "OPEN",
+              0.6
+            ],
+            [
+              "BENT",
+              0.4
+            ],
+            [
+              "FRONT",
+              0.6
+            ],
+            [
+              "BENT",
+              0.4
+            ],
+            [
+              "ELBOWS",
+              0.4
+            ],
+            [
+              "KICK",
+              0.6
+            ]
+          ],
+          "at": 0.4,
+          "until": "end"
+        }
+      ]
+    },
+    {
+      "kind": "reps",
+      "min": 6,
+      "badge": "A ENTRENAR",
+      "head": [
+        "8 CICLOS"
+      ],
+      "sub": "Cada ciclo son los tres",
+      "vo": "Hacé ocho ciclos completos con mancuernas livianas.",
+      "chips": [
+        {
+          "label": "1 · ABRÍ",
+          "at": 0.6
+        },
+        {
+          "label": "2 · AL FRENTE",
+          "at": 1.1
+        },
+        {
+          "label": "3 · ATRÁS",
+          "at": 1.6
+        }
+      ],
+      "moves": [
+        {
+          "cut": "BENT",
+          "at": 0
+        },
+        {
+          "seq": [
+            [
+              "OPEN",
+              0.6
+            ],
+            [
+              "BENT",
+              0.4
+            ],
+            [
+              "FRONT",
+              0.6
+            ],
+            [
+              "BENT",
+              0.4
+            ],
+            [
+              "ELBOWS",
+              0.4
+            ],
+            [
+              "KICK",
+              0.6
+            ],
+            [
+              "BENT",
+              0.4
+            ]
+          ],
+          "at": 0.5,
+          "until": "end"
+        }
+      ]
+    }
+  ],
+  "slug": "bent-over-dumbbell-shoulder-complex",
+  "name": "Bent-Over Dumbbell Shoulder Complex",
+  "category": "CROSSFIT · ACTIVACIÓN",
+  "tags": [
+    "Hombros",
+    "Espalda alta",
+    "Tríceps"
+  ],
+  "descripcion": "Con una mancuerna en cada mano, parado con las rodillas apenas flexionadas y el torso inclinado hacia adelante, se encadena 1 repetición de cada movimiento: 1) abrir los dos brazos hacia los costados (vuelo posterior), 2) llevar las mancuernas por encima de la cabeza, en la línea del torso, y 3) con los codos pegados al cuerpo extender los brazos hacia atrás (kickback de tríceps). Se vuelve a la posición inicial y se repite el ciclo.",
+  "revisado": false,
+  "notas": "",
+  "music": true,
+  "musicVolume": 0.18,
+  "rig": {
+    "x": 500,
+    "y": 1500,
+    "scale": 0.76
+  },
+  "initialPose": "STAND",
+  "props": [
+    {
+      "type": "dumbbell",
+      "hand": "far",
+      "r": 38
+    },
+    {
+      "type": "dumbbell",
+      "hand": "near",
+      "r": 38
+    }
+  ],
+  "poses": {
+    "STAND": {
+      "s": 0,
+      "t": 0,
+      "b": 0,
+      "hd": 0,
+      "g": 0,
+      "ua": 6,
+      "fa": 6,
+      "ua2": 6,
+      "fa2": 6
+    },
+    "BENT": {
+      "hip": [
+        -210,
+        -420
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 75,
+      "hd": 88,
+      "g": 0,
+      "ua": 6,
+      "fa": 4,
+      "ua2": 6,
+      "fa2": 4,
+      "al": 1
+    },
+    "OPEN": {
+      "hip": [
+        -210,
+        -420
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 75,
+      "hd": 88,
+      "g": 0,
+      "ua": 10,
+      "fa": 0,
+      "ua2": 10,
+      "fa2": 0,
+      "al": 0.34
+    },
+    "FRONT": {
+      "hip": [
+        -210,
+        -420
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 75,
+      "hd": 88,
+      "g": 0,
+      "ua": 104,
+      "fa": 0,
+      "ua2": 102,
+      "fa2": 0,
+      "al": 1
+    },
+    "ELBOWS": {
+      "hip": [
+        -210,
+        -420
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 75,
+      "hd": 88,
+      "g": 0,
+      "ua": -74,
+      "fa": 78,
+      "ua2": -74,
+      "fa2": 78,
+      "al": 1
+    },
+    "KICK": {
+      "hip": [
+        -210,
+        -420
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 75,
+      "hd": 88,
+      "g": 0,
+      "ua": -78,
+      "fa": 0,
+      "ua2": -78,
+      "fa2": 0,
+      "al": 1
+    },
+    "SWING_BAD": {
+      "hip": [
+        -150,
+        -430
+      ],
+      "ankle": [
+        0,
+        0
+      ],
+      "b": 44,
+      "hd": 60,
+      "g": 0,
+      "ua": 8,
+      "fa": 0,
+      "ua2": 8,
+      "fa2": 0,
+      "al": 0.7
+    }
+  },
+  "miniatura": {
+    "pose": "FRONT",
+    "grip": 0,
+    "zoom": 1.0,
+    "dy": 170
+  },
+  "youtube": {
+    "titulo": "Bent-Over Dumbbell Shoulder Complex 🔥 Tres ejercicios de hombro en uno paso a paso | CrossFit",
+    "descripcion": "🔥 BENT-OVER DUMBBELL SHOULDER COMPLEX — hombro posterior, espalda alta y tríceps\n\n¿Poco tiempo para los accesorios? En un solo ciclo activás todo el hombro. Este ejercicio es para vos. 💪\n\n📋 PASO A PASO\n1️⃣ Con una mancuerna en cada mano, llevá la cadera atrás e incliná el torso.\n2️⃣ Abrí los dos brazos hacia los costados, hasta la altura de los hombros.\n3️⃣ Llevá las mancuernas al frente, siguiendo la línea del torso.\n4️⃣ Pegá los codos al cuerpo y llevá las manos hacia atrás, hasta estirar los brazos.\n\n✅ CLAVES DE TÉCNICA\n• Torso quieto\n• Espalda neutra\n• Poco peso\n• Sin balanceo\n\n🎯 QUÉ TRABAJA\nDeltoides posterior · Romboides · Deltoides anterior · Erectores espinales · Tríceps braquial · Trapecio (medio)\n\n⏱️ CUÁNTO\n8 ciclos con mancuernas livianas, en la activación.\n\n🙌 Si te sirvió, dejá tu like, guardalo y compartilo con tu compañero de box.\n\nSi se te cansa la zona lumbar, apoyá la frente en un banco o hacelo con menos inclinación.\n\n⚠️ ANTES DE ARRANCAR (leelo, es corto)\nEste video es educativo y no reemplaza la indicación de un profesional. Cada cuerpo es un mundo: si tenés una lesión, dolor, alguna condición médica o volvés después de un parate largo, consultá primero con tu médico o kinesiólogo. Escuchá a tu cuerpo: si algo duele (dolor, no esfuerzo), frená. Entrenás bajo tu propia responsabilidad, y siempre que puedas hacelo con la supervisión de un coach. 🧠💚\n\n#CrossFit #Activacion #Hombros #BentOverDumbbellShoulderComplex #Entrenamiento",
+    "tags": [
+      "bent-over dumbbell shoulder complex",
+      "complejo de hombros",
+      "vuelo posterior",
+      "patada de tríceps",
+      "hombro posterior",
+      "activación de hombros",
+      "mancuernas livianas",
+      "crossfit",
+      "técnica crossfit",
+      "entrenamiento funcional"
+    ]
+  }
+}

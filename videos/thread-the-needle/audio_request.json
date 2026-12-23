@@ -1,0 +1,49 @@
+{
+  "provider": "chatterbox",
+  "lang": "es",
+  "speed": 1,
+  "voice": "chatterbox-daniela",
+  "lines": [
+    {
+      "id": "01",
+      "en": "Thread the Needle",
+      "text": "Pasás un brazo por abajo del cuerpo y aflojás la espalda alta."
+    },
+    {
+      "id": "02",
+      "text": "Ponete en cuatro apoyos, con las manos debajo de los hombros."
+    },
+    {
+      "id": "03",
+      "text": "Pasá un brazo por abajo del cuerpo, con la palma hacia arriba."
+    },
+    {
+      "id": "04",
+      "text": "Bajá hasta apoyar el hombro y la cabeza, y respirá."
+    },
+    {
+      "id": "05",
+      "text": "La cadera no se va hacia atrás: queda sobre las rodillas."
+    },
+    {
+      "id": "06",
+      "text": "Claves: cadera quieta, cuello relajado y respiración lenta."
+    },
+    {
+      "id": "07",
+      "text": "Quedate treinta segundos con cada brazo."
+    }
+  ],
+  "bgm": {
+    "mode": "none"
+  },
+  "enVoice": "kokoro:af_heart",
+  "chatterbox": {
+    "semilla": 1,
+    "opciones": {
+      "exaggeration": 0.5,
+      "cfg_weight": 0.5,
+      "temperature": 0.8
+    }
+  }
+}
